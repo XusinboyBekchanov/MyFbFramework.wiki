@@ -4,7 +4,7 @@ Welcome to the MyFbFramework wiki!
 ### Object Hierarchy
 ### Controls
 #### Animate
-#### CheckBox
+#### [[CheckBox]]
 #### CheckedListBox
 #### ComboBoxEdit
 #### ComboBoxEx
