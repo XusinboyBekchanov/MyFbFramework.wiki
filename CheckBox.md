@@ -124,7 +124,7 @@
 <td>Occurs when the client area of the control is clicked.</td>
 </tr>
 <tr class="odd">
-<td>Destroy</td>
+<td>OnDestroy</td>
 <td>Occurs immediately before the control is about to be destroyed and all resources associated with it released.</td>
 </tr>
 <tr class="odd">
