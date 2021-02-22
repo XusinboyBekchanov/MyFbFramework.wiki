@@ -1,10 +1,10 @@
 Welcome to the MyFbFramework wiki!
-### 1. MyFbFramework Overview
-### 2. MyFbFramework controls and objects
-### Object Hierarchy
-### Controls
+= 1. MyFbFramework Overview =
+= 2. MyFbFramework controls and objects =
+== Object Hierarchy ==
+=== Controls ===
 : [[Animate]]
-#### [[Chart]]
+: [[Chart]]
 #### [[CheckBox]]
 #### [[CheckedListBox]]
 #### [[ComboBoxEdit]]
