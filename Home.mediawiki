@@ -10,7 +10,7 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[Chart]]
 : [[CheckBox]] - Displays an V when selected; the V disappears when the CheckBox is cleared.
 : [[CheckedListBox]]
-: [[ComboBoxEdit]]
+: [[ComboBoxEdit]] - Combines the features of a TextBox control and a ListControl.
 : [[ComboBoxEx]]
 : [[CommandButton]]
 : [[DateTimePicker]]
