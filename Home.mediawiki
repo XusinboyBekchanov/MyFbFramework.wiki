@@ -42,7 +42,7 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[TreeView]]
 : [[UpDown]]
 : [[VScrollBar]] - Provides a vertical scroll bar.
-: [[WebBrowser]]
+: [[WebBrowser]] - Enables the user to navigate Web pages inside your form.
 === Containers ===
 : [[Form]] -  A window or dialog box that makes up part of an application's user interface.
 : [[GroupBox]] - Provides an identifiable grouping for controls.
