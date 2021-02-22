@@ -1,5 +1,5 @@
 <body>
-'''CheckBox''' - Displays an V when selected; the V disappears when the CheckBox is cleared.
+**CheckBox** - Displays an V when selected; the V disappears when the CheckBox is cleared.
 
 <h3 id="properties">Properties</h3>
 <table>
