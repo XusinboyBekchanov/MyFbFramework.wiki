@@ -3,7 +3,7 @@ Welcome to the MyFbFramework wiki!
 ### 2. MyFbFramework controls and objects
 ### Object Hierarchy
 ### Controls
-#### [[Animate]]
+: [[Animate]]
 #### [[Chart]]
 #### [[CheckBox]]
 #### [[CheckedListBox]]
