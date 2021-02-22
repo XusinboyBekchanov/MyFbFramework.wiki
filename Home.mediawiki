@@ -17,12 +17,12 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[Grid]]
 : [[Header]]
 : [[HotKey]]
-: [[HScrollBar]]
-: [[ImageBox]]
+: [[HScrollBar]] -  Provides a horizontal scroll bar for easy navigation through long lists of items.
+: [[ImageBox]] - Displays a graphic.
 : [[IPAddress]]
 : [[Label]] - Displays text that a user can't change directly.
 : [[LinkLabel]]
-: [[ListControl]]
+: [[ListControl]] - Displays a list of items from which the user can select one or more.
 : [[ListView]]
 : [[MonthCalendar]]
 : [[NativeFontControl]]
@@ -31,32 +31,32 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[RadioButton]]
 : [[ReBar]]
 : [[RichTextBox]]
-: [[ScrollBarControl]]
+: [[ScrollBarControl]] - Provides a horizontal and a vertical scroll bar for easy navigation through long lists of items.
 : [[Splitter]]
 : [[StatusBar]]
-: [[TextBox]]
+: [[TextBox]] -  Displays information entered at design time by the user, or in code at run time.
 : [[ToolBar]]
 : [[ToolPalette]]
 : [[TrackBar]]
 : [[TreeListView]]
 : [[TreeView]]
 : [[UpDown]]
-: [[VScrollBar]]
+: [[VScrollBar]] - Provides a vertical scroll bar.
 : [[WebBrowser]]
 === Containers ===
-: [[Form]]
-: [[GroupBox]]
+: [[Form]] -  A window or dialog box that makes up part of an application's user interface.
+: [[GroupBox]] - Provides an identifiable grouping for controls.
 : [[Panel]]
-: [[Picture]]
+: [[Picture]] - Displays a graphic from a bitmap, icon or metafile.
 : [[TabControl]]
 : [[TabPage]]
-: [[UserControl]]
+: [[UserControl]] - A Control authored in VisualFBEditor
 === Components ===
 : [[ImageList]]
 : [[MainMenu]]
 : [[PopUpMenu]]
-: [[Printer]]
-: [[TimerComponent]]
+: [[Printer]] - Enables you to communicate with a system printer (initially the default printer).
+: [[TimerComponent]] - A control which can execute code at regular intervals by causing a Timer event.
 === Dialogs ===
 : [[ColorDialog]]
 : [[FolderBrowserDialog]]
