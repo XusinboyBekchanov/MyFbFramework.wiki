@@ -12,7 +12,7 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[CheckedListBox]]
 : [[ComboBoxEdit]] - Combines the features of a [[TextBox]] and a [[ListControl]].
 : [[ComboBoxEx]]
-: [[CommandButton]]
+: [[CommandButton]] - Looks like a push button and is used to begin, interrupt, or end a process.
 : [[DateTimePicker]]
 : [[Grid]]
 : [[Header]]
