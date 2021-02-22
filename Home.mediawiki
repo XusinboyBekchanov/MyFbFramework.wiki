@@ -8,7 +8,7 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 === Controls ===
 : [[Animate]]
 : [[Chart]]
-: [[CheckBox]]
+: [[CheckBox]] - Displays an V when selected; the V disappears when the CheckBox is cleared.
 : [[CheckedListBox]]
 : [[ComboBoxEdit]]
 : [[ComboBoxEx]]
