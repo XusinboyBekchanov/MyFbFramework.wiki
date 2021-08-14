@@ -21,6 +21,10 @@
 <td>BackColor</td>
 <td>Gets or sets the background color of the form.</td>
 </tr>
+<tr class="even">
+<td>BorderStyle</td>
+<td>Gets or sets the border style of the control.</td>
+</tr>
 <tr class="odd">
 <td>Checked</td>
 <td>Gets or sets the checked state of the control.</td>
