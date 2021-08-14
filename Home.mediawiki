@@ -28,7 +28,7 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[NativeFontControl]]
 : [[PageScroller]]
 : [[ProgressBar]]
-: [[RadioButton]]
+: [[RadioButton]] -   Displays an option that can be turned on or off.
 : [[ReBar]]
 : [[RichTextBox]]
 : [[ScrollBarControl]] - Provides a horizontal and a vertical scroll bar for easy navigation through long lists of items.
