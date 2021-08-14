@@ -14,6 +14,10 @@
 <td>Gets or sets the align of control.</td>
 </tr>
 <tr class="even">
+<td>Anchor</td>
+<td>Gets or sets the anchor of control.</td>
+</tr>
+<tr class="even">
 <td>BackColor</td>
 <td>Gets or sets the background color of the form.</td>
 </tr>
