@@ -1,6 +1,6 @@
 <b>WebBrowser</b> - Enables the user to navigate Web pages inside your form.
 
-<h3 id="properties">Properties</h3>
+== Properties ==
 <table>
 <thead>
 <tr class="header">
@@ -71,7 +71,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="methods">Methods</h3>
+== Methods ==
 <table>
 <thead>
 <tr class="header">
@@ -102,7 +102,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="events">Events</h3>
+== Events ==
 <table>
 <thead>
 <tr class="header">
@@ -161,5 +161,4 @@
 </tr>
 </tbody>
 </table>
-</body>
-</html>
+== See also ==
