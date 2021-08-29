@@ -123,64 +123,130 @@
 </tbody>
 </table>
 == Events ==
-<table>
-<thead>
-<tr class="header">
-<th>Name</th>
-<th>Description</th>
+<tr class="even">
+<td>OnActivate</td>
+<td>Occurs when the form is activated in code or by the user (Windows only).</td>
 </tr>
-</thead>
-<tbody>
+<tr class="even">
+<td>OnActivateApp</td>
+<td>Occurs after a Application instance becomes active (Windows only).</td>
+</tr>
+<tr class="even">
+<td>OnActiveControlChange</td>
+<td>Occurs when changes focus one of the controls on the form (Windows, Linux).</td>
+</tr>
 <tr class="even">
 <td>OnClick</td>
-<td>Occurs when the client area of the control is clicked.</td>
-</tr>
-<tr class="odd">
-<td>OnDestroy</td>
-<td>Occurs immediately before the control is about to be destroyed and all resources associated with it released.</td>
-</tr>
-<tr class="odd">
-<td>OnGotFocus</td>
-<td>Occurs when the control receives focus.</td>
+<td>Occurs when the control is clicked (Windows, Linux).</td>
 </tr>
 <tr class="even">
-<td>OnLostFocus</td>
-<td>Occurs when the control loses focus.</td>
-</tr>
-<tr class="odd">
-<td>OnKeyDown</td>
-<td>Occurs when a key is pressed while the control has focus.</td>
+<td>OnClose</td>
+<td>Occurs when the form is closed (Windows, Linux).</td>
 </tr>
 <tr class="even">
-<td>OnKeyPress</td>
-<td>Occurs when a character, space or backspace key is pressed while the control has focus.</td>
-</tr>
-<tr class="odd">
-<td>OnKeyUp</td>
-<td>Occurs when a key is released while the control has focus.</td>
+<td>OnCreate</td>
+<td>Occurs when the control is created (Windows, Linux).</td>
 </tr>
 <tr class="even">
 <td>OnDblClick</td>
-<td>Occurs when the control is double clicked by the mouse.</td>
+<td>Occurs when the control is double-clicked (Windows, Linux).</td>
 </tr>
-<tr class="odd">
+<tr class="even">
+<td>OnDeactivate</td>
+<td>Occurs when the form loses focus and is no longer the active form (Windows only).</td>
+</tr>
+<tr class="even">
+<td>OnDeactivateApp</td>
+<td>Occurs after a Application instance becomes deactive (Windows only).</td>
+</tr>
+<tr class="even">
+<td>OnDestroy</td>
+<td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnDropFile</td>
+<td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnFree</td>
+<td>Occurs when the object deleted (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnGotFocus</td>
+<td>Occurs when the control receives focus (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnHide</td>
+<td>Occurs when the Visible property value changes to false (Windows only).</td>
+</tr>
+<tr class="even">
+<td>OnKeyDown</td>
+<td>Occurs when a key is pressed while the control has focus (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnKeyPress</td>
+<td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnKeyUp</td>
+<td>Occurs when a key is released while the control has focus (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnLostFocus</td>
+<td>Occurs when the control loses focus (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnMessage</td>
+<td>Occurs when the window receives a message (Windows, Linux).</td>
+</tr>
+<tr class="even">
 <td>OnMouseDown</td>
-<td>Occurs when the mouse pointer is over the control and a mouse button is pressed.</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnMouseEnter</td>
+<td>Occurs when the mouse pointer enters the control (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnMouseHover</td>
+<td>Occurs when the mouse pointer rests on the control (Windows only).</td>
 </tr>
 <tr class="even">
 <td>OnMouseLeave</td>
-<td>Occurs when the mouse pointer leaves the control.</td>
+<td>Occurs when the mouse pointer leaves the control (Windows, Linux).</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>OnMouseMove</td>
-<td>Occurs when the mouse pointer is moved over the control.</td>
+<td>Occurs when the mouse pointer is moved over the control (Windows, Linux).</td>
 </tr>
 <tr class="even">
 <td>OnMouseUp</td>
-<td>Occurs when the mouse pointer is over the control and a mouse button is released.</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).</td>
 </tr>
-</tbody>
-</table>
+<tr class="even">
+<td>OnMouseWheel</td>
+<td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnPaint</td>
+<td>Occurs when the control is redrawn (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnResize</td>
+<td>Occurs when the control is resized (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnScroll</td>
+<td>Occurs when the Visible property value changes to true (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnShow</td>
+<td>Occurs when the Visible property value changes to true (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>OnTimer</td>
+<td>Occurs when the specified timer interval has elapsed and the timer is enabled (Windows only).</td>
+</tr>
 
 == See also ==
 * [[UserControl]]
