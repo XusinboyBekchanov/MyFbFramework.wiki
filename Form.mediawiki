@@ -236,6 +236,10 @@
 <td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).</td>
 </tr>
 <tr class="even">
+<td>OnMove</td>
+<td>Occurs when the control is moved (Windows, Linux).</td>
+</tr>
+<tr class="even">
 <td>OnPaint</td>
 <td>Occurs when the control is redrawn (Windows, Linux).</td>
 </tr>
