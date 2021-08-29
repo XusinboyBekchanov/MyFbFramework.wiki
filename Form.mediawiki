@@ -247,6 +247,8 @@
 <td>OnTimer</td>
 <td>Occurs when the specified timer interval has elapsed and the timer is enabled (Windows only).</td>
 </tr>
+</tbody>
+</table>
 
 == See also ==
 * [[UserControl]]
