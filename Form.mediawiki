@@ -123,6 +123,14 @@
 </tbody>
 </table>
 == Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
 <tr class="even">
 <td>OnActivate</td>
 <td>Occurs when the form is activated in code or by the user (Windows only).</td>
