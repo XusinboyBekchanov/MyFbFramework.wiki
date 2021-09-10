@@ -10,16 +10,32 @@
 </thead>
 <tbody>
 <tr class="even">
+<td>ActiveControl</td>
+<td>Returns/sets the active control on the container control (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>Add</td>
+<td>Adds the specified control to the control collection (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>AddRange</td>
+<td>Adds the specified controls range to the control collection (Windows, Linux).</td>
+</tr>
+<tr class="even">
 <td>Align</td>
-<td>Gets or sets the align of control.</td>
+<td>Gets or sets the align of control (Windows, Linux).</td>
+</tr>
+<tr class="even">
+<td>AllowDrop</td>
+<td> (Windows, Linux).</td>
 </tr>
 <tr class="even">
 <td>Anchor</td>
-<td>Gets or sets the anchor of control.</td>
+<td>Gets or sets the anchor of control (Windows, Linux).</td>
 </tr>
 <tr class="even">
 <td>BackColor</td>
-<td>Gets or sets the background color of the form.</td>
+<td>Gets or sets the background color of the form (Windows, Linux).</td>
 </tr>
 <tr class="even">
 <td>BorderStyle</td>
