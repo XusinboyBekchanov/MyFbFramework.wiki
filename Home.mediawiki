@@ -26,17 +26,17 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[ListView]] - Represents a control that displays a list of data items.
 : [[MonthCalendar]] - Represents a Windows control that enables the user to select a date using a visual monthly calendar display.
 : [[NativeFontControl]] - The native font control is an invisible control that works in the background to allow a dialog box's predefined controls to display the current system language.
-: [[PageScroller]]
-: [[ProgressBar]]
-: [[RadioButton]] -   Displays an option that can be turned on or off.
-: [[ReBar]]
-: [[RichTextBox]]
+: [[PageScroller]] - The PageScroller control is used to scroll a panel along with the components placed on it.
+: [[ProgressBar]] - A progress bar is a window that an application can use to indicate the progress of a lengthy operation.
+: [[RadioButton]] - Displays an option that can be turned on or off.
+: [[ReBar]] - A Rebar control acts as a container for child windows. It can contain one or more bands, and each band can have any combination of a gripper bar, a bitmap, a text label, and one child window.
+: [[RichTextBox]] - The RichTextBox control enables you to display or edit flow content including paragraphs, images, tables, and more.
 : [[ScrollBarControl]] - Provides a horizontal and a vertical scroll bar for easy navigation through long lists of items.
-: [[Splitter]]
-: [[StatusBar]]
-: [[TextBox]] -  Displays information entered at design time by the user, or in code at run time.
-: [[ToolBar]]
-: [[ToolPalette]]
+: [[Splitter]] - Represents a splitter control that enables the user to resize docked controls.
+: [[StatusBar]] - A status bar is a horizontal window at the bottom of a parent window in which an application can display various kinds of status information.
+: [[TextBox]] - Displays information entered at design time by the user, or in code at run time.
+: [[ToolBar]] - A toolbar is a control that contains one or more buttons.
+: [[ToolPalette]] - 
 : [[TrackBar]]
 : [[TreeListView]]
 : [[TreeView]]
