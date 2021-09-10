@@ -49,6 +49,10 @@
 <td>Canvas</td>
 <td>Canvas is all about drawing in a container (Windows, Linux).</td>
 </tr>
+<tr class="odd">
+<td>Caption</td>
+<td>Returns/sets the text displayed in an object's title bar or below an object's icon (Windows, Linux).</td>
+</tr>
 <tr class="even">
 <td>Enabled</td>
 <td>Gets or sets a value (true/false) indicating whether the control can respond to user interaction.</td>
