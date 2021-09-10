@@ -249,7 +249,7 @@
 </tr>
 <tr class="even">
 <td>OnScroll</td>
-<td>Occurs when the user or code scrolls through the client area.</td>
+<td>Occurs when the user or code scrolls through the client area (Windows, Linux).</td>
 </tr>
 <tr class="even">
 <td>OnShow</td>
