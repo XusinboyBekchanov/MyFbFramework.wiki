@@ -6,26 +6,26 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 = 2. MyFbFramework controls and objects =
 == Object Hierarchy ==
 === Controls ===
-: [[Animate]]
-: [[Chart]]
+: [[Animate]] - An animate control is a window that displays an Audio-Video Interleaved (AVI) clip.
+: [[Chart]] - The Chart control is a chart object that exposes events.
 : [[CheckBox]] - Displays an V when selected; the V disappears when the CheckBox is cleared.
-: [[CheckedListBox]]
+: [[CheckedListBox]] - Displays a ListBox in which a check box is displayed to the left of each item.
 : [[ComboBoxEdit]] - Combines the features of a [[TextBox]] and a [[ListControl]].
-: [[ComboBoxEx]]
+: [[ComboBoxEx]] - ComboBoxEx controls are combo box controls that provide native support for item images.
 : [[CommandButton]] - Looks like a push button and is used to begin, interrupt, or end a process.
-: [[DateTimePicker]]
-: [[Grid]]
-: [[Header]]
-: [[HotKey]]
+: [[DateTimePicker]] - Represents a Windows control that allows the user to select a date and a time and to display the date and time with a specified format.
+: [[Grid]] - Defines a flexible grid area that consists of columns and rows.
+: [[Header]] - A header control is a window that is usually positioned above columns of text or numbers.
+: [[HotKey]] - A hot key control is a window that enables the user to enter a combination of keystrokes to be used as a hot key.
 : [[HScrollBar]] -  Provides a horizontal scroll bar for easy navigation through long lists of items.
 : [[ImageBox]] - Displays a graphic.
-: [[IPAddress]]
+: [[IPAddress]] - An Internet Protocol (IP) address control allows the user to enter an IP address in an easily understood format.
 : [[Label]] - Displays text that a user can't change directly.
-: [[LinkLabel]]
+: [[LinkLabel]] - Represents a label control that can display hyperlinks.
 : [[ListControl]] - Displays a list of items from which the user can select one or more.
-: [[ListView]]
-: [[MonthCalendar]]
-: [[NativeFontControl]]
+: [[ListView]] - Represents a control that displays a list of data items.
+: [[MonthCalendar]] - Represents a Windows control that enables the user to select a date using a visual monthly calendar display.
+: [[NativeFontControl]] - The native font control is an invisible control that works in the background to allow a dialog box's predefined controls to display the current system language.
 : [[PageScroller]]
 : [[ProgressBar]]
 : [[RadioButton]] -   Displays an option that can be turned on or off.
