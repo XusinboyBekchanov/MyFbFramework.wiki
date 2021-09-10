@@ -41,8 +41,8 @@
 <td>BorderStyle</td>
 <td>Gets or sets the border style of the control.</td>
 </tr>
-<tr class="odd">
-<td>CancelButton/td>
+<tr class="even">
+<td>CancelButton</td>
 <td>Gets or sets the cancel button for dialog, acts on the Esc key (Windows, Linux).</td>
 </tr>
 <tr class="odd">
