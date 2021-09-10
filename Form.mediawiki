@@ -14,14 +14,6 @@
 <td>Returns/sets the active control on the container control (Windows, Linux).</td>
 </tr>
 <tr class="even">
-<td>Add</td>
-<td>Adds the specified control to the control collection (Windows, Linux).</td>
-</tr>
-<tr class="even">
-<td>AddRange</td>
-<td>Adds the specified controls range to the control collection (Windows, Linux).</td>
-</tr>
-<tr class="even">
 <td>Align</td>
 <td>Gets or sets the align of control (Windows, Linux).</td>
 </tr>
@@ -124,6 +116,14 @@
 </tr>
 </thead>
 <tbody>
+<tr class="odd">
+<td>Add</td>
+<td>Adds the specified control to the control collection (Windows, Linux).</td>
+</tr>
+<tr class="odd">
+<td>AddRange</td>
+<td>Adds the specified controls range to the control collection (Windows, Linux).</td>
+</tr>
 <tr class="odd">
 <td>Hide</td>
 <td>Conceals the control from the user.</td>
