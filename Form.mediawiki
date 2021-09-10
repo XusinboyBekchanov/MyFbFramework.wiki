@@ -11,7 +11,7 @@
 <tbody>
 <tr class="even">
 <td>ActiveControl</td>
-<td>Returns/sets the active control on the container control (Windows, Linux).</td>
+<td>Gets or sets the active control on the container control (Windows, Linux).</td>
 </tr>
 <tr class="even">
 <td>Align</td>
@@ -43,7 +43,7 @@
 </tr>
 <tr class="odd">
 <td>Caption</td>
-<td>Returns/sets the text displayed in an object's title bar or below an object's icon (Windows, Linux).</td>
+<td>Gets or sets the text displayed in an object's title bar or below an object's icon (Windows, Linux).</td>
 </tr>
 <tr class="even">
 <td>Enabled</td>
