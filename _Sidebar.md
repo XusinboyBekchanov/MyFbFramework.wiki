@@ -6,7 +6,6 @@
   <li>Controls
     <ul>
       <li>[[Form]]</li>
-      <li>[[Control]]</li>
       <li>[[CheckBox]]</li>
       <li>[[RadioButton]]</li>
       <li>[[WebBrowser]]</li>
