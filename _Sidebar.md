@@ -1,5 +1,5 @@
 <ul>
-  <li>[[Home|Table of Contents]]
+  <li>[[Table of Contents|Home]]
 </li>
 </ul>
 <ul>
