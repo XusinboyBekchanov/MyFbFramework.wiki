@@ -1,3 +1,6 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
 '''CheckBox''' - Displays an V when selected; the V disappears when the CheckBox is cleared.
 
 == Properties ==
