@@ -183,6 +183,24 @@
 </table>
 
 === OnClick ===
+ user_sub(ByRef Designer As My.Sys.Object, _
+               ByRef Sender As CheckBox)
+
+Occurs when the client area of the control is clicked.
+
+<h4>Parameters</h4>
+
+<code>Designer</code>
+
+''Type:'' <code>My.Sys.Object</code>
+
+The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+
+<code>Sender</code>
+
+''Type:'' <a href="CheckBox"><code>CheckBox</code></a>
+
+The object which received the signal
 
 == See also ==
 * [[RadioButton]]
