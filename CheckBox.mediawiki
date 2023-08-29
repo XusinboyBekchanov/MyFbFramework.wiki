@@ -183,9 +183,10 @@
 </table>
 
 === OnClick ===
- user_sub(ByRef Designer As My.Sys.Object, _
-               ByRef Sender As CheckBox)
-
+<pre>
+user_sub(ByRef Designer As My.Sys.Object, _
+         ByRef Sender As CheckBox)
+</pre>
 Occurs when the client area of the control is clicked.
 
 <h4>Parameters</h4>
