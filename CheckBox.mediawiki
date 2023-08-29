@@ -132,7 +132,7 @@
 </thead>
 <tbody>
 <tr class="even">
-<td>OnClick</td>
+<td>[[CheckBox#OnClick|OnClick]]</td>
 <td>Occurs when the client area of the control is clicked.</td>
 </tr>
 <tr class="odd">
@@ -181,6 +181,8 @@
 </tr>
 </tbody>
 </table>
+
+=== OnClick ===
 
 == See also ==
 * [[RadioButton]]
