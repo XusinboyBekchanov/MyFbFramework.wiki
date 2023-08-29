@@ -1,0 +1,52 @@
+'''Object''' - base class of all MyFbFramework classes; it is the root of the type hierarchy.
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="even">
+<td>Designer</td>
+<td>Gets or sets the designer of the object (Windows, Linux, Android).</td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ClassName</td>
+<td>Gets the class name of object (Windows, Linux, Android).</td>
+</tr>
+<tr class="odd">
+<td>FullTypeName</td>
+<td>Gets the fully qualified name of the type, including its namespace (Windows, Linux, Android).</td>
+</tr>
+<tr class="odd">
+<td>IsEmpty</td>
+<td>Indicates whether the current instance is empty (Windows, Linux, Android).</td>
+</tr>
+<tr class="even">
+<td>ReadProperty</td>
+<td>Gets the value of the specified property of the object (Windows, Linux, Android).</td>
+</tr>
+<tr class="odd">
+<td>ToString</td>
+<td>Returns a string that represents the current object (Windows, Linux, Android).</td>
+</tr>
+<tr class="even">
+<td>WriteProperty</td>
+<td>Sets the value of the specified property of the object (Windows, Linux, Android).</td>
+</tr>
+</tbody>
+</table>
