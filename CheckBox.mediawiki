@@ -192,7 +192,7 @@ Occurs when the client area of the control is clicked.
 
 <code>Designer</code>
 
-''Type:'' <code>My.Sys.Object</code>
+''Type:'' <a href="Object"><code>My.Sys.Object</code></a>
 
 The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
 
