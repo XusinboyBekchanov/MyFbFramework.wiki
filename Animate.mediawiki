@@ -561,133 +561,133 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Animate#OnClick|OnClick]]</td>
+<td>[[Animate.OnClick|OnClick]]</td>
 <td>Occurs when the control is clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnClose|OnClose]]</td>
+<td>[[Animate.OnClose|OnClose]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnCreate|OnCreate]]</td>
+<td>[[Animate.OnCreate|OnCreate]]</td>
 <td>Occurs when the control is created (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnDblClick|OnDblClick]]</td>
+<td>[[Animate.OnDblClick|OnDblClick]]</td>
 <td>Occurs when the control is double-clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnDestroy|OnDestroy]]</td>
+<td>[[Animate.OnDestroy|OnDestroy]]</td>
 <td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnDropFile|OnDropFile]]</td>
+<td>[[Animate.OnDropFile|OnDropFile]]</td>
 <td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnGotFocus|OnGotFocus]]</td>
+<td>[[Animate.OnGotFocus|OnGotFocus]]</td>
 <td>Occurs when the control receives focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnKeyDown|OnKeyDown]]</td>
+<td>[[Animate.OnKeyDown|OnKeyDown]]</td>
 <td>Occurs when a key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnKeyPress|OnKeyPress]]</td>
+<td>[[Animate.OnKeyPress|OnKeyPress]]</td>
 <td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnKeyUp|OnKeyUp]]</td>
+<td>[[Animate.OnKeyUp|OnKeyUp]]</td>
 <td>Occurs when a key is released while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnLostFocus|OnLostFocus]]</td>
+<td>[[Animate.OnLostFocus|OnLostFocus]]</td>
 <td>Occurs when the control loses focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMessage|OnMessage]]</td>
+<td>[[Animate.OnMessage|OnMessage]]</td>
 <td>Occurs when the window receives a message (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMouseDown|OnMouseDown]]</td>
+<td>[[Animate.OnMouseDown|OnMouseDown]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMouseEnter|OnMouseEnter]]</td>
+<td>[[Animate.OnMouseEnter|OnMouseEnter]]</td>
 <td>Occurs when the mouse pointer enters the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMouseHover|OnMouseHover]]</td>
+<td>[[Animate.OnMouseHover|OnMouseHover]]</td>
 <td>Occurs when the mouse pointer rests on the control (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMouseLeave|OnMouseLeave]]</td>
+<td>[[Animate.OnMouseLeave|OnMouseLeave]]</td>
 <td>Occurs when the mouse pointer leaves the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMouseMove|OnMouseMove]]</td>
+<td>[[Animate.OnMouseMove|OnMouseMove]]</td>
 <td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMouseUp|OnMouseUp]]</td>
+<td>[[Animate.OnMouseUp|OnMouseUp]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMouseWheel|OnMouseWheel]]</td>
+<td>[[Animate.OnMouseWheel|OnMouseWheel]]</td>
 <td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnMove|OnMove]]</td>
+<td>[[Animate.OnMove|OnMove]]</td>
 <td>Occurs when the control is moved (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnOpen|OnOpen]]</td>
+<td>[[Animate.OnOpen|OnOpen]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnPaint|OnPaint]]</td>
+<td>[[Animate.OnPaint|OnPaint]]</td>
 <td>Occurs when the control is redrawn (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnPause|OnPause]]</td>
+<td>[[Animate.OnPause|OnPause]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnResize|OnResize]]</td>
+<td>[[Animate.OnResize|OnResize]]</td>
 <td>Occurs when the control is resized (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnScroll|OnScroll]]</td>
+<td>[[Animate.OnScroll|OnScroll]]</td>
 <td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnStart|OnStart]]</td>
+<td>[[Animate.OnStart|OnStart]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Animate#OnStop|OnStop]]</td>
+<td>[[Animate.OnStop|OnStop]]</td>
 <td></td>
 </tr>
 </tbody>
