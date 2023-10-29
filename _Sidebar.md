@@ -3,12 +3,76 @@
 </li>
 </ul>
 <ul>
-  <li>Controls
+<li>Controls
+    <ul>
+      <li>[[Animate]]</li>
+      <li>[[Chart]]</li>
+      <li>[[CheckBox]]</li>
+      <li>[[CheckedListBox]]</li>
+      <li>[[ComboBoxEdit]]</li>
+      <li>[[ComboBoxEx]]</li>
+      <li>[[CommandButton]]</li>
+      <li>[[DateTimePicker]]</li>
+      <li>[[Grid]]</li>
+      <li>[[Header]]</li>
+      <li>[[HotKey]]</li>
+      <li>[[HScrollBar]]</li>
+      <li>[[ImageBox]]</li>
+      <li>[[IPAddress]]</li>
+      <li>[[Label]]</li>
+      <li>[[LinkLabel]]</li>
+      <li>[[ListControl]]</li>
+      <li>[[ListView]]</li>
+      <li>[[MonthCalendar]]</li>
+      <li>[[PageScroller]]</li>
+      <li>[[ProgressBar]]</li>
+      <li>[[RadioButton]]</li>
+      <li>[[ReBar]]</li>
+      <li>[[RichTextBox]]</li>
+      <li>[[ScrollBarControl]]</li>
+      <li>[[Splitter]]</li>
+      <li>[[StatusBar]]</li>
+      <li>[[TextBox]]</li>
+      <li>[[ToolBar]]</li>
+      <li>[[ToolPalette]]</li>
+      <li>[[TrackBar]]</li>
+      <li>[[TreeListView]]</li>
+      <li>[[TreeView]]</li>
+      <li>[[UpDown]]</li>
+      <li>[[VScrollBar]]</li>
+      <li>[[WebBrowser]]</li>
+    </ul>
+</li>
+<li>Containers
     <ul>
       <li>[[Form]]</li>
-      <li>[[CheckBox]]</li>
-      <li>[[RadioButton]]</li>
-      <li>[[WebBrowser]]</li>
+      <li>[[GroupBox]]</li>
+      <li>[[Panel]]</li>
+      <li>[[Picture]]</li>
+      <li>[[TabControl]]</li>
+      <li>[[TabPage]]</li>
+      <li>[[UserControl]]</li>
+    </ul>
+</li>
+<li>Components
+    <ul>
+      <li>[[ImageList]]</li>
+      <li>[[MainMenu]]</li>
+      <li>[[PopUpMenu]]</li>
+      <li>[[Printer]]</li>
+      <li>[[TimerComponent]]</li>
+    </ul>
+</li>
+<li>Dialogs
+    <ul>
+      <li>[[ColorDialog]]</li>
+      <li>[[FolderBrowserDialog]]</li>
+      <li>[[FontDialog]]</li>
+      <li>[[OpenFileDialog]]</li>
+      <li>[[PageSetupDialog]]</li>
+      <li>[[PrintDialog]]</li>
+      <li>[[PrintPreviewDialog]]</li>
+      <li>[[SaveFileDialog]]</li>
     </ul>
 </li>
 </ul>
