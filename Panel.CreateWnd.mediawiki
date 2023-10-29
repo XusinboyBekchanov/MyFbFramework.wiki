@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Panel.CreateWnd Method''' - 
+
+<pre>
+Sub CreateWnd
+</ pre>
+

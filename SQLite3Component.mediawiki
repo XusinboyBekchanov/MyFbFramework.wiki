@@ -13,65 +13,65 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[SQLite3Component#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#DesignMode|DesignMode]]</td>
+<td>[[Component.DesignMode|DesignMode]]</td>
 <td>Gets a value that indicates whether the Component is currently in design mode.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#ExtraMargins|ExtraMargins]]</td>
+<td>[[Component.ExtraMargins|ExtraMargins]]</td>
 <td>Returns/sets the extra space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Handle|Handle]]</td>
+<td>[[Component.Handle|Handle]]</td>
 <td>Gets the window handle that the control is bound to.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Height|Height]]</td>
+<td>[[Component.Height|Height]]</td>
 <td>Returns/sets the height of an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#LayoutHandle|LayoutHandle]]</td>
+<td>[[Component.LayoutHandle|LayoutHandle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Left|Left]]</td>
+<td>[[Component.Left|Left]]</td>
 <td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Margins|Margins]]</td>
+<td>[[Component.Margins|Margins]]</td>
 <td>Returns/sets the space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Name|Name]]</td>
+<td>[[Component.Name|Name]]</td>
 <td>Returns the name used in code to identify an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Parent|Parent]]</td>
+<td>[[Component.Parent|Parent]]</td>
 <td>Gets or sets the parent container of the control.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Tag|Tag]]</td>
+<td>[[Component.Tag|Tag]]</td>
 <td>Stores any extra data needed for your program.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Top|Top]]</td>
+<td>[[Component.Top|Top]]</td>
 <td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[SQLite3Component#Width|Width]]</td>
+<td>[[Component.Width|Width]]</td>
 <td>Returns/sets the width of an object.
 </td>
 </tr>
@@ -87,112 +87,112 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[SQLite3Component#AddField|AddField]]</td>
+<td>[[SQLite3Component.AddField|AddField]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#AddItem|AddItem]]</td>
+<td>[[SQLite3Component.AddItem|AddItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#AddItemUtf|AddItemUtf]]</td>
+<td>[[SQLite3Component.AddItemUtf|AddItemUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#ClassAncestor|ClassAncestor]]</td>
+<td>[[Component.ClassAncestor|ClassAncestor]]</td>
 <td>Returns ancestor class of control.
 </td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Close|Close]]</td>
+<td>[[SQLite3Component.Close|Close]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Count|Count]]</td>
+<td>[[SQLite3Component.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#CountUtf|CountUtf]]</td>
+<td>[[SQLite3Component.CountUtf|CountUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#CreateIndex|CreateIndex]]</td>
+<td>[[SQLite3Component.CreateIndex|CreateIndex]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#CreateIndexUtf|CreateIndexUtf]]</td>
+<td>[[SQLite3Component.CreateIndexUtf|CreateIndexUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#CreateTable|CreateTable]]</td>
+<td>[[SQLite3Component.CreateTable|CreateTable]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#CreateTableUtf|CreateTableUtf]]</td>
+<td>[[SQLite3Component.CreateTableUtf|CreateTableUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#DeleteItem|DeleteItem]]</td>
+<td>[[SQLite3Component.DeleteItem|DeleteItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#DeleteItemUtf|DeleteItemUtf]]</td>
+<td>[[SQLite3Component.DeleteItemUtf|DeleteItemUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#ErrMsg|ErrMsg]]</td>
+<td>[[SQLite3Component.ErrMsg|ErrMsg]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Exec|Exec]]</td>
+<td>[[SQLite3Component.Exec|Exec]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Find|Find]]</td>
+<td>[[SQLite3Component.Find|Find]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindByte|FindByte]]</td>
+<td>[[SQLite3Component.FindByte|FindByte]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindByteUtf|FindByteUtf]]</td>
+<td>[[SQLite3Component.FindByteUtf|FindByteUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindOne|FindOne]]</td>
+<td>[[SQLite3Component.FindOne|FindOne]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindOneByte|FindOneByte]]</td>
+<td>[[SQLite3Component.FindOneByte|FindOneByte]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindOneByteUtf|FindOneByteUtf]]</td>
+<td>[[SQLite3Component.FindOneByteUtf|FindOneByteUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindOneUtf|FindOneUtf]]</td>
+<td>[[SQLite3Component.FindOneUtf|FindOneUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindOnly|FindOnly]]</td>
+<td>[[SQLite3Component.FindOnly|FindOnly]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindOnlyUtf|FindOnlyUtf]]</td>
+<td>[[SQLite3Component.FindOnlyUtf|FindOnlyUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FindUtf|FindUtf]]</td>
+<td>[[SQLite3Component.FindUtf|FindUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -202,139 +202,139 @@ Namespace:
 </td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#GetBounds|GetBounds]]</td>
+<td>[[Component.GetBounds|GetBounds]]</td>
 <td>Gets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#GetSQLitePtr|GetSQLitePtr]]</td>
+<td>[[SQLite3Component.GetSQLitePtr|GetSQLitePtr]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#GetTopLevel|GetTopLevel]]</td>
+<td>[[Component.GetTopLevel|GetTopLevel]]</td>
 <td>Determines if the control is a top-level control.
 </td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#INIGetKey|INIGetKey]]</td>
+<td>[[SQLite3Component.INIGetKey|INIGetKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#INISetKey|INISetKey]]</td>
+<td>[[SQLite3Component.INISetKey|INISetKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Insert|Insert]]</td>
+<td>[[SQLite3Component.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#InsertUtf|InsertUtf]]</td>
+<td>[[SQLite3Component.InsertUtf|InsertUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#MaxID|MaxID]]</td>
+<td>[[SQLite3Component.MaxID|MaxID]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#MaxIDUtf|MaxIDUtf]]</td>
+<td>[[SQLite3Component.MaxIDUtf|MaxIDUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#MemOpen|MemOpen]]</td>
+<td>[[SQLite3Component.MemOpen|MemOpen]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#MemSave|MemSave]]</td>
+<td>[[SQLite3Component.MemSave|MemSave]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Open|Open]]</td>
+<td>[[SQLite3Component.Open|Open]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#ReadProperty|ReadProperty]]</td>
+<td>[[SQLite3Component.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#SetBounds|SetBounds]]</td>
+<td>[[Component.SetBounds|SetBounds]]</td>
 <td>Sets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#SetKey|SetKey]]</td>
+<td>[[SQLite3Component.SetKey|SetKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#SQLFind|SQLFind]]</td>
+<td>[[SQLite3Component.SQLFind|SQLFind]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#SQLFindOne|SQLFindOne]]</td>
+<td>[[SQLite3Component.SQLFindOne|SQLFindOne]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Sum|Sum]]</td>
+<td>[[SQLite3Component.Sum|Sum]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#SumUtf|SumUtf]]</td>
+<td>[[SQLite3Component.SumUtf|SumUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#ToString|ToString]]</td>
+<td>[[Component.ToString|ToString]]</td>
 <td>Returns a string that represents the current object.
 </td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#TransactionBegin|TransactionBegin]]</td>
+<td>[[SQLite3Component.TransactionBegin|TransactionBegin]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#TransactionEnd|TransactionEnd]]</td>
+<td>[[SQLite3Component.TransactionEnd|TransactionEnd]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#TransactionRollback|TransactionRollback]]</td>
+<td>[[SQLite3Component.TransactionRollback|TransactionRollback]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Update|Update]]</td>
+<td>[[SQLite3Component.Update|Update]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#UpdateByte|UpdateByte]]</td>
+<td>[[SQLite3Component.UpdateByte|UpdateByte]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#UpdateByteUtf|UpdateByteUtf]]</td>
+<td>[[SQLite3Component.UpdateByteUtf|UpdateByteUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#UpdateText|UpdateText]]</td>
+<td>[[SQLite3Component.UpdateText|UpdateText]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#UpdateTextUtf|UpdateTextUtf]]</td>
+<td>[[SQLite3Component.UpdateTextUtf|UpdateTextUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#UpdateUtf|UpdateUtf]]</td>
+<td>[[SQLite3Component.UpdateUtf|UpdateUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Vacuum|Vacuum]]</td>
+<td>[[SQLite3Component.Vacuum|Vacuum]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#Version|Version]]</td>
+<td>[[SQLite3Component.Version|Version]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[SQLite3Component#WriteProperty|WriteProperty]]</td>
+<td>[[SQLite3Component.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

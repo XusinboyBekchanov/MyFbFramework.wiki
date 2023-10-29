@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''OpenFileControl.Options Property''' - 
+
+<pre>
+Options As OpenFileOptions
+</ pre>
+
+== Property Value ==
+[[OpenFileOptions]]

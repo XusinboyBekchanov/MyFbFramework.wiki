@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridData.Columns Property''' - 
+
+<pre>
+Columns As GridDataColumns
+</ pre>
+
+== Property Value ==
+[[GridDataColumns]]

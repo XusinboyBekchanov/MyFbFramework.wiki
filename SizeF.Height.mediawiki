@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''SizeF.Height Property''' - 
+
+<pre>
+Height As Single
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>

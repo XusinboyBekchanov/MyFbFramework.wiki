@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''PointerList.Item Property''' - 
+
+<pre>
+Item(Index As Integer) As Any Ptr
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>

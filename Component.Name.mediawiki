@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Component.Name Property''' - Returns the name used in code to identify an object.
+
+
+<pre>
+Name ByRef As WString
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

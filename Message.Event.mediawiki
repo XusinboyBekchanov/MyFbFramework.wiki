@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Message.Event Property''' - 
+
+<pre>
+Event As GdkEvent Ptr
+</ pre>
+
+== Property Value ==
+[[GdkEvent]]

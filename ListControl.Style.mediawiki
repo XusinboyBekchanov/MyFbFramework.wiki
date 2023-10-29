@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ListControl.Style Property''' - 
+
+<pre>
+Style As ListControlStyle
+</ pre>
+
+== Property Value ==
+[[ListControlStyle]]

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.IsChild Property''' - Determines whether a window is a child window or descendant window of a specified parent window (Windows only).
+
+
+<pre>
+IsChild As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

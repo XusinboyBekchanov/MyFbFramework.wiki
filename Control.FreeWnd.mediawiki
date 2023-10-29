@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.FreeWnd Method''' - Destroys the specified window handle (Windows, Linux).
+
+
+<pre>
+Sub FreeWnd
+</ pre>
+

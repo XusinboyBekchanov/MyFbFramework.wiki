@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My
+
+'''Application.Version Method''' - 
+
+<pre>
+Function Version() As Const String
+</ pre>
+
+<h4>Parameters</h4>
+
+<h4>Returns</h4>
+[[Const String]]

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.EOLMode Property''' - setting
+
+
+<pre>
+EOLMode As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

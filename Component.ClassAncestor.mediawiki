@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Component.ClassAncestor Method''' - Returns ancestor class of control.
+
+
+<pre>
+Function ClassAncestor ByRef As WString
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

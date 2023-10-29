@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''WStringList.Count Property''' - 
+
+<pre>
+Count As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

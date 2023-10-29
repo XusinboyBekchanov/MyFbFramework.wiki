@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''TInputBox.dialog Property''' - 
+
+<pre>
+dialog As GtkWidget Ptr
+</ pre>
+
+== Property Value ==
+[[GtkWidget]]

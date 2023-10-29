@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''PrintPreviewDialog.AllowToFile Property''' - 
+
+<pre>
+AllowToFile As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

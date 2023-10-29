@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Menu.Remove Method''' - 
+
+<pre>
+Sub Remove(value As PMenuItem)
+</ pre>
+
+<h4>Parameters</h4>
+<code>value</code> [[PMenuItem]]
+
+

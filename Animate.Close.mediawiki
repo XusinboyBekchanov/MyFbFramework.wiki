@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Animate.Close Method''' - 
+
+<pre>
+Sub Close
+</ pre>
+

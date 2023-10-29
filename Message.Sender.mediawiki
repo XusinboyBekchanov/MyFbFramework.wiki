@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Message.Sender Property''' - 
+
+<pre>
+Sender As Any Ptr
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>

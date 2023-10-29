@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.FillStyles Property''' - 
+
+<pre>
+FillStyles As BrushStyles
+</ pre>
+
+== Property Value ==
+[[BrushStyles]]

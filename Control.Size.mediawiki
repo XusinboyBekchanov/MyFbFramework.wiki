@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Size Property''' - Returns/sets the height and width of the control.
+
+
+<pre>
+Size As My.Sys.Drawing.Size
+</ pre>
+
+== Property Value ==
+[[Size]]

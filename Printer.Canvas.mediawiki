@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.ComponentModel
+
+'''Printer.Canvas Property''' - 
+
+<pre>
+Canvas As Canvas
+</ pre>
+
+== Property Value ==
+[[Canvas]]

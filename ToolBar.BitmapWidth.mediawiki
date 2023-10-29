@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolBar.BitmapWidth Property''' - 
+
+<pre>
+BitmapWidth As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

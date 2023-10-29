@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''StatusBar.Panel Property''' - 
+
+<pre>
+Panel(Index As Integer) As StatusPanel Ptr
+</ pre>
+
+== Property Value ==
+[[StatusPanel]]

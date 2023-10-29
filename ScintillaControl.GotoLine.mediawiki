@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.GotoLine Method''' - 
+
+<pre>
+Sub GotoLine(ByVal val As Integer)
+</ pre>
+
+<h4>Parameters</h4>
+<code>val</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+

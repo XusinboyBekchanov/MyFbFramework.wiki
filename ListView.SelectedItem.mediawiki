@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ListView.SelectedItem Property''' - 
+
+<pre>
+SelectedItem As ListViewItem Ptr
+</ pre>
+
+== Property Value ==
+[[ListViewItem]]

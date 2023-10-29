@@ -13,11 +13,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Size#Height|Height]]</td>
+<td>[[Size.Height|Height]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Size#Width|Width]]</td>
+<td>[[Size.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>

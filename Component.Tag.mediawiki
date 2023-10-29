@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Component.Tag Property''' - Stores any extra data needed for your program.
+
+
+<pre>
+Tag As Any Ptr
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>

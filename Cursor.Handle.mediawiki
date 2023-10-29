@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Cursor.Handle Property''' - 
+
+<pre>
+Handle As GdkCursor Ptr
+</ pre>
+
+== Property Value ==
+[[GdkCursor]]

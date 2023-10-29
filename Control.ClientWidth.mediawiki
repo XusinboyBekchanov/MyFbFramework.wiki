@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.ClientWidth Method''' - Returns/sets the width of the client area of the control (Windows, Linux).
+
+
+<pre>
+Function ClientWidth As Integer
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

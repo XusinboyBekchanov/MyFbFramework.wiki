@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Message.wParam Property''' - 
+
+<pre>
+wParam As WPARAM
+</ pre>
+
+== Property Value ==
+[[WPARAM]]

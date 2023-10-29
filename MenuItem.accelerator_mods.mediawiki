@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MenuItem.accelerator_mods Property''' - 
+
+<pre>
+accelerator_mods As GdkModifierType
+</ pre>
+
+== Property Value ==
+[[GdkModifierType]]

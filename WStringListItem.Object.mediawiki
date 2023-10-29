@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''WStringListItem.Object Property''' - 
+
+<pre>
+Object As Any Ptr
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>

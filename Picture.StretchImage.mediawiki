@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Picture.StretchImage Property''' - 
+
+<pre>
+StretchImage As StretchMode
+</ pre>
+
+== Property Value ==
+[[StretchMode]]

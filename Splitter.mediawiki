@@ -14,201 +14,201 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Splitter#Align|Align]]</td>
+<td>[[Splitter.Align|Align]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Splitter#AllowDrop|AllowDrop]]</td>
+<td>[[Control.AllowDrop|AllowDrop]]</td>
 <td>Gets or sets a value indicating whether the control can accept data that the user drags onto it (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Anchor|Anchor]]</td>
+<td>[[Control.Anchor|Anchor]]</td>
 <td>Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#BackColor|BackColor]]</td>
+<td>[[Control.BackColor|BackColor]]</td>
 <td>Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#bCursor|bCursor]]</td>
+<td>[[Splitter.bCursor|bCursor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Splitter#BorderStyle|BorderStyle]]</td>
+<td>[[Control.BorderStyle|BorderStyle]]</td>
 <td>Returns/sets the border style for an object (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Canvas|Canvas]]</td>
+<td>[[Control.Canvas|Canvas]]</td>
 <td>Canvas is all about drawing in a container (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Constraints|Constraints]]</td>
+<td>[[Control.Constraints|Constraints]]</td>
 <td>Specifies the size constraints for the control (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#ContextMenu|ContextMenu]]</td>
+<td>[[Control.ContextMenu|ContextMenu]]</td>
 <td>Returns/sets the PopupMenu associated with this control (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#ControlIndex|ControlIndex]]</td>
+<td>[[Control.ControlIndex|ControlIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Controls|Controls]]</td>
+<td>[[Control.Controls|Controls]]</td>
 <td>Gets the collection of controls contained within the control (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Cursor|Cursor]]</td>
+<td>[[Control.Cursor|Cursor]]</td>
 <td>Returns/sets the type of mouse pointer displayed when over part of an object (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Splitter#DesignMode|DesignMode]]</td>
+<td>[[Component.DesignMode|DesignMode]]</td>
 <td>Gets a value that indicates whether the Component is currently in design mode.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#DoubleBuffered|DoubleBuffered]]</td>
+<td>[[Control.DoubleBuffered|DoubleBuffered]]</td>
 <td>Gets or sets a value indicating whether this control should redraw its surface using a secondary buffer to reduce or prevent flicker (Windows only)
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Enabled|Enabled]]</td>
+<td>[[Control.Enabled|Enabled]]</td>
 <td>Returns/sets a value that determines whether an object can respond to user-generated events (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#ExtraMargins|ExtraMargins]]</td>
+<td>[[Component.ExtraMargins|ExtraMargins]]</td>
 <td>Returns/sets the extra space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Font|Font]]</td>
+<td>[[Control.Font|Font]]</td>
 <td>Returns a Font object (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#ForeColor|ForeColor]]</td>
+<td>[[Control.ForeColor|ForeColor]]</td>
 <td>Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Grouped|Grouped]]</td>
+<td>[[Control.Grouped|Grouped]]</td>
 <td>Returns/sets the value indicating the first control of a group of controls (Windows only).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Handle|Handle]]</td>
+<td>[[Component.Handle|Handle]]</td>
 <td>Gets the window handle that the control is bound to.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Height|Height]]</td>
+<td>[[Component.Height|Height]]</td>
 <td>Returns/sets the height of an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#HelpContext|HelpContext]]</td>
+<td>[[Control.HelpContext|HelpContext]]</td>
 <td>Specifies the default Help file context ID for an object (Windows only).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Hint|Hint]]</td>
+<td>[[Control.Hint|Hint]]</td>
 <td>Returns/sets the text displayed when the mouse is paused over the control (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#ID|ID]]</td>
+<td>[[Control.ID|ID]]</td>
 <td>Gets or sets the programmatic identifier assigned to the control (Windows only).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#IsChild|IsChild]]</td>
+<td>[[Control.IsChild|IsChild]]</td>
 <td>Determines whether a window is a child window or descendant window of a specified parent window (Windows only).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#LayoutHandle|LayoutHandle]]</td>
+<td>[[Component.LayoutHandle|LayoutHandle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Left|Left]]</td>
+<td>[[Component.Left|Left]]</td>
 <td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Location|Location]]</td>
+<td>[[Control.Location|Location]]</td>
 <td>Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Margins|Margins]]</td>
+<td>[[Component.Margins|Margins]]</td>
 <td>Returns/sets the space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#MinExtra|MinExtra]]</td>
+<td>[[Splitter.MinExtra|MinExtra]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Name|Name]]</td>
+<td>[[Component.Name|Name]]</td>
 <td>Returns the name used in code to identify an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Parent|Parent]]</td>
+<td>[[Control.Parent|Parent]]</td>
 <td>Returns/sets the parent container of the control (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#ShowHint|ShowHint]]</td>
+<td>[[Control.ShowHint|ShowHint]]</td>
 <td>Returns/sets the value indicating show hint (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Size|Size]]</td>
+<td>[[Control.Size|Size]]</td>
 <td>Returns/sets the height and width of the control.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#SubClass|SubClass]]</td>
+<td>[[Control.SubClass|SubClass]]</td>
 <td>Returs/sets a value indicating type is subclass or not (Windows only).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Tag|Tag]]</td>
+<td>[[Component.Tag|Tag]]</td>
 <td>Stores any extra data needed for your program.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Text|Text]]</td>
+<td>[[Control.Text|Text]]</td>
 <td>Returns/sets the text contained in the control (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Top|Top]]</td>
+<td>[[Component.Top|Top]]</td>
 <td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Visible|Visible]]</td>
+<td>[[Control.Visible|Visible]]</td>
 <td>Returns/sets a value that determines whether an object is visible or hidden (Windows, Linux).
 </td>
 </tr>
 <tr class="property">
-<td>[[Splitter#Width|Width]]</td>
+<td>[[Component.Width|Width]]</td>
 <td>Returns/sets the width of an object.
 </td>
 </tr>
@@ -224,71 +224,71 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[Splitter#Add|Add]]</td>
+<td>[[Control.Add|Add]]</td>
 <td>Adds the specified control to the control collection (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#AddRange|AddRange]]</td>
+<td>[[Control.AddRange|AddRange]]</td>
 <td>Adds the specified controls range to the control collection (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#BringToFront|BringToFront]]</td>
+<td>[[Control.BringToFront|BringToFront]]</td>
 <td>Brings the control to the front of the z-order (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ClassAncestor|ClassAncestor]]</td>
+<td>[[Component.ClassAncestor|ClassAncestor]]</td>
 <td>Returns ancestor class of control.
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ClientHeight|ClientHeight]]</td>
+<td>[[Control.ClientHeight|ClientHeight]]</td>
 <td>Returns/sets the height of the client area of the control (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ClientToScreen|ClientToScreen]]</td>
+<td>[[Control.ClientToScreen|ClientToScreen]]</td>
 <td>Converts the client-area coordinates of a specified point to screen coordinates (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ClientWidth|ClientWidth]]</td>
+<td>[[Control.ClientWidth|ClientWidth]]</td>
 <td>Returns/sets the width of the client area of the control (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ControlByName|ControlByName]]</td>
+<td>[[Control.ControlByName|ControlByName]]</td>
 <td>Retrieves the Control object from Control name in the collection (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ControlCount|ControlCount]]</td>
+<td>[[Control.ControlCount|ControlCount]]</td>
 <td>Gets the number of controls in the Control collection (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#CreateWnd|CreateWnd]]</td>
+<td>[[Control.CreateWnd|CreateWnd]]</td>
 <td>Creates the window (Windows only)
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#Focused|Focused]]</td>
+<td>[[Control.Focused|Focused]]</td>
 <td>Returns a value indicating whether the control has input focus (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#FreeWnd|FreeWnd]]</td>
+<td>[[Control.FreeWnd|FreeWnd]]</td>
 <td>Destroys the specified window handle (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -298,134 +298,134 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#GetBounds|GetBounds]]</td>
+<td>[[Component.GetBounds|GetBounds]]</td>
 <td>Gets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#GetForm|GetForm]]</td>
+<td>[[Control.GetForm|GetForm]]</td>
 <td>Retrieves the form that the control is on (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#GetTextLength|GetTextLength]]</td>
+<td>[[Control.GetTextLength|GetTextLength]]</td>
 <td>Determines the length, in characters, of the text associated with a window (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#GetTopLevel|GetTopLevel]]</td>
+<td>[[Component.GetTopLevel|GetTopLevel]]</td>
 <td>Determines if the control is a top-level control.
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#Hide|Hide]]</td>
+<td>[[Control.Hide|Hide]]</td>
 <td>Conceals the control from the user (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#IndexOf|IndexOf]]</td>
+<td>[[Control.IndexOf|IndexOf]]</td>
 <td>Retrieves the index of a specified Control object in the collection (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#Invalidate|Invalidate]]</td>
+<td>[[Control.Invalidate|Invalidate]]</td>
 <td>Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ProcessMessage|ProcessMessage]]</td>
+<td>[[Control.ProcessMessage|ProcessMessage]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ReadProperty|ReadProperty]]</td>
+<td>[[Splitter.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Splitter#RecreateWnd|RecreateWnd]]</td>
+<td>[[Control.RecreateWnd|RecreateWnd]]</td>
 <td>Recreates the window (Windows only)
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#Remove|Remove]]</td>
+<td>[[Control.Remove|Remove]]</td>
 <td>Removes the specified control from the control collection (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#Repaint|Repaint]]</td>
+<td>[[Control.Repaint|Repaint]]</td>
 <td>Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#RequestAlign|RequestAlign]]</td>
+<td>[[Control.RequestAlign|RequestAlign]]</td>
 <td>Instructs the parent of a control to reposition the control, enforcing its Align property (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ScreenToClient|ScreenToClient]]</td>
+<td>[[Control.ScreenToClient|ScreenToClient]]</td>
 <td>Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#SelectNextControl|SelectNextControl]]</td>
+<td>[[Control.SelectNextControl|SelectNextControl]]</td>
 <td>Activates the next control (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#SendToBack|SendToBack]]</td>
+<td>[[Control.SendToBack|SendToBack]]</td>
 <td>Sends the control to the back of the z-order (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#SetBounds|SetBounds]]</td>
+<td>[[Component.SetBounds|SetBounds]]</td>
 <td>Sets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#SetFocus|SetFocus]]</td>
+<td>[[Control.SetFocus|SetFocus]]</td>
 <td>Moves the focus to the specified form or the specified control on the active form (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#SetMargins|SetMargins]]</td>
+<td>[[Control.SetMargins|SetMargins]]</td>
 <td>Sets the left, top, right, bottom margins for a container control (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#Show|Show]]</td>
+<td>[[Control.Show|Show]]</td>
 <td>Displays the control to the user (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#TopLevelControl|TopLevelControl]]</td>
+<td>[[Control.TopLevelControl|TopLevelControl]]</td>
 <td>Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#ToString|ToString]]</td>
+<td>[[Component.ToString|ToString]]</td>
 <td>Returns a string that represents the current object.
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#Update|Update]]</td>
+<td>[[Control.Update|Update]]</td>
 <td>Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#UpdateLock|UpdateLock]]</td>
+<td>[[Control.UpdateLock|UpdateLock]]</td>
 <td>Disables drawing in the specified window (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#UpdateUnLock|UpdateUnLock]]</td>
+<td>[[Control.UpdateUnLock|UpdateUnLock]]</td>
 <td>Enables drawing in the specified window (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td>[[Splitter#WriteProperty|WriteProperty]]</td>
+<td>[[Splitter.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

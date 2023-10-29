@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridData.SetFont Method''' - 
+
+<pre>
+Sub SetFont(tName As WString="",tSize As Integer=-1,tCharSet As Integer=FontCharset.Default,tBolds As Boolean=False,tItalic As Boolean=False,tUnderline As Boolean=False,tStrikeout As Boolean=False)
+</ pre>
+
+<h4>Parameters</h4>
+<code>tName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>tSize</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>tCharSet</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>tBolds</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+<code>tItalic</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+<code>tUnderline</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+<code>tStrikeout</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+

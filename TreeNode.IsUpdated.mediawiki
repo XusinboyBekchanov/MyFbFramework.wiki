@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeNode.IsUpdated Property''' - 
+
+<pre>
+IsUpdated As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

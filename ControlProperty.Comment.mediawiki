@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ControlProperty.Comment Property''' - 
+
+<pre>
+Comment As WString Ptr
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

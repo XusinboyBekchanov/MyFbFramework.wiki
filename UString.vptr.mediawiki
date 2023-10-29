@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''UString.vptr Method''' - 
+
+<pre>
+Function vptr As WString Ptr
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

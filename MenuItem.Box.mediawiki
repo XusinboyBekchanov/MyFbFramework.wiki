@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MenuItem.Box Property''' - 
+
+<pre>
+Box As GtkWidget Ptr
+</ pre>
+
+== Property Value ==
+[[GtkWidget]]

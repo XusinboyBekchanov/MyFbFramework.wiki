@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Minimize Method''' - Minimizes the window (Windows, Linux).
+
+
+<pre>
+Sub Minimize
+</ pre>
+

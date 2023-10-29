@@ -1,0 +1,25 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeListViewColumns.Insert Method''' - 
+
+<pre>
+Sub Insert(Index As Integer, ByRef FCaption As WString = "", FImageIndex As Integer = -1, iWidth As Integer = -1, Format As ColumnFormat = cfLeft)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>FCaption</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FImageIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>iWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>Format</code> [[ColumnFormat]]
+
+

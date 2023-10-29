@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Grid.OwnerData Property''' - 
+
+<pre>
+OwnerData As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

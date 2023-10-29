@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''RadioButton.Alignment Property''' - 
+
+<pre>
+Alignment As CheckAlignmentConstants
+</ pre>
+
+== Property Value ==
+[[CheckAlignmentConstants]]

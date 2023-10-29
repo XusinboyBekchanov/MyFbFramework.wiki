@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ImageList.AddMasked Method''' - 
+
+<pre>
+Sub AddMasked(ByRef Bitmap As My.Sys.Drawing.BitmapType, MaskColor As Integer, ByRef Key As WString = "")
+</ pre>
+
+<h4>Parameters</h4>
+<code>Bitmap</code> [[BitmapType]]
+
+
+<code>MaskColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.ViewEOL Property''' - 
+
+<pre>
+ViewEOL As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

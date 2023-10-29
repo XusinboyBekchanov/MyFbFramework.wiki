@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Dictionary.Item Property''' - 
+
+<pre>
+Item(Index As Integer) As DictionaryItem Ptr
+</ pre>
+
+== Property Value ==
+[[DictionaryItem]]

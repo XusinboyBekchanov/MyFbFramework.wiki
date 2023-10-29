@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.FindLines Property''' - 
+
+<pre>
+FindLines As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

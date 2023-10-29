@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.CopyMode Property''' - 
+
+<pre>
+CopyMode As CopyMode
+</ pre>
+
+== Property Value ==
+[[CopyMode]]

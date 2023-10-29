@@ -13,59 +13,59 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[StatusPanel#Alignment|Alignment]]</td>
+<td>[[StatusPanel.Alignment|Alignment]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#Bevel|Bevel]]</td>
+<td>[[StatusPanel.Bevel|Bevel]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#Caption|Caption]]</td>
+<td>[[StatusPanel.Caption|Caption]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#Icon|Icon]]</td>
+<td>[[StatusPanel.Icon|Icon]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#Index|Index]]</td>
+<td>[[StatusPanel.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#label|label]]</td>
+<td>[[StatusPanel.label|label]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#message_id|message_id]]</td>
+<td>[[StatusPanel.message_id|message_id]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#Name|Name]]</td>
+<td>[[StatusPanel.Name|Name]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#PanelIndex|PanelIndex]]</td>
+<td>[[StatusPanel.PanelIndex|PanelIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#Parent|Parent]]</td>
+<td>[[StatusPanel.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#RealWidth|RealWidth]]</td>
+<td>[[StatusPanel.RealWidth|RealWidth]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#StatusBarControl|StatusBarControl]]</td>
+<td>[[StatusPanel.StatusBarControl|StatusBarControl]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StatusPanel#Width|Width]]</td>
+<td>[[StatusPanel.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -80,11 +80,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[StatusPanel#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StatusPanel#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -94,19 +94,19 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[StatusPanel#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StatusPanel#ReadProperty|ReadProperty]]</td>
+<td>[[StatusPanel.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StatusPanel#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StatusPanel#WriteProperty|WriteProperty]]</td>
+<td>[[StatusPanel.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

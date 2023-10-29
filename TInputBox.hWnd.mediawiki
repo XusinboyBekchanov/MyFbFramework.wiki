@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''TInputBox.hWnd Property''' - 
+
+<pre>
+hWnd As HWND
+</ pre>
+
+== Property Value ==
+[[HWND]]

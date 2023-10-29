@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''PrintDialog.xSetupDialog Property''' - 
+
+<pre>
+xSetupDialog As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

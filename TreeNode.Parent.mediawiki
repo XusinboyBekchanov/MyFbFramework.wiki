@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeNode.Parent Property''' - 
+
+<pre>
+Parent As Control Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

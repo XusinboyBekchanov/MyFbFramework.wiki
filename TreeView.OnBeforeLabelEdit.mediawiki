@@ -1,0 +1,25 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeView.OnBeforeLabelEdit Event''' - 
+
+<pre>
+OnBeforeLabelEdit As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeView, ByRef Item As TreeNode, ByRef NodeLabel As WString, ByRef Cancel As Boolean)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Designer</code> [[My.Sys.Object]]
+The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+
+<code>Sender</code> [[TreeView]]
+The object which received the signal
+
+<code>Item</code> [[TreeNode]]
+
+
+<code>NodeLabel</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Cancel</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+

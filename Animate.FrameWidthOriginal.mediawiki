@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Animate.FrameWidthOriginal Method''' - 
+
+<pre>
+Function FrameWidthOriginal As Long
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

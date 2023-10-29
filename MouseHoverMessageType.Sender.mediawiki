@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MouseHoverMessageType.Sender Property''' - 
+
+<pre>
+Sender As PControl
+</ pre>
+
+== Property Value ==
+[[PControl]]

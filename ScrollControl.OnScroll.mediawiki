@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ScrollControl.OnScroll Event''' - 
+
+<pre>
+OnScroll As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ScrollControl)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Designer</code> [[My.Sys.Object]]
+The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+
+<code>Sender</code> [[ScrollControl]]
+The object which received the signal
+

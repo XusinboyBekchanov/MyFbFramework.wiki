@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.WindowState Property''' - Returns/sets a value that indicates whether form is minimized, maximized, or normal (Windows, Linux).
+
+
+<pre>
+WindowState As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

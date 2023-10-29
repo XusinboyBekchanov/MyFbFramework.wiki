@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.FindCount Property''' - 
+
+<pre>
+FindCount As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

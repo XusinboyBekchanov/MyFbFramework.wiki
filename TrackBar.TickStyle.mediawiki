@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TrackBar.TickStyle Property''' - 
+
+<pre>
+TickStyle As TickStyles
+</ pre>
+
+== Property Value ==
+[[TickStyles]]

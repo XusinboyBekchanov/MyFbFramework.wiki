@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.FillMode Property''' - 
+
+<pre>
+FillMode As BrushFillMode
+</ pre>
+
+== Property Value ==
+[[BrushFillMode]]

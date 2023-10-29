@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataItem.ForeColor Property''' - 
+
+<pre>
+ForeColor(iSubItem As Integer,Value As Integer)
+</ pre>
+
+== Property Value ==
+[[]]

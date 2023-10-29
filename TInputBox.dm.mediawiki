@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''TInputBox.dm Property''' - 
+
+<pre>
+dm As DEVMODE
+</ pre>
+
+== Property Value ==
+[[DEVMODE]]

@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: 
+
+'''PointerList.ContainsObject Method''' - 
+
+<pre>
+Function ContainsObject(Obj As Any Ptr) As Boolean
+</ pre>
+
+<h4>Parameters</h4>
+<code>Obj</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

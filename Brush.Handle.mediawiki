@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Brush.Handle Property''' - 
+
+<pre>
+Handle As HBRUSH
+</ pre>
+
+== Property Value ==
+[[HBRUSH]]

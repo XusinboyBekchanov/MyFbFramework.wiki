@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ImageList.ImageType Property''' - 
+
+<pre>
+ImageType As ImageTypes
+</ pre>
+
+== Property Value ==
+[[ImageTypes]]

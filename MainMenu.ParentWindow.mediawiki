@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MainMenu.ParentWindow Property''' - 
+
+<pre>
+ParentWindow(value As Component Ptr)
+</ pre>
+
+== Property Value ==
+[[]]

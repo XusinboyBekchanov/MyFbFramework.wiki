@@ -13,65 +13,65 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[MariaDBBox#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#DesignMode|DesignMode]]</td>
+<td>[[Component.DesignMode|DesignMode]]</td>
 <td>Gets a value that indicates whether the Component is currently in design mode.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#ExtraMargins|ExtraMargins]]</td>
+<td>[[Component.ExtraMargins|ExtraMargins]]</td>
 <td>Returns/sets the extra space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Handle|Handle]]</td>
+<td>[[Component.Handle|Handle]]</td>
 <td>Gets the window handle that the control is bound to.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Height|Height]]</td>
+<td>[[Component.Height|Height]]</td>
 <td>Returns/sets the height of an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#LayoutHandle|LayoutHandle]]</td>
+<td>[[Component.LayoutHandle|LayoutHandle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Left|Left]]</td>
+<td>[[Component.Left|Left]]</td>
 <td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Margins|Margins]]</td>
+<td>[[Component.Margins|Margins]]</td>
 <td>Returns/sets the space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Name|Name]]</td>
+<td>[[Component.Name|Name]]</td>
 <td>Returns the name used in code to identify an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Parent|Parent]]</td>
+<td>[[Component.Parent|Parent]]</td>
 <td>Gets or sets the parent container of the control.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Tag|Tag]]</td>
+<td>[[Component.Tag|Tag]]</td>
 <td>Stores any extra data needed for your program.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Top|Top]]</td>
+<td>[[Component.Top|Top]]</td>
 <td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[MariaDBBox#Width|Width]]</td>
+<td>[[Component.Width|Width]]</td>
 <td>Returns/sets the width of an object.
 </td>
 </tr>
@@ -87,112 +87,112 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[MariaDBBox#AddField|AddField]]</td>
+<td>[[MariaDBBox.AddField|AddField]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#AddItem|AddItem]]</td>
+<td>[[MariaDBBox.AddItem|AddItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#AddItemUtf|AddItemUtf]]</td>
+<td>[[MariaDBBox.AddItemUtf|AddItemUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#ClassAncestor|ClassAncestor]]</td>
+<td>[[Component.ClassAncestor|ClassAncestor]]</td>
 <td>Returns ancestor class of control.
 </td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Close|Close]]</td>
+<td>[[MariaDBBox.Close|Close]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Count|Count]]</td>
+<td>[[MariaDBBox.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#CountUtf|CountUtf]]</td>
+<td>[[MariaDBBox.CountUtf|CountUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#CreateIndex|CreateIndex]]</td>
+<td>[[MariaDBBox.CreateIndex|CreateIndex]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#CreateIndexUtf|CreateIndexUtf]]</td>
+<td>[[MariaDBBox.CreateIndexUtf|CreateIndexUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#CreateTable|CreateTable]]</td>
+<td>[[MariaDBBox.CreateTable|CreateTable]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#CreateTableUtf|CreateTableUtf]]</td>
+<td>[[MariaDBBox.CreateTableUtf|CreateTableUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#DeleteItem|DeleteItem]]</td>
+<td>[[MariaDBBox.DeleteItem|DeleteItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#DeleteItemUtf|DeleteItemUtf]]</td>
+<td>[[MariaDBBox.DeleteItemUtf|DeleteItemUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#ErrMsg|ErrMsg]]</td>
+<td>[[MariaDBBox.ErrMsg|ErrMsg]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Exec|Exec]]</td>
+<td>[[MariaDBBox.Exec|Exec]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Find|Find]]</td>
+<td>[[MariaDBBox.Find|Find]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindByte|FindByte]]</td>
+<td>[[MariaDBBox.FindByte|FindByte]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindByteUtf|FindByteUtf]]</td>
+<td>[[MariaDBBox.FindByteUtf|FindByteUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindOne|FindOne]]</td>
+<td>[[MariaDBBox.FindOne|FindOne]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindOneByte|FindOneByte]]</td>
+<td>[[MariaDBBox.FindOneByte|FindOneByte]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindOneByteUtf|FindOneByteUtf]]</td>
+<td>[[MariaDBBox.FindOneByteUtf|FindOneByteUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindOneUtf|FindOneUtf]]</td>
+<td>[[MariaDBBox.FindOneUtf|FindOneUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindOnly|FindOnly]]</td>
+<td>[[MariaDBBox.FindOnly|FindOnly]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindOnlyUtf|FindOnlyUtf]]</td>
+<td>[[MariaDBBox.FindOnlyUtf|FindOnlyUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FindUtf|FindUtf]]</td>
+<td>[[MariaDBBox.FindUtf|FindUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -202,131 +202,131 @@ Namespace:
 </td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#GetBounds|GetBounds]]</td>
+<td>[[Component.GetBounds|GetBounds]]</td>
 <td>Gets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#GetMySQLPtr|GetMySQLPtr]]</td>
+<td>[[MariaDBBox.GetMySQLPtr|GetMySQLPtr]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#GetTopLevel|GetTopLevel]]</td>
+<td>[[Component.GetTopLevel|GetTopLevel]]</td>
 <td>Determines if the control is a top-level control.
 </td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#INIGetKey|INIGetKey]]</td>
+<td>[[MariaDBBox.INIGetKey|INIGetKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#INISetKey|INISetKey]]</td>
+<td>[[MariaDBBox.INISetKey|INISetKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Insert|Insert]]</td>
+<td>[[MariaDBBox.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#InsertUtf|InsertUtf]]</td>
+<td>[[MariaDBBox.InsertUtf|InsertUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#MaxID|MaxID]]</td>
+<td>[[MariaDBBox.MaxID|MaxID]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#MaxIDUtf|MaxIDUtf]]</td>
+<td>[[MariaDBBox.MaxIDUtf|MaxIDUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Open|Open]]</td>
+<td>[[MariaDBBox.Open|Open]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#ReadProperty|ReadProperty]]</td>
+<td>[[MariaDBBox.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#SetBounds|SetBounds]]</td>
+<td>[[Component.SetBounds|SetBounds]]</td>
 <td>Sets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#SetKey|SetKey]]</td>
+<td>[[MariaDBBox.SetKey|SetKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#SQLFind|SQLFind]]</td>
+<td>[[MariaDBBox.SQLFind|SQLFind]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#SQLFindOne|SQLFindOne]]</td>
+<td>[[MariaDBBox.SQLFindOne|SQLFindOne]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Sum|Sum]]</td>
+<td>[[MariaDBBox.Sum|Sum]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#SumUtf|SumUtf]]</td>
+<td>[[MariaDBBox.SumUtf|SumUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#ToString|ToString]]</td>
+<td>[[Component.ToString|ToString]]</td>
 <td>Returns a string that represents the current object.
 </td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#TransactionBegin|TransactionBegin]]</td>
+<td>[[MariaDBBox.TransactionBegin|TransactionBegin]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#TransactionEnd|TransactionEnd]]</td>
+<td>[[MariaDBBox.TransactionEnd|TransactionEnd]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#TransactionRollback|TransactionRollback]]</td>
+<td>[[MariaDBBox.TransactionRollback|TransactionRollback]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Update|Update]]</td>
+<td>[[MariaDBBox.Update|Update]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#UpdateByte|UpdateByte]]</td>
+<td>[[MariaDBBox.UpdateByte|UpdateByte]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#UpdateByteUtf|UpdateByteUtf]]</td>
+<td>[[MariaDBBox.UpdateByteUtf|UpdateByteUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#UpdateText|UpdateText]]</td>
+<td>[[MariaDBBox.UpdateText|UpdateText]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#UpdateTextUtf|UpdateTextUtf]]</td>
+<td>[[MariaDBBox.UpdateTextUtf|UpdateTextUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#UpdateUtf|UpdateUtf]]</td>
+<td>[[MariaDBBox.UpdateUtf|UpdateUtf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Vacuum|Vacuum]]</td>
+<td>[[MariaDBBox.Vacuum|Vacuum]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#Version|Version]]</td>
+<td>[[MariaDBBox.Version|Version]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MariaDBBox#WriteProperty|WriteProperty]]</td>
+<td>[[MariaDBBox.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

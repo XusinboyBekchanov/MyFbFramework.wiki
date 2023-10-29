@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Menu Property''' - Gets or sets the MainMenu that is displayed in the form (Windows, Linux)
+
+
+<pre>
+Menu As MainMenu Ptr
+</ pre>
+
+== Property Value ==
+[[MainMenu]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''HeaderSection.Handle Property''' - 
+
+<pre>
+Handle As GtkTreeViewColumn Ptr
+</ pre>
+
+== Property Value ==
+[[GtkTreeViewColumn]]

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Component.Margins Property''' - Returns/sets the space between controls.
+
+
+<pre>
+Margins As MarginsType
+</ pre>
+
+== Property Value ==
+[[MarginsType]]

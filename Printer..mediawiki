@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.ComponentModel
+
+'''Printer. Method''' - 
+
+<pre>
+Sub reportError( ByVal n As Long)
+</ pre>
+
+<h4>Parameters</h4>
+<code>n</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+

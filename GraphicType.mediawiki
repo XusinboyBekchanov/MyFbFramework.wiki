@@ -13,31 +13,31 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[GraphicType#Bitmap|Bitmap]]</td>
+<td>[[GraphicType.Bitmap|Bitmap]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GraphicType#Ctrl|Ctrl]]</td>
+<td>[[GraphicType.Ctrl|Ctrl]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GraphicType#Cursor|Cursor]]</td>
+<td>[[GraphicType.Cursor|Cursor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GraphicType#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GraphicType#Icon|Icon]]</td>
+<td>[[GraphicType.Icon|Icon]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GraphicType#Image|Image]]</td>
+<td>[[GraphicType.Image|Image]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GraphicType#ImageType|ImageType]]</td>
+<td>[[GraphicType.ImageType|ImageType]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -52,11 +52,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[GraphicType#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -66,35 +66,35 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#LoadFromFile|LoadFromFile]]</td>
+<td>[[GraphicType.LoadFromFile|LoadFromFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#LoadFromResourceID|LoadFromResourceID]]</td>
+<td>[[GraphicType.LoadFromResourceID|LoadFromResourceID]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#LoadFromResourceName|LoadFromResourceName]]</td>
+<td>[[GraphicType.LoadFromResourceName|LoadFromResourceName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#ReadProperty|ReadProperty]]</td>
+<td>[[GraphicType.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#SaveToFile|SaveToFile]]</td>
+<td>[[GraphicType.SaveToFile|SaveToFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#ToString|ToString]]</td>
+<td>[[GraphicType.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GraphicType#WriteProperty|WriteProperty]]</td>
+<td>[[GraphicType.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

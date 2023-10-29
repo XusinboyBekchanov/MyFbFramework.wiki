@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: 
+
+'''Dictionary.Set Method''' - 
+
+<pre>
+Sub Set(ByRef iKey As WString, ByRef wText As WString = "", iObject As Any Ptr = 0)
+</ pre>
+
+<h4>Parameters</h4>
+<code>iKey</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>wText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>iObject</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+

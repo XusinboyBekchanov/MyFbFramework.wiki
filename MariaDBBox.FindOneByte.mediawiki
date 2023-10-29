@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: 
+
+'''MariaDBBox.FindOneByte Method''' - 
+
+<pre>
+Function FindOneByte(Table As UString, Cond As UString, rs_Utf8() As String, rs_Types() As Long, Col As UString = "*", Orderby As UString = "")                        As Long
+</ pre>
+
+<h4>Parameters</h4>
+<code>Table</code> [[UString]]
+
+
+<code>Cond</code> [[UString]]
+
+
+<code>rs_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>rs_Types</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+<code>Col</code> [[UString]]
+
+
+<code>Orderby</code> [[UString]]
+
+
+
+<h4>Returns</h4>
+[[String, rs_Types() As Long, Col As UString = "*", Orderby As UString = "")                        As Long]]

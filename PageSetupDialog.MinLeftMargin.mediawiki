@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''PageSetupDialog.MinLeftMargin Property''' - 
+
+<pre>
+MinLeftMargin As Single
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>

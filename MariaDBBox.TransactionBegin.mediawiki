@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: 
+
+'''MariaDBBox.TransactionBegin Method''' - 
+
+<pre>
+Sub TransactionBegin()
+</ pre>
+
+<h4>Parameters</h4>

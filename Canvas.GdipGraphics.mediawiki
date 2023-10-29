@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.GdipGraphics Property''' - 
+
+<pre>
+GdipGraphics As GpGraphics Ptr
+</ pre>
+
+== Property Value ==
+[[GpGraphics]]

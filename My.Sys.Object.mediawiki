@@ -13,7 +13,7 @@ Namespace: My.Sys
 </thead>
 <tbody>
 <tr class="property">
-<td>[[My.Sys.Object#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -28,11 +28,11 @@ Namespace: My.Sys
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -42,19 +42,19 @@ Namespace: My.Sys
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

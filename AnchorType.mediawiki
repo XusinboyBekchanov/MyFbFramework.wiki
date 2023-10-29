@@ -13,23 +13,23 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[AnchorType#Bottom|Bottom]]</td>
+<td>[[AnchorType.Bottom|Bottom]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[AnchorType#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[AnchorType#Left|Left]]</td>
+<td>[[AnchorType.Left|Left]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[AnchorType#Right|Right]]</td>
+<td>[[AnchorType.Right|Right]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[AnchorType#Top|Top]]</td>
+<td>[[AnchorType.Top|Top]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -44,11 +44,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[AnchorType#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[AnchorType#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -58,19 +58,19 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[AnchorType#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[AnchorType#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[AnchorType#ToString|ToString]]</td>
+<td>[[AnchorType.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[AnchorType#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

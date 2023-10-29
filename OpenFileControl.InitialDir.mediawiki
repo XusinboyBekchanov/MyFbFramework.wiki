@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''OpenFileControl.InitialDir Property''' - 
+
+<pre>
+InitialDir ByRef As WString
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

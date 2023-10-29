@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''ColorDialog.Colors Property''' - 
+
+<pre>
+Colors As COLORREF
+</ pre>
+
+== Property Value ==
+[[COLORREF]]

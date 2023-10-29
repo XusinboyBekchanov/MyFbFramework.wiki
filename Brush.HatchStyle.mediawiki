@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Brush.HatchStyle Property''' - 
+
+<pre>
+HatchStyle As HatchStyles
+</ pre>
+
+== Property Value ==
+[[HatchStyles]]

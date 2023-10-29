@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''NumericUpDown.MaxValue Property''' - 
+
+<pre>
+MaxValue As Double
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>

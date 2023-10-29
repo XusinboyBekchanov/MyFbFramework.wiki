@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''tSerie.PT Property''' - 
+
+<pre>
+PT As POINTL
+</ pre>
+
+== Property Value ==
+[[POINTL]]

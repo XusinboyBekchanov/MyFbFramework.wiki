@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Point.X Property''' - 
+
+<pre>
+X As Long
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

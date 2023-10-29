@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridData.SelectedItem Property''' - 
+
+<pre>
+SelectedItem As GridDataItem Ptr
+</ pre>
+
+== Property Value ==
+[[GridDataItem]]

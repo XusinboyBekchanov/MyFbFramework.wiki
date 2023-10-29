@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TextBox.BorderStyle Property''' - 
+
+<pre>
+BorderStyle As BorderStyles
+</ pre>
+
+== Property Value ==
+[[BorderStyles]]

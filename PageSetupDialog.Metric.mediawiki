@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''PageSetupDialog.Metric Property''' - 
+
+<pre>
+Metric As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

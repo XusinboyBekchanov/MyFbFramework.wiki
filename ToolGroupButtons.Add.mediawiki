@@ -1,0 +1,40 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolGroupButtons.Add Method''' - 
+
+<pre>
+Function Add(FStyle As Integer = tbsAutosize, FImageIndex As Integer = -1, Index As Integer = -1, FClick As NotifyEvent = NULL, ByRef FKey As WString = "", ByRef FCaption As WString = "", ByRef FHint As WString = "", FShowHint As Boolean = False, FState As Integer = tstEnabled) As ToolButton Ptr
+</ pre>
+
+<h4>Parameters</h4>
+<code>FStyle</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>FImageIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>FClick</code> [[NotifyEvent]]
+
+
+<code>FKey</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FCaption</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FHint</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FShowHint</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+<code>FState</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[ToolButton]]

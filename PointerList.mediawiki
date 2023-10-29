@@ -13,11 +13,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[PointerList#Item|Item]]</td>
+<td>[[PointerList.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PointerList#Object|Object]]</td>
+<td>[[PointerList.Object|Object]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -32,51 +32,51 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[PointerList#Add|Add]]</td>
+<td>[[PointerList.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#Clear|Clear]]</td>
+<td>[[PointerList.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#Contains|Contains]]</td>
+<td>[[PointerList.Contains|Contains]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#ContainsObject|ContainsObject]]</td>
+<td>[[PointerList.ContainsObject|ContainsObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#Count|Count]]</td>
+<td>[[PointerList.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#Exchange|Exchange]]</td>
+<td>[[PointerList.Exchange|Exchange]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#Get|Get]]</td>
+<td>[[PointerList.Get|Get]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#IndexOf|IndexOf]]</td>
+<td>[[PointerList.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#IndexOfObject|IndexOfObject]]</td>
+<td>[[PointerList.IndexOfObject|IndexOfObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#Insert|Insert]]</td>
+<td>[[PointerList.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#Remove|Remove]]</td>
+<td>[[PointerList.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PointerList#Set|Set]]</td>
+<td>[[PointerList.Set|Set]]</td>
 <td></td>
 </tr>
 </tbody>

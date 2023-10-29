@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''OpenFileDialog.Options Property''' - 
+
+<pre>
+Options As OpenFileOptions
+</ pre>
+
+== Property Value ==
+[[OpenFileOptions]]

@@ -13,11 +13,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[WStringListItem#Object|Object]]</td>
+<td>[[WStringListItem.Object|Object]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[WStringListItem#Value|Value]]</td>
+<td>[[WStringListItem.Value|Value]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.CancelButton Property''' - Returns/sets the cancel button for dialog, acts on the Esc key (Windows, Linux)
+
+
+<pre>
+CancelButton As Control Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''UString.TrimAll Method''' - 
+
+<pre>
+Function TrimAll As UString
+</ pre>
+
+
+<h4>Returns</h4>
+[[UString]]

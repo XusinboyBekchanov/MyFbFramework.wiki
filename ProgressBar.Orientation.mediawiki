@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ProgressBar.Orientation Property''' - 
+
+<pre>
+Orientation As ProgressBarOrientation
+</ pre>
+
+== Property Value ==
+[[ProgressBarOrientation]]

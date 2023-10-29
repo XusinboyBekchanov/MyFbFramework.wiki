@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.ClientHeight Method''' - Returns/sets the height of the client area of the control (Windows, Linux).
+
+
+<pre>
+Function ClientHeight As Integer
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

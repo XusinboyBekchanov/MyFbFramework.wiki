@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeNode.ParentNode Property''' - 
+
+<pre>
+ParentNode As TreeNode Ptr
+</ pre>
+
+== Property Value ==
+[[TreeNode]]

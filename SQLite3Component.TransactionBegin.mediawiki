@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: 
+
+'''SQLite3Component.TransactionBegin Method''' - 
+
+<pre>
+Sub TransactionBegin()
+</ pre>
+
+<h4>Parameters</h4>

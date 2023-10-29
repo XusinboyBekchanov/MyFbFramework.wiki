@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ImageList.Items Property''' - 
+
+<pre>
+Items As Dictionary
+</ pre>
+
+== Property Value ==
+[[Dictionary]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.MarginWidth Property''' - 
+
+<pre>
+MarginWidth(margin As Integer) As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

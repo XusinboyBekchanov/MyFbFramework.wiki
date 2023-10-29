@@ -13,75 +13,75 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[GridRow#BackColor|BackColor]]</td>
+<td>[[GridRow.BackColor|BackColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#Editable|Editable]]</td>
+<td>[[GridRow.Editable|Editable]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#ForeColor|ForeColor]]</td>
+<td>[[GridRow.ForeColor|ForeColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#Hint|Hint]]</td>
+<td>[[GridRow.Hint|Hint]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#ImageIndex|ImageIndex]]</td>
+<td>[[GridRow.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#ImageKey|ImageKey]]</td>
+<td>[[GridRow.ImageKey|ImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#Indent|Indent]]</td>
+<td>[[GridRow.Indent|Indent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#Parent|Parent]]</td>
+<td>[[GridRow.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#SelectedImageIndex|SelectedImageIndex]]</td>
+<td>[[GridRow.SelectedImageIndex|SelectedImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#SelectedImageKey|SelectedImageKey]]</td>
+<td>[[GridRow.SelectedImageKey|SelectedImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#SmallImageIndex|SmallImageIndex]]</td>
+<td>[[GridRow.SmallImageIndex|SmallImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#SmallImageKey|SmallImageKey]]</td>
+<td>[[GridRow.SmallImageKey|SmallImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#State|State]]</td>
+<td>[[GridRow.State|State]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#Tag|Tag]]</td>
+<td>[[GridRow.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#Text|Text]]</td>
+<td>[[GridRow.Text|Text]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#TreeIter|TreeIter]]</td>
+<td>[[GridRow.TreeIter|TreeIter]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRow#Visible|Visible]]</td>
+<td>[[GridRow.Visible|Visible]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -96,15 +96,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[GridRow#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRow#ColumnEvents|ColumnEvents]]</td>
+<td>[[GridRow.ColumnEvents|ColumnEvents]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRow#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -114,31 +114,31 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[GridRow#Index|Index]]</td>
+<td>[[GridRow.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRow#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRow#Item|Item]]</td>
+<td>[[GridRow.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRow#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRow#SelectItem|SelectItem]]</td>
+<td>[[GridRow.SelectItem|SelectItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRow#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRow#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

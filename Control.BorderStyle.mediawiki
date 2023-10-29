@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.BorderStyle Property''' - Returns/sets the border style for an object (Windows, Linux).
+
+
+<pre>
+BorderStyle As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

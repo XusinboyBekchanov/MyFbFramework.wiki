@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: 
+
+'''Dictionary.OnChange Event''' - 
+
+<pre>
+OnChange As Sub(ByRef Sender As Dictionary)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Sender</code> [[Dictionary]]
+The object which received the signal
+

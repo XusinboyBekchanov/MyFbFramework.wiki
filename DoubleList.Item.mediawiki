@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''DoubleList.Item Property''' - 
+
+<pre>
+Item(Index As Integer) As Double
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>

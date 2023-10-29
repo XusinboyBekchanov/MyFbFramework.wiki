@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MonthCalendar.ShortDayNames Property''' - 
+
+<pre>
+ShortDayNames() As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

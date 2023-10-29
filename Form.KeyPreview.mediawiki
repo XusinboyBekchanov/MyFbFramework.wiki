@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.KeyPreview Property''' - Returns/sets whether keyboard events for an object are invoked before keyboard events for controls on that object.
+
+
+<pre>
+KeyPreview As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

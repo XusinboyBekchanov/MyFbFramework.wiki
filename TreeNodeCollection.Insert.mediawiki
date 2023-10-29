@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeNodeCollection.Insert Method''' - 
+
+<pre>
+Function Insert(Index As Integer, ByRef FText As WString = "", ByRef FKey As WString = "", ByRef FHint As WString = "", FImageIndex As Integer = -1, FSelectedImageIndex As Integer = -1) As PTreeNode
+</ pre>
+
+<h4>Parameters</h4>
+<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>FText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FKey</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FHint</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FImageIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>FSelectedImageIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[PTreeNode]]

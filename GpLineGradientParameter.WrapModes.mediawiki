@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''GpLineGradientParameter.WrapModes Property''' - 
+
+<pre>
+WrapModes As WrapMode
+</ pre>
+
+== Property Value ==
+[[WrapMode]]

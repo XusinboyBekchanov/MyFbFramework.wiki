@@ -13,27 +13,27 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Icon#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Icon#Graphic|Graphic]]</td>
+<td>[[Icon.Graphic|Graphic]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Icon#Handle|Handle]]</td>
+<td>[[Icon.Handle|Handle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Icon#Height|Height]]</td>
+<td>[[Icon.Height|Height]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Icon#ResName|ResName]]</td>
+<td>[[Icon.ResName|ResName]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Icon#Width|Width]]</td>
+<td>[[Icon.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -48,11 +48,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[Icon#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -62,39 +62,39 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[Icon#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#LoadFromFile|LoadFromFile]]</td>
+<td>[[Icon.LoadFromFile|LoadFromFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#LoadFromResourceID|LoadFromResourceID]]</td>
+<td>[[Icon.LoadFromResourceID|LoadFromResourceID]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#LoadFromResourceName|LoadFromResourceName]]</td>
+<td>[[Icon.LoadFromResourceName|LoadFromResourceName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#ReadProperty|ReadProperty]]</td>
+<td>[[Icon.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#SaveToFile|SaveToFile]]</td>
+<td>[[Icon.SaveToFile|SaveToFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#ToBitmap|ToBitmap]]</td>
+<td>[[Icon.ToBitmap|ToBitmap]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#ToString|ToString]]</td>
+<td>[[Icon.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Icon#WriteProperty|WriteProperty]]</td>
+<td>[[Icon.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

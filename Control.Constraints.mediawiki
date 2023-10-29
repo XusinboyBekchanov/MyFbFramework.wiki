@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Constraints Property''' - Specifies the size constraints for the control (Windows, Linux).
+
+
+<pre>
+Constraints As SizeConstraints
+</ pre>
+
+== Property Value ==
+[[SizeConstraints]]

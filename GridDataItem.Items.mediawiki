@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataItem.Items Property''' - 
+
+<pre>
+Items As GridDataItems
+</ pre>
+
+== Property Value ==
+[[GridDataItems]]

@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: 
+
+'''ListItems.Insert Method''' - 
+
+<pre>
+Sub Insert(FIndex As Integer, ByRef FString As WString, FData As Any Ptr = 0)
+</ pre>
+
+<h4>Parameters</h4>
+<code>FIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>FString</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FData</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+

@@ -1,0 +1,17 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.SelectNextControl Method''' - Activates the next control (Windows only).
+
+
+<pre>
+Function SelectNextControl(Prev As Boolean = False) As Control Ptr
+</ pre>
+
+<h4>Parameters</h4>
+<code>Prev</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+
+<h4>Returns</h4>
+[[Control]]

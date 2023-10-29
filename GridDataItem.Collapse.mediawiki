@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataItem.Collapse Method''' - 
+
+<pre>
+Sub Collapse
+</ pre>
+

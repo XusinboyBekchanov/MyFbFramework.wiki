@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeListView.TreeSelection Property''' - 
+
+<pre>
+TreeSelection As GtkTreeSelection Ptr
+</ pre>
+
+== Property Value ==
+[[GtkTreeSelection]]

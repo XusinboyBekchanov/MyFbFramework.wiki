@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Repaint Method''' - Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
+
+
+<pre>
+Sub Repaint
+</ pre>
+

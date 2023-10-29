@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.SetFocus Method''' - Moves the focus to the specified form or the specified control on the active form (Windows, Linux).
+
+
+<pre>
+Sub SetFocus
+</ pre>
+

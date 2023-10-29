@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Size.Height Property''' - 
+
+<pre>
+Height As Long
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

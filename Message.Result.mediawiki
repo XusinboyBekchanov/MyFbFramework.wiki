@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Message.Result Property''' - 
+
+<pre>
+Result As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

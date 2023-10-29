@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''fbmld_t.file Property''' - 
+
+<pre>
+file As String
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

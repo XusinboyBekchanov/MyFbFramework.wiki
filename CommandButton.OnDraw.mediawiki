@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''CommandButton.OnDraw Event''' - 
+
+<pre>
+OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As CommandButton, ByRef R As Rect, DC As HDC ` 0)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Designer</code> [[My.Sys.Object]]
+The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+
+<code>Sender</code> [[CommandButton]]
+The object which received the signal
+
+<code>R</code> [[Rect]]
+
+
+<code>DC</code> [[HDC = 0]]
+
+

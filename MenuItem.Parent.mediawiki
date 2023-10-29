@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MenuItem.Parent Property''' - 
+
+<pre>
+Parent As My.Sys.Object Ptr
+</ pre>
+
+== Property Value ==
+[[My.Sys.Object]]

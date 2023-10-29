@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Font.Handle Property''' - 
+
+<pre>
+Handle As PangoFontDescription Ptr
+</ pre>
+
+== Property Value ==
+[[PangoFontDescription]]

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Anchor Property''' - Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
+
+
+<pre>
+Anchor As AnchorType
+</ pre>
+
+== Property Value ==
+[[AnchorType]]

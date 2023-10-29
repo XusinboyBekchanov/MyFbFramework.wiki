@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: 
+
+'''IniFile.ReadString Method''' - 
+
+<pre>
+Function ReadString(ByRef Section As WString, ByRef Key As WString, ByRef Inplace As WString = "") As UString
+</ pre>
+
+<h4>Parameters</h4>
+<code>Section</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Inplace</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+
+<h4>Returns</h4>
+[[UString]]

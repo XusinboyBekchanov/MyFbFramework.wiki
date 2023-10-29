@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''BitmapType.Clear Method''' - 
+
+<pre>
+Sub Clear
+</ pre>
+

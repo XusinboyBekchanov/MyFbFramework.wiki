@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBar.ImageBacking Property''' - 
+
+<pre>
+ImageBacking As BitmapType
+</ pre>
+
+== Property Value ==
+[[BitmapType]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TabControl.TabStyle Property''' - 
+
+<pre>
+TabStyle As My.Sys.Forms.TabStyle
+</ pre>
+
+== Property Value ==
+[[TabStyle]]

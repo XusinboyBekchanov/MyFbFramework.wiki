@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.UpdateUnLock Method''' - Enables drawing in the specified window (Windows only).
+
+
+<pre>
+Sub UpdateUnLock
+</ pre>
+

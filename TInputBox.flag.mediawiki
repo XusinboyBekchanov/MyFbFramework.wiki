@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''TInputBox.flag Property''' - 
+
+<pre>
+flag As BOOL
+</ pre>
+
+== Property Value ==
+[[BOOL]]

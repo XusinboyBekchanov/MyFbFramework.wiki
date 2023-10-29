@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''PageScroller.Style Property''' - 
+
+<pre>
+Style As PageScrollerStyle
+</ pre>
+
+== Property Value ==
+[[PageScrollerStyle]]

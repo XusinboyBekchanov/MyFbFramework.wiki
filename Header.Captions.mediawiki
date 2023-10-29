@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Header.Captions Property''' - 
+
+<pre>
+Captions(Index As Integer) ByRef As WString
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

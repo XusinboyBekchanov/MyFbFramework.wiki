@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Controls Property''' - Gets the collection of controls contained within the control (Windows, Linux).
+
+
+<pre>
+Controls As Control Ptr Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Message.hWnd Property''' - 
+
+<pre>
+hWnd As HWND
+</ pre>
+
+== Property Value ==
+[[HWND]]

@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''RichTextBox.LoadFromFile Method''' - 
+
+<pre>
+Sub LoadFromFile(ByRef File As WString, bRTF As Boolean)
+</ pre>
+
+<h4>Parameters</h4>
+<code>File</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>bRTF</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+

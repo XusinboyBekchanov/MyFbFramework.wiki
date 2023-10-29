@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridData.View Property''' - 
+
+<pre>
+View As ViewStyle
+</ pre>
+
+== Property Value ==
+[[ViewStyle]]

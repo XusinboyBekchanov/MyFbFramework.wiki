@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.ComponentModel
+
+'''MarginsType.Bottom Property''' - 
+
+<pre>
+Bottom As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

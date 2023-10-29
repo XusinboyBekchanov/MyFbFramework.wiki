@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Picture.Style Property''' - 
+
+<pre>
+Style As PictureStyle
+</ pre>
+
+== Property Value ==
+[[PictureStyle]]

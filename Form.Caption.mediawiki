@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Caption Property''' - Returns/sets the caption of the control (Windows, Linux).
+
+
+<pre>
+Caption ByRef As WString
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

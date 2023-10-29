@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeListView.OnDrawItem Event''' - 
+
+<pre>
+OnDrawItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeListView, ByRef Item As TreeListViewItem Ptr, ItemAction As Integer, ItemState As Integer, ByRef R As My.Sys.Drawing.Rect, ByRef Canvas As My.Sys.Drawing.Canvas)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Designer</code> [[My.Sys.Object]]
+The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+
+<code>Sender</code> [[TreeListView]]
+The object which received the signal
+
+<code>Item</code> [[TreeListViewItem]]
+
+
+<code>ItemAction</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>ItemState</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>R</code> [[Rect]]
+
+
+<code>Canvas</code> [[Canvas]]
+
+

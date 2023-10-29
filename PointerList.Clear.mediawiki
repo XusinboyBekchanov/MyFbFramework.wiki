@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: 
+
+'''PointerList.Clear Method''' - 
+
+<pre>
+Sub Clear
+</ pre>
+

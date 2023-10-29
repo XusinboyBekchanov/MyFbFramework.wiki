@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''GpLineGradientParameter.PointFrom Property''' - 
+
+<pre>
+PointFrom As GpPointF
+</ pre>
+
+== Property Value ==
+[[GpPointF]]

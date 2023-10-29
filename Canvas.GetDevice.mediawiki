@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.GetDevice Method''' - 
+
+<pre>
+Sub GetDevice
+</ pre>
+

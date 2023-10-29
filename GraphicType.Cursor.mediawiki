@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''GraphicType.Cursor Property''' - 
+
+<pre>
+Cursor As Cursor
+</ pre>
+
+== Property Value ==
+[[Cursor]]

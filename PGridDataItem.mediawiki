@@ -13,87 +13,87 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[PGridDataItem#BackColor|BackColor]]</td>
+<td>[[GridDataItem.BackColor|BackColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#ForeColor|ForeColor]]</td>
+<td>[[GridDataItem.ForeColor|ForeColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#HANDLE|HANDLE]]</td>
+<td>[[GridDataItem.HANDLE|HANDLE]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Hint|Hint]]</td>
+<td>[[GridDataItem.Hint|Hint]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#ImageIndex|ImageIndex]]</td>
+<td>[[GridDataItem.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#ImageKey|ImageKey]]</td>
+<td>[[GridDataItem.ImageKey|ImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Indent|Indent]]</td>
+<td>[[GridDataItem.Indent|Indent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Items|Items]]</td>
+<td>[[GridDataItem.Items|Items]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Locked|Locked]]</td>
+<td>[[GridDataItem.Locked|Locked]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Parent|Parent]]</td>
+<td>[[GridDataItem.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#ParentItem|ParentItem]]</td>
+<td>[[GridDataItem.ParentItem|ParentItem]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#SelectedImageIndex|SelectedImageIndex]]</td>
+<td>[[GridDataItem.SelectedImageIndex|SelectedImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#SelectedImageKey|SelectedImageKey]]</td>
+<td>[[GridDataItem.SelectedImageKey|SelectedImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#SmallImageIndex|SmallImageIndex]]</td>
+<td>[[GridDataItem.SmallImageIndex|SmallImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#SmallImageKey|SmallImageKey]]</td>
+<td>[[GridDataItem.SmallImageKey|SmallImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#State|State]]</td>
+<td>[[GridDataItem.State|State]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Tag|Tag]]</td>
+<td>[[GridDataItem.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Text|Text]]</td>
+<td>[[GridDataItem.Text|Text]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#TreeIter|TreeIter]]</td>
+<td>[[GridDataItem.TreeIter|TreeIter]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridDataItem#Visible|Visible]]</td>
+<td>[[GridDataItem.Visible|Visible]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -108,19 +108,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[PGridDataItem#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#Collapse|Collapse]]</td>
+<td>[[GridDataItem.Collapse|Collapse]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#Expand|Expand]]</td>
+<td>[[GridDataItem.Expand|Expand]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -130,35 +130,35 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#GetItemIndex|GetItemIndex]]</td>
+<td>[[GridDataItem.GetItemIndex|GetItemIndex]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#Index|Index]]</td>
+<td>[[GridDataItem.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#IsExpanded|IsExpanded]]</td>
+<td>[[GridDataItem.IsExpanded|IsExpanded]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#SelectItem|SelectItem]]</td>
+<td>[[GridDataItem.SelectItem|SelectItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridDataItem#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

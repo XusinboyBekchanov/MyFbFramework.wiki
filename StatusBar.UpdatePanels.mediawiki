@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''StatusBar.UpdatePanels Method''' - 
+
+<pre>
+Sub UpdatePanels
+</ pre>
+

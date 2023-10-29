@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.PolyBeizer Method''' - 
+
+<pre>
+Sub PolyBeizer(Points() As Point, Count As Long)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Points</code> [[Point]]
+
+
+<code>Count</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+

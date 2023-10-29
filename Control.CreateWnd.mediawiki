@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.CreateWnd Method''' - Creates the window (Windows only)
+
+
+<pre>
+Sub CreateWnd
+</ pre>
+

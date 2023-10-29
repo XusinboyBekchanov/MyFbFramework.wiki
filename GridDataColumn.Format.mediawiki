@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataColumn.Format Property''' - 
+
+<pre>
+Format As ColumnFormat
+</ pre>
+
+== Property Value ==
+[[ColumnFormat]]

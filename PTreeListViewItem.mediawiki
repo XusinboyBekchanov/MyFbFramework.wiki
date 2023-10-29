@@ -13,75 +13,75 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[PTreeListViewItem#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#Handle|Handle]]</td>
+<td>[[TreeListViewItem.Handle|Handle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#Hint|Hint]]</td>
+<td>[[TreeListViewItem.Hint|Hint]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#ImageIndex|ImageIndex]]</td>
+<td>[[TreeListViewItem.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#ImageKey|ImageKey]]</td>
+<td>[[TreeListViewItem.ImageKey|ImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#Indent|Indent]]</td>
+<td>[[TreeListViewItem.Indent|Indent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#Nodes|Nodes]]</td>
+<td>[[TreeListViewItem.Nodes|Nodes]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#Parent|Parent]]</td>
+<td>[[TreeListViewItem.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#ParentItem|ParentItem]]</td>
+<td>[[TreeListViewItem.ParentItem|ParentItem]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#SelectedImageIndex|SelectedImageIndex]]</td>
+<td>[[TreeListViewItem.SelectedImageIndex|SelectedImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#SelectedImageKey|SelectedImageKey]]</td>
+<td>[[TreeListViewItem.SelectedImageKey|SelectedImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#SmallImageIndex|SmallImageIndex]]</td>
+<td>[[TreeListViewItem.SmallImageIndex|SmallImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#SmallImageKey|SmallImageKey]]</td>
+<td>[[TreeListViewItem.SmallImageKey|SmallImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#State|State]]</td>
+<td>[[TreeListViewItem.State|State]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#Tag|Tag]]</td>
+<td>[[TreeListViewItem.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#Text|Text]]</td>
+<td>[[TreeListViewItem.Text|Text]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#TreeIter|TreeIter]]</td>
+<td>[[TreeListViewItem.TreeIter|TreeIter]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PTreeListViewItem#Visible|Visible]]</td>
+<td>[[TreeListViewItem.Visible|Visible]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -96,19 +96,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[PTreeListViewItem#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#Collapse|Collapse]]</td>
+<td>[[TreeListViewItem.Collapse|Collapse]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#Expand|Expand]]</td>
+<td>[[TreeListViewItem.Expand|Expand]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -118,35 +118,35 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#GetItemIndex|GetItemIndex]]</td>
+<td>[[TreeListViewItem.GetItemIndex|GetItemIndex]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#Index|Index]]</td>
+<td>[[TreeListViewItem.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#IsExpanded|IsExpanded]]</td>
+<td>[[TreeListViewItem.IsExpanded|IsExpanded]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#SelectItem|SelectItem]]</td>
+<td>[[TreeListViewItem.SelectItem|SelectItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PTreeListViewItem#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

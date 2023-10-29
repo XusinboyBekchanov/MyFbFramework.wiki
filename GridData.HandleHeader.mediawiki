@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridData.HandleHeader Property''' - 
+
+<pre>
+HandleHeader As HWND
+</ pre>
+
+== Property Value ==
+[[HWND]]

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Component.ExtraMargins Property''' - Returns/sets the extra space between controls.
+
+
+<pre>
+ExtraMargins As MarginsType
+</ pre>
+
+== Property Value ==
+[[MarginsType]]

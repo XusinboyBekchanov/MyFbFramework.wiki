@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Component.GetTopLevel Method''' - Determines if the control is a top-level control.
+
+
+<pre>
+Function GetTopLevel As Component Ptr
+</ pre>
+
+
+<h4>Returns</h4>
+[[Component]]

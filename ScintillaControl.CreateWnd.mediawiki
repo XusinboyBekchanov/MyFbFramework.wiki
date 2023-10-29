@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.CreateWnd Method''' - 
+
+<pre>
+Sub CreateWnd()
+</ pre>
+
+<h4>Parameters</h4>

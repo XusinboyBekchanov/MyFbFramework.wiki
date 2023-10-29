@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''TInputBox.mess Property''' - 
+
+<pre>
+mess As WString
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

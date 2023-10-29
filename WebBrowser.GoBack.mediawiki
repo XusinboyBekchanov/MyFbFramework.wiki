@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''WebBrowser.GoBack Method''' - 
+
+<pre>
+Sub GoBack()
+</ pre>
+
+<h4>Parameters</h4>

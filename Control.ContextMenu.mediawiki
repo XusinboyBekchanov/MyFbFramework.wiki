@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.ContextMenu Property''' - Returns/sets the PopupMenu associated with this control (Windows, Linux).
+
+
+<pre>
+ContextMenu As PopupMenu Ptr
+</ pre>
+
+== Property Value ==
+[[PopupMenu]]

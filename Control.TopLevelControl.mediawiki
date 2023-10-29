@@ -1,0 +1,14 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.TopLevelControl Method''' - Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux).
+
+
+<pre>
+Function TopLevelControl() As Control Ptr
+</ pre>
+
+<h4>Parameters</h4>
+
+<h4>Returns</h4>
+[[Control]]

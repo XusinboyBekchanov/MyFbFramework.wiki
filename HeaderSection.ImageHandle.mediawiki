@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''HeaderSection.ImageHandle Property''' - 
+
+<pre>
+ImageHandle As GtkWidget Ptr
+</ pre>
+
+== Property Value ==
+[[GtkWidget]]

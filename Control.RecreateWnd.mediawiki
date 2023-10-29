@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.RecreateWnd Method''' - Recreates the window (Windows only)
+
+
+<pre>
+Sub RecreateWnd
+</ pre>
+

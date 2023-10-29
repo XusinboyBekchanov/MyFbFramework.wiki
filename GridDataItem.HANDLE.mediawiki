@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataItem.HANDLE Property''' - 
+
+<pre>
+HANDLE As LPARAM
+</ pre>
+
+== Property Value ==
+[[LPARAM]]

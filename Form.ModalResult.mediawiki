@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.ModalResult Property''' - Returns/sets the dialog result for the form (Windows, Linux).
+
+
+<pre>
+ModalResult As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

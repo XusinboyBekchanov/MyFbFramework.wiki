@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolGroup.Ctrl Property''' - 
+
+<pre>
+Ctrl As Control Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

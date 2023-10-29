@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBarBandCollection.Clear Method''' - 
+
+<pre>
+Sub Clear
+</ pre>
+

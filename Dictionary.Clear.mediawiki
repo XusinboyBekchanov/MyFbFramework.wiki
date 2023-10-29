@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: 
+
+'''Dictionary.Clear Method''' - 
+
+<pre>
+Sub Clear
+</ pre>
+

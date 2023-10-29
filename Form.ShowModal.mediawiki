@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.ShowModal Method''' - Shows the form as a modal dialog box (Windows, Linux).
+
+
+<pre>
+Function ShowModal As Integer
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

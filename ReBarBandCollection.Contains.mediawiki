@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBarBandCollection.Contains Method''' - 
+
+<pre>
+Function Contains(Value As ReBarBand Ptr) As Boolean
+</ pre>
+
+<h4>Parameters</h4>
+<code>Value</code> [[ReBarBand]]
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

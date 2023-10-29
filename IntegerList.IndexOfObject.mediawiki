@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: 
+
+'''IntegerList.IndexOfObject Method''' - 
+
+<pre>
+Function IndexOfObject(FObj As Any Ptr) As Integer
+</ pre>
+
+<h4>Parameters</h4>
+<code>FObj</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

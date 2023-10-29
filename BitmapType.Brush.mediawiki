@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''BitmapType.Brush Property''' - 
+
+<pre>
+Brush As Brush
+</ pre>
+
+== Property Value ==
+[[Brush]]

@@ -13,31 +13,31 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Pen#Color|Color]]</td>
+<td>[[Pen.Color|Color]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen#Handle|Handle]]</td>
+<td>[[Pen.Handle|Handle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen#Mode|Mode]]</td>
+<td>[[Pen.Mode|Mode]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen#Parent|Parent]]</td>
+<td>[[Pen.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen#Size|Size]]</td>
+<td>[[Pen.Size|Size]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen#Style|Style]]</td>
+<td>[[Pen.Style|Style]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -52,11 +52,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[Pen#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Pen#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -66,19 +66,19 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[Pen#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Pen#ReadProperty|ReadProperty]]</td>
+<td>[[Pen.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Pen#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Pen#WriteProperty|WriteProperty]]</td>
+<td>[[Pen.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

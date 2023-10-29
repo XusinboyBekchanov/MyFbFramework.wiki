@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.FindData Property''' - search & replace
+
+
+<pre>
+FindData As ZString Ptr
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>

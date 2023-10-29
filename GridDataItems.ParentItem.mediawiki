@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataItems.ParentItem Property''' - 
+
+<pre>
+ParentItem As PGridDataItem
+</ pre>
+
+== Property Value ==
+[[PGridDataItem]]

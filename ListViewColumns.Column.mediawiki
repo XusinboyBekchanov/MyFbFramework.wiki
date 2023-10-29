@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ListViewColumns.Column Property''' - 
+
+<pre>
+Column(Index As Integer) As ListViewColumn Ptr
+</ pre>
+
+== Property Value ==
+[[ListViewColumn]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.IndicatorClear Method''' - Indicator
+
+
+<pre>
+Sub IndicatorClear()
+</ pre>
+
+<h4>Parameters</h4>

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Canvas Property''' - Canvas is all about drawing in a container (Windows, Linux).
+
+
+<pre>
+Canvas As Canvas
+</ pre>
+
+== Property Value ==
+[[Canvas]]

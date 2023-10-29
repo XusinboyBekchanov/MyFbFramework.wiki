@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Align Property''' - Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
+
+
+<pre>
+Align As DockStyle
+</ pre>
+
+== Property Value ==
+[[DockStyle]]

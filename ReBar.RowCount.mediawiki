@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBar.RowCount Method''' - 
+
+<pre>
+Function RowCount As Integer
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

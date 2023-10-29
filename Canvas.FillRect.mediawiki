@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.FillRect Method''' - 
+
+<pre>
+Sub FillRect(R As Rect, FillColorBK As Integer = -1)
+</ pre>
+
+<h4>Parameters</h4>
+<code>R</code> [[Rect]]
+
+
+<code>FillColorBK</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+

@@ -13,47 +13,47 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ListViewColumn#Column|Column]]</td>
+<td>[[ListViewColumn.Column|Column]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Editable|Editable]]</td>
+<td>[[ListViewColumn.Editable|Editable]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Format|Format]]</td>
+<td>[[ListViewColumn.Format|Format]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Hint|Hint]]</td>
+<td>[[ListViewColumn.Hint|Hint]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#ImageIndex|ImageIndex]]</td>
+<td>[[ListViewColumn.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Index|Index]]</td>
+<td>[[ListViewColumn.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Parent|Parent]]</td>
+<td>[[ListViewColumn.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Text|Text]]</td>
+<td>[[ListViewColumn.Text|Text]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Visible|Visible]]</td>
+<td>[[ListViewColumn.Visible|Visible]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn#Width|Width]]</td>
+<td>[[ListViewColumn.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -68,11 +68,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ListViewColumn#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewColumn#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -82,23 +82,23 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[ListViewColumn#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewColumn#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewColumn#SelectItem|SelectItem]]</td>
+<td>[[ListViewColumn.SelectItem|SelectItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewColumn#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewColumn#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

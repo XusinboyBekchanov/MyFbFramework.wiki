@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TabPage._Box Property''' - 
+
+<pre>
+_Box As GtkWidget Ptr
+</ pre>
+
+== Property Value ==
+[[GtkWidget]]

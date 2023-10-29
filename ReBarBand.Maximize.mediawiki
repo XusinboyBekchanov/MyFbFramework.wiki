@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBarBand.Maximize Method''' - 
+
+<pre>
+Sub Maximize
+</ pre>
+

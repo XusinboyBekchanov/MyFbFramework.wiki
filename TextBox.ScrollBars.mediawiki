@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TextBox.ScrollBars Property''' - 
+
+<pre>
+ScrollBars As ScrollBarsType
+</ pre>
+
+== Property Value ==
+[[ScrollBarsType]]

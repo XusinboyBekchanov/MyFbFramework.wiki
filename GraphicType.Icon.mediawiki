@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''GraphicType.Icon Property''' - 
+
+<pre>
+Icon As Icon
+</ pre>
+
+== Property Value ==
+[[Icon]]

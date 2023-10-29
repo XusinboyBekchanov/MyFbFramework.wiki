@@ -13,27 +13,27 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[TreeListViewItems#Count|Count]]</td>
+<td>[[TreeListViewItems.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewItems#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewItems#Item|Item]]</td>
+<td>[[TreeListViewItems.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewItems#Parent|Parent]]</td>
+<td>[[TreeListViewItems.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewItems#ParentItem|ParentItem]]</td>
+<td>[[TreeListViewItems.ParentItem|ParentItem]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewItems#TabIndex|TabIndex]]</td>
+<td>[[TreeListViewItems.TabIndex|TabIndex]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -48,31 +48,31 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[TreeListViewItems#Add|Add]]</td>
+<td>[[TreeListViewItems.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#Clear|Clear]]</td>
+<td>[[TreeListViewItems.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#Contains|Contains]]</td>
+<td>[[TreeListViewItems.Contains|Contains]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#FindByHandle|FindByHandle]]</td>
+<td>[[TreeListViewItems.FindByHandle|FindByHandle]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#FindByIterUser_Data|FindByIterUser_Data]]</td>
+<td>[[TreeListViewItems.FindByIterUser_Data|FindByIterUser_Data]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -82,35 +82,35 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#IndexOf|IndexOf]]</td>
+<td>[[TreeListViewItems.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#Insert|Insert]]</td>
+<td>[[TreeListViewItems.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#Remove|Remove]]</td>
+<td>[[TreeListViewItems.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#Sort|Sort]]</td>
+<td>[[TreeListViewItems.Sort|Sort]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewItems#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

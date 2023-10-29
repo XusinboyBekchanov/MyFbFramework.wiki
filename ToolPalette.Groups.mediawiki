@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolPalette.Groups Property''' - 
+
+<pre>
+Groups As ToolGroups
+</ pre>
+
+== Property Value ==
+[[ToolGroups]]

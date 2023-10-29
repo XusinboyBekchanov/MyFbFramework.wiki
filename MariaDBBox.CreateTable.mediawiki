@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: 
+
+'''MariaDBBox.CreateTable Method''' - 
+
+<pre>
+Function CreateTable(Table As UString)                         As Long
+</ pre>
+
+<h4>Parameters</h4>
+<code>Table</code> [[UString]]
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

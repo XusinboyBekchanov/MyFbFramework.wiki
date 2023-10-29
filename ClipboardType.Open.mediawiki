@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys
+
+'''ClipboardType.Open Method''' - 
+
+<pre>
+Sub Open
+</ pre>
+

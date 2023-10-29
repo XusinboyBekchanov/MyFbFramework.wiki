@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''RectL.Bottom Property''' - 
+
+<pre>
+Bottom As Long
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

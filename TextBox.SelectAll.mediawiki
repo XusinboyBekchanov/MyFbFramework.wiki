@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TextBox.SelectAll Method''' - Declare Sub Delete
+
+
+<pre>
+Sub SelectAll
+</ pre>
+

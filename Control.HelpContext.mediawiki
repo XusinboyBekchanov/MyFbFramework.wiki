@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.HelpContext Property''' - Specifies the default Help file context ID for an object (Windows only).
+
+
+<pre>
+HelpContext As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

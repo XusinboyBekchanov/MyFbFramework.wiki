@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: 
+
+'''StringList.OnInsert Event''' - 
+
+<pre>
+OnInsert As Sub(ByRef Sender As StringList, FIndex As Integer, ByRef FItem As WString, FObj As Any Ptr ` 0)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Sender</code> [[StringList]]
+The object which received the signal
+
+<code>FIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>FItem</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FObj</code> [[Any Ptr = 0]]
+
+

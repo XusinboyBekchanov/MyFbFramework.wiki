@@ -13,27 +13,27 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Dictionary#Count|Count]]</td>
+<td>[[Dictionary.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Dictionary#Item|Item]]</td>
+<td>[[Dictionary.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Dictionary#Sorted|Sorted]]</td>
+<td>[[Dictionary.Sorted|Sorted]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Dictionary#SortKeysed|SortKeysed]]</td>
+<td>[[Dictionary.SortKeysed|SortKeysed]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Dictionary#Tag|Tag]]</td>
+<td>[[Dictionary.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Dictionary#Text|Text]]</td>
+<td>[[Dictionary.Text|Text]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -48,83 +48,83 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[Dictionary#Add|Add]]</td>
+<td>[[Dictionary.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#Clear|Clear]]</td>
+<td>[[Dictionary.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#Contains|Contains]]</td>
+<td>[[Dictionary.Contains|Contains]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#ContainsKey|ContainsKey]]</td>
+<td>[[Dictionary.ContainsKey|ContainsKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#ContainsObject|ContainsObject]]</td>
+<td>[[Dictionary.ContainsObject|ContainsObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#Exchange|Exchange]]</td>
+<td>[[Dictionary.Exchange|Exchange]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#Get|Get]]</td>
+<td>[[Dictionary.Get|Get]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#GetKey|GetKey]]</td>
+<td>[[Dictionary.GetKey|GetKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#GetObject|GetObject]]</td>
+<td>[[Dictionary.GetObject|GetObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#GetText|GetText]]</td>
+<td>[[Dictionary.GetText|GetText]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#IndexOf|IndexOf]]</td>
+<td>[[Dictionary.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#IndexOfKey|IndexOfKey]]</td>
+<td>[[Dictionary.IndexOfKey|IndexOfKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#IndexOfObject|IndexOfObject]]</td>
+<td>[[Dictionary.IndexOfObject|IndexOfObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#Insert|Insert]]</td>
+<td>[[Dictionary.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#LoadFromFile|LoadFromFile]]</td>
+<td>[[Dictionary.LoadFromFile|LoadFromFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#Remove|Remove]]</td>
+<td>[[Dictionary.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#SaveToFile|SaveToFile]]</td>
+<td>[[Dictionary.SaveToFile|SaveToFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#Set|Set]]</td>
+<td>[[Dictionary.Set|Set]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#Sort|Sort]]</td>
+<td>[[Dictionary.Sort|Sort]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Dictionary#SortKeys|SortKeys]]</td>
+<td>[[Dictionary.SortKeys|SortKeys]]</td>
 <td></td>
 </tr>
 </tbody>

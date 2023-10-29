@@ -13,19 +13,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ToolButtons#Count|Count]]</td>
+<td>[[ToolButtons.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButtons#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButtons#Item|Item]]</td>
+<td>[[ToolButtons.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButtons#Parent|Parent]]</td>
+<td>[[ToolButtons.Parent|Parent]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -40,23 +40,23 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ToolButtons#Add|Add]]</td>
+<td>[[ToolButtons.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#ChangeIndex|ChangeIndex]]</td>
+<td>[[ToolButtons.ChangeIndex|ChangeIndex]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#Clear|Clear]]</td>
+<td>[[ToolButtons.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -66,27 +66,27 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#IndexOf|IndexOf]]</td>
+<td>[[ToolButtons.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#Remove|Remove]]</td>
+<td>[[ToolButtons.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButtons#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

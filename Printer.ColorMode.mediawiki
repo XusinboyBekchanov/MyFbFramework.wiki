@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.ComponentModel
+
+'''Printer.ColorMode Property''' - 
+
+<pre>
+ColorMode (ByVal nMode As Long)
+</ pre>
+
+== Property Value ==
+[[]]

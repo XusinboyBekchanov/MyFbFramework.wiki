@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Header.Style Property''' - 
+
+<pre>
+Style As HeaderStyle
+</ pre>
+
+== Property Value ==
+[[HeaderStyle]]

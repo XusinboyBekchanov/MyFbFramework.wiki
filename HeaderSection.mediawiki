@@ -13,67 +13,67 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[HeaderSection#Alignment|Alignment]]</td>
+<td>[[HeaderSection.Alignment|Alignment]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#AllocatedWidth|AllocatedWidth]]</td>
+<td>[[HeaderSection.AllocatedWidth|AllocatedWidth]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#BoxHandle|BoxHandle]]</td>
+<td>[[HeaderSection.BoxHandle|BoxHandle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#ButtonHandle|ButtonHandle]]</td>
+<td>[[HeaderSection.ButtonHandle|ButtonHandle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#Caption|Caption]]</td>
+<td>[[HeaderSection.Caption|Caption]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#Handle|Handle]]</td>
+<td>[[HeaderSection.Handle|Handle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#HeaderControl|HeaderControl]]</td>
+<td>[[HeaderSection.HeaderControl|HeaderControl]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#ImageHandle|ImageHandle]]</td>
+<td>[[HeaderSection.ImageHandle|ImageHandle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#ImageIndex|ImageIndex]]</td>
+<td>[[HeaderSection.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#ImageKey|ImageKey]]</td>
+<td>[[HeaderSection.ImageKey|ImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#LabelHandle|LabelHandle]]</td>
+<td>[[HeaderSection.LabelHandle|LabelHandle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#Resizable|Resizable]]</td>
+<td>[[HeaderSection.Resizable|Resizable]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#Style|Style]]</td>
+<td>[[HeaderSection.Style|Style]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#Tag|Tag]]</td>
+<td>[[HeaderSection.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[HeaderSection#Width|Width]]</td>
+<td>[[HeaderSection.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -88,11 +88,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[HeaderSection#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[HeaderSection#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -102,19 +102,19 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[HeaderSection#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[HeaderSection#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[HeaderSection#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[HeaderSection#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

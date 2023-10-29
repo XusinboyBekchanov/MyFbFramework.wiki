@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TreeListView.SelectedColumn Property''' - 
+
+<pre>
+SelectedColumn As TreeListViewColumn Ptr
+</ pre>
+
+== Property Value ==
+[[TreeListViewColumn]]

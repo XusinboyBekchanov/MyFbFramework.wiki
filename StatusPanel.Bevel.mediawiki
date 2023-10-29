@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''StatusPanel.Bevel Property''' - 
+
+<pre>
+Bevel As BevelStyle
+</ pre>
+
+== Property Value ==
+[[BevelStyle]]

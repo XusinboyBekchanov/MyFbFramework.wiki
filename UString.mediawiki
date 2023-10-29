@@ -13,23 +13,23 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[UString#Length|Length]]</td>
+<td>[[UString.Length|Length]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[UString#m_BufferLen|m_BufferLen]]</td>
+<td>[[UString.m_BufferLen|m_BufferLen]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[UString#m_BytesCount|m_BytesCount]]</td>
+<td>[[UString.m_BytesCount|m_BytesCount]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[UString#m_Data|m_Data]]</td>
+<td>[[UString.m_Data|m_Data]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[UString#m_Length|m_Length]]</td>
+<td>[[UString.m_Length|m_Length]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -44,51 +44,51 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[UString#AppendBuffer|AppendBuffer]]</td>
+<td>[[UString.AppendBuffer|AppendBuffer]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#Contains|Contains]]</td>
+<td>[[UString.Contains|Contains]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#EndsWith|EndsWith]]</td>
+<td>[[UString.EndsWith|EndsWith]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#Resize|Resize]]</td>
+<td>[[UString.Resize|Resize]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#StartsWith|StartsWith]]</td>
+<td>[[UString.StartsWith|StartsWith]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#SubString|SubString]]</td>
+<td>[[UString.SubString|SubString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#ToLower|ToLower]]</td>
+<td>[[UString.ToLower|ToLower]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#ToUpper|ToUpper]]</td>
+<td>[[UString.ToUpper|ToUpper]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#TrimAll|TrimAll]]</td>
+<td>[[UString.TrimAll|TrimAll]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#TrimEnd|TrimEnd]]</td>
+<td>[[UString.TrimEnd|TrimEnd]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#TrimStart|TrimStart]]</td>
+<td>[[UString.TrimStart|TrimStart]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString#vptr|vptr]]</td>
+<td>[[UString.vptr|vptr]]</td>
 <td></td>
 </tr>
 </tbody>

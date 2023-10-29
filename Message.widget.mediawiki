@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Message.widget Property''' - 
+
+<pre>
+widget As GtkWidget Ptr
+</ pre>
+
+== Property Value ==
+[[GtkWidget]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataColumn.Column Property''' - 
+
+<pre>
+Column As GtkTreeViewColumn Ptr
+</ pre>
+
+== Property Value ==
+[[GtkTreeViewColumn]]

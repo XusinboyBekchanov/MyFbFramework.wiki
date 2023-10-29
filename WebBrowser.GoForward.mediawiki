@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''WebBrowser.GoForward Method''' - 
+
+<pre>
+Sub GoForward()
+</ pre>
+
+<h4>Parameters</h4>

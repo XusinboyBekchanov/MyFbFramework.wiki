@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.UpdateLock Method''' - Disables drawing in the specified window (Windows only).
+
+
+<pre>
+Sub UpdateLock
+</ pre>
+

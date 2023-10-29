@@ -13,27 +13,27 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Brush#Color|Color]]</td>
+<td>[[Brush.Color|Color]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush#Handle|Handle]]</td>
+<td>[[Brush.Handle|Handle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush#HatchStyle|HatchStyle]]</td>
+<td>[[Brush.HatchStyle|HatchStyle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush#Parent|Parent]]</td>
+<td>[[Brush.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush#Style|Style]]</td>
+<td>[[Brush.Style|Style]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -48,11 +48,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[Brush#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Brush#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -62,19 +62,19 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[Brush#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Brush#ReadProperty|ReadProperty]]</td>
+<td>[[Brush.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Brush#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Brush#WriteProperty|WriteProperty]]</td>
+<td>[[Brush.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

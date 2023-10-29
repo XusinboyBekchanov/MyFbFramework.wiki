@@ -13,20 +13,20 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ListItems#Count|Count]]</td>
+<td>[[ListItems.Count|Count]]</td>
 <td>Parent   As My.Sys.Forms.Control Ptr
 </td>
 </tr>
 <tr class="property">
-<td>[[ListItems#Item|Item]]</td>
+<td>[[ListItems.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListItems#Object|Object]]</td>
+<td>[[ListItems.Object|Object]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListItems#Text|Text]]</td>
+<td>[[ListItems.Text|Text]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -41,47 +41,47 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ListItems#Add|Add]]</td>
+<td>[[ListItems.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#Clear|Clear]]</td>
+<td>[[ListItems.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#Contains|Contains]]</td>
+<td>[[ListItems.Contains|Contains]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#Exchange|Exchange]]</td>
+<td>[[ListItems.Exchange|Exchange]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#IndexOf|IndexOf]]</td>
+<td>[[ListItems.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#IndexOfObject|IndexOfObject]]</td>
+<td>[[ListItems.IndexOfObject|IndexOfObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#Insert|Insert]]</td>
+<td>[[ListItems.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#LoadFromFile|LoadFromFile]]</td>
+<td>[[ListItems.LoadFromFile|LoadFromFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#Remove|Remove]]</td>
+<td>[[ListItems.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#SaveToFile|SaveToFile]]</td>
+<td>[[ListItems.SaveToFile|SaveToFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems#Sort|Sort]]</td>
+<td>[[ListItems.Sort|Sort]]</td>
 <td></td>
 </tr>
 </tbody>

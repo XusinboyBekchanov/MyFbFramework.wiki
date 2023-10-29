@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''UpDown.Style Property''' - 
+
+<pre>
+Style As UpDownOrientation
+</ pre>
+
+== Property Value ==
+[[UpDownOrientation]]

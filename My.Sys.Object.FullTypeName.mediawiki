@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Object.FullTypeName Method''' -  Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+
+
+<pre>
+Function FullTypeName(ByVal baseIndex As Integer = 0) As UString
+</ pre>
+
+<h4>Parameters</h4>
+<code>baseIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[UString]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My
+
+'''Application.Title Property''' - 
+
+<pre>
+Title ByRef As WString
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

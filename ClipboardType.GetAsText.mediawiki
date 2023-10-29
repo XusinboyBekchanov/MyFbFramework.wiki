@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys
+
+'''ClipboardType.GetAsText Method''' - 
+
+<pre>
+Function GetAsText ByRef As WString
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

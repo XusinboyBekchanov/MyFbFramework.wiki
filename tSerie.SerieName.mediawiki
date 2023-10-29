@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''tSerie.SerieName Property''' - 
+
+<pre>
+SerieName As UString
+</ pre>
+
+== Property Value ==
+[[UString]]

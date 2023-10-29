@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Label.Graphic Property''' - 
+
+<pre>
+Graphic As GraphicType
+</ pre>
+
+== Property Value ==
+[[GraphicType]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Pen.Handle Property''' - 
+
+<pre>
+Handle As HPEN
+</ pre>
+
+== Property Value ==
+[[HPEN]]

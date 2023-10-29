@@ -13,15 +13,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ToolGroups#Count|Count]]</td>
+<td>[[ToolGroups.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroups#Item|Item]]</td>
+<td>[[ToolGroups.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroups#Parent|Parent]]</td>
+<td>[[ToolGroups.Parent|Parent]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -36,19 +36,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ToolGroups#Add|Add]]</td>
+<td>[[ToolGroups.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroups#Clear|Clear]]</td>
+<td>[[ToolGroups.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroups#IndexOf|IndexOf]]</td>
+<td>[[ToolGroups.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroups#Remove|Remove]]</td>
+<td>[[ToolGroups.Remove|Remove]]</td>
 <td></td>
 </tr>
 </tbody>

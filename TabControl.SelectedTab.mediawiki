@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TabControl.SelectedTab Property''' - 
+
+<pre>
+SelectedTab As TabPage Ptr
+</ pre>
+
+== Property Value ==
+[[TabPage]]

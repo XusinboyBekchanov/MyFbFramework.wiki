@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''tSerie.Rects Property''' - 
+
+<pre>
+Rects As RectL
+</ pre>
+
+== Property Value ==
+[[RectL]]

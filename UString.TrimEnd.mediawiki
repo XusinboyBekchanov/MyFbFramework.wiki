@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''UString.TrimEnd Method''' - 
+
+<pre>
+Function TrimEnd As UString
+</ pre>
+
+
+<h4>Returns</h4>
+[[UString]]

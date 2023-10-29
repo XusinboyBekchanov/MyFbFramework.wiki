@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''TInputBox.sText Property''' - 
+
+<pre>
+sText As ZString*1024
+</ pre>
+
+== Property Value ==
+[[ZString*1024]]

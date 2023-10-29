@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolBar.HotImagesList Property''' - 
+
+<pre>
+HotImagesList As ImageList Ptr
+</ pre>
+
+== Property Value ==
+[[ImageList]]

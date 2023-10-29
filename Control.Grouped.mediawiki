@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Grouped Property''' - Returns/sets the value indicating the first control of a group of controls (Windows only).
+
+
+<pre>
+Grouped As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

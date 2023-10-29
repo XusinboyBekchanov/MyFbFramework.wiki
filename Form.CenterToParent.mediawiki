@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.CenterToParent Method''' - Centers the position of the form within the bounds of the parent form (Windows, Linux).
+
+
+<pre>
+Sub CenterToParent
+</ pre>
+

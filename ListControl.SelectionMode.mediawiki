@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ListControl.SelectionMode Property''' - 
+
+<pre>
+SelectionMode As SelectionModes
+</ pre>
+
+== Property Value ==
+[[SelectionModes]]

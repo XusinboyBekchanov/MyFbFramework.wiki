@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My
+
+'''Application.DarkMode Property''' - 
+
+<pre>
+DarkMode As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

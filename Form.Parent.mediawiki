@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Parent Property''' - Returns/sets the parent container of the control (Windows, Linux).
+
+
+<pre>
+Parent As Control Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

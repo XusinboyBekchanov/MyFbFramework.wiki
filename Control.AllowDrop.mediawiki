@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.AllowDrop Property''' - Gets or sets a value indicating whether the control can accept data that the user drags onto it (Windows, Linux).
+
+
+<pre>
+AllowDrop As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

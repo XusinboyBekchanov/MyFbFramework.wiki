@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.TransparentColor Property''' - Returns/sets the transparent color used to display text and graphics in a form (Windows only).
+
+
+<pre>
+TransparentColor As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

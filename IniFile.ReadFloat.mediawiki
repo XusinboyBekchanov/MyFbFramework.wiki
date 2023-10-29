@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: 
+
+'''IniFile.ReadFloat Method''' - 
+
+<pre>
+Function ReadFloat(ByRef Section As WString, ByRef Key As WString, Inplace As Double = 0.0) As Double
+</ pre>
+
+<h4>Parameters</h4>
+<code>Section</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Inplace</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>

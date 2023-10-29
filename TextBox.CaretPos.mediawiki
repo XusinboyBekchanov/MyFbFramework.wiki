@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TextBox.CaretPos Property''' - 
+
+<pre>
+CaretPos As My.Sys.Drawing.Point
+</ pre>
+
+== Property Value ==
+[[Point]]

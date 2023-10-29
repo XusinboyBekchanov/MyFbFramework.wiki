@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My
+
+'''Application.Instance Property''' - 
+
+<pre>
+Instance As HINSTANCE
+</ pre>
+
+== Property Value ==
+[[HINSTANCE]]

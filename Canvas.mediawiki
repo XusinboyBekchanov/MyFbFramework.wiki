@@ -13,139 +13,139 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Canvas#BackColor|BackColor]]</td>
+<td>[[Canvas.BackColor|BackColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#BackColorOpacity|BackColorOpacity]]</td>
+<td>[[Canvas.BackColorOpacity|BackColorOpacity]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Brush|Brush]]</td>
+<td>[[Canvas.Brush|Brush]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Clip|Clip]]</td>
+<td>[[Canvas.Clip|Clip]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#CopyMode|CopyMode]]</td>
+<td>[[Canvas.CopyMode|CopyMode]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#CreateDoubleBuffered|CreateDoubleBuffered]]</td>
+<td>[[Canvas.CreateDoubleBuffered|CreateDoubleBuffered]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Ctrl|Ctrl]]</td>
+<td>[[Canvas.Ctrl|Ctrl]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#DrawColor|DrawColor]]</td>
+<td>[[Canvas.DrawColor|DrawColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#DrawStyle|DrawStyle]]</td>
+<td>[[Canvas.DrawStyle|DrawStyle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#DrawWidth|DrawWidth]]</td>
+<td>[[Canvas.DrawWidth|DrawWidth]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#FillColor|FillColor]]</td>
+<td>[[Canvas.FillColor|FillColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#FillGradient|FillGradient]]</td>
+<td>[[Canvas.FillGradient|FillGradient]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#FillMode|FillMode]]</td>
+<td>[[Canvas.FillMode|FillMode]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#FillOpacity|FillOpacity]]</td>
+<td>[[Canvas.FillOpacity|FillOpacity]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#FillStyles|FillStyles]]</td>
+<td>[[Canvas.FillStyles|FillStyles]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Font|Font]]</td>
+<td>[[Canvas.Font|Font]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#GdipBrush|GdipBrush]]</td>
+<td>[[Canvas.GdipBrush|GdipBrush]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#GdipFont|GdipFont]]</td>
+<td>[[Canvas.GdipFont|GdipFont]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#GdipGraphics|GdipGraphics]]</td>
+<td>[[Canvas.GdipGraphics|GdipGraphics]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#GdipPen|GdipPen]]</td>
+<td>[[Canvas.GdipPen|GdipPen]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#GdipToken|GdipToken]]</td>
+<td>[[Canvas.GdipToken|GdipToken]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#GpHatchStyles|GpHatchStyles]]</td>
+<td>[[Canvas.GpHatchStyles|GpHatchStyles]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#GpLineGradientPara|GpLineGradientPara]]</td>
+<td>[[Canvas.GpLineGradientPara|GpLineGradientPara]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Handle|Handle]]</td>
+<td>[[Canvas.Handle|Handle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#HandleSetted|HandleSetted]]</td>
+<td>[[Canvas.HandleSetted|HandleSetted]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#HatchStyle|HatchStyle]]</td>
+<td>[[Canvas.HatchStyle|HatchStyle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Height|Height]]</td>
+<td>[[Canvas.Height|Height]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#layout|layout]]</td>
+<td>[[Canvas.layout|layout]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Pen|Pen]]</td>
+<td>[[Canvas.Pen|Pen]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Pixel|Pixel]]</td>
+<td>[[Canvas.Pixel|Pixel]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#ScaleHeight|ScaleHeight]]</td>
+<td>[[Canvas.ScaleHeight|ScaleHeight]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#ScaleWidth|ScaleWidth]]</td>
+<td>[[Canvas.ScaleWidth|ScaleWidth]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Canvas#Width|Width]]</td>
+<td>[[Canvas.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -160,79 +160,79 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[Canvas#AngleArc|AngleArc]]</td>
+<td>[[Canvas.AngleArc|AngleArc]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Arc|Arc]]</td>
+<td>[[Canvas.Arc|Arc]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#ArcTo|ArcTo]]</td>
+<td>[[Canvas.ArcTo|ArcTo]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Chord|Chord]]</td>
+<td>[[Canvas.Chord|Chord]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Circle|Circle]]</td>
+<td>[[Canvas.Circle|Circle]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Cls|Cls]]</td>
+<td>[[Canvas.Cls|Cls]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#CopyRect|CopyRect]]</td>
+<td>[[Canvas.CopyRect|CopyRect]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#CreateDoubleBuffer|CreateDoubleBuffer]]</td>
+<td>[[Canvas.CreateDoubleBuffer|CreateDoubleBuffer]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#DeleteDoubleBuffer|DeleteDoubleBuffer]]</td>
+<td>[[Canvas.DeleteDoubleBuffer|DeleteDoubleBuffer]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Draw|Draw]]</td>
+<td>[[Canvas.Draw|Draw]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#DrawAlpha|DrawAlpha]]</td>
+<td>[[Canvas.DrawAlpha|DrawAlpha]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#DrawFocusRect|DrawFocusRect]]</td>
+<td>[[Canvas.DrawFocusRect|DrawFocusRect]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#DrawStretch|DrawStretch]]</td>
+<td>[[Canvas.DrawStretch|DrawStretch]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#DrawTransparent|DrawTransparent]]</td>
+<td>[[Canvas.DrawTransparent|DrawTransparent]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Ellipse|Ellipse]]</td>
+<td>[[Canvas.Ellipse|Ellipse]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#FillRect|FillRect]]</td>
+<td>[[Canvas.FillRect|FillRect]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#FloodFill|FloodFill]]</td>
+<td>[[Canvas.FloodFill|FloodFill]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -242,107 +242,107 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Get|Get]]</td>
+<td>[[Canvas.Get|Get]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#GetDevice|GetDevice]]</td>
+<td>[[Canvas.GetDevice|GetDevice]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#GetPixel|GetPixel]]</td>
+<td>[[Canvas.GetPixel|GetPixel]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Line|Line]]</td>
+<td>[[Canvas.Line|Line]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#LineTo|LineTo]]</td>
+<td>[[Canvas.LineTo|LineTo]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#MoveTo|MoveTo]]</td>
+<td>[[Canvas.MoveTo|MoveTo]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Pie|Pie]]</td>
+<td>[[Canvas.Pie|Pie]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#PolyBeizer|PolyBeizer]]</td>
+<td>[[Canvas.PolyBeizer|PolyBeizer]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#PolyBeizerTo|PolyBeizerTo]]</td>
+<td>[[Canvas.PolyBeizerTo|PolyBeizerTo]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Polygon|Polygon]]</td>
+<td>[[Canvas.Polygon|Polygon]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Polyline|Polyline]]</td>
+<td>[[Canvas.Polyline|Polyline]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#PolylineTo|PolylineTo]]</td>
+<td>[[Canvas.PolylineTo|PolylineTo]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#ReadProperty|ReadProperty]]</td>
+<td>[[Canvas.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Rectangle|Rectangle]]</td>
+<td>[[Canvas.Rectangle|Rectangle]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#ReleaseDevice|ReleaseDevice]]</td>
+<td>[[Canvas.ReleaseDevice|ReleaseDevice]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#RoundRect|RoundRect]]</td>
+<td>[[Canvas.RoundRect|RoundRect]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#Scale|Scale]]</td>
+<td>[[Canvas.Scale|Scale]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#SetPixel|SetPixel]]</td>
+<td>[[Canvas.SetPixel|SetPixel]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#TextHeight|TextHeight]]</td>
+<td>[[Canvas.TextHeight|TextHeight]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#TextOut|TextOut]]</td>
+<td>[[Canvas.TextOut|TextOut]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#TextWidth|TextWidth]]</td>
+<td>[[Canvas.TextWidth|TextWidth]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#TransferDoubleBuffer|TransferDoubleBuffer]]</td>
+<td>[[Canvas.TransferDoubleBuffer|TransferDoubleBuffer]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#UsingGdip|UsingGdip]]</td>
+<td>[[Canvas.UsingGdip|UsingGdip]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Canvas#WriteProperty|WriteProperty]]</td>
+<td>[[Canvas.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

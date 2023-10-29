@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataColumn.SortOrder Property''' - 
+
+<pre>
+SortOrder As SortStyle
+</ pre>
+
+== Property Value ==
+[[SortStyle]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Pen.Color Property''' - 
+
+<pre>
+Color As ULong
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>

@@ -13,35 +13,35 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[fbmld_t#bytes|bytes]]</td>
+<td>[[fbmld_t.bytes|bytes]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[fbmld_t#file|file]]</td>
+<td>[[fbmld_t.file|file]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[fbmld_t#funcname|funcname]]</td>
+<td>[[fbmld_t.funcname|funcname]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[fbmld_t#Left|Left]]</td>
+<td>[[fbmld_t.Left|Left]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[fbmld_t#linenum|linenum]]</td>
+<td>[[fbmld_t.linenum|linenum]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[fbmld_t#pt|pt]]</td>
+<td>[[fbmld_t.pt|pt]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[fbmld_t#Right|Right]]</td>
+<td>[[fbmld_t.Right|Right]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[fbmld_t#value|value]]</td>
+<td>[[fbmld_t.value|value]]</td>
 <td></td>
 </tr>
 </tbody>

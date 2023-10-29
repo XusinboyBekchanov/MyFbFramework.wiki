@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: 
+
+'''SQLite3Component.INIGetKey Method''' - 
+
+<pre>
+Function INIGetKey(lSection As UString, lKeyName As UString, lDefault As UString = "") As UString
+</ pre>
+
+<h4>Parameters</h4>
+<code>lSection</code> [[UString]]
+
+
+<code>lKeyName</code> [[UString]]
+
+
+<code>lDefault</code> [[UString]]
+
+
+
+<h4>Returns</h4>
+[[UString]]

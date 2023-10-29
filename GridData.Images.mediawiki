@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridData.Images Property''' - 
+
+<pre>
+Images As ImageList Ptr
+</ pre>
+
+== Property Value ==
+[[ImageList]]

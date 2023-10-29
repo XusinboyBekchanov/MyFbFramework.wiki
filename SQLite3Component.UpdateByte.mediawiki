@@ -1,0 +1,28 @@
+== Definition ==
+Namespace: 
+
+'''SQLite3Component.UpdateByte Method''' - 
+
+<pre>
+Function UpdateByte(Table As UString, Cond As UString, ColName As UString, nByte As Any Ptr, nLen As Long)                      As Long
+</ pre>
+
+<h4>Parameters</h4>
+<code>Table</code> [[UString]]
+
+
+<code>Cond</code> [[UString]]
+
+
+<code>ColName</code> [[UString]]
+
+
+<code>nByte</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+
+<code>nLen</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

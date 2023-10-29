@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My
+
+'''My.Sys.Object.ToString Method''' - 
+
+<pre>
+Function ToString ByRef As WString
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

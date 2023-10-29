@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Label.Alignment Property''' - 
+
+<pre>
+Alignment As AlignmentConstants
+</ pre>
+
+== Property Value ==
+[[AlignmentConstants]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TabPage.Parent Property''' - 
+
+<pre>
+Parent As PTabControl
+</ pre>
+
+== Property Value ==
+[[PTabControl]]

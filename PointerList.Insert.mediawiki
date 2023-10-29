@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: 
+
+'''PointerList.Insert Method''' - 
+
+<pre>
+Sub Insert(Index As Integer, _Item As Any Ptr, Obj As Any Ptr = 0)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>_Item</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+
+<code>Obj</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+

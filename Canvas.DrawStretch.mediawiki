@@ -1,0 +1,25 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.DrawStretch Method''' - 
+
+<pre>
+Sub DrawStretch(x As Double, y As Double, nWidth As Integer, nHeight As Integer, Image As Any Ptr)
+</ pre>
+
+<h4>Parameters</h4>
+<code>x</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>y</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>nWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>nHeight</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>Image</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+

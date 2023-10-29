@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Animate.CommonAvi Property''' - 
+
+<pre>
+CommonAvi As CommonAVIs
+</ pre>
+
+== Property Value ==
+[[CommonAVIs]]

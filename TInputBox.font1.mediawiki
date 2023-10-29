@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''TInputBox.font1 Property''' - 
+
+<pre>
+font1 As HFONT
+</ pre>
+
+== Property Value ==
+[[HFONT]]

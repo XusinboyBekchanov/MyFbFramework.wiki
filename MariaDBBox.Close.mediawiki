@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: 
+
+'''MariaDBBox.Close Method''' - 
+
+<pre>
+Sub Close()
+</ pre>
+
+<h4>Parameters</h4>

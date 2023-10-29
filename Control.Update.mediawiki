@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Update Method''' - Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
+
+
+<pre>
+Sub Update
+</ pre>
+

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Menu.Handle Property''' - 
+
+<pre>
+Handle As HMENU
+</ pre>
+
+== Property Value ==
+[[HMENU]]

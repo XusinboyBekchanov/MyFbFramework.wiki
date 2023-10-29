@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: My
+
+'''Application.ControlCount Property''' -   Declare Property HintColor As Integer
+  Declare Property HintColor(value As Integer)
+  Declare Property HintPause As Integer
+  Declare Property HintPause (value As Integer)
+  Declare Property HintShortPause As Integer
+  Declare Property HintShortPause(value As Integer)
+  Declare Property HintHidePause As Integer
+  Declare Property HintHidePause(value As Integer)
+
+
+<pre>
+ControlCount As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

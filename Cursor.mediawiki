@@ -13,35 +13,35 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Cursor#Ctrl|Ctrl]]</td>
+<td>[[Cursor.Ctrl|Ctrl]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor#Graphic|Graphic]]</td>
+<td>[[Cursor.Graphic|Graphic]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor#Handle|Handle]]</td>
+<td>[[Cursor.Handle|Handle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor#Height|Height]]</td>
+<td>[[Cursor.Height|Height]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor#HotSpotX|HotSpotX]]</td>
+<td>[[Cursor.HotSpotX|HotSpotX]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor#HotSpotY|HotSpotY]]</td>
+<td>[[Cursor.HotSpotY|HotSpotY]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor#Width|Width]]</td>
+<td>[[Cursor.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -56,11 +56,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[Cursor#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -70,39 +70,39 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[Cursor#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#LoadFromFile|LoadFromFile]]</td>
+<td>[[Cursor.LoadFromFile|LoadFromFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#LoadFromResourceID|LoadFromResourceID]]</td>
+<td>[[Cursor.LoadFromResourceID|LoadFromResourceID]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#LoadFromResourceName|LoadFromResourceName]]</td>
+<td>[[Cursor.LoadFromResourceName|LoadFromResourceName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#ReadProperty|ReadProperty]]</td>
+<td>[[Cursor.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#SaveToFile|SaveToFile]]</td>
+<td>[[Cursor.SaveToFile|SaveToFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#ToBitmap|ToBitmap]]</td>
+<td>[[Cursor.ToBitmap|ToBitmap]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#ToString|ToString]]</td>
+<td>[[Cursor.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor#WriteProperty|WriteProperty]]</td>
+<td>[[Cursor.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

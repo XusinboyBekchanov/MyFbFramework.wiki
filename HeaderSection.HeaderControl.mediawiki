@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''HeaderSection.HeaderControl Property''' - 
+
+<pre>
+HeaderControl As PHeaderControl Ptr
+</ pre>
+
+== Property Value ==
+[[PHeaderControl]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''PrintPreviewDialog.HelpFile Property''' - 
+
+<pre>
+HelpFile As String
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.DrawTransparent Method''' - 
+
+<pre>
+Sub DrawTransparent(x As Double, y As Double, Image As Any Ptr, cTransparentColor As UInteger = 0)
+</ pre>
+
+<h4>Parameters</h4>
+<code>x</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>y</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>Image</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+
+<code>cTransparentColor</code> <a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>
+
+

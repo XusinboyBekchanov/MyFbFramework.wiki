@@ -13,35 +13,35 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[WStringList#Count|Count]]</td>
+<td>[[WStringList.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[WStringList#Item|Item]]</td>
+<td>[[WStringList.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[WStringList#MatchCase|MatchCase]]</td>
+<td>[[WStringList.MatchCase|MatchCase]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[WStringList#MatchFullWords|MatchFullWords]]</td>
+<td>[[WStringList.MatchFullWords|MatchFullWords]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[WStringList#Object|Object]]</td>
+<td>[[WStringList.Object|Object]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[WStringList#Sorted|Sorted]]</td>
+<td>[[WStringList.Sorted|Sorted]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[WStringList#Tag|Tag]]</td>
+<td>[[WStringList.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[WStringList#Text|Text]]</td>
+<td>[[WStringList.Text|Text]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -56,55 +56,55 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[WStringList#Add|Add]]</td>
+<td>[[WStringList.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#Clear|Clear]]</td>
+<td>[[WStringList.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#Contains|Contains]]</td>
+<td>[[WStringList.Contains|Contains]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#ContainsObject|ContainsObject]]</td>
+<td>[[WStringList.ContainsObject|ContainsObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#CountOf|CountOf]]</td>
+<td>[[WStringList.CountOf|CountOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#Exchange|Exchange]]</td>
+<td>[[WStringList.Exchange|Exchange]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#IndexOf|IndexOf]]</td>
+<td>[[WStringList.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#IndexOfObject|IndexOfObject]]</td>
+<td>[[WStringList.IndexOfObject|IndexOfObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#Insert|Insert]]</td>
+<td>[[WStringList.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#LoadFromFile|LoadFromFile]]</td>
+<td>[[WStringList.LoadFromFile|LoadFromFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#Remove|Remove]]</td>
+<td>[[WStringList.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#SaveToFile|SaveToFile]]</td>
+<td>[[WStringList.SaveToFile|SaveToFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[WStringList#Sort|Sort]]</td>
+<td>[[WStringList.Sort|Sort]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Message.lParam Property''' - 
+
+<pre>
+lParam As LPARAM
+</ pre>
+
+== Property Value ==
+[[LPARAM]]

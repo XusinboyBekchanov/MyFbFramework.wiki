@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''StatusPanel.message_id Property''' - 
+
+<pre>
+message_id As guint
+</ pre>
+
+== Property Value ==
+[[guint]]

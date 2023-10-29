@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''StatusPanel.label Property''' - 
+
+<pre>
+label As GtkWidget Ptr
+</ pre>
+
+== Property Value ==
+[[GtkWidget]]

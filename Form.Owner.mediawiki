@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Owner Property''' - Returns/sets the form that owns this form (Windows, Linux).
+
+
+<pre>
+Owner As Form Ptr
+</ pre>
+
+== Property Value ==
+[[Form]]

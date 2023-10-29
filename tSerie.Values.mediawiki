@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''tSerie.Values Property''' - 
+
+<pre>
+Values As DoubleList Ptr
+</ pre>
+
+== Property Value ==
+[[DoubleList]]

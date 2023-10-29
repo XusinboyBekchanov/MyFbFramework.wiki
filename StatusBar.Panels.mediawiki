@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''StatusBar.Panels Property''' - Font          As My.Sys.Drawing.Font
+
+
+<pre>
+Panels As StatusPanel Ptr Ptr
+</ pre>
+
+== Property Value ==
+[[StatusPanel]]

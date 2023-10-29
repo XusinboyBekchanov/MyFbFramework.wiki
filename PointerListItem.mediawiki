@@ -13,11 +13,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[PointerListItem#Object|Object]]</td>
+<td>[[PointerListItem.Object|Object]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PointerListItem#Value|Value]]</td>
+<td>[[PointerListItem.Value|Value]]</td>
 <td></td>
 </tr>
 </tbody>

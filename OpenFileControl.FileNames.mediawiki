@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''OpenFileControl.FileNames Property''' - 
+
+<pre>
+FileNames As WStringList
+</ pre>
+
+== Property Value ==
+[[WStringList]]

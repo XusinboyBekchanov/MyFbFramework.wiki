@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBarBand.GetRect Method''' - 
+
+<pre>
+Function GetRect As My.Sys.Drawing.Rect
+</ pre>
+
+
+<h4>Returns</h4>
+[[Rect]]

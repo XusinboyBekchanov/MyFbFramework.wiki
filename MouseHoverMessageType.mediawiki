@@ -13,27 +13,27 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[MouseHoverMessageType#pBoolean|pBoolean]]</td>
+<td>[[MouseHoverMessageType.pBoolean|pBoolean]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MouseHoverMessageType#Sender|Sender]]</td>
+<td>[[MouseHoverMessageType.Sender|Sender]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MouseHoverMessageType#State|State]]</td>
+<td>[[MouseHoverMessageType.State|State]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MouseHoverMessageType#Widget|Widget]]</td>
+<td>[[MouseHoverMessageType.Widget|Widget]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MouseHoverMessageType#X|X]]</td>
+<td>[[MouseHoverMessageType.X|X]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MouseHoverMessageType#Y|Y]]</td>
+<td>[[MouseHoverMessageType.Y|Y]]</td>
 <td></td>
 </tr>
 </tbody>

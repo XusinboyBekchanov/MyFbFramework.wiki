@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Cursor.Ctrl Property''' - 
+
+<pre>
+Ctrl As Component Ptr
+</ pre>
+
+== Property Value ==
+[[Component]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Header.Section Property''' - 
+
+<pre>
+Section(Index As Integer) As HeaderSection Ptr
+</ pre>
+
+== Property Value ==
+[[HeaderSection]]

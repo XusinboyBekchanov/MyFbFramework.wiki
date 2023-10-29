@@ -13,71 +13,71 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ListViewItem#Checked|Checked]]</td>
+<td>[[ListViewItem.Checked|Checked]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#Hint|Hint]]</td>
+<td>[[ListViewItem.Hint|Hint]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#ImageIndex|ImageIndex]]</td>
+<td>[[ListViewItem.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#ImageKey|ImageKey]]</td>
+<td>[[ListViewItem.ImageKey|ImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#Indent|Indent]]</td>
+<td>[[ListViewItem.Indent|Indent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#Parent|Parent]]</td>
+<td>[[ListViewItem.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#Selected|Selected]]</td>
+<td>[[ListViewItem.Selected|Selected]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#SelectedImageIndex|SelectedImageIndex]]</td>
+<td>[[ListViewItem.SelectedImageIndex|SelectedImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#SelectedImageKey|SelectedImageKey]]</td>
+<td>[[ListViewItem.SelectedImageKey|SelectedImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#SmallImageIndex|SmallImageIndex]]</td>
+<td>[[ListViewItem.SmallImageIndex|SmallImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#SmallImageKey|SmallImageKey]]</td>
+<td>[[ListViewItem.SmallImageKey|SmallImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#State|State]]</td>
+<td>[[ListViewItem.State|State]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#Tag|Tag]]</td>
+<td>[[ListViewItem.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#Text|Text]]</td>
+<td>[[ListViewItem.Text|Text]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#TreeIter|TreeIter]]</td>
+<td>[[ListViewItem.TreeIter|TreeIter]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItem#Visible|Visible]]</td>
+<td>[[ListViewItem.Visible|Visible]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -92,11 +92,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ListViewItem#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItem#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -106,27 +106,27 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[ListViewItem#Index|Index]]</td>
+<td>[[ListViewItem.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItem#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItem#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItem#SelectItem|SelectItem]]</td>
+<td>[[ListViewItem.SelectItem|SelectItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItem#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItem#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

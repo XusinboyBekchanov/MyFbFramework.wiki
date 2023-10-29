@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ProgressBar.StopMarquee Method''' - 
+
+<pre>
+Sub StopMarquee
+</ pre>
+

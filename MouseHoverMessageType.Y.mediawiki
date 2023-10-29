@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MouseHoverMessageType.Y Property''' - 
+
+<pre>
+Y As Double
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>

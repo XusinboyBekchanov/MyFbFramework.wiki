@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: 
+
+'''MariaDBBox.OnErrorOut Event''' - 
+
+<pre>
+OnErrorOut As Sub(ByRef Sender As MariaDBBox, ErrorTxt As String)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Sender</code> [[MariaDBBox]]
+The object which received the signal
+
+<code>ErrorTxt</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+

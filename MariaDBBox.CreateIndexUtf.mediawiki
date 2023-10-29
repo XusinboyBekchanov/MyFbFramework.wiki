@@ -1,0 +1,25 @@
+== Definition ==
+Namespace: 
+
+'''MariaDBBox.CreateIndexUtf Method''' - 
+
+<pre>
+Function CreateIndexUtf(Table_Utf8 As String, IndexName_Utf8 As String, FieldList_Utf8 As String, Unique As Boolean = 0) As Long
+</ pre>
+
+<h4>Parameters</h4>
+<code>Table_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>IndexName_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>FieldList_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>Unique</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

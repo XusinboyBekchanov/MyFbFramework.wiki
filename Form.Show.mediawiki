@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Show Method''' - Displays the control to the user (Windows, Linux).
+
+
+<pre>
+Sub Show
+</ pre>
+

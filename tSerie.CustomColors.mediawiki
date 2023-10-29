@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''tSerie.CustomColors Property''' - 
+
+<pre>
+CustomColors As IntegerList Ptr
+</ pre>
+
+== Property Value ==
+[[IntegerList]]

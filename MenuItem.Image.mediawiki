@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MenuItem.Image Property''' - 
+
+<pre>
+Image As My.Sys.Drawing.BitmapType
+</ pre>
+
+== Property Value ==
+[[BitmapType]]

@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataItem.Expand Method''' - 
+
+<pre>
+Sub Expand
+</ pre>
+

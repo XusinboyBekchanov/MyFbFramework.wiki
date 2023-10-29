@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TrackBar.TickMark Property''' - 
+
+<pre>
+TickMark As TickMarks
+</ pre>
+
+== Property Value ==
+[[TickMarks]]

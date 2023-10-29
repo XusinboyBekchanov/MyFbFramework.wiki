@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.GdipBrush Property''' - 
+
+<pre>
+GdipBrush As GpBrush Ptr
+</ pre>
+
+== Property Value ==
+[[GpBrush]]

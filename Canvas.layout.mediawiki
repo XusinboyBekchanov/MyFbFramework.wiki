@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.layout Property''' - 
+
+<pre>
+layout As PangoLayout Ptr
+</ pre>
+
+== Property Value ==
+[[PangoLayout]]

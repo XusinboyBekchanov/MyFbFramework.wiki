@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridCell.Column Property''' - 
+
+<pre>
+Column As PGridColumn
+</ pre>
+
+== Property Value ==
+[[PGridColumn]]

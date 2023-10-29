@@ -13,113 +13,113 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[PMenuItem#accelerator_key|accelerator_key]]</td>
+<td>[[MenuItem.accelerator_key|accelerator_key]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#accelerator_mods|accelerator_mods]]</td>
+<td>[[MenuItem.accelerator_mods|accelerator_mods]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Box|Box]]</td>
+<td>[[MenuItem.Box|Box]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Caption|Caption]]</td>
+<td>[[MenuItem.Caption|Caption]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Checked|Checked]]</td>
+<td>[[MenuItem.Checked|Checked]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Command|Command]]</td>
+<td>[[MenuItem.Command|Command]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Count|Count]]</td>
+<td>[[MenuItem.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Enabled|Enabled]]</td>
+<td>[[MenuItem.Enabled|Enabled]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Handle|Handle]]</td>
+<td>[[MenuItem.Handle|Handle]]</td>
 <td>declare property Menu as HMENU
 declare property Menu(value as HMENU)
 </td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Icon|Icon]]</td>
+<td>[[MenuItem.Icon|Icon]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Image|Image]]</td>
+<td>[[MenuItem.Image|Image]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#ImageIndex|ImageIndex]]</td>
+<td>[[MenuItem.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#ImageKey|ImageKey]]</td>
+<td>[[MenuItem.ImageKey|ImageKey]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Item|Item]]</td>
+<td>[[MenuItem.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Label|Label]]</td>
+<td>[[MenuItem.Label|Label]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#MenuIndex|MenuIndex]]</td>
+<td>[[MenuItem.MenuIndex|MenuIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Name|Name]]</td>
+<td>[[MenuItem.Name|Name]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Owner|Owner]]</td>
+<td>[[MenuItem.Owner|Owner]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Parent|Parent]]</td>
+<td>[[MenuItem.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#ParentMenu|ParentMenu]]</td>
+<td>[[MenuItem.ParentMenu|ParentMenu]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#ParentMenuItem|ParentMenuItem]]</td>
+<td>[[MenuItem.ParentMenuItem|ParentMenuItem]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#RadioItem|RadioItem]]</td>
+<td>[[MenuItem.RadioItem|RadioItem]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#SubMenu|SubMenu]]</td>
+<td>[[MenuItem.SubMenu|SubMenu]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Tag|Tag]]</td>
+<td>[[MenuItem.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Visible|Visible]]</td>
+<td>[[MenuItem.Visible|Visible]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PMenuItem#Widget|Widget]]</td>
+<td>[[MenuItem.Widget|Widget]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -134,31 +134,31 @@ declare property Menu(value as HMENU)
 </thead>
 <tbody>
 <tr class="method">
-<td>[[PMenuItem#Add|Add]]</td>
+<td>[[MenuItem.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#AddRange|AddRange]]</td>
+<td>[[MenuItem.AddRange|AddRange]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#Clear|Clear]]</td>
+<td>[[MenuItem.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#Click|Click]]</td>
+<td>[[MenuItem.Click|Click]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#Find|Find]]</td>
+<td>[[MenuItem.Find|Find]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -168,47 +168,47 @@ declare property Menu(value as HMENU)
 </td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#IndexOf|IndexOf]]</td>
+<td>[[MenuItem.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#Insert|Insert]]</td>
+<td>[[MenuItem.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#MenuItemActivate|MenuItemActivate]]</td>
+<td>[[MenuItem.MenuItemActivate|MenuItemActivate]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#MenuItemButtonPressEvent|MenuItemButtonPressEvent]]</td>
+<td>[[MenuItem.MenuItemButtonPressEvent|MenuItemButtonPressEvent]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#ReadProperty|ReadProperty]]</td>
+<td>[[MenuItem.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#Remove|Remove]]</td>
+<td>[[MenuItem.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#SetInfo|SetInfo]]</td>
+<td>[[MenuItem.SetInfo|SetInfo]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#SetItemInfo|SetItemInfo]]</td>
+<td>[[MenuItem.SetItemInfo|SetItemInfo]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#ToString|ToString]]</td>
+<td>[[MenuItem.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PMenuItem#WriteProperty|WriteProperty]]</td>
+<td>[[MenuItem.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

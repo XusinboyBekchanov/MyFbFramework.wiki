@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Grid.HoverSelection Property''' - Gets or sets a value indicating whether an row is automatically selected when the mouse pointer remains over the item for a few seconds.
+
+
+<pre>
+HoverSelection As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.GpHatchStyles Property''' - 
+
+<pre>
+GpHatchStyles As GpHatchStyle
+</ pre>
+
+== Property Value ==
+[[GpHatchStyle]]

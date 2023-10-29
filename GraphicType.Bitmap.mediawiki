@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''GraphicType.Bitmap Property''' - 
+
+<pre>
+Bitmap As BitmapType
+</ pre>
+
+== Property Value ==
+[[BitmapType]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Grid.SelectedColumn Property''' - 
+
+<pre>
+SelectedColumn As GridColumn Ptr
+</ pre>
+
+== Property Value ==
+[[GridColumn]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ComboBoxItem.TreeIter Property''' - 
+
+<pre>
+TreeIter As GtkTreeIter
+</ pre>
+
+== Property Value ==
+[[GtkTreeIter]]

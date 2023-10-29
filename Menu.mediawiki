@@ -13,96 +13,96 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Menu#Color|Color]]</td>
+<td>[[Menu.Color|Color]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#ColorizeEntire|ColorizeEntire]]</td>
+<td>[[Menu.ColorizeEntire|ColorizeEntire]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#Count|Count]]</td>
+<td>[[Menu.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#DesignMode|DesignMode]]</td>
+<td>[[Component.DesignMode|DesignMode]]</td>
 <td>Gets a value that indicates whether the Component is currently in design mode.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#DisplayIcons|DisplayIcons]]</td>
+<td>[[Menu.DisplayIcons|DisplayIcons]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#ExtraMargins|ExtraMargins]]</td>
+<td>[[Component.ExtraMargins|ExtraMargins]]</td>
 <td>Returns/sets the extra space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#Handle|Handle]]</td>
+<td>[[Menu.Handle|Handle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#Height|Height]]</td>
+<td>[[Component.Height|Height]]</td>
 <td>Returns/sets the height of an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#ImagesList|ImagesList]]</td>
+<td>[[Menu.ImagesList|ImagesList]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#Item|Item]]</td>
+<td>[[Menu.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#LayoutHandle|LayoutHandle]]</td>
+<td>[[Component.LayoutHandle|LayoutHandle]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#Left|Left]]</td>
+<td>[[Component.Left|Left]]</td>
 <td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#Margins|Margins]]</td>
+<td>[[Component.Margins|Margins]]</td>
 <td>Returns/sets the space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#Name|Name]]</td>
+<td>[[Component.Name|Name]]</td>
 <td>Returns the name used in code to identify an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#Parent|Parent]]</td>
+<td>[[Component.Parent|Parent]]</td>
 <td>Gets or sets the parent container of the control.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#ParentWindow|ParentWindow]]</td>
+<td>[[Menu.ParentWindow|ParentWindow]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#Style|Style]]</td>
+<td>[[Menu.Style|Style]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Menu#Tag|Tag]]</td>
+<td>[[Component.Tag|Tag]]</td>
 <td>Stores any extra data needed for your program.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#Top|Top]]</td>
+<td>[[Component.Top|Top]]</td>
 <td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[Menu#Width|Width]]</td>
+<td>[[Component.Width|Width]]</td>
 <td>Returns/sets the width of an object.
 </td>
 </tr>
@@ -118,36 +118,36 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[Menu#Add|Add]]</td>
+<td>[[Menu.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#AddRange|AddRange]]</td>
+<td>[[Menu.AddRange|AddRange]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#ChangeIndex|ChangeIndex]]</td>
+<td>[[Menu.ChangeIndex|ChangeIndex]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#ClassAncestor|ClassAncestor]]</td>
+<td>[[Component.ClassAncestor|ClassAncestor]]</td>
 <td>Returns ancestor class of control.
 </td>
 </tr>
 <tr class="method">
-<td>[[Menu#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#Clear|Clear]]</td>
+<td>[[Menu.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#Find|Find]]</td>
+<td>[[Menu.Find|Find]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -157,47 +157,47 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[Menu#GetBounds|GetBounds]]</td>
+<td>[[Component.GetBounds|GetBounds]]</td>
 <td>Gets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[Menu#GetTopLevel|GetTopLevel]]</td>
+<td>[[Component.GetTopLevel|GetTopLevel]]</td>
 <td>Determines if the control is a top-level control.
 </td>
 </tr>
 <tr class="method">
-<td>[[Menu#IndexOf|IndexOf]]</td>
+<td>[[Menu.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#Insert|Insert]]</td>
+<td>[[Menu.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#ReadProperty|ReadProperty]]</td>
+<td>[[Menu.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#Remove|Remove]]</td>
+<td>[[Menu.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Menu#SetBounds|SetBounds]]</td>
+<td>[[Component.SetBounds|SetBounds]]</td>
 <td>Sets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[Menu#ToString|ToString]]</td>
+<td>[[Component.ToString|ToString]]</td>
 <td>Returns a string that represents the current object.
 </td>
 </tr>
 <tr class="method">
-<td>[[Menu#WriteProperty|WriteProperty]]</td>
+<td>[[Menu.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

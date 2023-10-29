@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: 
+
+'''SQLite3Component.TransactionRollback Method''' - 
+
+<pre>
+Function TransactionRollback()   As Long
+</ pre>
+
+<h4>Parameters</h4>
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

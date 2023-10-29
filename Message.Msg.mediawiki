@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''Message.Msg Property''' - 
+
+<pre>
+Msg As UINT
+</ pre>
+
+== Property Value ==
+[[UINT]]

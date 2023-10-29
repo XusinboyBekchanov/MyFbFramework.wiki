@@ -1,0 +1,28 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.RoundRect Method''' - 
+
+<pre>
+Sub RoundRect Overload(x As Double, y As Double, x1 As Double, y1 As Double, nWidth As Integer, nHeight As Integer)
+</ pre>
+
+<h4>Parameters</h4>
+<code>x</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>y</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>x1</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>y1</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>nWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>nHeight</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+

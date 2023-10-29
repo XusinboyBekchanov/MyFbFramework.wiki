@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ListViewColumn.Format Property''' - 
+
+<pre>
+Format As ColumnFormat
+</ pre>
+
+== Property Value ==
+[[ColumnFormat]]

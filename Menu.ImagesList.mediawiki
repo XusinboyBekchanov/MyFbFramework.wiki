@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Menu.ImagesList Property''' - 
+
+<pre>
+ImagesList As ImageList Ptr
+</ pre>
+
+== Property Value ==
+[[ImageList]]

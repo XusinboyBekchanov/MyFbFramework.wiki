@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Hint Property''' - Returns/sets the text displayed when the mouse is paused over the control (Windows, Linux).
+
+
+<pre>
+Hint ByRef As WString
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

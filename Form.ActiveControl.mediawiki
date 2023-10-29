@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.ActiveControl Property''' - Returns/sets the active control on the container control (Windows, Linux).
+
+
+<pre>
+ActiveControl As Control Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: 
+
+'''SQLite3Component.SumUtf Method''' - 
+
+<pre>
+Function SumUtf(Table_Utf8 As String, Cond_Utf8 As String, ColName_Utf8 As String)       As LongInt
+</ pre>
+
+<h4>Parameters</h4>
+<code>Table_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>Cond_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>ColName_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLongInt">LongInt</a>

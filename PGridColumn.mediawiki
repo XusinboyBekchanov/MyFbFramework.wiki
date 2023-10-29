@@ -13,59 +13,59 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[PGridColumn#BackColor|BackColor]]</td>
+<td>[[GridColumn.BackColor|BackColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Column|Column]]</td>
+<td>[[GridColumn.Column|Column]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Editable|Editable]]</td>
+<td>[[GridColumn.Editable|Editable]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#ForeColor|ForeColor]]</td>
+<td>[[GridColumn.ForeColor|ForeColor]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Format|Format]]</td>
+<td>[[GridColumn.Format|Format]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Hint|Hint]]</td>
+<td>[[GridColumn.Hint|Hint]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#ImageIndex|ImageIndex]]</td>
+<td>[[GridColumn.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Index|Index]]</td>
+<td>[[GridColumn.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Parent|Parent]]</td>
+<td>[[GridColumn.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Tag|Tag]]</td>
+<td>[[GridColumn.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Text|Text]]</td>
+<td>[[GridColumn.Text|Text]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Visible|Visible]]</td>
+<td>[[GridColumn.Visible|Visible]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[PGridColumn#Width|Width]]</td>
+<td>[[GridColumn.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -80,11 +80,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[PGridColumn#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridColumn#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -94,23 +94,23 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[PGridColumn#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridColumn#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridColumn#SelectItem|SelectItem]]</td>
+<td>[[GridColumn.SelectItem|SelectItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridColumn#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[PGridColumn#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

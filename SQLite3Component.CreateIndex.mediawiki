@@ -1,0 +1,25 @@
+== Definition ==
+Namespace: 
+
+'''SQLite3Component.CreateIndex Method''' - 
+
+<pre>
+Function CreateIndex(Table As UString, IndexName As UString, FieldList As UString, Unique As Boolean = 0)                      As Long
+</ pre>
+
+<h4>Parameters</h4>
+<code>Table</code> [[UString]]
+
+
+<code>IndexName</code> [[UString]]
+
+
+<code>FieldList</code> [[UString]]
+
+
+<code>Unique</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

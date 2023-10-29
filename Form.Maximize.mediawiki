@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Maximize Method''' - Maximizes the window (Windows, Linux).
+
+
+<pre>
+Sub Maximize
+</ pre>
+

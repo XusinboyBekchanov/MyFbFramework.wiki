@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ComboBoxEdit.RegisterClass Method''' - 
+
+<pre>
+Sub RegisterClass
+</ pre>
+

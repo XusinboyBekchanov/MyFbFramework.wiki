@@ -1,0 +1,25 @@
+== Definition ==
+Namespace: 
+
+'''MariaDBBox.FindOnly Method''' - 
+
+<pre>
+Function FindOnly(Table As UString, Cond As UString, Col As UString = "*", Orderby As UString = "") As String
+</ pre>
+
+<h4>Parameters</h4>
+<code>Table</code> [[UString]]
+
+
+<code>Cond</code> [[UString]]
+
+
+<code>Col</code> [[UString]]
+
+
+<code>Orderby</code> [[UString]]
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

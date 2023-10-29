@@ -1,0 +1,17 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.OnDeActivate Event''' - Occurs when the form loses focus and is no longer the active form (Windows, Linux).
+
+
+<pre>
+OnDeActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Form)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Designer</code> [[My.Sys.Object]]
+The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+
+<code>Sender</code> [[Form]]
+The object which received the signal
+

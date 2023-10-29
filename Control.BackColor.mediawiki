@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.BackColor Property''' - Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
+
+
+<pre>
+BackColor As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

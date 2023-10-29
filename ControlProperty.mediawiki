@@ -13,15 +13,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ControlProperty#Comment|Comment]]</td>
+<td>[[ControlProperty.Comment|Comment]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ControlProperty#Name|Name]]</td>
+<td>[[ControlProperty.Name|Name]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ControlProperty#Type|Type]]</td>
+<td>[[ControlProperty.Type|Type]]</td>
 <td></td>
 </tr>
 </tbody>

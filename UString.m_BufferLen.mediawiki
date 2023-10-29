@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''UString.m_BufferLen Property''' - 
+
+<pre>
+m_BufferLen As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

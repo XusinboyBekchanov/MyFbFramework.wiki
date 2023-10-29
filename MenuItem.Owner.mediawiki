@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MenuItem.Owner Property''' - 
+
+<pre>
+Owner As PMenu
+</ pre>
+
+== Property Value ==
+[[PMenu]]

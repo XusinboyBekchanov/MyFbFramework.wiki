@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My
+
+'''Application.Fonts Property''' - 
+
+<pre>
+Fonts As WStringList
+</ pre>
+
+== Property Value ==
+[[WStringList]]

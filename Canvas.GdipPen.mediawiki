@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.GdipPen Property''' - 
+
+<pre>
+GdipPen As GpPen Ptr
+</ pre>
+
+== Property Value ==
+[[GpPen]]

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Animate.GetErrorInfo Method''' - 
+
+<pre>
+Function GetErrorInfo As String
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

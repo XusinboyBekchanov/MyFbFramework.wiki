@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TabControl.TabPosition Property''' - 
+
+<pre>
+TabPosition As My.Sys.Forms.TabPosition
+</ pre>
+
+== Property Value ==
+[[TabPosition]]

@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.ReleaseDevice Method''' - 
+
+<pre>
+Sub ReleaseDevice
+</ pre>
+

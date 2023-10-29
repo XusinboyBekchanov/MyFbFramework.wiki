@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Animate.Stop Method''' - 
+
+<pre>
+Sub Stop
+</ pre>
+

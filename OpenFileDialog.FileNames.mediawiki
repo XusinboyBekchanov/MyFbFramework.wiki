@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''OpenFileDialog.FileNames Property''' - 
+
+<pre>
+FileNames As WStringList
+</ pre>
+
+== Property Value ==
+[[WStringList]]

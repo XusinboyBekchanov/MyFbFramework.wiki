@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Icon.Handle Property''' - 
+
+<pre>
+Handle As GdkPixbuf Ptr
+</ pre>
+
+== Property Value ==
+[[GdkPixbuf]]

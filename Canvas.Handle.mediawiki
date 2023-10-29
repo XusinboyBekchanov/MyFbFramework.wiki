@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.Handle Property''' - 
+
+<pre>
+Handle As cairo_t Ptr
+</ pre>
+
+== Property Value ==
+[[cairo_t]]

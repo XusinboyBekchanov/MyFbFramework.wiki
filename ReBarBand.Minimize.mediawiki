@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBarBand.Minimize Method''' - 
+
+<pre>
+Sub Minimize
+</ pre>
+

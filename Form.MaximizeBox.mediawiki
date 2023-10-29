@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.MaximizeBox Property''' - Determines whether a form has a Maximize button (Windows only)
+
+
+<pre>
+MaximizeBox As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

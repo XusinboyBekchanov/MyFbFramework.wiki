@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GridDataItem.BackColor Property''' - 
+
+<pre>
+BackColor(iSubItem As Integer,Value As Integer)
+</ pre>
+
+== Property Value ==
+[[]]

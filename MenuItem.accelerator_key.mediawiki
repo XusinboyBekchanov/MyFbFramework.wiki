@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MenuItem.accelerator_key Property''' - 
+
+<pre>
+accelerator_key As guint
+</ pre>
+
+== Property Value ==
+[[guint]]

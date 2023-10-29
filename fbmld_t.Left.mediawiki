@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''fbmld_t.Left Property''' - 
+
+<pre>
+Left As fbmld_t Ptr
+</ pre>
+
+== Property Value ==
+[[fbmld_t]]

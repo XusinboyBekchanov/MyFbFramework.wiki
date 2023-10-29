@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBar.UpdateReBar Method''' - 
+
+<pre>
+Sub UpdateReBar()
+</ pre>
+
+<h4>Parameters</h4>

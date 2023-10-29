@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My
+
+'''Application.ActiveMDIChild Property''' - 
+
+<pre>
+ActiveMDIChild As My.Sys.Forms.Form Ptr
+</ pre>
+
+== Property Value ==
+[[Form]]

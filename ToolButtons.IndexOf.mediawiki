@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolButtons.IndexOf Method''' - 
+
+<pre>
+Function IndexOf(ByRef FButton As ToolButton Ptr) As Integer
+</ pre>
+
+<h4>Parameters</h4>
+<code>FButton</code> [[ToolButton]]
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

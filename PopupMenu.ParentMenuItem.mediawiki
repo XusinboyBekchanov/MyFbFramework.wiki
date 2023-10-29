@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''PopupMenu.ParentMenuItem Property''' - 
+
+<pre>
+ParentMenuItem As MenuItem Ptr
+</ pre>
+
+== Property Value ==
+[[MenuItem]]

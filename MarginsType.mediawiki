@@ -13,23 +13,23 @@ Namespace: My.Sys.ComponentModel
 </thead>
 <tbody>
 <tr class="property">
-<td>[[MarginsType#Bottom|Bottom]]</td>
+<td>[[MarginsType.Bottom|Bottom]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MarginsType#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MarginsType#Left|Left]]</td>
+<td>[[MarginsType.Left|Left]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MarginsType#Right|Right]]</td>
+<td>[[MarginsType.Right|Right]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[MarginsType#Top|Top]]</td>
+<td>[[MarginsType.Top|Top]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -44,11 +44,11 @@ Namespace: My.Sys.ComponentModel
 </thead>
 <tbody>
 <tr class="method">
-<td>[[MarginsType#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MarginsType#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -58,19 +58,19 @@ Namespace: My.Sys.ComponentModel
 </td>
 </tr>
 <tr class="method">
-<td>[[MarginsType#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MarginsType#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MarginsType#ToString|ToString]]</td>
+<td>[[MarginsType.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[MarginsType#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

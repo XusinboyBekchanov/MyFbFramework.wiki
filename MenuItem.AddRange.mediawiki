@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''MenuItem.AddRange Method''' - 
+
+<pre>
+Sub AddRange cdecl(CountArgs As Integer, ...)
+</ pre>
+
+<h4>Parameters</h4>
+<code>CountArgs</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>...</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+

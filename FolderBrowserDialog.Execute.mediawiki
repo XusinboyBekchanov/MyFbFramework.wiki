@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''FolderBrowserDialog.Execute Method''' - 
+
+<pre>
+Function Execute As Boolean
+</ pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

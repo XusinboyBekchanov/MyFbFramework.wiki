@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''PageSetupDialog.PaperHeight Property''' - 
+
+<pre>
+PaperHeight As Single
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>

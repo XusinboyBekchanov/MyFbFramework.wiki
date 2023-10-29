@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''StatusPanel.Icon Property''' - 
+
+<pre>
+Icon As Icon
+</ pre>
+
+== Property Value ==
+[[Icon]]

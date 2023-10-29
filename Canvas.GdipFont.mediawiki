@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.GdipFont Property''' - 
+
+<pre>
+GdipFont As GpFont Ptr
+</ pre>
+
+== Property Value ==
+[[GpFont]]

@@ -13,35 +13,35 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[StringList#Count|Count]]</td>
+<td>[[StringList.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StringList#Item|Item]]</td>
+<td>[[StringList.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StringList#MatchCase|MatchCase]]</td>
+<td>[[StringList.MatchCase|MatchCase]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StringList#MatchFullWords|MatchFullWords]]</td>
+<td>[[StringList.MatchFullWords|MatchFullWords]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StringList#Object|Object]]</td>
+<td>[[StringList.Object|Object]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StringList#Sorted|Sorted]]</td>
+<td>[[StringList.Sorted|Sorted]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StringList#Tag|Tag]]</td>
+<td>[[StringList.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StringList#Text|Text]]</td>
+<td>[[StringList.Text|Text]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -56,55 +56,55 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[StringList#Add|Add]]</td>
+<td>[[StringList.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#Clear|Clear]]</td>
+<td>[[StringList.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#Contains|Contains]]</td>
+<td>[[StringList.Contains|Contains]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#ContainsObject|ContainsObject]]</td>
+<td>[[StringList.ContainsObject|ContainsObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#CountOf|CountOf]]</td>
+<td>[[StringList.CountOf|CountOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#Exchange|Exchange]]</td>
+<td>[[StringList.Exchange|Exchange]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#IndexOf|IndexOf]]</td>
+<td>[[StringList.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#IndexOfObject|IndexOfObject]]</td>
+<td>[[StringList.IndexOfObject|IndexOfObject]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#Insert|Insert]]</td>
+<td>[[StringList.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#LoadFromFile|LoadFromFile]]</td>
+<td>[[StringList.LoadFromFile|LoadFromFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#Remove|Remove]]</td>
+<td>[[StringList.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#SaveToFile|SaveToFile]]</td>
+<td>[[StringList.SaveToFile|SaveToFile]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[StringList#Sort|Sort]]</td>
+<td>[[StringList.Sort|Sort]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.GetPixel Method''' - 
+
+<pre>
+Function GetPixel(x As Double, y As Double) As Integer
+</ pre>
+
+<h4>Parameters</h4>
+<code>x</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+<code>y</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

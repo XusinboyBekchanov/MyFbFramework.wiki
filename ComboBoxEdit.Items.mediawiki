@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ComboBoxEdit.Items Property''' - 
+
+<pre>
+Items As WStringList
+</ pre>
+
+== Property Value ==
+[[WStringList]]

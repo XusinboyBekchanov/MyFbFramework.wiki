@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''UString.ToUpper Method''' - 
+
+<pre>
+Function ToUpper As UString
+</ pre>
+
+
+<h4>Returns</h4>
+[[UString]]

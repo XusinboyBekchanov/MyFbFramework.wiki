@@ -13,19 +13,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[RectF#Height|Height]]</td>
+<td>[[RectF.Height|Height]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[RectF#Width|Width]]</td>
+<td>[[RectF.Width|Width]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[RectF#X|X]]</td>
+<td>[[RectF.X|X]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[RectF#Y|Y]]</td>
+<td>[[RectF.Y|Y]]</td>
 <td></td>
 </tr>
 </tbody>

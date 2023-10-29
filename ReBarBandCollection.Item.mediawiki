@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBarBandCollection.Item Property''' - 
+
+<pre>
+Item(Index As Integer) As ReBarBand Ptr
+</ pre>
+
+== Property Value ==
+[[ReBarBand]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''RichTextBox.SelAlignment Property''' - 
+
+<pre>
+SelAlignment As AlignmentConstants
+</ pre>
+
+== Property Value ==
+[[AlignmentConstants]]

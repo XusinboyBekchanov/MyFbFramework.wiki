@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TextBox.CharCase Property''' - 
+
+<pre>
+CharCase As CharCases
+</ pre>
+
+== Property Value ==
+[[CharCases]]

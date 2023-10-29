@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.DefaultButton Property''' - Returns/sets the default button for dialog, acts on the Enter / Return key (Windows, Linux)
+
+
+<pre>
+DefaultButton As Control Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

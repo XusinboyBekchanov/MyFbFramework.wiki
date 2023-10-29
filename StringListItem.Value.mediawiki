@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''StringListItem.Value Property''' - 
+
+<pre>
+Value As String
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

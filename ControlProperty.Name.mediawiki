@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ControlProperty.Name Property''' - 
+
+<pre>
+Name As String * 50
+</ pre>
+
+== Property Value ==
+[[String * 50]]

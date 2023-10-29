@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My
+
+'''Application.Controls Property''' - 
+
+<pre>
+Controls As My.Sys.Forms.Control Ptr Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

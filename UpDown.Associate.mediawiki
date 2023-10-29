@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''UpDown.Associate Property''' - 
+
+<pre>
+Associate As Control Ptr
+</ pre>
+
+== Property Value ==
+[[Control]]

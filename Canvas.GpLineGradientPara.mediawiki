@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''Canvas.GpLineGradientPara Property''' - 
+
+<pre>
+GpLineGradientPara As GpLineGradientParameter
+</ pre>
+
+== Property Value ==
+[[GpLineGradientParameter]]

@@ -1,0 +1,15 @@
+== Definition ==
+Namespace: 
+
+'''PrintDialog.SetupDialog Property''' - Declare Property Left() As Integer
+Declare Property Left(value As Integer)
+Declare Property Top() As Integer
+Declare Property Top(value As Integer)
+
+
+<pre>
+SetupDialog() As Integer
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

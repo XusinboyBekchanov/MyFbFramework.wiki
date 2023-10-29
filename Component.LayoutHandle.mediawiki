@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Component.LayoutHandle Property''' - 
+
+<pre>
+LayoutHandle As GtkWidget Ptr
+</ pre>
+
+== Property Value ==
+[[GtkWidget]]

@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: 
+
+'''SQLite3Component.Open Method''' - 
+
+<pre>
+Function Open(ByRef FileName As WString, ByRef Password As WString = "") As Boolean
+</ pre>
+
+<h4>Parameters</h4>
+<code>FileName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Password</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

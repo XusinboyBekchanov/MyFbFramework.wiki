@@ -13,39 +13,39 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ToolGroup#Buttons|Buttons]]</td>
+<td>[[ToolGroup.Buttons|Buttons]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroup#Caption|Caption]]</td>
+<td>[[ToolGroup.Caption|Caption]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroup#CommandID|CommandID]]</td>
+<td>[[ToolGroup.CommandID|CommandID]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroup#Ctrl|Ctrl]]</td>
+<td>[[ToolGroup.Ctrl|Ctrl]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroup#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroup#Expanded|Expanded]]</td>
+<td>[[ToolGroup.Expanded|Expanded]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroup#Name|Name]]</td>
+<td>[[ToolGroup.Name|Name]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroup#Tag|Tag]]</td>
+<td>[[ToolGroup.Tag|Tag]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroup#Widget|Widget]]</td>
+<td>[[ToolGroup.Widget|Widget]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -60,11 +60,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ToolGroup#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroup#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -74,23 +74,23 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[ToolGroup#Index|Index]]</td>
+<td>[[ToolGroup.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroup#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroup#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroup#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroup#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

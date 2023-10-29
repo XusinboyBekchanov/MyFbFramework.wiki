@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Icon Property''' - Returns the icon displayed when a form is minimized at run time (Windows, Linux).
+
+
+<pre>
+Icon As Icon
+</ pre>
+
+== Property Value ==
+[[Icon]]

@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: 
+
+'''SQLite3Component.SQLFindOne Method''' - 
+
+<pre>
+Function SQLFindOne(Sql_Utf8 As String, rs_Utf8() As String) As Long
+</ pre>
+
+<h4>Parameters</h4>
+<code>Sql_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>rs_Utf8</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+
+<h4>Returns</h4>
+[[String) As Long]]

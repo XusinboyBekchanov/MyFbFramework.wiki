@@ -1,0 +1,25 @@
+== Definition ==
+Namespace: 
+
+'''ScintillaControl.ReplaceAll Method''' - 
+
+<pre>
+Function ReplaceAll(ByRef FindData As Const ZString Ptr, ByRef ReplaceData As Const ZString Ptr, ByVal RegularExp As Boolean = False, ByVal MatchCase As Boolean = False) As Integer
+</ pre>
+
+<h4>Parameters</h4>
+<code>FindData</code> [[Const ZString]]
+
+
+<code>ReplaceData</code> [[Const ZString]]
+
+
+<code>RegularExp</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+<code>MatchCase</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

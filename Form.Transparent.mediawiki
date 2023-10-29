@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Form.Transparent Property''' - Returns/sets the transparent used to display text and graphics in a form (Windows only).
+
+
+<pre>
+Transparent As Boolean
+</ pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

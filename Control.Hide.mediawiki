@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Hide Method''' - Conceals the control from the user (Windows, Linux).
+
+
+<pre>
+Sub Hide
+</ pre>
+

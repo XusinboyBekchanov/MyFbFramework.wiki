@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Splitter.Align Property''' - 
+
+<pre>
+Align As SplitterAlignmentConstants
+</ pre>
+
+== Property Value ==
+[[SplitterAlignmentConstants]]

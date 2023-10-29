@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: 
+
+'''DoubleList.Clear Method''' - 
+
+<pre>
+Sub Clear
+</ pre>
+

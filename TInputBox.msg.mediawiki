@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: 
+
+'''TInputBox.msg Property''' - 
+
+<pre>
+msg As MSG
+</ pre>
+
+== Property Value ==
+[[MSG]]

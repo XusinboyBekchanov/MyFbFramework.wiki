@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Panel.Graphic Property''' - Returns/sets a graphic to be displayed in a control (Windows, Linux).
+
+
+<pre>
+Graphic As GraphicType
+</ pre>
+
+== Property Value ==
+[[GraphicType]]

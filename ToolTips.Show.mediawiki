@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolTips.Show Method''' - Displays the ToolTip to the user (Windows only).
+
+
+<pre>
+Sub Show
+</ pre>
+

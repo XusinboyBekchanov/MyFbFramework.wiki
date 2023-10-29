@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ImageList.GetMask Method''' - 
+
+<pre>
+Function GetMask(Index As Integer) As My.Sys.Drawing.BitmapType
+</ pre>
+
+<h4>Parameters</h4>
+<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[BitmapType]]

@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Control.Font Property''' - Returns a Font object (Windows, Linux).
+
+
+<pre>
+Font As Font
+</ pre>
+
+== Property Value ==
+[[Font]]

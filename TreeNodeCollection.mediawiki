@@ -13,23 +13,23 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[TreeNodeCollection#Count|Count]]</td>
+<td>[[TreeNodeCollection.Count|Count]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNodeCollection#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNodeCollection#Item|Item]]</td>
+<td>[[TreeNodeCollection.Item|Item]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNodeCollection#Parent|Parent]]</td>
+<td>[[TreeNodeCollection.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNodeCollection#ParentNode|ParentNode]]</td>
+<td>[[TreeNodeCollection.ParentNode|ParentNode]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -44,39 +44,39 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[TreeNodeCollection#Add|Add]]</td>
+<td>[[TreeNodeCollection.Add|Add]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#Clear|Clear]]</td>
+<td>[[TreeNodeCollection.Clear|Clear]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#Contains|Contains]]</td>
+<td>[[TreeNodeCollection.Contains|Contains]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#ContainsKey|ContainsKey]]</td>
+<td>[[TreeNodeCollection.ContainsKey|ContainsKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#EditLabel|EditLabel]]</td>
+<td>[[TreeNodeCollection.EditLabel|EditLabel]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#FindByHandle|FindByHandle]]</td>
+<td>[[TreeNodeCollection.FindByHandle|FindByHandle]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#FindByIterUser_Data|FindByIterUser_Data]]</td>
+<td>[[TreeNodeCollection.FindByIterUser_Data|FindByIterUser_Data]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -86,39 +86,39 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#IndexOf|IndexOf]]</td>
+<td>[[TreeNodeCollection.IndexOf|IndexOf]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#IndexOfKey|IndexOfKey]]</td>
+<td>[[TreeNodeCollection.IndexOfKey|IndexOfKey]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#Insert|Insert]]</td>
+<td>[[TreeNodeCollection.Insert|Insert]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#Remove|Remove]]</td>
+<td>[[TreeNodeCollection.Remove|Remove]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#Sort|Sort]]</td>
+<td>[[TreeNodeCollection.Sort|Sort]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNodeCollection#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: 
+
+'''ListItems.Exchange Method''' - 
+
+<pre>
+Sub Exchange(FIndex1 As Integer, FIndex2 As Integer)
+</ pre>
+
+<h4>Parameters</h4>
+<code>FIndex1</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>FIndex2</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+

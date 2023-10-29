@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys
+
+'''ClipboardType.GetAsHandle Method''' - 
+
+<pre>
+Function GetAsHandle(FFormat As WORD) As HANDLE
+</ pre>
+
+<h4>Parameters</h4>
+<code>FFormat</code> [[WORD]]
+
+
+
+<h4>Returns</h4>
+[[HANDLE]]

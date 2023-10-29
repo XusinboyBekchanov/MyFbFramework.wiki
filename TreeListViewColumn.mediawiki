@@ -13,51 +13,51 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[TreeListViewColumn#Column|Column]]</td>
+<td>[[TreeListViewColumn.Column|Column]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Designer|Designer]]</td>
+<td>[[My.Sys.Object.Designer|Designer]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Editable|Editable]]</td>
+<td>[[TreeListViewColumn.Editable|Editable]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Format|Format]]</td>
+<td>[[TreeListViewColumn.Format|Format]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Hint|Hint]]</td>
+<td>[[TreeListViewColumn.Hint|Hint]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#ImageIndex|ImageIndex]]</td>
+<td>[[TreeListViewColumn.ImageIndex|ImageIndex]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Index|Index]]</td>
+<td>[[TreeListViewColumn.Index|Index]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Parent|Parent]]</td>
+<td>[[TreeListViewColumn.Parent|Parent]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#rendertext|rendertext]]</td>
+<td>[[TreeListViewColumn.rendertext|rendertext]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Text|Text]]</td>
+<td>[[TreeListViewColumn.Text|Text]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Visible|Visible]]</td>
+<td>[[TreeListViewColumn.Visible|Visible]]</td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumn#Width|Width]]</td>
+<td>[[TreeListViewColumn.Width|Width]]</td>
 <td></td>
 </tr>
 </tbody>
@@ -72,11 +72,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[TreeListViewColumn#ClassName|ClassName]]</td>
+<td>[[My.Sys.Object.ClassName|ClassName]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumn#FullTypeName|FullTypeName]]</td>
+<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -86,23 +86,23 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumn#IsEmpty|IsEmpty]]</td>
+<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumn#ReadProperty|ReadProperty]]</td>
+<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumn#SelectItem|SelectItem]]</td>
+<td>[[TreeListViewColumn.SelectItem|SelectItem]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumn#ToString|ToString]]</td>
+<td>[[My.Sys.Object.ToString|ToString]]</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumn#WriteProperty|WriteProperty]]</td>
+<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
 <td></td>
 </tr>
 </tbody>

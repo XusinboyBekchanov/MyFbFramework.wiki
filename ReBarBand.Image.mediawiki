@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ReBarBand.Image Property''' - 
+
+<pre>
+Image As BitmapType
+</ pre>
+
+== Property Value ==
+[[BitmapType]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''GraphicType.ImageType Property''' - 
+
+<pre>
+ImageType As ImageTypes
+</ pre>
+
+== Property Value ==
+[[ImageTypes]]

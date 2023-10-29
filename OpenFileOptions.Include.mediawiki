@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: 
+
+'''OpenFileOptions.Include Method''' - 
+
+<pre>
+Sub Include(Value As Integer)
+</ pre>
+
+<h4>Parameters</h4>
+<code>Value</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
