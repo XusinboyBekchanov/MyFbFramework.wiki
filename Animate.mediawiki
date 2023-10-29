@@ -1,10 +1,10 @@
-== Definition ==
+<h2>Definition</h2>
 Namespace: My.Sys.Forms
 
 '''Animate''' - An animate control is a window that displays an Audio-Video Interleaved (AVI) clip.
 
 
-== Properties ==
+<h2>Properties</h2>
 <table>
 <thead>
 <tr class="header">
@@ -15,7 +15,7 @@ Namespace: My.Sys.Forms
 <tbody>
 </tbody>
 </table>
-== Methods ==
+<h2>Methods</h2>
 <table>
 <thead>
 <tr class="header">
@@ -26,7 +26,7 @@ Namespace: My.Sys.Forms
 <tbody>
 </tbody>
 </table>
-== Events ==
+<h2>Events</h2>
 <table>
 <thead>
 <tr class="header">
