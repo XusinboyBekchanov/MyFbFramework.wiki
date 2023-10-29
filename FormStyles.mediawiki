@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''FormStyles Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>fsNormal</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>fsMDIForm</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>fsMDIChild</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>fsStayOnTop</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

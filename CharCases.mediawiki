@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''CharCases Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>ecNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ecLower</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ecUpper</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

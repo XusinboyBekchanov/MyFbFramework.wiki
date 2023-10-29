@@ -1,0 +1,51 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ModalResults Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>None</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>OK</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Cancel</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Abort</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Retry</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Ignore</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Yes</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>No</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,36 @@
+== Definition ==
+Namespace: 
+
+'''FileEncodings Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>PlainText</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Utf8</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Utf8BOM</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Utf16BOM</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Utf32BOM</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

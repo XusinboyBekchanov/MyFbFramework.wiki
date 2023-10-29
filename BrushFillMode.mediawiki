@@ -1,0 +1,21 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''BrushFillMode Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>bmOpaque</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>bmTransparent</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

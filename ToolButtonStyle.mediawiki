@@ -1,0 +1,61 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolButtonStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>tbsAutosize</td>
+<td>16</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsButton</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsCheck</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsCheckGroup</td>
+<td>6</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsGroup</td>
+<td>4</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsDropDown</td>
+<td>8</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsNoPrefix</td>
+<td>32</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsSeparator</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsShowText</td>
+<td>64</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tbsWholeDropdown</td>
+<td>128</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''BrushStyles Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>bsSolid</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>bsClear</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>bsHatch</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>bsPattern</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,21 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ListSortDirection Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>sdAscending</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>sdDescending</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

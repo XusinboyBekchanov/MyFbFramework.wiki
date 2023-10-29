@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''AlignmentConstants Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>taLeft</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>taCenter</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>taRight</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

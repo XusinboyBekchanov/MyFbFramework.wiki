@@ -1,0 +1,41 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''LabelStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>lsText</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>lsBitmap</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>lsIcon</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>lsCursor</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>lsEmf</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>lsOwnerDraw</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

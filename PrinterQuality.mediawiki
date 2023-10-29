@@ -1,0 +1,51 @@
+== Definition ==
+Namespace: My.Sys.ComponentModel
+
+'''PrinterQuality Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>pqDraft</td>
+<td>DMRES_DRAFT</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pqLow</td>
+<td>DMRES_LOW</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pqMedium</td>
+<td>DMRES_MEDIUM</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pqHigh</td>
+<td>DMRES_HIGH</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pqDraft</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pqLow</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pqMedium</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pqHigh</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

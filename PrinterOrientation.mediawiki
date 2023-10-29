@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.ComponentModel
+
+'''PrinterOrientation Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>poPortait</td>
+<td>DMORIENT_PORTRAIT</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>poLandscape</td>
+<td>DMORIENT_LANDSCAPE</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>poPortait</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>poLandscape</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

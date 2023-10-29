@@ -1,0 +1,51 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolButtonState Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>tstIndeterminate</td>
+<td>16</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tstEnabled</td>
+<td>4</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tstHidden</td>
+<td>8</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tstEllipses</td>
+<td>64</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tstChecked</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tstPressed</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tstMarked</td>
+<td>128</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tstWrap</td>
+<td>32</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

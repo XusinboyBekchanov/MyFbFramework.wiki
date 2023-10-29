@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''LabelsPositions Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>LP_Inside</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>LP_Outside</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>LP_TwoColumns</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

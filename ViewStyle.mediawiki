@@ -1,0 +1,41 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ViewStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>vsIcon</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>vsDetails</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>vsSmallIcon</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>vsList</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>vsTile</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>vsMax</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ToolPaletteStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>tpsIcons</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tpsText</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tpsBoth</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tpsBothHorizontal</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

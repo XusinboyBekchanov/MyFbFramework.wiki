@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''LegendAligns Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>LA_LEFT</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>LA_TOP</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>LA_RIGHT</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>LA_BOTTOM</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

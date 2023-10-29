@@ -1,0 +1,36 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''SplitterAlignmentConstants Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>alNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>alLeft</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>alRight</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>alTop</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>alBottom</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

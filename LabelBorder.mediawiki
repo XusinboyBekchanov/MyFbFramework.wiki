@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''LabelBorder Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>sbNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>sbSimple</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>sbSunken</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

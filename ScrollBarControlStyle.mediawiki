@@ -1,0 +1,21 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ScrollBarControlStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>sbHorizontal</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>sbVertical</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,61 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''CommonAVIs Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>aviNone</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviFindFolder</td>
+<td>150</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviFindFile</td>
+<td>151</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviFindComputer</td>
+<td>152</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviCopyFiles</td>
+<td>160</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviCopyFile</td>
+<td>161</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviRecycleFile</td>
+<td>162</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviEmptyRecycle</td>
+<td>163</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviDeleteFile</td>
+<td>164</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>aviCopyFileEx</td>
+<td>165</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

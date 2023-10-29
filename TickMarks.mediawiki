@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TickMarks Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>tmBottomRight</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tmTopLeft</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tmBoth</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

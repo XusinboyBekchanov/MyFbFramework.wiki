@@ -1,0 +1,46 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''DrawingStyles Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>dsFocus</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>dsNormal</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>dsSelected</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>dsTransparent</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>dsBlend</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>dsBlend25</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>dsBlend50</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

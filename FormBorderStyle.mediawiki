@@ -1,0 +1,46 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''FormBorderStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>None</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>SizableToolWindow</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>FixedToolWindow</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Sizable</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>Fixed3D</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>FixedSingle</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>FixedDialog</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

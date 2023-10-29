@@ -1,0 +1,46 @@
+== Definition ==
+Namespace: 
+
+'''MessageResult Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>mrAbort</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mrCancel</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mrIgnore</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mrNo</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mrOK</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mrRetry</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mrYes</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

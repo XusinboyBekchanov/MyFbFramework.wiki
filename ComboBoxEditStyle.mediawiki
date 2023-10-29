@@ -1,0 +1,36 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ComboBoxEditStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>cbSimple</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cbDropDown</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cbDropDownList</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cbOwnerDrawFixed</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cbOwnerDrawVariable</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

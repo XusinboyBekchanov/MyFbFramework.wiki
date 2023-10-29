@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: 
+
+'''NewLineTypes Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>WindowsCRLF</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>LinuxLF</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>MacOSCR</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,51 @@
+== Definition ==
+Namespace: My.Sys.Registry
+
+'''InTypes Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>ValNull</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ValString</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ValXString</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ValBinary</td>
+<td>3</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ValDWord</td>
+<td>4</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ValLink</td>
+<td>6</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ValMultiString</td>
+<td>7</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ValResList</td>
+<td>8</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''GripperStyles Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>Auto</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>GripperAlways</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>NoGripper</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

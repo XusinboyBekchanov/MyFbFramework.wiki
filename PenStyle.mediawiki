@@ -1,0 +1,46 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''PenStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>psSolid</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>psDash</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>psDot</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>psDashDot</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>psDashDotDot</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>psClear</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>psInsideFrame</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

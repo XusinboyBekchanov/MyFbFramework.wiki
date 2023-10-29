@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''SortStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>ssNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ssSortAscending</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ssSortDescending</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

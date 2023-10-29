@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''AnchorStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>asNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>asAnchor</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>asAnchorProportional</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

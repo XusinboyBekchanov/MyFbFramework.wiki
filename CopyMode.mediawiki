@@ -1,0 +1,86 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''CopyMode Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>cmBlackness</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmDestInvert</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmMergeCopy</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmMergePaint</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmNotSrcCopy</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmNotSrcErase</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmPatCopy</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmPatInvert</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmPatPaint</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmSecAnd</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmSrcCopy</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmSrcErase</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmSrcInvert</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmSrcPaint</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cmWithness</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

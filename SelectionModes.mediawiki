@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''SelectionModes Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>smNone</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>smOne</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>smMultiSimple</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>smMultiExtended</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

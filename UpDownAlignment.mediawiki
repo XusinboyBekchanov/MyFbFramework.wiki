@@ -1,0 +1,21 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''UpDownAlignment Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>udRight</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>udLeft</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

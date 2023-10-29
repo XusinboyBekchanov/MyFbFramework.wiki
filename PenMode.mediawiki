@@ -1,0 +1,91 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''PenMode Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>pmBlack</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmWhite</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmNop</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmNot</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmCopy</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmNotCopy</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmMergePenNot</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmMaskPenNot</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmMergeNotPen</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmMaskNotPen</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmMerge</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmNotMerge</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmMask</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmNotMask</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmXor</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pmNotXor</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

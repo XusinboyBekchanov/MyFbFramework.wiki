@@ -1,0 +1,41 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''PictureStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>ssText</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ssBitmap</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ssIcon</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ssCursor</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ssEmf</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ssOwnerDraw</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

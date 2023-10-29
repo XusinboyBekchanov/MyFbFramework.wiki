@@ -1,0 +1,141 @@
+== Definition ==
+Namespace: My.Sys.ComponentModel
+
+'''PrinterPaperSize Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>ppsLetter</td>
+<td>DMPAPER_LETTER</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsLEGALr</td>
+<td>DMPAPER_LEGAL</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsA4</td>
+<td>DMPAPER_A4</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsCSHEET</td>
+<td>DMPAPER_CSHEET</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsDSHEET</td>
+<td>DMPAPER_DSHEET</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsESHEET</td>
+<td>DMPAPER_ESHEET</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsLETTERSMALL</td>
+<td>DMPAPER_LETTERSMALL</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsTABLOID</td>
+<td>DMPAPER_TABLOID</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsLEDGER</td>
+<td>DMPAPER_LEDGER</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsSTATEMENT</td>
+<td>DMPAPER_STATEMENT</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsEXECUTIVE</td>
+<td>DMPAPER_EXECUTIVE</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsA3</td>
+<td>DMPAPER_A3</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsA4SMALL</td>
+<td>DMPAPER_A4SMALL</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsLetter</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsLEGALr</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsA4</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsCSHEET</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsDSHEET</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsESHEET</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsLETTERSMALL</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsTABLOID</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsLEDGER</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsSTATEMENT</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsEXECUTIVE</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsA3</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppsA4SMALL</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TabStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>tsTabs</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tsButtons</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tsOwnerDrawFixed</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

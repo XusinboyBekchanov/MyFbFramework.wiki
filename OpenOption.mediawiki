@@ -1,0 +1,111 @@
+== Definition ==
+Namespace: 
+
+'''OpenOption Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>ofReadOnly</td>
+<td>OFN_READONLY</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofOverwritePrompt</td>
+<td>OFN_OVERWRITEPROMPT</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofHideReadOnly</td>
+<td>OFN_HIDEREADONLY</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofNoChangeDir</td>
+<td>OFN_NOCHANGEDIR</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofShowHelp</td>
+<td>OFN_SHOWHELP</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofNoValidate</td>
+<td>OFN_NOVALIDATE</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofAllowMultiSelect</td>
+<td>OFN_ALLOWMULTISELECT</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofExtensionDifferent</td>
+<td>OFN_EXTENSIONDIFFERENT</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofPathMustExist</td>
+<td>OFN_PATHMUSTEXIST</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofFileMustExist</td>
+<td>OFN_FILEMUSTEXIST</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofCreatePrompt</td>
+<td>OFN_CREATEPROMPT</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofShareAware</td>
+<td>OFN_SHAREAWARE</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofNoReadOnlyReturn</td>
+<td>OFN_NOREADONLYRETURN</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofNoTestFileCreate</td>
+<td>OFN_NOTESTFILECREATE</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofNoNetworkButton</td>
+<td>OFN_NONETWORKBUTTON</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofNoLongNames</td>
+<td>OFN_NOLONGNAMES</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofOldStyleDialog</td>
+<td>OFN_EXPLORER</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofNoDereferenceLinks</td>
+<td>OFN_NODEREFERENCELINKS</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofEnableIncludeNotify</td>
+<td>OFN_ENABLEINCLUDENOTIFY</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ofEnableSizing</td>
+<td>OFN_ENABLESIZING</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

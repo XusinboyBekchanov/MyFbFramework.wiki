@@ -1,0 +1,21 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''CheckAlignmentConstants Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>chLeft</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>chRight</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

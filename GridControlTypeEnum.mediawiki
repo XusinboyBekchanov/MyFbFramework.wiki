@@ -1,0 +1,56 @@
+== Definition ==
+Namespace: 
+
+'''GridControlTypeEnum Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>CT_Header</td>
+<td>9990</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CT_CheckBox</td>
+<td>9991</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CT_LinkLabel</td>
+<td>9992</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CT_DateTimePicker</td>
+<td>9993</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CT_ProgressBar</td>
+<td>9994</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CT_Custom</td>
+<td>9995</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CT_Button</td>
+<td>9996</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CT_ComboBoxEdit</td>
+<td>9997</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CT_TextBox</td>
+<td>9999</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

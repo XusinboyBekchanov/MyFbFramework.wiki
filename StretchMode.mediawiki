@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''StretchMode Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>smNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>smStretch</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>smStretchProportional</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

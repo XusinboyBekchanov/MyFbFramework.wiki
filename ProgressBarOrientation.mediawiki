@@ -1,0 +1,21 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ProgressBarOrientation Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>pbHorizontal</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pbVertical</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

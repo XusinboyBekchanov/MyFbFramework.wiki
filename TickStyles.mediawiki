@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TickStyles Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>tsNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tsAuto</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tsManual</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

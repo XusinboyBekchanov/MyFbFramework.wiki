@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.ComponentModel
+
+'''PrinterDuplexMode Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>pdmSimplex</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pdmHorizontal</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pdmVertical</td>
+<td>3</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

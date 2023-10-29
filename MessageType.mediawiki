@@ -1,0 +1,36 @@
+== Definition ==
+Namespace: 
+
+'''MessageType Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>mtInfo</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mtWarning</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mtQuestion</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mtError</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>mtOther</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

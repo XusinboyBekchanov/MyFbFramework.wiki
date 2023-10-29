@@ -1,0 +1,36 @@
+== Definition ==
+Namespace: 
+
+'''ButtonsTypes Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>btNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>btOK</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>btYesNo</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>btYesNoCancel</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>btOkCancel</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

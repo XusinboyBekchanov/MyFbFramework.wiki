@@ -1,0 +1,51 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ColumnFormat Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>cfLeft</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cfRight</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cfCenter</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cfJustifyMask</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cfImage</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cfBitmapOnRight</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cfColHasImages</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cfFill</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

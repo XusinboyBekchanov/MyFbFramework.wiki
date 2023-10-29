@@ -1,0 +1,36 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''FormStartPosition Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>Manual</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CenterScreen</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DefaultLocation</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DefaultBounds</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CenterParent</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

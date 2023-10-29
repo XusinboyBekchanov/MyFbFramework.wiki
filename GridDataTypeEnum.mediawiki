@@ -1,0 +1,66 @@
+== Definition ==
+Namespace: 
+
+'''GridDataTypeEnum Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>DT_Nothing</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_Numeric</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_LinkLabel</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_Boolean</td>
+<td>3</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_ProgressBar</td>
+<td>4</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_Custom</td>
+<td>5</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_Button</td>
+<td>6</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_ComBoBoxEdit</td>
+<td>7</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_Date</td>
+<td>8</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_Time</td>
+<td>9</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>DT_String</td>
+<td>10</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

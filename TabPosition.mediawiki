@@ -1,0 +1,31 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TabPosition Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>tpLeft</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tpRight</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tpTop</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>tpBottom</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

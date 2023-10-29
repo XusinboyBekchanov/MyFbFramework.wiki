@@ -1,0 +1,36 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''DateTimePickerFormat Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>LongDate</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ShortDate</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ShortDateCentury</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>TimeFormat</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CustomFormat</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

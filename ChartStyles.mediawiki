@@ -1,0 +1,41 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''ChartStyles Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>CS_Pie</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CS_Donut</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CS_Area</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CS_GroupedColumn</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CS_StackedBars</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>CS_StackedBarsPercent</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''LabelsAlignments Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>LP_TOP</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>LP_CENTER</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>LP_BOTTOM</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

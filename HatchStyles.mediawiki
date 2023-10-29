@@ -1,0 +1,41 @@
+== Definition ==
+Namespace: My.Sys.Drawing
+
+'''HatchStyles Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>hsHorizontal</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>hsVertical</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>hsFDiagonal</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>hsDiagonal</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>hsCross</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>hsDiagCross</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

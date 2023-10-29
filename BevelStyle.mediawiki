@@ -1,0 +1,41 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''BevelStyle Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>pbLowered</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pbNone</td>
+<td>SBT_NOBORDERS</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pbRaised</td>
+<td>SBT_POPOUT</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pbOwnerDraw</td>
+<td>SBT_OWNERDRAW</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pbRtlReading</td>
+<td>SBT_RTLREADING</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>pbNoTabParsing</td>
+<td>SBT_NOTABPARSING</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

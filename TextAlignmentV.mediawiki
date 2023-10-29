@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TextAlignmentV Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>cTop</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cMiddle</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>cBottom</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

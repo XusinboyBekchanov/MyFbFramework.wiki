@@ -1,0 +1,26 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Bevel Enum''' - 
+
+== Fields ==
+<table>
+<tbody>
+<tr class="property">
+<td>bvNone</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>bvLowered</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>bvRaised</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
