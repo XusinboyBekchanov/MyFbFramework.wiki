@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Canvas As Canvas
-</ pre>
+</pre>
 
 == Property Value ==
 [[Canvas]]

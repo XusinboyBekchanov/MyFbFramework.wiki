@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Sender As PControl
-</ pre>
+</pre>
 
 == Property Value ==
 [[PControl]]

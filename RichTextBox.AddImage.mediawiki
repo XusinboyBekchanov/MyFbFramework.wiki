@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function AddImage(ByRef Bitm As My.Sys.Drawing.BitmapType) As Boolean
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Bitm</code> [[BitmapType]]

@@ -5,5 +5,5 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Sub GetDevice
-</ pre>
+</pre>
 

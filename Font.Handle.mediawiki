@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Handle As PangoFontDescription Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[PangoFontDescription]]

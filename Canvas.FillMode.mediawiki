@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 FillMode As BrushFillMode
-</ pre>
+</pre>
 
 == Property Value ==
 [[BrushFillMode]]

@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Child As Control Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[Control]]

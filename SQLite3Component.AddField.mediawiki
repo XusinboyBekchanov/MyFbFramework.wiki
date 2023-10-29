@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function AddField(Table As UString, nField As UString, nType As UString, Default As UString = "", nNull As Boolean = 0)          As Long
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Table</code> [[UString]]

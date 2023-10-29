@@ -5,7 +5,7 @@ Namespace: My
 
 <pre>
 Function FormCount As Integer
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

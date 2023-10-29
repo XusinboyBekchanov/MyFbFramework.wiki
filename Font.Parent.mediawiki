@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Parent As My.Sys.Object Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[My.Sys.Object]]

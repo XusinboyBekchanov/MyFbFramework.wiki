@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function ControlCount() As Integer
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 

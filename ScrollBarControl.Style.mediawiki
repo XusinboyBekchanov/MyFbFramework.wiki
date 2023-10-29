@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Style As ScrollBarControlStyle
-</ pre>
+</pre>
 
 == Property Value ==
 [[ScrollBarControlStyle]]

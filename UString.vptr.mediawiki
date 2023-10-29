@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function vptr As WString Ptr
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

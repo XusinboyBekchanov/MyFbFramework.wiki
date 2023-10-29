@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Left As fbmld_t Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[fbmld_t]]

@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Item(Index As Integer) As DictionaryItem Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[DictionaryItem]]

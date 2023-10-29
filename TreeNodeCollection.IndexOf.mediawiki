@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function IndexOf(ByRef FNode As PTreeNode) As Integer
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>FNode</code> [[PTreeNode]]

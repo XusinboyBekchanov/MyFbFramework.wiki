@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 OnMeasureItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ComboBoxEdit, ItemIndex As Integer, ByRef Height As UINT)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Designer</code> [[My.Sys.Object]]

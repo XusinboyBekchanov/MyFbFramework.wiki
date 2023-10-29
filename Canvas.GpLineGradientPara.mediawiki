@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 GpLineGradientPara As GpLineGradientParameter
-</ pre>
+</pre>
 
 == Property Value ==
 [[GpLineGradientParameter]]

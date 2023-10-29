@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 ScrollBars As ScrollBarsType
-</ pre>
+</pre>
 
 == Property Value ==
 [[ScrollBarsType]]

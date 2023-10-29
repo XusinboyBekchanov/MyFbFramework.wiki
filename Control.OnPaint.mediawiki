@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 OnPaint As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef Canvas As My.Sys.Drawing.Canvas)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Designer</code> [[My.Sys.Object]]

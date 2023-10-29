@@ -5,7 +5,7 @@ Namespace: My
 
 <pre>
 OnMouseMove As Sub(ByRef X As Integer, ByRef Y As Integer)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>X</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

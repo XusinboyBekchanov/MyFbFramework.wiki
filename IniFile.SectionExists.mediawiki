@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function SectionExists(ByRef Section As WString) As Integer
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Section</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

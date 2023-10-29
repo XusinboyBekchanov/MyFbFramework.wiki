@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Cursor As Cursor
-</ pre>
+</pre>
 
 == Property Value ==
 [[Cursor]]

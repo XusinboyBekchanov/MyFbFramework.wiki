@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function Count As Integer
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

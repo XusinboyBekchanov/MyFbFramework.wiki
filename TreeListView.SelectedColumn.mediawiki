@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 SelectedColumn As TreeListViewColumn Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[TreeListViewColumn]]

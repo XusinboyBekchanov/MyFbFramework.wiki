@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 msg As MSG
-</ pre>
+</pre>
 
 == Property Value ==
 [[MSG]]

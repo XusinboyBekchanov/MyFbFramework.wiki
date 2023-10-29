@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function ToLower As UString
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 flag As BOOL
-</ pre>
+</pre>
 
 == Property Value ==
 [[BOOL]]

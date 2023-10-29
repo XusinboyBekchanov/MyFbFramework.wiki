@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Type As String * 50
-</ pre>
+</pre>
 
 == Property Value ==
 [[String * 50]]

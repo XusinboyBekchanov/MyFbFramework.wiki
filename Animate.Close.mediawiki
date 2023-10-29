@@ -5,5 +5,5 @@ Namespace: My.Sys.Forms
 
 <pre>
 Sub Close
-</ pre>
+</pre>
 

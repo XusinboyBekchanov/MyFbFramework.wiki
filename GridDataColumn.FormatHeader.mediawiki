@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 FormatHeader As ColumnFormat
-</ pre>
+</pre>
 
 == Property Value ==
 [[ColumnFormat]]

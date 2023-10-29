@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''Clipboard''' - Provides methods to place data on and retrieve data from the system Clipboard.
+
+
+<pre>
+Clipboard As ClipboardType
+</pre>
+
+== Property Value ==
+[[ClipboardType]]

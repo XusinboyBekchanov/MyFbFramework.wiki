@@ -5,5 +5,5 @@ Namespace: My.Sys
 
 <pre>
 Sub Clear
-</ pre>
+</pre>
 

@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 WrapModes As WrapMode
-</ pre>
+</pre>
 
 == Property Value ==
 [[WrapMode]]

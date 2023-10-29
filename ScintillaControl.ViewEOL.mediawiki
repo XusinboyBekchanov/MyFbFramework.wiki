@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 ViewEOL As Boolean
-</ pre>
+</pre>
 
 == Property Value ==
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

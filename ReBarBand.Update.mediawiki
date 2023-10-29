@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Sub Update(Create As Boolean = False)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Create</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

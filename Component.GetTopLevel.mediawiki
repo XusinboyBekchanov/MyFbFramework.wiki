@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function GetTopLevel As Component Ptr
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

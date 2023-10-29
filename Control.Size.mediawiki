@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Size As My.Sys.Drawing.Size
-</ pre>
+</pre>
 
 == Property Value ==
 [[Size]]

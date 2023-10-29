@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function GetRect As My.Sys.Drawing.Rect
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

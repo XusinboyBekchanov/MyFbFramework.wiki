@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Row As PGridRow
-</ pre>
+</pre>
 
 == Property Value ==
 [[PGridRow]]

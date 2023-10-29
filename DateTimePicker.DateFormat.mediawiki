@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 DateFormat As DateTimePickerFormat
-</ pre>
+</pre>
 
 == Property Value ==
 [[DateTimePickerFormat]]

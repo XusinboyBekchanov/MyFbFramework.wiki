@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Sub ChangeIndex(FButton As ToolButton Ptr, Index As Integer)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>FButton</code> [[ToolButton]]

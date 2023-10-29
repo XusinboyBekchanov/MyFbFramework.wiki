@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 lParam As LPARAM
-</ pre>
+</pre>
 
 == Property Value ==
 [[LPARAM]]

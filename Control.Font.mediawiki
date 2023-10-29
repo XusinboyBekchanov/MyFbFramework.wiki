@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Font As Font
-</ pre>
+</pre>
 
 == Property Value ==
 [[Font]]

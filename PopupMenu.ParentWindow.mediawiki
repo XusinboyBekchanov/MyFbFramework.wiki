@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 ParentWindow As Component Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[Component]]

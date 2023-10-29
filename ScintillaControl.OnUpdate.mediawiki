@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 OnUpdate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ScintillaControl)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Designer</code> [[My.Sys.Object]]

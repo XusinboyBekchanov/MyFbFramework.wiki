@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Function LoadFromFile(ByRef File As WString, cxDesired As Integer = 0, cyDesired As Integer = 0, iMaskColor As Integer = 0) As Boolean
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>File</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

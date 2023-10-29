@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''DebugWindowHandle''' - Gets a handle to the debug window when the application is launched from the IDE.
+
+
+<pre>
+DebugWindowHandle As Any Ptr
+</pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>

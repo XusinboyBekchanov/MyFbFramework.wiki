@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function Cells(RowIndex As Integer, ColumnIndex As Integer) As GridCell Ptr
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>RowIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

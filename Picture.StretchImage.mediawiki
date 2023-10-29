@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 StretchImage As StretchMode
-</ pre>
+</pre>
 
 == Property Value ==
 [[StretchMode]]

@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 HatchStyle As HatchStyles
-</ pre>
+</pre>
 
 == Property Value ==
 [[HatchStyles]]

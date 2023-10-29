@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''App''' - Provides methods and properties to manage an application, such as methods to start and stop an application, to process messages, and properties to get information about an application.
+
+
+<pre>
+App As Application
+</pre>
+
+== Property Value ==
+[[Application]]

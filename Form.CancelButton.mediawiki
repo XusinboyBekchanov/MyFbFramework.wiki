@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 CancelButton As Control Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[Control]]

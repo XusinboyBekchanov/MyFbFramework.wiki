@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 sText As ZString*1024
-</ pre>
+</pre>
 
 == Property Value ==
 [[ZString*1024]]

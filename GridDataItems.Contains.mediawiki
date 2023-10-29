@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function Contains(ByRef FCaption As WString, ByVal WholeWords As Boolean = True, ByVal MatchCase As Boolean = True) As Boolean
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>FCaption</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

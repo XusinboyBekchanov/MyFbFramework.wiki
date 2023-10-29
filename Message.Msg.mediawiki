@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Msg As UINT
-</ pre>
+</pre>
 
 == Property Value ==
 [[UINT]]

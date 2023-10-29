@@ -7,7 +7,7 @@ Declare Property Left(value As Integer)
 
 <pre>
 PrinterName() As String
-</ pre>
+</pre>
 
 == Property Value ==
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

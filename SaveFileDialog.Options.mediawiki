@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Options As OpenFileOptions
-</ pre>
+</pre>
 
 == Property Value ==
 [[OpenFileOptions]]

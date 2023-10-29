@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Buttons As ToolGroupButtons
-</ pre>
+</pre>
 
 == Property Value ==
 [[ToolGroupButtons]]

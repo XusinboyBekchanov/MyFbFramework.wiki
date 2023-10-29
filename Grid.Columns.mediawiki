@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Columns As GridColumns
-</ pre>
+</pre>
 
 == Property Value ==
 [[GridColumns]]

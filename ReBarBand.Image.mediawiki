@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Image As BitmapType
-</ pre>
+</pre>
 
 == Property Value ==
 [[BitmapType]]

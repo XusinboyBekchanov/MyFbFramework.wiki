@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function ClientHeight As Integer
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

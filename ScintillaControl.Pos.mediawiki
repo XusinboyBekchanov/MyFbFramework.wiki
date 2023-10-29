@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Pos(ByVal val As Integer)
-</ pre>
+</pre>
 
 == Property Value ==
 [[]]

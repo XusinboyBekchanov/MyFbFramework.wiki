@@ -5,7 +5,7 @@ Namespace: My.Sys.ComponentModel
 
 <pre>
 Canvas As Canvas
-</ pre>
+</pre>
 
 == Property Value ==
 [[Canvas]]

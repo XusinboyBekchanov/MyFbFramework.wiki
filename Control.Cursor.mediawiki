@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Cursor As Cursor
-</ pre>
+</pre>
 
 == Property Value ==
 [[Cursor]]

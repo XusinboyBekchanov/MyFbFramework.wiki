@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 DrawingStyle As DrawingStyles
-</ pre>
+</pre>
 
 == Property Value ==
 [[DrawingStyles]]

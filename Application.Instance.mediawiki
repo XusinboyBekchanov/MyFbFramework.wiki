@@ -5,7 +5,7 @@ Namespace: My
 
 <pre>
 Instance As HINSTANCE
-</ pre>
+</pre>
 
 == Property Value ==
 [[HINSTANCE]]

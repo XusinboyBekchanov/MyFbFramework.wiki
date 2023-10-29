@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 accelerator_mods As GdkModifierType
-</ pre>
+</pre>
 
 == Property Value ==
 [[GdkModifierType]]

@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 BackColorOpacity As Long
-</ pre>
+</pre>
 
 == Property Value ==
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

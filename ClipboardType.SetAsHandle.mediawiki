@@ -5,7 +5,7 @@ Namespace: My.Sys
 
 <pre>
 Sub SetAsHandle(FFormat As WORD, Value As HANDLE)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>FFormat</code> [[WORD]]

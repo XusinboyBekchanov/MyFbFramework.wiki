@@ -6,5 +6,5 @@ Namespace: My.Sys.Forms
 
 <pre>
 Sub SetFocus
-</ pre>
+</pre>
 

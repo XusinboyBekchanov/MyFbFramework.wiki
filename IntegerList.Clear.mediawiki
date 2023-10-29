@@ -5,5 +5,5 @@ Namespace:
 
 <pre>
 Sub Clear
-</ pre>
+</pre>
 

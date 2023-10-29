@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 ParentMenuItem As MenuItem Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[MenuItem]]

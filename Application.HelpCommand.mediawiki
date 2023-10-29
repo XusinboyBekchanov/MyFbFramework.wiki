@@ -5,7 +5,7 @@ Namespace: My
 
 <pre>
 Sub HelpCommand(CommandID As Integer,FData As Long)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>CommandID</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

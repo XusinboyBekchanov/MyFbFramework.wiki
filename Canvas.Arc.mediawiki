@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Sub Arc(x As Double, y As Double, x1 As Double, y1 As Double, xStart As Double, yStart As Double, xEnd As Double = 0, yEnd As Double = 0)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>x</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>

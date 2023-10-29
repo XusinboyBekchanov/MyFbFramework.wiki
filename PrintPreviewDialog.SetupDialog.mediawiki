@@ -9,7 +9,7 @@ Declare Property Top(value As Integer)
 
 <pre>
 SetupDialog() As Integer
-</ pre>
+</pre>
 
 == Property Value ==
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

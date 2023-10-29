@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Sub ProcessMessage(ByRef message As Message)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>message</code> [[Message]]

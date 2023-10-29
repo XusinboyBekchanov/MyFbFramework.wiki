@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 ImageHandle As GtkWidget Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[GtkWidget]]

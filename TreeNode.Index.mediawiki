@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function Index As Integer
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Italic(ByVal sty As Integer) As Integer
-</ pre>
+</pre>
 
 == Property Value ==
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

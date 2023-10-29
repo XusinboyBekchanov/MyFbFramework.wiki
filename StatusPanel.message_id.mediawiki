@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 message_id As guint
-</ pre>
+</pre>
 
 == Property Value ==
 [[guint]]

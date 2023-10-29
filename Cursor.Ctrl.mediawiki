@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Ctrl As Component Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[Component]]

@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 TabStyle As My.Sys.Forms.TabStyle
-</ pre>
+</pre>
 
 == Property Value ==
 [[TabStyle]]

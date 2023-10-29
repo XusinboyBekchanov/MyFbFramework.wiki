@@ -5,7 +5,7 @@ Namespace: My
 
 <pre>
 Function Version() As Const String
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 

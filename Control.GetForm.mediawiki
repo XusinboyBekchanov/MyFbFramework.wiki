@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function GetForm() As Control Ptr
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 

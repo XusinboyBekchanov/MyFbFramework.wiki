@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function Add(Item As String, FObj As Any Ptr = 0) As Integer
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Item</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

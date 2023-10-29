@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 GpHatchStyles As GpHatchStyle
-</ pre>
+</pre>
 
 == Property Value ==
 [[GpHatchStyle]]

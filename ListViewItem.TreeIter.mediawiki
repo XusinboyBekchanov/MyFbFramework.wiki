@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 TreeIter As GtkTreeIter
-</ pre>
+</pre>
 
 == Property Value ==
 [[GtkTreeIter]]

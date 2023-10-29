@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 SelectedColumn As ListViewColumn Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[ListViewColumn]]

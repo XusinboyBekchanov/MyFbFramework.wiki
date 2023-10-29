@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 SortOrder As SortStyle
-</ pre>
+</pre>
 
 == Property Value ==
 [[SortStyle]]

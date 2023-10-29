@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Item(index As Integer) As PMenuItem
-</ pre>
+</pre>
 
 == Property Value ==
 [[PMenuItem]]

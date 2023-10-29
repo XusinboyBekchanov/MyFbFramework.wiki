@@ -5,7 +5,7 @@ Namespace: My
 
 <pre>
 Fonts As WStringList
-</ pre>
+</pre>
 
 == Property Value ==
 [[WStringList]]

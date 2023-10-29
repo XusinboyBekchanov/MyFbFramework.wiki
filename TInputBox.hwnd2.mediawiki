@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 hwnd2 As HWND
-</ pre>
+</pre>
 
 == Property Value ==
 [[HWND]]

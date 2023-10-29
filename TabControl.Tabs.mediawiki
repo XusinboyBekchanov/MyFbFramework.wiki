@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Tabs As TabPage Ptr Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[TabPage]]

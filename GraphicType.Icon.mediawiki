@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Icon As Icon
-</ pre>
+</pre>
 
 == Property Value ==
 [[Icon]]

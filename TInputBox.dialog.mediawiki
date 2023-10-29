@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 dialog As GtkWidget Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[GtkWidget]]

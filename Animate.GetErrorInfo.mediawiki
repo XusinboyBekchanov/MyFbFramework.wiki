@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function GetErrorInfo As String
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Margins As MarginsType
-</ pre>
+</pre>
 
 == Property Value ==
 [[MarginsType]]

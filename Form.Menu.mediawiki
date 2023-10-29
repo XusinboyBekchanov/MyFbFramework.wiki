@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Menu As MainMenu Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[MainMenu]]

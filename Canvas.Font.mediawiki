@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Font As Font
-</ pre>
+</pre>
 
 == Property Value ==
 [[Font]]

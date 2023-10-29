@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 ForeColor(iSubItem As Integer,Value As Integer)
-</ pre>
+</pre>
 
 == Property Value ==
 [[]]

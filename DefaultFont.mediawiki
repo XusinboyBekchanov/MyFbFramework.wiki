@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: 
+
+'''DefaultFont''' - Gets/sets the default font that applications can use for dialog boxes and forms.
+
+
+<pre>
+DefaultFont As Font
+</pre>
+
+== Property Value ==
+[[Font]]

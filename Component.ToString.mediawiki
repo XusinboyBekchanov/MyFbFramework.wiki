@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function ToString ByRef As WString
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

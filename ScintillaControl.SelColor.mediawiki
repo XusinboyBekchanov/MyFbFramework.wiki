@@ -6,7 +6,7 @@ Namespace:
 
 <pre>
 Sub SelColor(ByVal fore As Integer = -1, ByVal back As Integer = -1)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>fore</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

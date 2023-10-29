@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 DropDownMenu As PopupMenu
-</ pre>
+</pre>
 
 == Property Value ==
 [[PopupMenu]]

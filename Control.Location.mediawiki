@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Location As My.Sys.Drawing.Point
-</ pre>
+</pre>
 
 == Property Value ==
 [[Point]]

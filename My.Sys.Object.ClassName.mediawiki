@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function ClassName ByRef As WString
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

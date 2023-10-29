@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Function LoadFromHICON(IcoHandle As HICON) As Boolean
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>IcoHandle</code> [[HICON]]

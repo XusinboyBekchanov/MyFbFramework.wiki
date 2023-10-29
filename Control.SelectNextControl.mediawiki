@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function SelectNextControl(Prev As Boolean = False) As Control Ptr
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Prev</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

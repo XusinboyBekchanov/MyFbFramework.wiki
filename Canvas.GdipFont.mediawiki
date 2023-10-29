@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 GdipFont As GpFont Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[GpFont]]

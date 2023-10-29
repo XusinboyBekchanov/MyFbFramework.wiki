@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 Handle As cairo_t Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[cairo_t]]

@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Font As Font
-</ pre>
+</pre>
 
 == Property Value ==
 [[Font]]

@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Bands As ReBarBandCollection
-</ pre>
+</pre>
 
 == Property Value ==
 [[ReBarBandCollection]]

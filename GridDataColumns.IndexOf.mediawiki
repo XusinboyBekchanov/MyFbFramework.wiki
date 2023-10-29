@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function IndexOf(ByRef FColumn As GridDataColumn Ptr) As Integer
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>FColumn</code> [[GridDataColumn]]

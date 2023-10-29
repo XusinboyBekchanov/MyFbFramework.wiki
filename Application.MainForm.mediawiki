@@ -5,7 +5,7 @@ Namespace: My
 
 <pre>
 MainForm As My.Sys.Forms.Form Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[Form]]

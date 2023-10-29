@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 widget As GtkWidget Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[GtkWidget]]

@@ -7,7 +7,7 @@ declare property Menu(value as HMENU)
 
 <pre>
 Handle As HMENU
-</ pre>
+</pre>
 
 == Property Value ==
 [[HMENU]]

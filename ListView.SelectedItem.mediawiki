@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 SelectedItem As ListViewItem Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[ListViewItem]]

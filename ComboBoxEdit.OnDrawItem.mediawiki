@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 OnDrawItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ComboBoxEdit, ItemIndex As Integer, State As Integer, ByRef R As Rect, DC As HDC ` 0)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Designer</code> [[My.Sys.Object]]

@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function FindOne(Table As UString, Cond As UString, rs_Utf8() As String, Col As UString = "*", Orderby As UString = "") As Long
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Table</code> [[UString]]

@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 ContextMenu As PopupMenu Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[PopupMenu]]

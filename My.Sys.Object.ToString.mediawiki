@@ -5,7 +5,7 @@ Namespace: My
 
 <pre>
 Function ToString ByRef As WString
-</ pre>
+</pre>
 
 
 <h4>Returns</h4>

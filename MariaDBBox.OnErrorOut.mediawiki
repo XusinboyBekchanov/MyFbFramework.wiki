@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 OnErrorOut As Sub(ByRef Sender As MariaDBBox, ErrorTxt As String)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Sender</code> [[MariaDBBox]]

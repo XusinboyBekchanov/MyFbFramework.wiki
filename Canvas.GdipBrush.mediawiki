@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 GdipBrush As GpBrush Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[GpBrush]]

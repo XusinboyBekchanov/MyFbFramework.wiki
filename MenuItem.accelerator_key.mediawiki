@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 accelerator_key As guint
-</ pre>
+</pre>
 
 == Property Value ==
 [[guint]]

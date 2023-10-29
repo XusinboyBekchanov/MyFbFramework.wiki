@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function GetTextRange(cpMin As Integer, cpMax As Integer) ByRef As WString
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>cpMin</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

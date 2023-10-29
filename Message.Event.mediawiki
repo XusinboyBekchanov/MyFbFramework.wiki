@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Event As GdkEvent Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[GdkEvent]]

@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Visible As Boolean
-</ pre>
+</pre>
 
 == Property Value ==
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

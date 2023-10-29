@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 SelectedTab As TabPage Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[TabPage]]

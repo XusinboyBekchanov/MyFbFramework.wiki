@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 CharCase As CharCases
-</ pre>
+</pre>
 
 == Property Value ==
 [[CharCases]]

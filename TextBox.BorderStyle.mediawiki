@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 BorderStyle As BorderStyles
-</ pre>
+</pre>
 
 == Property Value ==
 [[BorderStyles]]

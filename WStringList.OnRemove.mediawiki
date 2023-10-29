@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 OnRemove As Sub(ByRef Sender As WStringList, Index As Integer)
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Sender</code> [[WStringList]]

@@ -6,6 +6,6 @@ Namespace:
 
 <pre>
 Sub IndicatorClear()
-</ pre>
+</pre>
 
 <h4>Parameters</h4>

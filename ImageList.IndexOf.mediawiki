@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Function IndexOf(ByRef Key As WString) As Integer
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 GdipGraphics As GpGraphics Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[GpGraphics]]

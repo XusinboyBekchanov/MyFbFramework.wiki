@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Rects As RectL
-</ pre>
+</pre>
 
 == Property Value ==
 [[RectL]]

@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function IndexOf(ByRef iValue As Const WString, ByVal bMatchCase As Boolean = False, ByVal bMatchFullWords As Boolean = True, ByVal iStart As Integer = 0, ByRef ListItem As WStringListItem Ptr = 0) As Integer
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>iValue</code> [[Const WString]]

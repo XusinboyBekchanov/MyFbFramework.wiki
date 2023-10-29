@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 GdipToken As ULONG_PTR
-</ pre>
+</pre>
 
 == Property Value ==
 [[ULONG_PTR]]

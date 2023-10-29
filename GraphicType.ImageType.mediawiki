@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 ImageType As ImageTypes
-</ pre>
+</pre>
 
 == Property Value ==
 [[ImageTypes]]

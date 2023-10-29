@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 Function StartsWith(ByRef Value As WString) As Boolean
-</ pre>
+</pre>
 
 <h4>Parameters</h4>
 <code>Value</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

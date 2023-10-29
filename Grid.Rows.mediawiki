@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Rows As GridRows
-</ pre>
+</pre>
 
 == Property Value ==
 [[GridRows]]

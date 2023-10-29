@@ -5,7 +5,7 @@ Namespace: My.Sys.Drawing
 
 <pre>
 DrawStyle As PenStyle
-</ pre>
+</pre>
 
 == Property Value ==
 [[PenStyle]]

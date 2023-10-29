@@ -5,7 +5,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Handle As GtkIconTheme Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[GtkIconTheme]]

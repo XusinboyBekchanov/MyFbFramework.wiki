@@ -6,7 +6,7 @@ Namespace: My.Sys.Forms
 
 <pre>
 Panels As StatusPanel Ptr Ptr
-</ pre>
+</pre>
 
 == Property Value ==
 [[StatusPanel]]

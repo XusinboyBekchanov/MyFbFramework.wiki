@@ -5,7 +5,7 @@ Namespace:
 
 <pre>
 FileNames As WStringList
-</ pre>
+</pre>
 
 == Property Value ==
 [[WStringList]]
