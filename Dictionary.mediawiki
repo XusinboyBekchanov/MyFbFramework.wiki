@@ -12,6 +12,30 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Dictionary#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Dictionary#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Dictionary#Sorted|Sorted]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Dictionary#SortKeysed|SortKeysed]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Dictionary#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Dictionary#Text|Text]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +47,86 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[Dictionary#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#Contains|Contains]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#ContainsKey|ContainsKey]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#ContainsObject|ContainsObject]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#Exchange|Exchange]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#Get|Get]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#GetKey|GetKey]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#GetObject|GetObject]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#GetText|GetText]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#IndexOfKey|IndexOfKey]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#IndexOfObject|IndexOfObject]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#LoadFromFile|LoadFromFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#Remove|Remove]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#SaveToFile|SaveToFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#Set|Set]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#Sort|Sort]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Dictionary#SortKeys|SortKeys]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +138,10 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[Dictionary#OnChange|OnChange]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

@@ -12,6 +12,78 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[TreeListViewItem#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#Handle|Handle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#Indent|Indent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#Nodes|Nodes]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#ParentItem|ParentItem]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#SelectedImageIndex|SelectedImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#SelectedImageKey|SelectedImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#SmallImageIndex|SmallImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#SmallImageKey|SmallImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#State|State]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#TreeIter|TreeIter]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewItem#Visible|Visible]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +95,60 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[TreeListViewItem#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#Collapse|Collapse]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#Expand|Expand]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#GetItemIndex|GetItemIndex]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#IsExpanded|IsExpanded]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewItem#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +160,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[TreeListViewItem#OnClick|OnClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[TreeListViewItem#OnDblClick|OnDblClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

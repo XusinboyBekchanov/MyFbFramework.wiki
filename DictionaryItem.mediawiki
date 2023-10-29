@@ -12,6 +12,18 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[DictionaryItem#Key|Key]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[DictionaryItem#Object|Object]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[DictionaryItem#Text|Text]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

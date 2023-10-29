@@ -13,6 +13,273 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[CheckedListBox#Align|Align]]</td>
+<td>Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#AllowDrop|AllowDrop]]</td>
+<td>Gets or sets a value indicating whether the control can accept data that the user drags onto it (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Anchor|Anchor]]</td>
+<td>Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#BackColor|BackColor]]</td>
+<td>Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#BorderStyle|BorderStyle]]</td>
+<td>Returns/sets the border style for an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Canvas|Canvas]]</td>
+<td>Canvas is all about drawing in a container (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Checked|Checked]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Constraints|Constraints]]</td>
+<td>Specifies the size constraints for the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ContextMenu|ContextMenu]]</td>
+<td>Returns/sets the PopupMenu associated with this control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ControlIndex|ControlIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Controls|Controls]]</td>
+<td>Gets the collection of controls contained within the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Ctl3D|Ctl3D]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Cursor|Cursor]]</td>
+<td>Returns/sets the type of mouse pointer displayed when over part of an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#DesignMode|DesignMode]]</td>
+<td>Gets a value that indicates whether the Component is currently in design mode.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#DoubleBuffered|DoubleBuffered]]</td>
+<td>Gets or sets a value indicating whether this control should redraw its surface using a secondary buffer to reduce or prevent flicker (Windows only)
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Enabled|Enabled]]</td>
+<td>Returns/sets a value that determines whether an object can respond to user-generated events (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ExtraMargins|ExtraMargins]]</td>
+<td>Returns/sets the extra space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Font|Font]]</td>
+<td>Returns a Font object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ForeColor|ForeColor]]</td>
+<td>Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Grouped|Grouped]]</td>
+<td>Returns/sets the value indicating the first control of a group of controls (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Handle|Handle]]</td>
+<td>Gets the window handle that the control is bound to.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Height|Height]]</td>
+<td>Returns/sets the height of an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#HelpContext|HelpContext]]</td>
+<td>Specifies the default Help file context ID for an object (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Hint|Hint]]</td>
+<td>Returns/sets the text displayed when the mouse is paused over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ID|ID]]</td>
+<td>Gets or sets the programmatic identifier assigned to the control (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#IntegralHeight|IntegralHeight]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#IsChild|IsChild]]</td>
+<td>Determines whether a window is a child window or descendant window of a specified parent window (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ItemCount|ItemCount]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ItemData|ItemData]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ItemHeight|ItemHeight]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ItemIndex|ItemIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Items|Items]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#LayoutHandle|LayoutHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Left|Left]]</td>
+<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Location|Location]]</td>
+<td>Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Margins|Margins]]</td>
+<td>Returns/sets the space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#MultiColumn|MultiColumn]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Name|Name]]</td>
+<td>Returns the name used in code to identify an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Parent|Parent]]</td>
+<td>Returns/sets the parent container of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#SelCount|SelCount]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Selected|Selected]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#SelectionMode|SelectionMode]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#SelItems|SelItems]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#ShowHint|ShowHint]]</td>
+<td>Returns/sets the value indicating show hint (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Size|Size]]</td>
+<td>Returns/sets the height and width of the control.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Sort|Sort]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Style|Style]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#SubClass|SubClass]]</td>
+<td>Returs/sets a value indicating type is subclass or not (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#TabIndex|TabIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#TabStop|TabStop]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Tag|Tag]]</td>
+<td>Stores any extra data needed for your program.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Top|Top]]</td>
+<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#TopIndex|TopIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Visible|Visible]]</td>
+<td>Returns/sets a value that determines whether an object is visible or hidden (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[CheckedListBox#Width|Width]]</td>
+<td>Returns/sets the width of an object.
+</td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -24,6 +291,250 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[CheckedListBox#Add|Add]]</td>
+<td>Adds the specified control to the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#AddItem|AddItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#AddRange|AddRange]]</td>
+<td>Adds the specified controls range to the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#BringToFront|BringToFront]]</td>
+<td>Brings the control to the front of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ClassAncestor|ClassAncestor]]</td>
+<td>Returns ancestor class of control.
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ClientHeight|ClientHeight]]</td>
+<td>Returns/sets the height of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ClientToScreen|ClientToScreen]]</td>
+<td>Converts the client-area coordinates of a specified point to screen coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ClientWidth|ClientWidth]]</td>
+<td>Returns/sets the width of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ControlByName|ControlByName]]</td>
+<td>Retrieves the Control object from Control name in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ControlCount|ControlCount]]</td>
+<td>Gets the number of controls in the Control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#CreateWnd|CreateWnd]]</td>
+<td>Creates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#Focused|Focused]]</td>
+<td>Returns a value indicating whether the control has input focus (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#FreeWnd|FreeWnd]]</td>
+<td>Destroys the specified window handle (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#GetBounds|GetBounds]]</td>
+<td>Gets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#GetForm|GetForm]]</td>
+<td>Retrieves the form that the control is on (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#GetTextLength|GetTextLength]]</td>
+<td>Determines the length, in characters, of the text associated with a window (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#GetTopLevel|GetTopLevel]]</td>
+<td>Determines if the control is a top-level control.
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#Hide|Hide]]</td>
+<td>Conceals the control from the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#IndexOfData|IndexOfData]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#InsertItem|InsertItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#Invalidate|Invalidate]]</td>
+<td>Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#LoadFromFile|LoadFromFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#NewIndex|NewIndex]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ProcessMessage|ProcessMessage]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#RecreateWnd|RecreateWnd]]</td>
+<td>Recreates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#Remove|Remove]]</td>
+<td>Removes the specified control from the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#RemoveItem|RemoveItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#Repaint|Repaint]]</td>
+<td>Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#RequestAlign|RequestAlign]]</td>
+<td>Instructs the parent of a control to reposition the control, enforcing its Align property (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#SaveToFile|SaveToFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ScreenToClient|ScreenToClient]]</td>
+<td>Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#SelectAll|SelectAll]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#SelectNextControl|SelectNextControl]]</td>
+<td>Activates the next control (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#SendToBack|SendToBack]]</td>
+<td>Sends the control to the back of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#SetBounds|SetBounds]]</td>
+<td>Sets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#SetFocus|SetFocus]]</td>
+<td>Moves the focus to the specified form or the specified control on the active form (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#SetMargins|SetMargins]]</td>
+<td>Sets the left, top, right, bottom margins for a container control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#Show|Show]]</td>
+<td>Displays the control to the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#TopLevelControl|TopLevelControl]]</td>
+<td>Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#ToString|ToString]]</td>
+<td>Returns a string that represents the current object.
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#UnSelectAll|UnSelectAll]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#Update|Update]]</td>
+<td>Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#UpdateLock|UpdateLock]]</td>
+<td>Disables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#UpdateUnLock|UpdateUnLock]]</td>
+<td>Enables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[CheckedListBox#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -35,6 +546,128 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[CheckedListBox#OnChange|OnChange]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnClick|OnClick]]</td>
+<td>Occurs when the control is clicked (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnCreate|OnCreate]]</td>
+<td>Occurs when the control is created (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnDblClick|OnDblClick]]</td>
+<td>Occurs when the control is double-clicked (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnDestroy|OnDestroy]]</td>
+<td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnDrawItem|OnDrawItem]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnDropFile|OnDropFile]]</td>
+<td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnGotFocus|OnGotFocus]]</td>
+<td>Occurs when the control receives focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnKeyDown|OnKeyDown]]</td>
+<td>Occurs when a key is pressed while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnKeyPress|OnKeyPress]]</td>
+<td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnKeyUp|OnKeyUp]]</td>
+<td>Occurs when a key is released while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnLostFocus|OnLostFocus]]</td>
+<td>Occurs when the control loses focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMeasureItem|OnMeasureItem]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMessage|OnMessage]]</td>
+<td>Occurs when the window receives a message (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMouseDown|OnMouseDown]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMouseEnter|OnMouseEnter]]</td>
+<td>Occurs when the mouse pointer enters the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMouseHover|OnMouseHover]]</td>
+<td>Occurs when the mouse pointer rests on the control (Windows only).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMouseLeave|OnMouseLeave]]</td>
+<td>Occurs when the mouse pointer leaves the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMouseMove|OnMouseMove]]</td>
+<td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMouseUp|OnMouseUp]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMouseWheel|OnMouseWheel]]</td>
+<td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnMove|OnMove]]</td>
+<td>Occurs when the control is moved (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnPaint|OnPaint]]</td>
+<td>Occurs when the control is redrawn (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnResize|OnResize]]</td>
+<td>Occurs when the control is resized (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[CheckedListBox#OnScroll|OnScroll]]</td>
+<td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
+</td>
+</tr>
 </tbody>
 </table>
 

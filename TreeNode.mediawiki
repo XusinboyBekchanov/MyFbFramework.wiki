@@ -12,6 +12,78 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[TreeNode#Bold|Bold]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Checked|Checked]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Handle|Handle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#IsUpdated|IsUpdated]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Name|Name]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Nodes|Nodes]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#ParentNode|ParentNode]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#SelectedImageIndex|SelectedImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#SelectedImageKey|SelectedImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#TreeIter|TreeIter]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeNode#Visible|Visible]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +95,60 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[TreeNode#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#Collapse|Collapse]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#Expand|Expand]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#IsDisposed|IsDisposed]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#IsExpanded|IsExpanded]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeNode#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +160,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[TreeNode#OnClick|OnClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[TreeNode#OnDblClick|OnDblClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

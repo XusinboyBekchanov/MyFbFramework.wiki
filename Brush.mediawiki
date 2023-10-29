@@ -12,6 +12,30 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Brush#Color|Color]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Brush#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Brush#Handle|Handle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Brush#HatchStyle|HatchStyle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Brush#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Brush#Style|Style]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +47,36 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[Brush#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Brush#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[Brush#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Brush#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Brush#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Brush#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +88,10 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[Brush#OnCreate|OnCreate]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

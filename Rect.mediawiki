@@ -12,6 +12,22 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Rect#Bottom|Bottom]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Rect#Left|Left]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Rect#Right|Right]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Rect#Top|Top]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

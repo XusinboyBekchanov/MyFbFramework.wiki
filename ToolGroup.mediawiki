@@ -12,6 +12,42 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ToolGroup#Buttons|Buttons]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroup#Caption|Caption]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroup#CommandID|CommandID]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroup#Ctrl|Ctrl]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroup#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroup#Expanded|Expanded]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroup#Name|Name]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroup#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroup#Widget|Widget]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +59,40 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ToolGroup#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolGroup#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[ToolGroup#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolGroup#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolGroup#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolGroup#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolGroup#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

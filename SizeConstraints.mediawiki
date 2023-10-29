@@ -12,6 +12,26 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[SizeConstraints#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[SizeConstraints#Height|Height]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[SizeConstraints#Left|Left]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[SizeConstraints#Top|Top]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[SizeConstraints#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +43,36 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[SizeConstraints#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[SizeConstraints#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[SizeConstraints#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[SizeConstraints#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[SizeConstraints#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[SizeConstraints#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

@@ -12,6 +12,18 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[DoubleList#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[DoubleList#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[DoubleList#Object|Object]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +35,42 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[DoubleList#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[DoubleList#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[DoubleList#Contains|Contains]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[DoubleList#Exchange|Exchange]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[DoubleList#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[DoubleList#IndexOfObject|IndexOfObject]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[DoubleList#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[DoubleList#Remove|Remove]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[DoubleList#Sort|Sort]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

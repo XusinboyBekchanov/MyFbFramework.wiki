@@ -12,6 +12,18 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ToolGroupButtons#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroupButtons#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolGroupButtons#Parent|Parent]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +35,22 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ToolGroupButtons#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolGroupButtons#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolGroupButtons#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolGroupButtons#Remove|Remove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

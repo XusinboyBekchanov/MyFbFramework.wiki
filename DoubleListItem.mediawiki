@@ -12,6 +12,14 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[DoubleListItem#Object|Object]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[DoubleListItem#Value|Value]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

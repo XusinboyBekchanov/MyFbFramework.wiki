@@ -12,6 +12,42 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[BitmapType#Brush|Brush]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[BitmapType#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[BitmapType#Graphic|Graphic]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[BitmapType#Handle|Handle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[BitmapType#Height|Height]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[BitmapType#Pen|Pen]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[BitmapType#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[BitmapType#Transparency|Transparency]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[BitmapType#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +59,68 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[BitmapType#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#Free|Free]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#LoadFromFile|LoadFromFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#LoadFromHICON|LoadFromHICON]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#LoadFromResourceID|LoadFromResourceID]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#LoadFromResourceName|LoadFromResourceName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#LoadFromScreen|LoadFromScreen]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#SaveToFile|SaveToFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[BitmapType#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +132,10 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[BitmapType#Changed|Changed]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

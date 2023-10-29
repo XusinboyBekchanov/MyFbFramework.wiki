@@ -13,6 +13,310 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Grid#Align|Align]]</td>
+<td>Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#AllowColumnReorder|AllowColumnReorder]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#AllowDrop|AllowDrop]]</td>
+<td>Gets or sets a value indicating whether the control can accept data that the user drags onto it (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#AllowEdit|AllowEdit]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Anchor|Anchor]]</td>
+<td>Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#BackColor|BackColor]]</td>
+<td>Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#BorderStyle|BorderStyle]]</td>
+<td>Returns/sets the border style for an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Canvas|Canvas]]</td>
+<td>Canvas is all about drawing in a container (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#ColorEditBack|ColorEditBack]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#ColorEditFore|ColorEditFore]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#ColorLine|ColorLine]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#ColorSelected|ColorSelected]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#ColumnHeaderHidden|ColumnHeaderHidden]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Columns|Columns]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Constraints|Constraints]]</td>
+<td>Specifies the size constraints for the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#ContextMenu|ContextMenu]]</td>
+<td>Returns/sets the PopupMenu associated with this control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#ControlIndex|ControlIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Controls|Controls]]</td>
+<td>Gets the collection of controls contained within the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Cursor|Cursor]]</td>
+<td>Returns/sets the type of mouse pointer displayed when over part of an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#DesignMode|DesignMode]]</td>
+<td>Gets a value that indicates whether the Component is currently in design mode.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#DoubleBuffered|DoubleBuffered]]</td>
+<td>Gets or sets a value indicating whether this control should redraw its surface using a secondary buffer to reduce or prevent flicker (Windows only)
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Enabled|Enabled]]</td>
+<td>Returns/sets a value that determines whether an object can respond to user-generated events (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#ExtraMargins|ExtraMargins]]</td>
+<td>Returns/sets the extra space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Font|Font]]</td>
+<td>Returns a Font object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#ForeColor|ForeColor]]</td>
+<td>Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#FullRowSelect|FullRowSelect]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#GridLines|GridLines]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Grouped|Grouped]]</td>
+<td>Returns/sets the value indicating the first control of a group of controls (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#GroupHeaderImages|GroupHeaderImages]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Handle|Handle]]</td>
+<td>Gets the window handle that the control is bound to.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Height|Height]]</td>
+<td>Returns/sets the height of an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#HelpContext|HelpContext]]</td>
+<td>Specifies the default Help file context ID for an object (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Hint|Hint]]</td>
+<td>Returns/sets the text displayed when the mouse is paused over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#HoverSelection|HoverSelection]]</td>
+<td>Gets or sets a value indicating whether an row is automatically selected when the mouse pointer remains over the item for a few seconds.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#HoverTime|HoverTime]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#ID|ID]]</td>
+<td>Gets or sets the programmatic identifier assigned to the control (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Images|Images]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#IsChild|IsChild]]</td>
+<td>Determines whether a window is a child window or descendant window of a specified parent window (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#LayoutHandle|LayoutHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Left|Left]]</td>
+<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Location|Location]]</td>
+<td>Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Margins|Margins]]</td>
+<td>Returns/sets the space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Name|Name]]</td>
+<td>Returns the name used in code to identify an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#OwnerData|OwnerData]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Parent|Parent]]</td>
+<td>Returns/sets the parent container of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Rows|Rows]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#RowsCount|RowsCount]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#SelectedColumn|SelectedColumn]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#SelectedColumnIndex|SelectedColumnIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#SelectedImages|SelectedImages]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#SelectedRow|SelectedRow]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#SelectedRowIndex|SelectedRowIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#ShowHint|ShowHint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#SingleClickActivate|SingleClickActivate]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Size|Size]]</td>
+<td>Returns/sets the height and width of the control.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#SmallImages|SmallImages]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#SortIndex|SortIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#StateImages|StateImages]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#SubClass|SubClass]]</td>
+<td>Returs/sets a value indicating type is subclass or not (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#TabIndex|TabIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#TabStop|TabStop]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Grid#Tag|Tag]]</td>
+<td>Stores any extra data needed for your program.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Text|Text]]</td>
+<td>Returns/sets the text contained in the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Top|Top]]</td>
+<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Visible|Visible]]</td>
+<td>Returns/sets a value that determines whether an object is visible or hidden (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[Grid#Width|Width]]</td>
+<td>Returns/sets the width of an object.
+</td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -24,6 +328,231 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[Grid#Add|Add]]</td>
+<td>Adds the specified control to the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#AddRange|AddRange]]</td>
+<td>Adds the specified controls range to the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#BringToFront|BringToFront]]</td>
+<td>Brings the control to the front of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#Cells|Cells]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#ClassAncestor|ClassAncestor]]</td>
+<td>Returns ancestor class of control.
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#ClientHeight|ClientHeight]]</td>
+<td>Returns/sets the height of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#ClientToScreen|ClientToScreen]]</td>
+<td>Converts the client-area coordinates of a specified point to screen coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#ClientWidth|ClientWidth]]</td>
+<td>Returns/sets the width of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#ControlByName|ControlByName]]</td>
+<td>Retrieves the Control object from Control name in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#ControlCount|ControlCount]]</td>
+<td>Gets the number of controls in the Control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#CreateWnd|CreateWnd]]</td>
+<td>Creates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#EnsureVisible|EnsureVisible]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#Focused|Focused]]</td>
+<td>Returns a value indicating whether the control has input focus (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#FreeWnd|FreeWnd]]</td>
+<td>Destroys the specified window handle (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#GetBounds|GetBounds]]</td>
+<td>Gets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#GetForm|GetForm]]</td>
+<td>Retrieves the form that the control is on (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#GetTextLength|GetTextLength]]</td>
+<td>Determines the length, in characters, of the text associated with a window (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#GetTopLevel|GetTopLevel]]</td>
+<td>Determines if the control is a top-level control.
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#Hide|Hide]]</td>
+<td>Conceals the control from the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#IndexOf|IndexOf]]</td>
+<td>Retrieves the index of a specified Control object in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#Invalidate|Invalidate]]</td>
+<td>Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#LoadFromFile|LoadFromFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#ProcessMessage|ProcessMessage]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#RecreateWnd|RecreateWnd]]</td>
+<td>Recreates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#Remove|Remove]]</td>
+<td>Removes the specified control from the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#Repaint|Repaint]]</td>
+<td>Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#RequestAlign|RequestAlign]]</td>
+<td>Instructs the parent of a control to reposition the control, enforcing its Align property (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#SaveToFile|SaveToFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Grid#ScreenToClient|ScreenToClient]]</td>
+<td>Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#SelectNextControl|SelectNextControl]]</td>
+<td>Activates the next control (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#SendToBack|SendToBack]]</td>
+<td>Sends the control to the back of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#SetBounds|SetBounds]]</td>
+<td>Sets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#SetFocus|SetFocus]]</td>
+<td>Moves the focus to the specified form or the specified control on the active form (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#SetMargins|SetMargins]]</td>
+<td>Sets the left, top, right, bottom margins for a container control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#Show|Show]]</td>
+<td>Displays the control to the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#TopLevelControl|TopLevelControl]]</td>
+<td>Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#ToString|ToString]]</td>
+<td>Returns a string that represents the current object.
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#Update|Update]]</td>
+<td>Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#UpdateLock|UpdateLock]]</td>
+<td>Disables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#UpdateUnLock|UpdateUnLock]]</td>
+<td>Enables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[Grid#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -35,6 +564,164 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[Grid#OnBeginScroll|OnBeginScroll]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnCacheHint|OnCacheHint]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnCellEdited|OnCellEdited]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnClick|OnClick]]</td>
+<td>Occurs when the control is clicked (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnColumnClick|OnColumnClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnCreate|OnCreate]]</td>
+<td>Occurs when the control is created (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnDblClick|OnDblClick]]</td>
+<td>Occurs when the control is double-clicked (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnDestroy|OnDestroy]]</td>
+<td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnDropFile|OnDropFile]]</td>
+<td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnEndScroll|OnEndScroll]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnGetDispInfo|OnGetDispInfo]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnGotFocus|OnGotFocus]]</td>
+<td>Occurs when the control receives focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnKeyDown|OnKeyDown]]</td>
+<td>Occurs when a key is pressed while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnKeyPress|OnKeyPress]]</td>
+<td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnKeyUp|OnKeyUp]]</td>
+<td>Occurs when a key is released while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnLostFocus|OnLostFocus]]</td>
+<td>Occurs when the control loses focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMessage|OnMessage]]</td>
+<td>Occurs when the window receives a message (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMouseDown|OnMouseDown]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMouseEnter|OnMouseEnter]]</td>
+<td>Occurs when the mouse pointer enters the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMouseHover|OnMouseHover]]</td>
+<td>Occurs when the mouse pointer rests on the control (Windows only).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMouseLeave|OnMouseLeave]]</td>
+<td>Occurs when the mouse pointer leaves the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMouseMove|OnMouseMove]]</td>
+<td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMouseUp|OnMouseUp]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMouseWheel|OnMouseWheel]]</td>
+<td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnMove|OnMove]]</td>
+<td>Occurs when the control is moved (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnPaint|OnPaint]]</td>
+<td>Occurs when the control is redrawn (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnResize|OnResize]]</td>
+<td>Occurs when the control is resized (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnRowActivate|OnRowActivate]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnRowClick|OnRowClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnRowDblClick|OnRowDblClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnRowKeyDown|OnRowKeyDown]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnScroll|OnScroll]]</td>
+<td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
+</td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnSelectedRowChanged|OnSelectedRowChanged]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Grid#OnSelectedRowChanging|OnSelectedRowChanging]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

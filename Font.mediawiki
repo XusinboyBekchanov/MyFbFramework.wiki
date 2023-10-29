@@ -12,6 +12,54 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Font#Bold|Bold]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#CharSet|CharSet]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Color|Color]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Handle|Handle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Italic|Italic]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Name|Name]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Orientation|Orientation]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Size|Size]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#StrikeOut|StrikeOut]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Font#Underline|Underline]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +71,36 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[Font#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Font#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[Font#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Font#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Font#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Font#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +112,10 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[Font#OnCreate|OnCreate]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

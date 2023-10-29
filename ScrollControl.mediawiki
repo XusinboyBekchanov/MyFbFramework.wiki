@@ -12,6 +12,209 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ScrollControl#Align|Align]]</td>
+<td>Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#AllowDrop|AllowDrop]]</td>
+<td>Gets or sets a value indicating whether the control can accept data that the user drags onto it (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Anchor|Anchor]]</td>
+<td>Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#AutoSize|AutoSize]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#BackColor|BackColor]]</td>
+<td>Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#BorderStyle|BorderStyle]]</td>
+<td>Returns/sets the border style for an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Canvas|Canvas]]</td>
+<td>Canvas is all about drawing in a container (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Constraints|Constraints]]</td>
+<td>Specifies the size constraints for the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#ContextMenu|ContextMenu]]</td>
+<td>Returns/sets the PopupMenu associated with this control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#ControlIndex|ControlIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Controls|Controls]]</td>
+<td>Gets the collection of controls contained within the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Cursor|Cursor]]</td>
+<td>Returns/sets the type of mouse pointer displayed when over part of an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#DesignMode|DesignMode]]</td>
+<td>Gets a value that indicates whether the Component is currently in design mode.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#DoubleBuffered|DoubleBuffered]]</td>
+<td>Gets or sets a value indicating whether this control should redraw its surface using a secondary buffer to reduce or prevent flicker (Windows only)
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Enabled|Enabled]]</td>
+<td>Returns/sets a value that determines whether an object can respond to user-generated events (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#ExtraMargins|ExtraMargins]]</td>
+<td>Returns/sets the extra space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Font|Font]]</td>
+<td>Returns a Font object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#ForeColor|ForeColor]]</td>
+<td>Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Grouped|Grouped]]</td>
+<td>Returns/sets the value indicating the first control of a group of controls (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Handle|Handle]]</td>
+<td>Gets the window handle that the control is bound to.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Height|Height]]</td>
+<td>Returns/sets the height of an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#HelpContext|HelpContext]]</td>
+<td>Specifies the default Help file context ID for an object (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Hint|Hint]]</td>
+<td>Returns/sets the text displayed when the mouse is paused over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#ID|ID]]</td>
+<td>Gets or sets the programmatic identifier assigned to the control (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#IsChild|IsChild]]</td>
+<td>Determines whether a window is a child window or descendant window of a specified parent window (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#LayoutHandle|LayoutHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Left|Left]]</td>
+<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Location|Location]]</td>
+<td>Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Margins|Margins]]</td>
+<td>Returns/sets the space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Name|Name]]</td>
+<td>Returns the name used in code to identify an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Parent|Parent]]</td>
+<td>Returns/sets the parent container of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#ShowHint|ShowHint]]</td>
+<td>Returns/sets the value indicating show hint (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Size|Size]]</td>
+<td>Returns/sets the height and width of the control.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#SubClass|SubClass]]</td>
+<td>Returs/sets a value indicating type is subclass or not (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#TabIndex|TabIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#TabStop|TabStop]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Tag|Tag]]</td>
+<td>Stores any extra data needed for your program.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Text|Text]]</td>
+<td>Returns/sets the text contained in the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Top|Top]]</td>
+<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Visible|Visible]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ScrollControl#Width|Width]]</td>
+<td>Returns/sets the width of an object.
+</td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +226,215 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ScrollControl#Add|Add]]</td>
+<td>Adds the specified control to the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#AddRange|AddRange]]</td>
+<td>Adds the specified controls range to the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#BringToFront|BringToFront]]</td>
+<td>Brings the control to the front of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ClassAncestor|ClassAncestor]]</td>
+<td>Returns ancestor class of control.
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ClientHeight|ClientHeight]]</td>
+<td>Returns/sets the height of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ClientToScreen|ClientToScreen]]</td>
+<td>Converts the client-area coordinates of a specified point to screen coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ClientWidth|ClientWidth]]</td>
+<td>Returns/sets the width of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ControlByName|ControlByName]]</td>
+<td>Retrieves the Control object from Control name in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ControlCount|ControlCount]]</td>
+<td>Gets the number of controls in the Control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#CreateWnd|CreateWnd]]</td>
+<td>Creates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#Focused|Focused]]</td>
+<td>Returns a value indicating whether the control has input focus (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#FreeWnd|FreeWnd]]</td>
+<td>Destroys the specified window handle (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#GetBounds|GetBounds]]</td>
+<td>Gets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#GetForm|GetForm]]</td>
+<td>Retrieves the form that the control is on (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#GetTextLength|GetTextLength]]</td>
+<td>Determines the length, in characters, of the text associated with a window (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#GetTopLevel|GetTopLevel]]</td>
+<td>Determines if the control is a top-level control.
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#Hide|Hide]]</td>
+<td>Conceals the control from the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#IndexOf|IndexOf]]</td>
+<td>Retrieves the index of a specified Control object in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#Invalidate|Invalidate]]</td>
+<td>Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ProcessMessage|ProcessMessage]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#RecreateWnd|RecreateWnd]]</td>
+<td>Recreates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#RegisterClass|RegisterClass]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#Remove|Remove]]</td>
+<td>Removes the specified control from the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#Repaint|Repaint]]</td>
+<td>Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#RequestAlign|RequestAlign]]</td>
+<td>Instructs the parent of a control to reposition the control, enforcing its Align property (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ScreenToClient|ScreenToClient]]</td>
+<td>Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#SelectNextControl|SelectNextControl]]</td>
+<td>Activates the next control (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#SendToBack|SendToBack]]</td>
+<td>Sends the control to the back of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#SetBounds|SetBounds]]</td>
+<td>Sets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#SetFocus|SetFocus]]</td>
+<td>Moves the focus to the specified form or the specified control on the active form (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#SetMargins|SetMargins]]</td>
+<td>Sets the left, top, right, bottom margins for a container control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#Show|Show]]</td>
+<td>Displays the control to the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#TopLevelControl|TopLevelControl]]</td>
+<td>Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#ToString|ToString]]</td>
+<td>Returns a string that represents the current object.
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#Update|Update]]</td>
+<td>Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#UpdateLock|UpdateLock]]</td>
+<td>Disables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#UpdateUnLock|UpdateUnLock]]</td>
+<td>Enables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[ScrollControl#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +446,115 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[ScrollControl#OnClick|OnClick]]</td>
+<td>Occurs when the control is clicked (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnCreate|OnCreate]]</td>
+<td>Occurs when the control is created (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnDblClick|OnDblClick]]</td>
+<td>Occurs when the control is double-clicked (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnDestroy|OnDestroy]]</td>
+<td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnDropFile|OnDropFile]]</td>
+<td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnGotFocus|OnGotFocus]]</td>
+<td>Occurs when the control receives focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnKeyDown|OnKeyDown]]</td>
+<td>Occurs when a key is pressed while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnKeyPress|OnKeyPress]]</td>
+<td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnKeyUp|OnKeyUp]]</td>
+<td>Occurs when a key is released while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnLostFocus|OnLostFocus]]</td>
+<td>Occurs when the control loses focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMessage|OnMessage]]</td>
+<td>Occurs when the window receives a message (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMouseDown|OnMouseDown]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMouseEnter|OnMouseEnter]]</td>
+<td>Occurs when the mouse pointer enters the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMouseHover|OnMouseHover]]</td>
+<td>Occurs when the mouse pointer rests on the control (Windows only).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMouseLeave|OnMouseLeave]]</td>
+<td>Occurs when the mouse pointer leaves the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMouseMove|OnMouseMove]]</td>
+<td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMouseUp|OnMouseUp]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMouseWheel|OnMouseWheel]]</td>
+<td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnMove|OnMove]]</td>
+<td>Occurs when the control is moved (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnPaint|OnPaint]]</td>
+<td>Occurs when the control is redrawn (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnResize|OnResize]]</td>
+<td>Occurs when the control is resized (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[ScrollControl#OnScroll|OnScroll]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

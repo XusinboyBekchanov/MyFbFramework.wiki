@@ -12,6 +12,62 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[StatusPanel#Alignment|Alignment]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#Bevel|Bevel]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#Caption|Caption]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#Icon|Icon]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#label|label]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#message_id|message_id]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#Name|Name]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#PanelIndex|PanelIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#RealWidth|RealWidth]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#StatusBarControl|StatusBarControl]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StatusPanel#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +79,36 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[StatusPanel#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StatusPanel#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[StatusPanel#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StatusPanel#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StatusPanel#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StatusPanel#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

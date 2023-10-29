@@ -12,6 +12,22 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[GridDataItems#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataItems#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataItems#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataItems#ParentItem|ParentItem]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +39,42 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[GridDataItems#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataItems#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataItems#Contains|Contains]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataItems#FindByHandle|FindByHandle]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataItems#FindByIterUser_Data|FindByIterUser_Data]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataItems#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataItems#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataItems#Remove|Remove]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataItems#Sort|Sort]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

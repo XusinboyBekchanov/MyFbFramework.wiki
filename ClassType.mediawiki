@@ -12,6 +12,18 @@ Namespace: ClassContainer
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ClassType#ClassAncestor|ClassAncestor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ClassType#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ClassType#ClassProc|ClassProc]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

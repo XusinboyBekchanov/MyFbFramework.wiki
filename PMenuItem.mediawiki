@@ -12,6 +12,116 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[PMenuItem#accelerator_key|accelerator_key]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#accelerator_mods|accelerator_mods]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Box|Box]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Caption|Caption]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Checked|Checked]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Command|Command]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Enabled|Enabled]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Handle|Handle]]</td>
+<td>declare property Menu as HMENU
+declare property Menu(value as HMENU)
+</td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Icon|Icon]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Image|Image]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Label|Label]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#MenuIndex|MenuIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Name|Name]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Owner|Owner]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#ParentMenu|ParentMenu]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#ParentMenuItem|ParentMenuItem]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#RadioItem|RadioItem]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#SubMenu|SubMenu]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Visible|Visible]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PMenuItem#Widget|Widget]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +133,84 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[PMenuItem#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#AddRange|AddRange]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#Click|Click]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#Find|Find]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#MenuItemActivate|MenuItemActivate]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#MenuItemButtonPressEvent|MenuItemButtonPressEvent]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#Remove|Remove]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#SetInfo|SetInfo]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#SetItemInfo|SetItemInfo]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PMenuItem#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +222,10 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[PMenuItem#OnClick|OnClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

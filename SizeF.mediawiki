@@ -12,6 +12,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[SizeF#Height|Height]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[SizeF#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

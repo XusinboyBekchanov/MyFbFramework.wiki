@@ -12,6 +12,14 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Point#X|X]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Point#Y|Y]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

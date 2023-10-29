@@ -12,6 +12,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[POINTF#x|x]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[POINTF#y|y]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

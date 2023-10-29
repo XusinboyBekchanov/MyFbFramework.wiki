@@ -12,6 +12,18 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[TreeListViewColumns#Column|Column]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewColumns#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TreeListViewColumns#Parent|Parent]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +35,26 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[TreeListViewColumns#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewColumns#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewColumns#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewColumns#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[TreeListViewColumns#Remove|Remove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

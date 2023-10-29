@@ -12,6 +12,18 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[GridColumns#Column|Column]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridColumns#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridColumns#Parent|Parent]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +35,26 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[GridColumns#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridColumns#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridColumns#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridColumns#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridColumns#Remove|Remove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

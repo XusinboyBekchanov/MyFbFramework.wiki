@@ -12,6 +12,78 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[PGridRow#BackColor|BackColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#Editable|Editable]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#ForeColor|ForeColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#Indent|Indent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#SelectedImageIndex|SelectedImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#SelectedImageKey|SelectedImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#SmallImageIndex|SmallImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#SmallImageKey|SmallImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#State|State]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#TreeIter|TreeIter]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridRow#Visible|Visible]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +95,52 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[PGridRow#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#ColumnEvents|ColumnEvents]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridRow#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +152,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[PGridRow#OnClick|OnClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[PGridRow#OnDblClick|OnDblClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

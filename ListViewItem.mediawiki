@@ -12,6 +12,74 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ListViewItem#Checked|Checked]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#Indent|Indent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#Selected|Selected]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#SelectedImageIndex|SelectedImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#SelectedImageKey|SelectedImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#SmallImageIndex|SmallImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#SmallImageKey|SmallImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#State|State]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#TreeIter|TreeIter]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewItem#Visible|Visible]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +91,44 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ListViewItem#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewItem#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[ListViewItem#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewItem#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewItem#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewItem#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewItem#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewItem#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +140,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[ListViewItem#OnClick|OnClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[ListViewItem#OnDblClick|OnDblClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

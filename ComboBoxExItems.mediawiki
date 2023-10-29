@@ -12,6 +12,18 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ComboBoxExItems#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ComboBoxExItems#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ComboBoxExItems#Parent|Parent]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +35,30 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ComboBoxExItems#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ComboBoxExItems#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ComboBoxExItems#Contains|Contains]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ComboBoxExItems#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ComboBoxExItems#IndexOfData|IndexOfData]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ComboBoxExItems#Remove|Remove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

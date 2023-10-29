@@ -12,6 +12,14 @@ Namespace: My.Sys
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ClipboardType#Format|Format]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ClipboardType#FormatCount|FormatCount]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +31,38 @@ Namespace: My.Sys
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ClipboardType#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ClipboardType#Close|Close]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ClipboardType#GetAsHandle|GetAsHandle]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ClipboardType#GetAsText|GetAsText]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ClipboardType#HasFormat|HasFormat]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ClipboardType#Open|Open]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ClipboardType#SetAsHandle|SetAsHandle]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ClipboardType#SetAsText|SetAsText]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

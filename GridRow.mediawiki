@@ -12,6 +12,78 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[GridRow#BackColor|BackColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#Editable|Editable]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#ForeColor|ForeColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#Indent|Indent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#SelectedImageIndex|SelectedImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#SelectedImageKey|SelectedImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#SmallImageIndex|SmallImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#SmallImageKey|SmallImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#State|State]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#TreeIter|TreeIter]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridRow#Visible|Visible]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +95,52 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[GridRow#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridRow#ColumnEvents|ColumnEvents]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridRow#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[GridRow#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridRow#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridRow#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridRow#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridRow#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridRow#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridRow#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +152,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[GridRow#OnClick|OnClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[GridRow#OnDblClick|OnDblClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

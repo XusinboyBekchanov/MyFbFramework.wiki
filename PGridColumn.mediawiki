@@ -12,6 +12,62 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[PGridColumn#BackColor|BackColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Column|Column]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Editable|Editable]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#ForeColor|ForeColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Format|Format]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Visible|Visible]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridColumn#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +79,40 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[PGridColumn#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridColumn#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[PGridColumn#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridColumn#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridColumn#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridColumn#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridColumn#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +124,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[PGridColumn#OnClick|OnClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[PGridColumn#OnDblClick|OnDblClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

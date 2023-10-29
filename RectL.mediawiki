@@ -12,6 +12,22 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[RectL#Bottom|Bottom]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RectL#Left|Left]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RectL#Right|Right]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RectL#Top|Top]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

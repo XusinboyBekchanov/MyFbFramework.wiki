@@ -12,6 +12,38 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[StringList#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StringList#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StringList#MatchCase|MatchCase]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StringList#MatchFullWords|MatchFullWords]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StringList#Object|Object]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StringList#Sorted|Sorted]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StringList#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[StringList#Text|Text]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +55,58 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[StringList#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#Contains|Contains]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#ContainsObject|ContainsObject]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#CountOf|CountOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#Exchange|Exchange]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#IndexOfObject|IndexOfObject]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#LoadFromFile|LoadFromFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#Remove|Remove]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#SaveToFile|SaveToFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[StringList#Sort|Sort]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +118,30 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[StringList#OnAdd|OnAdd]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[StringList#OnChange|OnChange]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[StringList#OnClear|OnClear]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[StringList#OnExchange|OnExchange]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[StringList#OnInsert|OnInsert]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[StringList#OnRemove|OnRemove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

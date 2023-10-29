@@ -12,6 +12,98 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ToolButton#ButtonIndex|ButtonIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Caption|Caption]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Checked|Checked]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#CommandID|CommandID]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Ctrl|Ctrl]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#DropDownMenu|DropDownMenu]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Enabled|Enabled]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Height|Height]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Left|Left]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Name|Name]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#ShowHint|ShowHint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#State|State]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Style|Style]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Top|Top]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Visible|Visible]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Widget|Widget]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ToolButton#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +115,36 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ToolButton#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolButton#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[ToolButton#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolButton#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolButton#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ToolButton#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +156,10 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[ToolButton#OnClick|OnClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

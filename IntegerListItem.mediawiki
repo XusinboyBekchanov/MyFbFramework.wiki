@@ -12,6 +12,14 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[IntegerListItem#Object|Object]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[IntegerListItem#Value|Value]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

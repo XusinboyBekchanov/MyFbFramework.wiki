@@ -1,4 +1,8 @@
-<b>WebBrowser</b> - Enables the user to navigate Web pages inside your form.
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''WebBrowser''' - Enables the user to navigate Web pages inside your form.
+
 
 == Properties ==
 <table>
@@ -9,65 +13,205 @@
 </tr>
 </thead>
 <tbody>
-<tr class="even">
-<td>Enabled</td>
-<td>Gets or sets a value (true/false) indicating whether the control can respond to user interaction.</td>
+<tr class="property">
+<td>[[WebBrowser#Align|Align]]</td>
+<td>Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>Focused</td>
-<td>Gets or sets a value (true/false) indicating whether the control has input focus.</td>
+<tr class="property">
+<td>[[WebBrowser#AllowDrop|AllowDrop]]</td>
+<td>Gets or sets a value indicating whether the control can accept data that the user drags onto it (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>Font</td>
-<td>Gets or sets the font for the control. Refer to the Font object.</td>
+<tr class="property">
+<td>[[WebBrowser#Anchor|Anchor]]</td>
+<td>Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>Height</td>
-<td>Gets or sets the height of the control.</td>
+<tr class="property">
+<td>[[WebBrowser#BackColor|BackColor]]</td>
+<td>Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>Handle</td>
-<td>Gets the Windows handle (hwnd) of the control.</td>
+<tr class="property">
+<td>[[WebBrowser#BorderStyle|BorderStyle]]</td>
+<td>Returns/sets the border style for an object (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>Left</td>
-<td>Gets or sets the distance, in pixels, between the left edge of the control and the left edge of its container's client area (normally the form).</td>
+<tr class="property">
+<td>[[WebBrowser#Canvas|Canvas]]</td>
+<td>Canvas is all about drawing in a container (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>Locked</td>
-<td>Gets or sets a value (true/false) indicating whether the control can be moved or resized.</td>
+<tr class="property">
+<td>[[WebBrowser#Constraints|Constraints]]</td>
+<td>Specifies the size constraints for the control (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>Parent</td>
-<td>Gets or sets the parent container of the control.</td>
+<tr class="property">
+<td>[[WebBrowser#ContextMenu|ContextMenu]]</td>
+<td>Returns/sets the PopupMenu associated with this control (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>TabIndex</td>
-<td>Gets or sets the position that the control occupies in the TAB position.</td>
+<tr class="property">
+<td>[[WebBrowser#ControlIndex|ControlIndex]]</td>
+<td></td>
 </tr>
-<tr class="even">
-<td>TabStop</td>
-<td>Gets or sets a value (true/false) indicating whether the user can use the TAB key to give focus to the control.</td>
+<tr class="property">
+<td>[[WebBrowser#Controls|Controls]]</td>
+<td>Gets the collection of controls contained within the control (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>Tag</td>
-<td>Gets or sets user defined text associated with the form.</td>
+<tr class="property">
+<td>[[WebBrowser#Cursor|Cursor]]</td>
+<td>Returns/sets the type of mouse pointer displayed when over part of an object (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>Text</td>
-<td>Gets or sets the text (caption) associated with this form.</td>
+<tr class="property">
+<td>[[WebBrowser#Designer|Designer]]</td>
+<td></td>
 </tr>
-<tr class="odd">
-<td>Top</td>
-<td>Gets or sets the distance, in pixels, between the top edge of the control and the top edge of its container's client area (normally the form).</td>
+<tr class="property">
+<td>[[WebBrowser#DesignMode|DesignMode]]</td>
+<td>Gets a value that indicates whether the Component is currently in design mode.
+</td>
 </tr>
-<tr class="odd">
-<td>Visible</td>
-<td>Gets or sets a value (true/false) indicating whether the control is displayed.</td>
+<tr class="property">
+<td>[[WebBrowser#DoubleBuffered|DoubleBuffered]]</td>
+<td>Gets or sets a value indicating whether this control should redraw its surface using a secondary buffer to reduce or prevent flicker (Windows only)
+</td>
 </tr>
-<tr class="even">
-<td>Width</td>
-<td>Gets or sets the width of the control.</td>
+<tr class="property">
+<td>[[WebBrowser#Enabled|Enabled]]</td>
+<td>Returns/sets a value that determines whether an object can respond to user-generated events (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#ExtraMargins|ExtraMargins]]</td>
+<td>Returns/sets the extra space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Font|Font]]</td>
+<td>Returns a Font object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#ForeColor|ForeColor]]</td>
+<td>Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Grouped|Grouped]]</td>
+<td>Returns/sets the value indicating the first control of a group of controls (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Handle|Handle]]</td>
+<td>Gets the window handle that the control is bound to.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Height|Height]]</td>
+<td>Returns/sets the height of an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#HelpContext|HelpContext]]</td>
+<td>Specifies the default Help file context ID for an object (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Hint|Hint]]</td>
+<td>Returns/sets the text displayed when the mouse is paused over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#ID|ID]]</td>
+<td>Gets or sets the programmatic identifier assigned to the control (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#IsChild|IsChild]]</td>
+<td>Determines whether a window is a child window or descendant window of a specified parent window (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#LayoutHandle|LayoutHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Left|Left]]</td>
+<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Location|Location]]</td>
+<td>Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Margins|Margins]]</td>
+<td>Returns/sets the space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Name|Name]]</td>
+<td>Returns the name used in code to identify an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Parent|Parent]]</td>
+<td>Returns/sets the parent container of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#ShowHint|ShowHint]]</td>
+<td>Returns/sets the value indicating show hint (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Size|Size]]</td>
+<td>Returns/sets the height and width of the control.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#SubClass|SubClass]]</td>
+<td>Returs/sets a value indicating type is subclass or not (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#TabIndex|TabIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#TabStop|TabStop]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Tag|Tag]]</td>
+<td>Stores any extra data needed for your program.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Text|Text]]</td>
+<td>Returns/sets the text contained in the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Top|Top]]</td>
+<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Visible|Visible]]</td>
+<td>Returns/sets a value that determines whether an object is visible or hidden (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[WebBrowser#Width|Width]]</td>
+<td>Returns/sets the width of an object.
+</td>
 </tr>
 </tbody>
 </table>
@@ -80,25 +224,246 @@
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
-<td>Hide</td>
-<td>Conceals the control from the user.</td>
+<tr class="method">
+<td>[[WebBrowser#Add|Add]]</td>
+<td>Adds the specified control to the control collection (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>Refresh</td>
-<td>Forces the form to invalidate its client area and immediately redraw itself and any child controls.</td>
+<tr class="method">
+<td>[[WebBrowser#AddRange|AddRange]]</td>
+<td>Adds the specified controls range to the control collection (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>SelectNextControl</td>
-<td>Moves the input control to the next (True) or previous (False) control in the tab order.</td>
+<tr class="method">
+<td>[[WebBrowser#BringToFront|BringToFront]]</td>
+<td>Brings the control to the front of the z-order (Windows only).
+</td>
 </tr>
-<tr class="even">
-<td>SetBounds</td>
-<td>Sets the bounds of the control to the specified location and size. SetBounds(left, top, width, height).</td>
+<tr class="method">
+<td>[[WebBrowser#ClassAncestor|ClassAncestor]]</td>
+<td>Returns ancestor class of control.
+</td>
 </tr>
-<tr class="odd">
-<td>Show</td>
-<td>Creates and displays the control to the user.</td>
+<tr class="method">
+<td>[[WebBrowser#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ClientHeight|ClientHeight]]</td>
+<td>Returns/sets the height of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ClientToScreen|ClientToScreen]]</td>
+<td>Converts the client-area coordinates of a specified point to screen coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ClientWidth|ClientWidth]]</td>
+<td>Returns/sets the width of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ControlByName|ControlByName]]</td>
+<td>Retrieves the Control object from Control name in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ControlCount|ControlCount]]</td>
+<td>Gets the number of controls in the Control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#CreateWnd|CreateWnd]]</td>
+<td>Creates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Focused|Focused]]</td>
+<td>Returns a value indicating whether the control has input focus (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#FreeWnd|FreeWnd]]</td>
+<td>Destroys the specified window handle (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#GetBody|GetBody]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#GetBounds|GetBounds]]</td>
+<td>Gets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#GetForm|GetForm]]</td>
+<td>Retrieves the form that the control is on (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#GetTextLength|GetTextLength]]</td>
+<td>Determines the length, in characters, of the text associated with a window (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#GetTopLevel|GetTopLevel]]</td>
+<td>Determines if the control is a top-level control.
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#GetURL|GetURL]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#GoBack|GoBack]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#GoForward|GoForward]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Hide|Hide]]</td>
+<td>Conceals the control from the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#IndexOf|IndexOf]]</td>
+<td>Retrieves the index of a specified Control object in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Invalidate|Invalidate]]</td>
+<td>Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Navigate|Navigate]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ProcessMessage|ProcessMessage]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#RecreateWnd|RecreateWnd]]</td>
+<td>Recreates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Refresh|Refresh]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Remove|Remove]]</td>
+<td>Removes the specified control from the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Repaint|Repaint]]</td>
+<td>Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#RequestAlign|RequestAlign]]</td>
+<td>Instructs the parent of a control to reposition the control, enforcing its Align property (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ScreenToClient|ScreenToClient]]</td>
+<td>Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#SelectNextControl|SelectNextControl]]</td>
+<td>Activates the next control (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#SendToBack|SendToBack]]</td>
+<td>Sends the control to the back of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#SetBody|SetBody]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#SetBounds|SetBounds]]</td>
+<td>Sets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#SetFocus|SetFocus]]</td>
+<td>Moves the focus to the specified form or the specified control on the active form (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#SetMargins|SetMargins]]</td>
+<td>Sets the left, top, right, bottom margins for a container control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Show|Show]]</td>
+<td>Displays the control to the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#State|State]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Stop|Stop]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#TopLevelControl|TopLevelControl]]</td>
+<td>Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#ToString|ToString]]</td>
+<td>Returns a string that represents the current object.
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#Update|Update]]</td>
+<td>Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#UpdateLock|UpdateLock]]</td>
+<td>Disables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#UpdateUnLock|UpdateUnLock]]</td>
+<td>Enables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[WebBrowser#WriteProperty|WriteProperty]]</td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -111,54 +476,116 @@
 </tr>
 </thead>
 <tbody>
-<tr class="even">
-<td>OnClick</td>
-<td>Occurs when the client area of the control is clicked.</td>
+<tr class="event">
+<td>[[WebBrowser#OnClick|OnClick]]</td>
+<td>Occurs when the control is clicked (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>OnDestroy</td>
-<td>Occurs immediately before the control is about to be destroyed and all resources associated with it released.</td>
+<tr class="event">
+<td>[[WebBrowser#OnCreate|OnCreate]]</td>
+<td>Occurs when the control is created (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>OnGotFocus</td>
-<td>Occurs when the control receives focus.</td>
+<tr class="event">
+<td>[[WebBrowser#OnDblClick|OnDblClick]]</td>
+<td>Occurs when the control is double-clicked (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>OnLostFocus</td>
-<td>Occurs when the control loses focus.</td>
+<tr class="event">
+<td>[[WebBrowser#OnDestroy|OnDestroy]]</td>
+<td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>OnKeyDown</td>
-<td>Occurs when a key is pressed while the control has focus.</td>
+<tr class="event">
+<td>[[WebBrowser#OnDropFile|OnDropFile]]</td>
+<td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>OnKeyPress</td>
-<td>Occurs when a character, space or backspace key is pressed while the control has focus.</td>
+<tr class="event">
+<td>[[WebBrowser#OnGotFocus|OnGotFocus]]</td>
+<td>Occurs when the control receives focus (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>OnKeyUp</td>
-<td>Occurs when a key is released while the control has focus.</td>
+<tr class="event">
+<td>[[WebBrowser#OnKeyDown|OnKeyDown]]</td>
+<td>Occurs when a key is pressed while the control has focus (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>OnDblClick</td>
-<td>Occurs when the control is double clicked by the mouse.</td>
+<tr class="event">
+<td>[[WebBrowser#OnKeyPress|OnKeyPress]]</td>
+<td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>OnMouseDown</td>
-<td>Occurs when the mouse pointer is over the control and a mouse button is pressed.</td>
+<tr class="event">
+<td>[[WebBrowser#OnKeyUp|OnKeyUp]]</td>
+<td>Occurs when a key is released while the control has focus (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>OnMouseLeave</td>
-<td>Occurs when the mouse pointer leaves the control.</td>
+<tr class="event">
+<td>[[WebBrowser#OnLostFocus|OnLostFocus]]</td>
+<td>Occurs when the control loses focus (Windows, Linux).
+</td>
 </tr>
-<tr class="odd">
-<td>OnMouseMove</td>
-<td>Occurs when the mouse pointer is moved over the control.</td>
+<tr class="event">
+<td>[[WebBrowser#OnMessage|OnMessage]]</td>
+<td>Occurs when the window receives a message (Windows, Linux).
+</td>
 </tr>
-<tr class="even">
-<td>OnMouseUp</td>
-<td>Occurs when the mouse pointer is over the control and a mouse button is released.</td>
+<tr class="event">
+<td>[[WebBrowser#OnMouseDown|OnMouseDown]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnMouseEnter|OnMouseEnter]]</td>
+<td>Occurs when the mouse pointer enters the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnMouseHover|OnMouseHover]]</td>
+<td>Occurs when the mouse pointer rests on the control (Windows only).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnMouseLeave|OnMouseLeave]]</td>
+<td>Occurs when the mouse pointer leaves the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnMouseMove|OnMouseMove]]</td>
+<td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnMouseUp|OnMouseUp]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnMouseWheel|OnMouseWheel]]</td>
+<td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnMove|OnMove]]</td>
+<td>Occurs when the control is moved (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnPaint|OnPaint]]</td>
+<td>Occurs when the control is redrawn (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnResize|OnResize]]</td>
+<td>Occurs when the control is resized (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[WebBrowser#OnScroll|OnScroll]]</td>
+<td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
+</td>
 </tr>
 </tbody>
 </table>
-== See also ==
+

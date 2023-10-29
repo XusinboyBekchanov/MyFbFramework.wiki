@@ -12,6 +12,26 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[UStr#Length|Length]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[UStr#m_BufferLen|m_BufferLen]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[UStr#m_BytesCount|m_BytesCount]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[UStr#m_Data|m_Data]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[UStr#m_Length|m_Length]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +43,54 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[UStr#AppendBuffer|AppendBuffer]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#Contains|Contains]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#EndsWith|EndsWith]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#Resize|Resize]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#StartsWith|StartsWith]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#SubString|SubString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#ToLower|ToLower]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#ToUpper|ToUpper]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#TrimAll|TrimAll]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#TrimEnd|TrimEnd]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#TrimStart|TrimStart]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[UStr#vptr|vptr]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

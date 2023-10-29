@@ -12,6 +12,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ReBarBandCollection#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBandCollection#Parent|Parent]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +31,34 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ReBarBandCollection#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBandCollection#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBandCollection#Contains|Contains]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBandCollection#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBandCollection#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBandCollection#Move|Move]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBandCollection#Remove|Remove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

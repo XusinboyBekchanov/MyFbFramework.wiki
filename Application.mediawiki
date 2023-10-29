@@ -12,6 +12,82 @@ Namespace: My
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Application#ActiveForm|ActiveForm]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#ActiveMDIChild|ActiveMDIChild]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#ControlCount|ControlCount]]</td>
+<td>  Declare Property HintColor As Integer
+  Declare Property HintColor(value As Integer)
+  Declare Property HintPause As Integer
+  Declare Property HintPause (value As Integer)
+  Declare Property HintShortPause As Integer
+  Declare Property HintShortPause(value As Integer)
+  Declare Property HintHidePause As Integer
+  Declare Property HintHidePause(value As Integer)
+</td>
+</tr>
+<tr class="property">
+<td>[[Application#Controls|Controls]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#DarkMode|DarkMode]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#ExeName|ExeName]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#FileName|FileName]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#Fonts|Fonts]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#Forms|Forms]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#HelpFile|HelpFile]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#Icon|Icon]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#Instance|Instance]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#MainForm|MainForm]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#MouseX|MouseX]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#MouseY|MouseY]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Application#Title|Title]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +99,84 @@ Namespace: My
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[Application#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#DoEvents|DoEvents]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#FindControl|FindControl]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#FormCount|FormCount]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[Application#GetVerInfo|GetVerInfo]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#HelpCommand|HelpCommand]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#HelpContext|HelpContext]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#HelpJump|HelpJump]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#IndexOfControl|IndexOfControl]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#IndexOfForm|IndexOfForm]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#Run|Run]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#Terminate|Terminate]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#Version|Version]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Application#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +188,14 @@ Namespace: My
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[Application#OnMessage|OnMessage]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[Application#OnMouseMove|OnMouseMove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

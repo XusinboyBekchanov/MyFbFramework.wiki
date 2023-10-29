@@ -12,6 +12,18 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ListViewColumns#Column|Column]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumns#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumns#Parent|Parent]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +35,26 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ListViewColumns#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumns#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumns#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumns#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumns#Remove|Remove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

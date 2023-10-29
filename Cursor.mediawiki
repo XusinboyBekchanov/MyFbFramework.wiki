@@ -12,6 +12,38 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Cursor#Ctrl|Ctrl]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Cursor#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Cursor#Graphic|Graphic]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Cursor#Handle|Handle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Cursor#Height|Height]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Cursor#HotSpotX|HotSpotX]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Cursor#HotSpotY|HotSpotY]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Cursor#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +55,56 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[Cursor#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[Cursor#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#LoadFromFile|LoadFromFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#LoadFromResourceID|LoadFromResourceID]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#LoadFromResourceName|LoadFromResourceName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#SaveToFile|SaveToFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#ToBitmap|ToBitmap]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[Cursor#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +116,10 @@ Namespace: My.Sys.Drawing
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[Cursor#Changed|Changed]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

@@ -12,6 +12,78 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[GridDataColumn#Column|Column]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#ColWidth|ColWidth]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#ControlType|ControlType]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#DataType|DataType]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Editable|Editable]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Format|Format]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#FormatHeader|FormatHeader]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#GridEditComboItem|GridEditComboItem]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Locked|Locked]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#MuiltLine|MuiltLine]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#SortOrder|SortOrder]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[GridDataColumn#Visible|Visible]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +95,40 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[GridDataColumn#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataColumn#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[GridDataColumn#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataColumn#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataColumn#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataColumn#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[GridDataColumn#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

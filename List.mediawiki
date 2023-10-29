@@ -12,6 +12,18 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[List#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[List#Item|Item]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[List#Items|Items]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +35,38 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[List#Add|Add]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[List#ChangeIndex|ChangeIndex]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[List#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[List#Contains|Contains]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[List#Exchange|Exchange]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[List#IndexOf|IndexOf]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[List#Insert|Insert]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[List#Remove|Remove]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

@@ -13,6 +13,388 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[RichTextBox#Align|Align]]</td>
+<td>Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Alignment|Alignment]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#AllowDrop|AllowDrop]]</td>
+<td>Gets or sets a value indicating whether the control can accept data that the user drags onto it (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Anchor|Anchor]]</td>
+<td>Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#BackColor|BackColor]]</td>
+<td>Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#BorderStyle|BorderStyle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Canvas|Canvas]]</td>
+<td>Canvas is all about drawing in a container (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#CaretPos|CaretPos]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#CharCase|CharCase]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Constraints|Constraints]]</td>
+<td>Specifies the size constraints for the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#ContextMenu|ContextMenu]]</td>
+<td>Returns/sets the PopupMenu associated with this control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#ControlIndex|ControlIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Controls|Controls]]</td>
+<td>Gets the collection of controls contained within the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Ctl3D|Ctl3D]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Cursor|Cursor]]</td>
+<td>Returns/sets the type of mouse pointer displayed when over part of an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#DesignMode|DesignMode]]</td>
+<td>Gets a value that indicates whether the Component is currently in design mode.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#DoubleBuffered|DoubleBuffered]]</td>
+<td>Gets or sets a value indicating whether this control should redraw its surface using a secondary buffer to reduce or prevent flicker (Windows only)
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#EditStyle|EditStyle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Enabled|Enabled]]</td>
+<td>Returns/sets a value that determines whether an object can respond to user-generated events (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#ExtraMargins|ExtraMargins]]</td>
+<td>Returns/sets the extra space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Font|Font]]</td>
+<td>Returns a Font object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#ForeColor|ForeColor]]</td>
+<td>Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Grouped|Grouped]]</td>
+<td>Returns/sets the value indicating the first control of a group of controls (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Handle|Handle]]</td>
+<td>Gets the window handle that the control is bound to.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Height|Height]]</td>
+<td>Returns/sets the height of an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#HelpContext|HelpContext]]</td>
+<td>Specifies the default Help file context ID for an object (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#HideSelection|HideSelection]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Hint|Hint]]</td>
+<td>Returns/sets the text displayed when the mouse is paused over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#ID|ID]]</td>
+<td>Gets or sets the programmatic identifier assigned to the control (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#IsChild|IsChild]]</td>
+<td>Determines whether a window is a child window or descendant window of a specified parent window (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#LayoutHandle|LayoutHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Left|Left]]</td>
+<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#LeftMargin|LeftMargin]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Lines|Lines]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Location|Location]]</td>
+<td>Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Margins|Margins]]</td>
+<td>Returns/sets the space between controls.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#MaskChar|MaskChar]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Masked|Masked]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#MaxLength|MaxLength]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Modified|Modified]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Multiline|Multiline]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Name|Name]]</td>
+<td>Returns the name used in code to identify an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#NumbersOnly|NumbersOnly]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#OEMConvert|OEMConvert]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Parent|Parent]]</td>
+<td>Returns/sets the parent container of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#ReadOnly|ReadOnly]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#RightMargin|RightMargin]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#ScrollBars|ScrollBars]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelAlignment|SelAlignment]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelBackColor|SelBackColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelBold|SelBold]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelBullet|SelBullet]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelCharOffset|SelCharOffset]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelCharSet|SelCharSet]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelColor|SelColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelEnd|SelEnd]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelFontName|SelFontName]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelFontSize|SelFontSize]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelHangingIndent|SelHangingIndent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelIndent|SelIndent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelItalic|SelItalic]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelLength|SelLength]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelProtected|SelProtected]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelRightIndent|SelRightIndent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelStart|SelStart]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelStrikeout|SelStrikeout]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelTabCount|SelTabCount]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelTabs|SelTabs]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelText|SelText]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SelUnderline|SelUnderline]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#ShowHint|ShowHint]]</td>
+<td>Returns/sets the value indicating show hint (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Size|Size]]</td>
+<td>Returns/sets the height and width of the control.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#SubClass|SubClass]]</td>
+<td>Returs/sets a value indicating type is subclass or not (Windows only).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#TabIndex|TabIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#TabStop|TabStop]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Tag|Tag]]</td>
+<td>Stores any extra data needed for your program.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#TextRTF|TextRTF]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Top|Top]]</td>
+<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#TopLine|TopLine]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Visible|Visible]]</td>
+<td>Returns/sets a value that determines whether an object is visible or hidden (Windows, Linux).
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#WantReturn|WantReturn]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#WantTab|WantTab]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Width|Width]]</td>
+<td>Returns/sets the width of an object.
+</td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#WordWraps|WordWraps]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[RichTextBox#Zoom|Zoom]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -24,6 +406,339 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[RichTextBox#Add|Add]]</td>
+<td>Adds the specified control to the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#AddImage|AddImage]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#AddImageFromFile|AddImageFromFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#AddLine|AddLine]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#AddRange|AddRange]]</td>
+<td>Adds the specified controls range to the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#BottomLine|BottomLine]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#BringToFront|BringToFront]]</td>
+<td>Brings the control to the front of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#CanRedo|CanRedo]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#CanUndo|CanUndo]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ClassAncestor|ClassAncestor]]</td>
+<td>Returns ancestor class of control.
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Clear|Clear]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ClearUndo|ClearUndo]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ClientHeight|ClientHeight]]</td>
+<td>Returns/sets the height of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ClientToScreen|ClientToScreen]]</td>
+<td>Converts the client-area coordinates of a specified point to screen coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ClientWidth|ClientWidth]]</td>
+<td>Returns/sets the width of the client area of the control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ControlByName|ControlByName]]</td>
+<td>Retrieves the Control object from Control name in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ControlCount|ControlCount]]</td>
+<td>Gets the number of controls in the Control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#CopyToClipboard|CopyToClipboard]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#CreateWnd|CreateWnd]]</td>
+<td>Creates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#CutToClipboard|CutToClipboard]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Find|Find]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#FindNext|FindNext]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#FindPrev|FindPrev]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Focused|Focused]]</td>
+<td>Returns a value indicating whether the control has input focus (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#FreeWnd|FreeWnd]]</td>
+<td>Destroys the specified window handle (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetBounds|GetBounds]]</td>
+<td>Gets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetCharIndexFromLine|GetCharIndexFromLine]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetCharIndexFromPos|GetCharIndexFromPos]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetForm|GetForm]]</td>
+<td>Retrieves the form that the control is on (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetLineFromCharIndex|GetLineFromCharIndex]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetLineLength|GetLineLength]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetSel|GetSel]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetTextLength|GetTextLength]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetTextRange|GetTextRange]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#GetTopLevel|GetTopLevel]]</td>
+<td>Determines if the control is a top-level control.
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Hide|Hide]]</td>
+<td>Conceals the control from the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#IndexOf|IndexOf]]</td>
+<td>Retrieves the index of a specified Control object in the collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#InputFilter|InputFilter]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#InsertLine|InsertLine]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Invalidate|Invalidate]]</td>
+<td>Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#LinesCount|LinesCount]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#LoadFromFile|LoadFromFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#PasteFromClipboard|PasteFromClipboard]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ProcessMessage|ProcessMessage]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#RecreateWnd|RecreateWnd]]</td>
+<td>Recreates the window (Windows only)
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Redo|Redo]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Remove|Remove]]</td>
+<td>Removes the specified control from the control collection (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#RemoveLine|RemoveLine]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Repaint|Repaint]]</td>
+<td>Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#RequestAlign|RequestAlign]]</td>
+<td>Instructs the parent of a control to reposition the control, enforcing its Align property (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SaveToFile|SaveToFile]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ScreenToClient|ScreenToClient]]</td>
+<td>Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ScrollToCaret|ScrollToCaret]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SelectAll|SelectAll]]</td>
+<td>Declare Sub Delete
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SelectNextControl|SelectNextControl]]</td>
+<td>Activates the next control (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SelPrint|SelPrint]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SendToBack|SendToBack]]</td>
+<td>Sends the control to the back of the z-order (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SetBounds|SetBounds]]</td>
+<td>Sets the bounds of the control to the specified location and size.
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SetFocus|SetFocus]]</td>
+<td>Moves the focus to the specified form or the specified control on the active form (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SetMargins|SetMargins]]</td>
+<td>Sets the left, top, right, bottom margins for a container control (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#SetSel|SetSel]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Show|Show]]</td>
+<td>Displays the control to the user (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#TopLevelControl|TopLevelControl]]</td>
+<td>Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#ToString|ToString]]</td>
+<td>Returns a string that represents the current object.
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Undo|Undo]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#Update|Update]]</td>
+<td>Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#UpdateLock|UpdateLock]]</td>
+<td>Disables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#UpdateUnLock|UpdateUnLock]]</td>
+<td>Enables drawing in the specified window (Windows only).
+</td>
+</tr>
+<tr class="method">
+<td>[[RichTextBox#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -35,6 +750,149 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[RichTextBox#OnActivate|OnActivate]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnChange|OnChange]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnClick|OnClick]]</td>
+<td>Occurs when the control is clicked (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnCopy|OnCopy]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnCreate|OnCreate]]</td>
+<td>Occurs when the control is created (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnCut|OnCut]]</td>
+<td>OnHScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
+OnVScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnDblClick|OnDblClick]]</td>
+<td>Occurs when the control is double-clicked (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnDestroy|OnDestroy]]</td>
+<td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnDropFile|OnDropFile]]</td>
+<td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnGotFocus|OnGotFocus]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnKeyDown|OnKeyDown]]</td>
+<td>Occurs when a key is pressed while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnKeyPress|OnKeyPress]]</td>
+<td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnKeyUp|OnKeyUp]]</td>
+<td>Occurs when a key is released while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnLostFocus|OnLostFocus]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMessage|OnMessage]]</td>
+<td>Occurs when the window receives a message (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMouseDown|OnMouseDown]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMouseEnter|OnMouseEnter]]</td>
+<td>Occurs when the mouse pointer enters the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMouseHover|OnMouseHover]]</td>
+<td>Occurs when the mouse pointer rests on the control (Windows only).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMouseLeave|OnMouseLeave]]</td>
+<td>Occurs when the mouse pointer leaves the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMouseMove|OnMouseMove]]</td>
+<td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMouseUp|OnMouseUp]]</td>
+<td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMouseWheel|OnMouseWheel]]</td>
+<td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnMove|OnMove]]</td>
+<td>Occurs when the control is moved (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnPaint|OnPaint]]</td>
+<td>Occurs when the control is redrawn (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnPaste|OnPaste]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnProtectChange|OnProtectChange]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnResize|OnResize]]</td>
+<td>Occurs when the control is resized (Windows, Linux).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnScroll|OnScroll]]</td>
+<td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
+</td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnSelChange|OnSelChange]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[RichTextBox#OnUpdate|OnUpdate]]</td>
+<td>Raises the Update event.
+</td>
+</tr>
 </tbody>
 </table>
 

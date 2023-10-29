@@ -12,6 +12,106 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ReBarBand#Break|Break]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Caption|Caption]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Child|Child]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#ChildEdge|ChildEdge]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#FixedBitmap|FixedBitmap]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#FixedSize|FixedSize]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#GripperStyle|GripperStyle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Height|Height]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#IdealWidth|IdealWidth]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Image|Image]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Left|Left]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#MinHeight|MinHeight]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#MinWidth|MinWidth]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#RequestedWidth|RequestedWidth]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#TitleVisible|TitleVisible]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Top|Top]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#TopAlign|TopAlign]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#UseChevron|UseChevron]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Visible|Visible]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ReBarBand#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +123,52 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ReBarBand#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#GetRect|GetRect]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#Maximize|Maximize]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#Minimize|Minimize]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#Update|Update]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ReBarBand#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

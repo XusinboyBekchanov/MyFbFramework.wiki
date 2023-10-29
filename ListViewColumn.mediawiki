@@ -12,6 +12,50 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[ListViewColumn#Column|Column]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Editable|Editable]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Format|Format]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Visible|Visible]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[ListViewColumn#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +67,40 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[ListViewColumn#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumn#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumn#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumn#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumn#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumn#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[ListViewColumn#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==
@@ -34,6 +112,14 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="event">
+<td>[[ListViewColumn#OnClick|OnClick]]</td>
+<td></td>
+</tr>
+<tr class="event">
+<td>[[ListViewColumn#OnDblClick|OnDblClick]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

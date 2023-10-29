@@ -12,6 +12,70 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[HeaderSection#Alignment|Alignment]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#AllocatedWidth|AllocatedWidth]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#BoxHandle|BoxHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#ButtonHandle|ButtonHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#Caption|Caption]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#Handle|Handle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#HeaderControl|HeaderControl]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#ImageHandle|ImageHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#LabelHandle|LabelHandle]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#Resizable|Resizable]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#Style|Style]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[HeaderSection#Width|Width]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +87,36 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[HeaderSection#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[HeaderSection#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[HeaderSection#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[HeaderSection#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[HeaderSection#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[HeaderSection#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

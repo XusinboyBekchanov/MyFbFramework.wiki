@@ -12,6 +12,58 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[Message#Captured|Captured]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#Event|Event]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#hWnd|hWnd]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#lParam|lParam]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#lParamHi|lParamHi]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#lParamLo|lParamLo]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#Msg|Msg]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#Result|Result]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#Sender|Sender]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#widget|widget]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#wParam|wParam]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#wParamHi|wParamHi]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[Message#wParamLo|wParamLo]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==

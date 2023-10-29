@@ -12,6 +12,90 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[PGridDataItem#BackColor|BackColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Designer|Designer]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#ForeColor|ForeColor]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#HANDLE|HANDLE]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Hint|Hint]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#ImageIndex|ImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#ImageKey|ImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Indent|Indent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Items|Items]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Locked|Locked]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Parent|Parent]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#ParentItem|ParentItem]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#SelectedImageIndex|SelectedImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#SelectedImageKey|SelectedImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#SmallImageIndex|SmallImageIndex]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#SmallImageKey|SmallImageKey]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#State|State]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Tag|Tag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Text|Text]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#TreeIter|TreeIter]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[PGridDataItem#Visible|Visible]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +107,60 @@ Namespace: My.Sys.Forms
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[PGridDataItem#ClassName|ClassName]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#Collapse|Collapse]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#Expand|Expand]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#FullTypeName|FullTypeName]]</td>
+<td> Function to get any typename in the inheritance up hierarchy
+ of the type of an instance (address: 'po') compatible with the built-in 'Object'
+
+ ('baseIndex =  0' to get the typename of the instance)
+ ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
+ ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
+</td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#GetItemIndex|GetItemIndex]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#Index|Index]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#IsEmpty|IsEmpty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#IsExpanded|IsExpanded]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#ReadProperty|ReadProperty]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#SelectItem|SelectItem]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#ToString|ToString]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[PGridDataItem#WriteProperty|WriteProperty]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

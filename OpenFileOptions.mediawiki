@@ -12,6 +12,14 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[OpenFileOptions#Count|Count]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[OpenFileOptions#Options|Options]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -23,6 +31,14 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="method">
+<td>[[OpenFileOptions#Exclude|Exclude]]</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>[[OpenFileOptions#Include|Include]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Events ==

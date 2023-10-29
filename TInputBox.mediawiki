@@ -12,6 +12,66 @@ Namespace:
 </tr>
 </thead>
 <tbody>
+<tr class="property">
+<td>[[TInputBox#dialog|dialog]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#dm|dm]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#entry|entry]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#flag|flag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#font|font]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#font1|font1]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#hWnd|hWnd]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#hwnd1|hwnd1]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#hwnd2|hwnd2]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#hwnd3|hwnd3]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#iFlag|iFlag]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#mess|mess]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#msg|msg]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#size|size]]</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>[[TInputBox#sText|sText]]</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
