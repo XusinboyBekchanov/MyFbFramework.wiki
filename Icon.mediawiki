@@ -109,7 +109,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Icon#Changed|Changed]]</td>
+<td>[[Icon.Changed|Changed]]</td>
 <td></td>
 </tr>
 </tbody>

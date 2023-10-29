@@ -93,7 +93,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Pen#OnCreate|OnCreate]]</td>
+<td>[[Pen.OnCreate|OnCreate]]</td>
 <td></td>
 </tr>
 </tbody>

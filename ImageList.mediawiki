@@ -248,7 +248,7 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[ImageList#OnChange|OnChange]]</td>
+<td>[[ImageList.OnChange|OnChange]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -119,27 +119,27 @@ Namespace:
 </thead>
 <tbody>
 <tr class="event">
-<td>[[WStringList#OnAdd|OnAdd]]</td>
+<td>[[WStringList.OnAdd|OnAdd]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[WStringList#OnChange|OnChange]]</td>
+<td>[[WStringList.OnChange|OnChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[WStringList#OnClear|OnClear]]</td>
+<td>[[WStringList.OnClear|OnClear]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[WStringList#OnExchange|OnExchange]]</td>
+<td>[[WStringList.OnExchange|OnExchange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[WStringList#OnInsert|OnInsert]]</td>
+<td>[[WStringList.OnInsert|OnInsert]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[WStringList#OnRemove|OnRemove]]</td>
+<td>[[WStringList.OnRemove|OnRemove]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -547,142 +547,142 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[ComboBoxEdit#OnActivate|OnActivate]]</td>
+<td>[[ComboBoxEdit.OnActivate|OnActivate]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnChange|OnChange]]</td>
+<td>[[ComboBoxEdit.OnChange|OnChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnClick|OnClick]]</td>
+<td>[[Control.OnClick|OnClick]]</td>
 <td>Occurs when the control is clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnCloseUp|OnCloseUp]]</td>
+<td>[[ComboBoxEdit.OnCloseUp|OnCloseUp]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnCreate|OnCreate]]</td>
+<td>[[Control.OnCreate|OnCreate]]</td>
 <td>Occurs when the control is created (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnDblClick|OnDblClick]]</td>
+<td>[[Control.OnDblClick|OnDblClick]]</td>
 <td>Occurs when the control is double-clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnDestroy|OnDestroy]]</td>
+<td>[[Control.OnDestroy|OnDestroy]]</td>
 <td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnDrawItem|OnDrawItem]]</td>
+<td>[[ComboBoxEdit.OnDrawItem|OnDrawItem]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnDropDown|OnDropDown]]</td>
+<td>[[ComboBoxEdit.OnDropDown|OnDropDown]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnDropFile|OnDropFile]]</td>
+<td>[[Control.OnDropFile|OnDropFile]]</td>
 <td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnGotFocus|OnGotFocus]]</td>
+<td>[[Control.OnGotFocus|OnGotFocus]]</td>
 <td>Occurs when the control receives focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnKeyDown|OnKeyDown]]</td>
+<td>[[ComboBoxEdit.OnKeyDown|OnKeyDown]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnKeyPress|OnKeyPress]]</td>
+<td>[[ComboBoxEdit.OnKeyPress|OnKeyPress]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnKeyUp|OnKeyUp]]</td>
+<td>[[ComboBoxEdit.OnKeyUp|OnKeyUp]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnLostFocus|OnLostFocus]]</td>
+<td>[[Control.OnLostFocus|OnLostFocus]]</td>
 <td>Occurs when the control loses focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMeasureItem|OnMeasureItem]]</td>
+<td>[[ComboBoxEdit.OnMeasureItem|OnMeasureItem]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMessage|OnMessage]]</td>
+<td>[[Control.OnMessage|OnMessage]]</td>
 <td>Occurs when the window receives a message (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMouseDown|OnMouseDown]]</td>
+<td>[[Control.OnMouseDown|OnMouseDown]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMouseEnter|OnMouseEnter]]</td>
+<td>[[Control.OnMouseEnter|OnMouseEnter]]</td>
 <td>Occurs when the mouse pointer enters the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMouseHover|OnMouseHover]]</td>
+<td>[[Control.OnMouseHover|OnMouseHover]]</td>
 <td>Occurs when the mouse pointer rests on the control (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMouseLeave|OnMouseLeave]]</td>
+<td>[[Control.OnMouseLeave|OnMouseLeave]]</td>
 <td>Occurs when the mouse pointer leaves the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMouseMove|OnMouseMove]]</td>
+<td>[[Control.OnMouseMove|OnMouseMove]]</td>
 <td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMouseUp|OnMouseUp]]</td>
+<td>[[Control.OnMouseUp|OnMouseUp]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMouseWheel|OnMouseWheel]]</td>
+<td>[[Control.OnMouseWheel|OnMouseWheel]]</td>
 <td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnMove|OnMove]]</td>
+<td>[[Control.OnMove|OnMove]]</td>
 <td>Occurs when the control is moved (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnPaint|OnPaint]]</td>
+<td>[[Control.OnPaint|OnPaint]]</td>
 <td>Occurs when the control is redrawn (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnResize|OnResize]]</td>
+<td>[[Control.OnResize|OnResize]]</td>
 <td>Occurs when the control is resized (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnScroll|OnScroll]]</td>
+<td>[[Control.OnScroll|OnScroll]]</td>
 <td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnSelectCanceled|OnSelectCanceled]]</td>
+<td>[[ComboBoxEdit.OnSelectCanceled|OnSelectCanceled]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ComboBoxEdit#OnSelected|OnSelected]]</td>
+<td>[[ComboBoxEdit.OnSelected|OnSelected]]</td>
 <td></td>
 </tr>
 </tbody>

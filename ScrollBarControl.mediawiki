@@ -465,112 +465,112 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[ScrollBarControl#OnClick|OnClick]]</td>
+<td>[[Control.OnClick|OnClick]]</td>
 <td>Occurs when the control is clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnCreate|OnCreate]]</td>
+<td>[[Control.OnCreate|OnCreate]]</td>
 <td>Occurs when the control is created (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnDblClick|OnDblClick]]</td>
+<td>[[Control.OnDblClick|OnDblClick]]</td>
 <td>Occurs when the control is double-clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnDestroy|OnDestroy]]</td>
+<td>[[Control.OnDestroy|OnDestroy]]</td>
 <td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnDropFile|OnDropFile]]</td>
+<td>[[Control.OnDropFile|OnDropFile]]</td>
 <td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnGotFocus|OnGotFocus]]</td>
+<td>[[Control.OnGotFocus|OnGotFocus]]</td>
 <td>Occurs when the control receives focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnKeyDown|OnKeyDown]]</td>
+<td>[[Control.OnKeyDown|OnKeyDown]]</td>
 <td>Occurs when a key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnKeyPress|OnKeyPress]]</td>
+<td>[[Control.OnKeyPress|OnKeyPress]]</td>
 <td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnKeyUp|OnKeyUp]]</td>
+<td>[[Control.OnKeyUp|OnKeyUp]]</td>
 <td>Occurs when a key is released while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnLostFocus|OnLostFocus]]</td>
+<td>[[Control.OnLostFocus|OnLostFocus]]</td>
 <td>Occurs when the control loses focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMessage|OnMessage]]</td>
+<td>[[Control.OnMessage|OnMessage]]</td>
 <td>Occurs when the window receives a message (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMouseDown|OnMouseDown]]</td>
+<td>[[Control.OnMouseDown|OnMouseDown]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMouseEnter|OnMouseEnter]]</td>
+<td>[[Control.OnMouseEnter|OnMouseEnter]]</td>
 <td>Occurs when the mouse pointer enters the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMouseHover|OnMouseHover]]</td>
+<td>[[Control.OnMouseHover|OnMouseHover]]</td>
 <td>Occurs when the mouse pointer rests on the control (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMouseLeave|OnMouseLeave]]</td>
+<td>[[Control.OnMouseLeave|OnMouseLeave]]</td>
 <td>Occurs when the mouse pointer leaves the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMouseMove|OnMouseMove]]</td>
+<td>[[Control.OnMouseMove|OnMouseMove]]</td>
 <td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMouseUp|OnMouseUp]]</td>
+<td>[[Control.OnMouseUp|OnMouseUp]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMouseWheel|OnMouseWheel]]</td>
+<td>[[Control.OnMouseWheel|OnMouseWheel]]</td>
 <td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnMove|OnMove]]</td>
+<td>[[Control.OnMove|OnMove]]</td>
 <td>Occurs when the control is moved (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnPaint|OnPaint]]</td>
+<td>[[Control.OnPaint|OnPaint]]</td>
 <td>Occurs when the control is redrawn (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnResize|OnResize]]</td>
+<td>[[Control.OnResize|OnResize]]</td>
 <td>Occurs when the control is resized (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[ScrollBarControl#OnScroll|OnScroll]]</td>
+<td>[[ScrollBarControl.OnScroll|OnScroll]]</td>
 <td></td>
 </tr>
 </tbody>

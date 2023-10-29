@@ -119,27 +119,27 @@ Namespace:
 </thead>
 <tbody>
 <tr class="event">
-<td>[[StringList#OnAdd|OnAdd]]</td>
+<td>[[StringList.OnAdd|OnAdd]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[StringList#OnChange|OnChange]]</td>
+<td>[[StringList.OnChange|OnChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[StringList#OnClear|OnClear]]</td>
+<td>[[StringList.OnClear|OnClear]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[StringList#OnExchange|OnExchange]]</td>
+<td>[[StringList.OnExchange|OnExchange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[StringList#OnInsert|OnInsert]]</td>
+<td>[[StringList.OnInsert|OnInsert]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[StringList#OnRemove|OnRemove]]</td>
+<td>[[StringList.OnRemove|OnRemove]]</td>
 <td></td>
 </tr>
 </tbody>

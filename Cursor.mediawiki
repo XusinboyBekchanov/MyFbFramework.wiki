@@ -117,7 +117,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Cursor#Changed|Changed]]</td>
+<td>[[Cursor.Changed|Changed]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -141,11 +141,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[ListViewItem#OnClick|OnClick]]</td>
+<td>[[ListViewItem.OnClick|OnClick]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ListViewItem#OnDblClick|OnDblClick]]</td>
+<td>[[ListViewItem.OnDblClick|OnDblClick]]</td>
 <td></td>
 </tr>
 </tbody>

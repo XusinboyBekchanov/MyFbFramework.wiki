@@ -223,7 +223,7 @@ declare property Menu(value as HMENU)
 </thead>
 <tbody>
 <tr class="event">
-<td>[[MenuItem#OnClick|OnClick]]</td>
+<td>[[MenuItem.OnClick|OnClick]]</td>
 <td></td>
 </tr>
 </tbody>

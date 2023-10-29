@@ -113,7 +113,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Font#OnCreate|OnCreate]]</td>
+<td>[[Font.OnCreate|OnCreate]]</td>
 <td></td>
 </tr>
 </tbody>

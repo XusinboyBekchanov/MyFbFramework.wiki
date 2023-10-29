@@ -189,11 +189,11 @@ Namespace: My
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Application#OnMessage|OnMessage]]</td>
+<td>[[Application.OnMessage|OnMessage]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Application#OnMouseMove|OnMouseMove]]</td>
+<td>[[Application.OnMouseMove|OnMouseMove]]</td>
 <td></td>
 </tr>
 </tbody>

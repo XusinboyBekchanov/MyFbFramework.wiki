@@ -125,11 +125,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[PGridColumn#OnClick|OnClick]]</td>
+<td>[[GridColumn.OnClick|OnClick]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[PGridColumn#OnDblClick|OnDblClick]]</td>
+<td>[[GridColumn.OnDblClick|OnDblClick]]</td>
 <td></td>
 </tr>
 </tbody>

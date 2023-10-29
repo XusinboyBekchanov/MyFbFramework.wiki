@@ -225,15 +225,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[PopupMenu#OnActivate|OnActivate]]</td>
+<td>[[Menu.OnActivate|OnActivate]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[PopupMenu#OnDropDown|OnDropDown]]</td>
+<td>[[PopupMenu.OnDropDown|OnDropDown]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[PopupMenu#OnPopup|OnPopup]]</td>
+<td>[[PopupMenu.OnPopup|OnPopup]]</td>
 <td></td>
 </tr>
 </tbody>

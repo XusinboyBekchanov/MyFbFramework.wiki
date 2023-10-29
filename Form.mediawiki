@@ -573,152 +573,152 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Form#OnActivate|OnActivate]]</td>
+<td>[[Form.OnActivate|OnActivate]]</td>
 <td>Occurs when the form is activated in code or by the user (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnActivateApp|OnActivateApp]]</td>
+<td>[[Form.OnActivateApp|OnActivateApp]]</td>
 <td>Occurs after a Application instance becomes active (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnActiveControlChange|OnActiveControlChange]]</td>
+<td>[[Form.OnActiveControlChange|OnActiveControlChange]]</td>
 <td>Occurs when changes focus one of the controls on the form (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnClick|OnClick]]</td>
+<td>[[Control.OnClick|OnClick]]</td>
 <td>Occurs when the control is clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnClose|OnClose]]</td>
+<td>[[Form.OnClose|OnClose]]</td>
 <td>Occurs when the form is closed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnCreate|OnCreate]]</td>
+<td>[[Control.OnCreate|OnCreate]]</td>
 <td>Occurs when the control is created (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnDblClick|OnDblClick]]</td>
+<td>[[Control.OnDblClick|OnDblClick]]</td>
 <td>Occurs when the control is double-clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnDeActivate|OnDeActivate]]</td>
+<td>[[Form.OnDeActivate|OnDeActivate]]</td>
 <td>Occurs when the form loses focus and is no longer the active form (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnDeActivateApp|OnDeActivateApp]]</td>
+<td>[[Form.OnDeActivateApp|OnDeActivateApp]]</td>
 <td>Occurs after a Application instance becomes deactive (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnDestroy|OnDestroy]]</td>
+<td>[[Control.OnDestroy|OnDestroy]]</td>
 <td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnDropFile|OnDropFile]]</td>
+<td>[[Control.OnDropFile|OnDropFile]]</td>
 <td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnGotFocus|OnGotFocus]]</td>
+<td>[[Control.OnGotFocus|OnGotFocus]]</td>
 <td>Occurs when the control receives focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnHide|OnHide]]</td>
+<td>[[Form.OnHide|OnHide]]</td>
 <td>Occurs when the Visible property value changes to false (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnKeyDown|OnKeyDown]]</td>
+<td>[[Control.OnKeyDown|OnKeyDown]]</td>
 <td>Occurs when a key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnKeyPress|OnKeyPress]]</td>
+<td>[[Control.OnKeyPress|OnKeyPress]]</td>
 <td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnKeyUp|OnKeyUp]]</td>
+<td>[[Control.OnKeyUp|OnKeyUp]]</td>
 <td>Occurs when a key is released while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnLostFocus|OnLostFocus]]</td>
+<td>[[Control.OnLostFocus|OnLostFocus]]</td>
 <td>Occurs when the control loses focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMessage|OnMessage]]</td>
+<td>[[Control.OnMessage|OnMessage]]</td>
 <td>Occurs when the window receives a message (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMouseDown|OnMouseDown]]</td>
+<td>[[Control.OnMouseDown|OnMouseDown]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMouseEnter|OnMouseEnter]]</td>
+<td>[[Control.OnMouseEnter|OnMouseEnter]]</td>
 <td>Occurs when the mouse pointer enters the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMouseHover|OnMouseHover]]</td>
+<td>[[Control.OnMouseHover|OnMouseHover]]</td>
 <td>Occurs when the mouse pointer rests on the control (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMouseLeave|OnMouseLeave]]</td>
+<td>[[Control.OnMouseLeave|OnMouseLeave]]</td>
 <td>Occurs when the mouse pointer leaves the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMouseMove|OnMouseMove]]</td>
+<td>[[Control.OnMouseMove|OnMouseMove]]</td>
 <td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMouseUp|OnMouseUp]]</td>
+<td>[[Control.OnMouseUp|OnMouseUp]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMouseWheel|OnMouseWheel]]</td>
+<td>[[Control.OnMouseWheel|OnMouseWheel]]</td>
 <td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnMove|OnMove]]</td>
+<td>[[Control.OnMove|OnMove]]</td>
 <td>Occurs when the control is moved (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnPaint|OnPaint]]</td>
+<td>[[Control.OnPaint|OnPaint]]</td>
 <td>Occurs when the control is redrawn (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnResize|OnResize]]</td>
+<td>[[Control.OnResize|OnResize]]</td>
 <td>Occurs when the control is resized (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnScroll|OnScroll]]</td>
+<td>[[Control.OnScroll|OnScroll]]</td>
 <td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[Form#OnShow|OnShow]]</td>
+<td>[[Form.OnShow|OnShow]]</td>
 <td>Occurs when the Visible property value changes to true (Windows, Linux).
 </td>
 </tr>

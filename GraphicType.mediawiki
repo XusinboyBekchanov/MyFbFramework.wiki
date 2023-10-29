@@ -109,7 +109,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[GraphicType#OnChange|OnChange]]</td>
+<td>[[GraphicType.OnChange|OnChange]]</td>
 <td></td>
 </tr>
 </tbody>

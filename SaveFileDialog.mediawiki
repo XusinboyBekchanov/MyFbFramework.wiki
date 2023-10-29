@@ -190,15 +190,15 @@ Namespace:
 </thead>
 <tbody>
 <tr class="event">
-<td>[[SaveFileDialog#OnFolderChange|OnFolderChange]]</td>
+<td>[[SaveFileDialog.OnFolderChange|OnFolderChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[SaveFileDialog#OnSelectionChange|OnSelectionChange]]</td>
+<td>[[SaveFileDialog.OnSelectionChange|OnSelectionChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[SaveFileDialog#OnTypeChange|OnTypeChange]]</td>
+<td>[[SaveFileDialog.OnTypeChange|OnTypeChange]]</td>
 <td></td>
 </tr>
 </tbody>

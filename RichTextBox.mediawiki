@@ -751,145 +751,145 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[RichTextBox#OnActivate|OnActivate]]</td>
+<td>[[TextBox.OnActivate|OnActivate]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnChange|OnChange]]</td>
+<td>[[TextBox.OnChange|OnChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnClick|OnClick]]</td>
+<td>[[Control.OnClick|OnClick]]</td>
 <td>Occurs when the control is clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnCopy|OnCopy]]</td>
+<td>[[TextBox.OnCopy|OnCopy]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnCreate|OnCreate]]</td>
+<td>[[Control.OnCreate|OnCreate]]</td>
 <td>Occurs when the control is created (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnCut|OnCut]]</td>
+<td>[[TextBox.OnCut|OnCut]]</td>
 <td>OnHScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
 OnVScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnDblClick|OnDblClick]]</td>
+<td>[[Control.OnDblClick|OnDblClick]]</td>
 <td>Occurs when the control is double-clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnDestroy|OnDestroy]]</td>
+<td>[[Control.OnDestroy|OnDestroy]]</td>
 <td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnDropFile|OnDropFile]]</td>
+<td>[[Control.OnDropFile|OnDropFile]]</td>
 <td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnGotFocus|OnGotFocus]]</td>
+<td>[[TextBox.OnGotFocus|OnGotFocus]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnKeyDown|OnKeyDown]]</td>
+<td>[[Control.OnKeyDown|OnKeyDown]]</td>
 <td>Occurs when a key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnKeyPress|OnKeyPress]]</td>
+<td>[[Control.OnKeyPress|OnKeyPress]]</td>
 <td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnKeyUp|OnKeyUp]]</td>
+<td>[[Control.OnKeyUp|OnKeyUp]]</td>
 <td>Occurs when a key is released while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnLostFocus|OnLostFocus]]</td>
+<td>[[TextBox.OnLostFocus|OnLostFocus]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMessage|OnMessage]]</td>
+<td>[[Control.OnMessage|OnMessage]]</td>
 <td>Occurs when the window receives a message (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMouseDown|OnMouseDown]]</td>
+<td>[[Control.OnMouseDown|OnMouseDown]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMouseEnter|OnMouseEnter]]</td>
+<td>[[Control.OnMouseEnter|OnMouseEnter]]</td>
 <td>Occurs when the mouse pointer enters the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMouseHover|OnMouseHover]]</td>
+<td>[[Control.OnMouseHover|OnMouseHover]]</td>
 <td>Occurs when the mouse pointer rests on the control (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMouseLeave|OnMouseLeave]]</td>
+<td>[[Control.OnMouseLeave|OnMouseLeave]]</td>
 <td>Occurs when the mouse pointer leaves the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMouseMove|OnMouseMove]]</td>
+<td>[[Control.OnMouseMove|OnMouseMove]]</td>
 <td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMouseUp|OnMouseUp]]</td>
+<td>[[Control.OnMouseUp|OnMouseUp]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMouseWheel|OnMouseWheel]]</td>
+<td>[[Control.OnMouseWheel|OnMouseWheel]]</td>
 <td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnMove|OnMove]]</td>
+<td>[[Control.OnMove|OnMove]]</td>
 <td>Occurs when the control is moved (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnPaint|OnPaint]]</td>
+<td>[[Control.OnPaint|OnPaint]]</td>
 <td>Occurs when the control is redrawn (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnPaste|OnPaste]]</td>
+<td>[[TextBox.OnPaste|OnPaste]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnProtectChange|OnProtectChange]]</td>
+<td>[[RichTextBox.OnProtectChange|OnProtectChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnResize|OnResize]]</td>
+<td>[[Control.OnResize|OnResize]]</td>
 <td>Occurs when the control is resized (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnScroll|OnScroll]]</td>
+<td>[[Control.OnScroll|OnScroll]]</td>
 <td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnSelChange|OnSelChange]]</td>
+<td>[[RichTextBox.OnSelChange|OnSelChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[RichTextBox#OnUpdate|OnUpdate]]</td>
+<td>[[TextBox.OnUpdate|OnUpdate]]</td>
 <td>Raises the Update event.
 </td>
 </tr>

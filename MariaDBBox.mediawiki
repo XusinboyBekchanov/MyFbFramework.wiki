@@ -341,11 +341,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="event">
-<td>[[MariaDBBox#OnErrorOut|OnErrorOut]]</td>
+<td>[[MariaDBBox.OnErrorOut|OnErrorOut]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[MariaDBBox#OnSQLString|OnSQLString]]</td>
+<td>[[MariaDBBox.OnSQLString|OnSQLString]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -565,161 +565,161 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Grid#OnBeginScroll|OnBeginScroll]]</td>
+<td>[[Grid.OnBeginScroll|OnBeginScroll]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnCacheHint|OnCacheHint]]</td>
+<td>[[Grid.OnCacheHint|OnCacheHint]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnCellEdited|OnCellEdited]]</td>
+<td>[[Grid.OnCellEdited|OnCellEdited]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnClick|OnClick]]</td>
+<td>[[Control.OnClick|OnClick]]</td>
 <td>Occurs when the control is clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnColumnClick|OnColumnClick]]</td>
+<td>[[Grid.OnColumnClick|OnColumnClick]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnCreate|OnCreate]]</td>
+<td>[[Control.OnCreate|OnCreate]]</td>
 <td>Occurs when the control is created (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnDblClick|OnDblClick]]</td>
+<td>[[Control.OnDblClick|OnDblClick]]</td>
 <td>Occurs when the control is double-clicked (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnDestroy|OnDestroy]]</td>
+<td>[[Control.OnDestroy|OnDestroy]]</td>
 <td>Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnDropFile|OnDropFile]]</td>
+<td>[[Control.OnDropFile|OnDropFile]]</td>
 <td>Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnEndScroll|OnEndScroll]]</td>
+<td>[[Grid.OnEndScroll|OnEndScroll]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnGetDispInfo|OnGetDispInfo]]</td>
+<td>[[Grid.OnGetDispInfo|OnGetDispInfo]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnGotFocus|OnGotFocus]]</td>
+<td>[[Control.OnGotFocus|OnGotFocus]]</td>
 <td>Occurs when the control receives focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnKeyDown|OnKeyDown]]</td>
+<td>[[Control.OnKeyDown|OnKeyDown]]</td>
 <td>Occurs when a key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnKeyPress|OnKeyPress]]</td>
+<td>[[Control.OnKeyPress|OnKeyPress]]</td>
 <td>Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnKeyUp|OnKeyUp]]</td>
+<td>[[Control.OnKeyUp|OnKeyUp]]</td>
 <td>Occurs when a key is released while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnLostFocus|OnLostFocus]]</td>
+<td>[[Control.OnLostFocus|OnLostFocus]]</td>
 <td>Occurs when the control loses focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMessage|OnMessage]]</td>
+<td>[[Control.OnMessage|OnMessage]]</td>
 <td>Occurs when the window receives a message (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMouseDown|OnMouseDown]]</td>
+<td>[[Control.OnMouseDown|OnMouseDown]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is pressed (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMouseEnter|OnMouseEnter]]</td>
+<td>[[Control.OnMouseEnter|OnMouseEnter]]</td>
 <td>Occurs when the mouse pointer enters the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMouseHover|OnMouseHover]]</td>
+<td>[[Control.OnMouseHover|OnMouseHover]]</td>
 <td>Occurs when the mouse pointer rests on the control (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMouseLeave|OnMouseLeave]]</td>
+<td>[[Control.OnMouseLeave|OnMouseLeave]]</td>
 <td>Occurs when the mouse pointer leaves the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMouseMove|OnMouseMove]]</td>
+<td>[[Control.OnMouseMove|OnMouseMove]]</td>
 <td>Occurs when the mouse pointer is moved over the control (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMouseUp|OnMouseUp]]</td>
+<td>[[Control.OnMouseUp|OnMouseUp]]</td>
 <td>Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMouseWheel|OnMouseWheel]]</td>
+<td>[[Control.OnMouseWheel|OnMouseWheel]]</td>
 <td>Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnMove|OnMove]]</td>
+<td>[[Control.OnMove|OnMove]]</td>
 <td>Occurs when the control is moved (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnPaint|OnPaint]]</td>
+<td>[[Control.OnPaint|OnPaint]]</td>
 <td>Occurs when the control is redrawn (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnResize|OnResize]]</td>
+<td>[[Control.OnResize|OnResize]]</td>
 <td>Occurs when the control is resized (Windows, Linux).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnRowActivate|OnRowActivate]]</td>
+<td>[[Grid.OnRowActivate|OnRowActivate]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnRowClick|OnRowClick]]</td>
+<td>[[Grid.OnRowClick|OnRowClick]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnRowDblClick|OnRowDblClick]]</td>
+<td>[[Grid.OnRowDblClick|OnRowDblClick]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnRowKeyDown|OnRowKeyDown]]</td>
+<td>[[Grid.OnRowKeyDown|OnRowKeyDown]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnScroll|OnScroll]]</td>
+<td>[[Control.OnScroll|OnScroll]]</td>
 <td>Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
 </td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnSelectedRowChanged|OnSelectedRowChanged]]</td>
+<td>[[Grid.OnSelectedRowChanged|OnSelectedRowChanged]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Grid#OnSelectedRowChanging|OnSelectedRowChanging]]</td>
+<td>[[Grid.OnSelectedRowChanging|OnSelectedRowChanging]]</td>
 <td></td>
 </tr>
 </tbody>

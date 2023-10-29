@@ -216,7 +216,7 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[PMainMenu#OnActivate|OnActivate]]</td>
+<td>[[Menu.OnActivate|OnActivate]]</td>
 <td></td>
 </tr>
 </tbody>

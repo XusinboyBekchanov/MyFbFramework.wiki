@@ -89,7 +89,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Brush#OnCreate|OnCreate]]</td>
+<td>[[Brush.OnCreate|OnCreate]]</td>
 <td></td>
 </tr>
 </tbody>

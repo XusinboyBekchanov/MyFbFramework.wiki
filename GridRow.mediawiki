@@ -153,11 +153,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[GridRow#OnClick|OnClick]]</td>
+<td>[[GridRow.OnClick|OnClick]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[GridRow#OnDblClick|OnDblClick]]</td>
+<td>[[GridRow.OnDblClick|OnDblClick]]</td>
 <td></td>
 </tr>
 </tbody>

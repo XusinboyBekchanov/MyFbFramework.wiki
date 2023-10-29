@@ -133,7 +133,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[BitmapType#Changed|Changed]]</td>
+<td>[[BitmapType.Changed|Changed]]</td>
 <td></td>
 </tr>
 </tbody>

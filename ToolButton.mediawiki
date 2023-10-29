@@ -157,7 +157,7 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[ToolButton#OnClick|OnClick]]</td>
+<td>[[ToolButton.OnClick|OnClick]]</td>
 <td></td>
 </tr>
 </tbody>

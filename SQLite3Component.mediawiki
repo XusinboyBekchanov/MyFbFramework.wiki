@@ -349,11 +349,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="event">
-<td>[[SQLite3Component#OnErrorOut|OnErrorOut]]</td>
+<td>[[SQLite3Component.OnErrorOut|OnErrorOut]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[SQLite3Component#OnSQLString|OnSQLString]]</td>
+<td>[[SQLite3Component.OnSQLString|OnSQLString]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -198,15 +198,15 @@ Namespace:
 </thead>
 <tbody>
 <tr class="event">
-<td>[[OpenFileDialog#OnFolderChange|OnFolderChange]]</td>
+<td>[[OpenFileDialog.OnFolderChange|OnFolderChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[OpenFileDialog#OnSelectionChange|OnSelectionChange]]</td>
+<td>[[OpenFileDialog.OnSelectionChange|OnSelectionChange]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[OpenFileDialog#OnTypeChange|OnTypeChange]]</td>
+<td>[[OpenFileDialog.OnTypeChange|OnTypeChange]]</td>
 <td></td>
 </tr>
 </tbody>

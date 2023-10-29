@@ -161,11 +161,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[PTreeNode#OnClick|OnClick]]</td>
+<td>[[TreeNode.OnClick|OnClick]]</td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[PTreeNode#OnDblClick|OnDblClick]]</td>
+<td>[[TreeNode.OnDblClick|OnDblClick]]</td>
 <td></td>
 </tr>
 </tbody>

@@ -139,7 +139,7 @@ Namespace:
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Dictionary#OnChange|OnChange]]</td>
+<td>[[Dictionary.OnChange|OnChange]]</td>
 <td></td>
 </tr>
 </tbody>
