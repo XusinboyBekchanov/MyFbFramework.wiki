@@ -1,0 +1,40 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''TimerComponent''' - A control which can execute code at regular intervals by causing a Timer event.
+
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+

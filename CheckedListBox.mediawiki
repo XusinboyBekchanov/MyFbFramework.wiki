@@ -1,0 +1,40 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''CheckedListBox''' - Displays a ListBox in which a check box is displayed to the left of each item.
+
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+
