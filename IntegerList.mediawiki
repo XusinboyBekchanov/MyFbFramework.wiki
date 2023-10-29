@@ -13,15 +13,15 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[IntegerList.Count|Count]]</td>
+<td><a href="IntegerList.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[IntegerList.Item|Item]]</td>
+<td><a href="IntegerList.Item">Item</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[IntegerList.Object|Object]]</td>
+<td><a href="IntegerList.Object">Object</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -36,47 +36,47 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[IntegerList.Add|Add]]</td>
+<td><a href="IntegerList.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.Clear|Clear]]</td>
+<td><a href="IntegerList.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.Contains|Contains]]</td>
+<td><a href="IntegerList.Contains">Contains</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.Exchange|Exchange]]</td>
+<td><a href="IntegerList.Exchange">Exchange</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.Get|Get]]</td>
+<td><a href="IntegerList.Get">Get</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.IndexOf|IndexOf]]</td>
+<td><a href="IntegerList.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.IndexOfObject|IndexOfObject]]</td>
+<td><a href="IntegerList.IndexOfObject">IndexOfObject</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.Insert|Insert]]</td>
+<td><a href="IntegerList.Insert">Insert</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.Remove|Remove]]</td>
+<td><a href="IntegerList.Remove">Remove</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.Set|Set]]</td>
+<td><a href="IntegerList.Set">Set</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IntegerList.Sort|Sort]]</td>
+<td><a href="IntegerList.Sort">Sort</a></td>
 <td></td>
 </tr>
 </tbody>

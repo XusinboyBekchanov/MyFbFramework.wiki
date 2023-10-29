@@ -13,19 +13,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[RectL.Bottom|Bottom]]</td>
+<td><a href="RectL.Bottom">Bottom</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[RectL.Left|Left]]</td>
+<td><a href="RectL.Left">Left</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[RectL.Right|Right]]</td>
+<td><a href="RectL.Right">Right</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[RectL.Top|Top]]</td>
+<td><a href="RectL.Top">Top</a></td>
 <td></td>
 </tr>
 </tbody>

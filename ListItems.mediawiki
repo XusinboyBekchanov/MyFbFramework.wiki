@@ -13,20 +13,20 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ListItems.Count|Count]]</td>
+<td><a href="ListItems.Count">Count</a></td>
 <td>Parent   As My.Sys.Forms.Control Ptr
 </td>
 </tr>
 <tr class="property">
-<td>[[ListItems.Item|Item]]</td>
+<td><a href="ListItems.Item">Item</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListItems.Object|Object]]</td>
+<td><a href="ListItems.Object">Object</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListItems.Text|Text]]</td>
+<td><a href="ListItems.Text">Text</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -41,47 +41,47 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ListItems.Add|Add]]</td>
+<td><a href="ListItems.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.Clear|Clear]]</td>
+<td><a href="ListItems.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.Contains|Contains]]</td>
+<td><a href="ListItems.Contains">Contains</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.Exchange|Exchange]]</td>
+<td><a href="ListItems.Exchange">Exchange</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.IndexOf|IndexOf]]</td>
+<td><a href="ListItems.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.IndexOfObject|IndexOfObject]]</td>
+<td><a href="ListItems.IndexOfObject">IndexOfObject</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.Insert|Insert]]</td>
+<td><a href="ListItems.Insert">Insert</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.LoadFromFile|LoadFromFile]]</td>
+<td><a href="ListItems.LoadFromFile">LoadFromFile</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.Remove|Remove]]</td>
+<td><a href="ListItems.Remove">Remove</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.SaveToFile|SaveToFile]]</td>
+<td><a href="ListItems.SaveToFile">SaveToFile</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListItems.Sort|Sort]]</td>
+<td><a href="ListItems.Sort">Sort</a></td>
 <td></td>
 </tr>
 </tbody>

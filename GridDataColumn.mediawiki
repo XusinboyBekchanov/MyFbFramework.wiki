@@ -13,75 +13,75 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[GridDataColumn.Column|Column]]</td>
+<td><a href="GridDataColumn.Column">Column</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.ColWidth|ColWidth]]</td>
+<td><a href="GridDataColumn.ColWidth">ColWidth</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.ControlType|ControlType]]</td>
+<td><a href="GridDataColumn.ControlType">ControlType</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.DataType|DataType]]</td>
+<td><a href="GridDataColumn.DataType">DataType</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.Editable|Editable]]</td>
+<td><a href="GridDataColumn.Editable">Editable</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.Format|Format]]</td>
+<td><a href="GridDataColumn.Format">Format</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.FormatHeader|FormatHeader]]</td>
+<td><a href="GridDataColumn.FormatHeader">FormatHeader</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.GridEditComboItem|GridEditComboItem]]</td>
+<td><a href="GridDataColumn.GridEditComboItem">GridEditComboItem</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.Hint|Hint]]</td>
+<td><a href="GridDataColumn.Hint">Hint</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.ImageIndex|ImageIndex]]</td>
+<td><a href="GridDataColumn.ImageIndex">ImageIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.Index|Index]]</td>
+<td><a href="GridDataColumn.Index">Index</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.Locked|Locked]]</td>
+<td><a href="GridDataColumn.Locked">Locked</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.MuiltLine|MuiltLine]]</td>
+<td><a href="GridDataColumn.MuiltLine">MuiltLine</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.Parent|Parent]]</td>
+<td><a href="GridDataColumn.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.SortOrder|SortOrder]]</td>
+<td><a href="GridDataColumn.SortOrder">SortOrder</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.Text|Text]]</td>
+<td><a href="GridDataColumn.Text">Text</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataColumn.Visible|Visible]]</td>
+<td><a href="GridDataColumn.Visible">Visible</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -96,11 +96,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -110,23 +110,23 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
+<td><a href="My.Sys.Object.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridDataColumn.SelectItem|SelectItem]]</td>
+<td><a href="GridDataColumn.SelectItem">SelectItem</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ToString|ToString]]</td>
+<td><a href="My.Sys.Object.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
+<td><a href="My.Sys.Object.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>

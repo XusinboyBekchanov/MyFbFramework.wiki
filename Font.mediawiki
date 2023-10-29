@@ -13,51 +13,51 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Font.Bold|Bold]]</td>
+<td><a href="Font.Bold">Bold</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.CharSet|CharSet]]</td>
+<td><a href="Font.CharSet">CharSet</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.Color|Color]]</td>
+<td><a href="Font.Color">Color</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.Handle|Handle]]</td>
+<td><a href="Font.Handle">Handle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.Italic|Italic]]</td>
+<td><a href="Font.Italic">Italic</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.Name|Name]]</td>
+<td><a href="Font.Name">Name</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.Orientation|Orientation]]</td>
+<td><a href="Font.Orientation">Orientation</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.Parent|Parent]]</td>
+<td><a href="Font.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.Size|Size]]</td>
+<td><a href="Font.Size">Size</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.StrikeOut|StrikeOut]]</td>
+<td><a href="Font.StrikeOut">StrikeOut</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Font.Underline|Underline]]</td>
+<td><a href="Font.Underline">Underline</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -72,11 +72,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -86,19 +86,19 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Font.ReadProperty|ReadProperty]]</td>
+<td><a href="Font.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Font.ToString|ToString]]</td>
+<td><a href="Font.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Font.WriteProperty|WriteProperty]]</td>
+<td><a href="Font.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -113,7 +113,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Font.OnCreate|OnCreate]]</td>
+<td><a href="Font.OnCreate">OnCreate</a></td>
 <td></td>
 </tr>
 </tbody>

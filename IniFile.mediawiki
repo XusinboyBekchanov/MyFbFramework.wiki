@@ -13,11 +13,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[IniFile.File|File]]</td>
+<td><a href="IniFile.File">File</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[IniFile.SectionCount|SectionCount]]</td>
+<td><a href="IniFile.SectionCount">SectionCount</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -32,51 +32,51 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[IniFile.KeyExists|KeyExists]]</td>
+<td><a href="IniFile.KeyExists">KeyExists</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.KeyRemove|KeyRemove]]</td>
+<td><a href="IniFile.KeyRemove">KeyRemove</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.Load|Load]]</td>
+<td><a href="IniFile.Load">Load</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.ReadBool|ReadBool]]</td>
+<td><a href="IniFile.ReadBool">ReadBool</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.ReadFloat|ReadFloat]]</td>
+<td><a href="IniFile.ReadFloat">ReadFloat</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.ReadInteger|ReadInteger]]</td>
+<td><a href="IniFile.ReadInteger">ReadInteger</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.ReadString|ReadString]]</td>
+<td><a href="IniFile.ReadString">ReadString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.SectionExists|SectionExists]]</td>
+<td><a href="IniFile.SectionExists">SectionExists</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.WriteBool|WriteBool]]</td>
+<td><a href="IniFile.WriteBool">WriteBool</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.WriteFloat|WriteFloat]]</td>
+<td><a href="IniFile.WriteFloat">WriteFloat</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.WriteInteger|WriteInteger]]</td>
+<td><a href="IniFile.WriteInteger">WriteInteger</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[IniFile.WriteString|WriteString]]</td>
+<td><a href="IniFile.WriteString">WriteString</a></td>
 <td></td>
 </tr>
 </tbody>

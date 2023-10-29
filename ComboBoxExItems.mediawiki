@@ -13,15 +13,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ComboBoxExItems.Count|Count]]</td>
+<td><a href="ComboBoxExItems.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ComboBoxExItems.Item|Item]]</td>
+<td><a href="ComboBoxExItems.Item">Item</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ComboBoxExItems.Parent|Parent]]</td>
+<td><a href="ComboBoxExItems.Parent">Parent</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -36,27 +36,27 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ComboBoxExItems.Add|Add]]</td>
+<td><a href="ComboBoxExItems.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ComboBoxExItems.Clear|Clear]]</td>
+<td><a href="ComboBoxExItems.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ComboBoxExItems.Contains|Contains]]</td>
+<td><a href="ComboBoxExItems.Contains">Contains</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ComboBoxExItems.IndexOf|IndexOf]]</td>
+<td><a href="ComboBoxExItems.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ComboBoxExItems.IndexOfData|IndexOfData]]</td>
+<td><a href="ComboBoxExItems.IndexOfData">IndexOfData</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ComboBoxExItems.Remove|Remove]]</td>
+<td><a href="ComboBoxExItems.Remove">Remove</a></td>
 <td></td>
 </tr>
 </tbody>

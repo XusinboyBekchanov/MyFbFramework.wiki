@@ -13,39 +13,39 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[BitmapType.Brush|Brush]]</td>
+<td><a href="BitmapType.Brush">Brush</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[BitmapType.Graphic|Graphic]]</td>
+<td><a href="BitmapType.Graphic">Graphic</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[BitmapType.Handle|Handle]]</td>
+<td><a href="BitmapType.Handle">Handle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[BitmapType.Height|Height]]</td>
+<td><a href="BitmapType.Height">Height</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[BitmapType.Pen|Pen]]</td>
+<td><a href="BitmapType.Pen">Pen</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[BitmapType.Tag|Tag]]</td>
+<td><a href="BitmapType.Tag">Tag</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[BitmapType.Transparency|Transparency]]</td>
+<td><a href="BitmapType.Transparency">Transparency</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[BitmapType.Width|Width]]</td>
+<td><a href="BitmapType.Width">Width</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -60,19 +60,19 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.Clear|Clear]]</td>
+<td><a href="BitmapType.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.Free|Free]]</td>
+<td><a href="BitmapType.Free">Free</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -82,43 +82,43 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.LoadFromFile|LoadFromFile]]</td>
+<td><a href="BitmapType.LoadFromFile">LoadFromFile</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.LoadFromHICON|LoadFromHICON]]</td>
+<td><a href="BitmapType.LoadFromHICON">LoadFromHICON</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.LoadFromResourceID|LoadFromResourceID]]</td>
+<td><a href="BitmapType.LoadFromResourceID">LoadFromResourceID</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.LoadFromResourceName|LoadFromResourceName]]</td>
+<td><a href="BitmapType.LoadFromResourceName">LoadFromResourceName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.LoadFromScreen|LoadFromScreen]]</td>
+<td><a href="BitmapType.LoadFromScreen">LoadFromScreen</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.ReadProperty|ReadProperty]]</td>
+<td><a href="BitmapType.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.SaveToFile|SaveToFile]]</td>
+<td><a href="BitmapType.SaveToFile">SaveToFile</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.ToString|ToString]]</td>
+<td><a href="BitmapType.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[BitmapType.WriteProperty|WriteProperty]]</td>
+<td><a href="BitmapType.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -133,7 +133,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[BitmapType.Changed|Changed]]</td>
+<td><a href="BitmapType.Changed">Changed</a></td>
 <td></td>
 </tr>
 </tbody>

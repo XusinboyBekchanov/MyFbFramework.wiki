@@ -13,15 +13,15 @@ Namespace: My
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Application.ActiveForm|ActiveForm]]</td>
+<td><a href="Application.ActiveForm">ActiveForm</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.ActiveMDIChild|ActiveMDIChild]]</td>
+<td><a href="Application.ActiveMDIChild">ActiveMDIChild</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.ControlCount|ControlCount]]</td>
+<td><a href="Application.ControlCount">ControlCount</a></td>
 <td>  Declare Property HintColor As Integer
   Declare Property HintColor(value As Integer)
   Declare Property HintPause As Integer
@@ -33,59 +33,59 @@ Namespace: My
 </td>
 </tr>
 <tr class="property">
-<td>[[Application.Controls|Controls]]</td>
+<td><a href="Application.Controls">Controls</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.DarkMode|DarkMode]]</td>
+<td><a href="Application.DarkMode">DarkMode</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.ExeName|ExeName]]</td>
+<td><a href="Application.ExeName">ExeName</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.FileName|FileName]]</td>
+<td><a href="Application.FileName">FileName</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.Fonts|Fonts]]</td>
+<td><a href="Application.Fonts">Fonts</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.Forms|Forms]]</td>
+<td><a href="Application.Forms">Forms</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.HelpFile|HelpFile]]</td>
+<td><a href="Application.HelpFile">HelpFile</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.Icon|Icon]]</td>
+<td><a href="Application.Icon">Icon</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.Instance|Instance]]</td>
+<td><a href="Application.Instance">Instance</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.MainForm|MainForm]]</td>
+<td><a href="Application.MainForm">MainForm</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.MouseX|MouseX]]</td>
+<td><a href="Application.MouseX">MouseX</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.MouseY|MouseY]]</td>
+<td><a href="Application.MouseY">MouseY</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Application.Title|Title]]</td>
+<td><a href="Application.Title">Title</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -100,23 +100,23 @@ Namespace: My
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.DoEvents|DoEvents]]</td>
+<td><a href="Application.DoEvents">DoEvents</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.FindControl|FindControl]]</td>
+<td><a href="Application.FindControl">FindControl</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.FormCount|FormCount]]</td>
+<td><a href="Application.FormCount">FormCount</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -126,55 +126,55 @@ Namespace: My
 </td>
 </tr>
 <tr class="method">
-<td>[[Application.GetVerInfo|GetVerInfo]]</td>
+<td><a href="Application.GetVerInfo">GetVerInfo</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.HelpCommand|HelpCommand]]</td>
+<td><a href="Application.HelpCommand">HelpCommand</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.HelpContext|HelpContext]]</td>
+<td><a href="Application.HelpContext">HelpContext</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.HelpJump|HelpJump]]</td>
+<td><a href="Application.HelpJump">HelpJump</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.IndexOfControl|IndexOfControl]]</td>
+<td><a href="Application.IndexOfControl">IndexOfControl</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.IndexOfForm|IndexOfForm]]</td>
+<td><a href="Application.IndexOfForm">IndexOfForm</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.ReadProperty|ReadProperty]]</td>
+<td><a href="Application.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.Run|Run]]</td>
+<td><a href="Application.Run">Run</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.Terminate|Terminate]]</td>
+<td><a href="Application.Terminate">Terminate</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ToString|ToString]]</td>
+<td><a href="My.Sys.Object.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.Version|Version]]</td>
+<td><a href="Application.Version">Version</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Application.WriteProperty|WriteProperty]]</td>
+<td><a href="Application.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -189,11 +189,11 @@ Namespace: My
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Application.OnMessage|OnMessage]]</td>
+<td><a href="Application.OnMessage">OnMessage</a></td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[Application.OnMouseMove|OnMouseMove]]</td>
+<td><a href="Application.OnMouseMove">OnMouseMove</a></td>
 <td></td>
 </tr>
 </tbody>

@@ -13,19 +13,19 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Rect.Bottom|Bottom]]</td>
+<td><a href="Rect.Bottom">Bottom</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Rect.Left|Left]]</td>
+<td><a href="Rect.Left">Left</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Rect.Right|Right]]</td>
+<td><a href="Rect.Right">Right</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Rect.Top|Top]]</td>
+<td><a href="Rect.Top">Top</a></td>
 <td></td>
 </tr>
 </tbody>

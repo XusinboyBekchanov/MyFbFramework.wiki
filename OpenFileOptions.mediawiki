@@ -13,11 +13,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[OpenFileOptions.Count|Count]]</td>
+<td><a href="OpenFileOptions.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[OpenFileOptions.Options|Options]]</td>
+<td><a href="OpenFileOptions.Options">Options</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -32,11 +32,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[OpenFileOptions.Exclude|Exclude]]</td>
+<td><a href="OpenFileOptions.Exclude">Exclude</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[OpenFileOptions.Include|Include]]</td>
+<td><a href="OpenFileOptions.Include">Include</a></td>
 <td></td>
 </tr>
 </tbody>

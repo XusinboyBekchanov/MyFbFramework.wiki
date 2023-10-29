@@ -13,55 +13,55 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Message.Captured|Captured]]</td>
+<td><a href="Message.Captured">Captured</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.Event|Event]]</td>
+<td><a href="Message.Event">Event</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.hWnd|hWnd]]</td>
+<td><a href="Message.hWnd">hWnd</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.lParam|lParam]]</td>
+<td><a href="Message.lParam">lParam</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.lParamHi|lParamHi]]</td>
+<td><a href="Message.lParamHi">lParamHi</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.lParamLo|lParamLo]]</td>
+<td><a href="Message.lParamLo">lParamLo</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.Msg|Msg]]</td>
+<td><a href="Message.Msg">Msg</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.Result|Result]]</td>
+<td><a href="Message.Result">Result</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.Sender|Sender]]</td>
+<td><a href="Message.Sender">Sender</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.widget|widget]]</td>
+<td><a href="Message.widget">widget</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.wParam|wParam]]</td>
+<td><a href="Message.wParam">wParam</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.wParamHi|wParamHi]]</td>
+<td><a href="Message.wParamHi">wParamHi</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Message.wParamLo|wParamLo]]</td>
+<td><a href="Message.wParamLo">wParamLo</a></td>
 <td></td>
 </tr>
 </tbody>

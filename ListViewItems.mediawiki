@@ -13,15 +13,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ListViewItems.Count|Count]]</td>
+<td><a href="ListViewItems.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItems.Item|Item]]</td>
+<td><a href="ListViewItems.Item">Item</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewItems.Parent|Parent]]</td>
+<td><a href="ListViewItems.Parent">Parent</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -36,35 +36,35 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ListViewItems.Add|Add]]</td>
+<td><a href="ListViewItems.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItems.Clear|Clear]]</td>
+<td><a href="ListViewItems.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItems.Contains|Contains]]</td>
+<td><a href="ListViewItems.Contains">Contains</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItems.FindByIterUser_Data|FindByIterUser_Data]]</td>
+<td><a href="ListViewItems.FindByIterUser_Data">FindByIterUser_Data</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItems.IndexOf|IndexOf]]</td>
+<td><a href="ListViewItems.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItems.Insert|Insert]]</td>
+<td><a href="ListViewItems.Insert">Insert</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItems.Remove|Remove]]</td>
+<td><a href="ListViewItems.Remove">Remove</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewItems.Sort|Sort]]</td>
+<td><a href="ListViewItems.Sort">Sort</a></td>
 <td></td>
 </tr>
 </tbody>

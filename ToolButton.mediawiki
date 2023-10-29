@@ -13,95 +13,95 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ToolButton.ButtonIndex|ButtonIndex]]</td>
+<td><a href="ToolButton.ButtonIndex">ButtonIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Caption|Caption]]</td>
+<td><a href="ToolButton.Caption">Caption</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Checked|Checked]]</td>
+<td><a href="ToolButton.Checked">Checked</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.CommandID|CommandID]]</td>
+<td><a href="ToolButton.CommandID">CommandID</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Ctrl|Ctrl]]</td>
+<td><a href="ToolButton.Ctrl">Ctrl</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.DropDownMenu|DropDownMenu]]</td>
+<td><a href="ToolButton.DropDownMenu">DropDownMenu</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Enabled|Enabled]]</td>
+<td><a href="ToolButton.Enabled">Enabled</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Height|Height]]</td>
+<td><a href="ToolButton.Height">Height</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Hint|Hint]]</td>
+<td><a href="ToolButton.Hint">Hint</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.ImageIndex|ImageIndex]]</td>
+<td><a href="ToolButton.ImageIndex">ImageIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.ImageKey|ImageKey]]</td>
+<td><a href="ToolButton.ImageKey">ImageKey</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Left|Left]]</td>
+<td><a href="ToolButton.Left">Left</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Name|Name]]</td>
+<td><a href="ToolButton.Name">Name</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Parent|Parent]]</td>
+<td><a href="ToolButton.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.ShowHint|ShowHint]]</td>
+<td><a href="ToolButton.ShowHint">ShowHint</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.State|State]]</td>
+<td><a href="ToolButton.State">State</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Style|Style]]</td>
+<td><a href="ToolButton.Style">Style</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Tag|Tag]]</td>
+<td><a href="ToolButton.Tag">Tag</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Top|Top]]</td>
+<td><a href="ToolButton.Top">Top</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Visible|Visible]]</td>
+<td><a href="ToolButton.Visible">Visible</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Widget|Widget]]</td>
+<td><a href="ToolButton.Widget">Widget</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolButton.Width|Width]]</td>
+<td><a href="ToolButton.Width">Width</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -116,11 +116,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -130,19 +130,19 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButton.ReadProperty|ReadProperty]]</td>
+<td><a href="ToolButton.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButton.ToString|ToString]]</td>
+<td><a href="ToolButton.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolButton.WriteProperty|WriteProperty]]</td>
+<td><a href="ToolButton.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -157,7 +157,7 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[ToolButton.OnClick|OnClick]]</td>
+<td><a href="ToolButton.OnClick">OnClick</a></td>
 <td></td>
 </tr>
 </tbody>

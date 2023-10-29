@@ -13,47 +13,47 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ListViewColumn.Column|Column]]</td>
+<td><a href="ListViewColumn.Column">Column</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.Editable|Editable]]</td>
+<td><a href="ListViewColumn.Editable">Editable</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.Format|Format]]</td>
+<td><a href="ListViewColumn.Format">Format</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.Hint|Hint]]</td>
+<td><a href="ListViewColumn.Hint">Hint</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.ImageIndex|ImageIndex]]</td>
+<td><a href="ListViewColumn.ImageIndex">ImageIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.Index|Index]]</td>
+<td><a href="ListViewColumn.Index">Index</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.Parent|Parent]]</td>
+<td><a href="ListViewColumn.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.Text|Text]]</td>
+<td><a href="ListViewColumn.Text">Text</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.Visible|Visible]]</td>
+<td><a href="ListViewColumn.Visible">Visible</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ListViewColumn.Width|Width]]</td>
+<td><a href="ListViewColumn.Width">Width</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -68,11 +68,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -82,23 +82,23 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
+<td><a href="My.Sys.Object.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ListViewColumn.SelectItem|SelectItem]]</td>
+<td><a href="ListViewColumn.SelectItem">SelectItem</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ToString|ToString]]</td>
+<td><a href="My.Sys.Object.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
+<td><a href="My.Sys.Object.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -113,11 +113,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[ListViewColumn.OnClick|OnClick]]</td>
+<td><a href="ListViewColumn.OnClick">OnClick</a></td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[ListViewColumn.OnDblClick|OnDblClick]]</td>
+<td><a href="ListViewColumn.OnDblClick">OnDblClick</a></td>
 <td></td>
 </tr>
 </tbody>

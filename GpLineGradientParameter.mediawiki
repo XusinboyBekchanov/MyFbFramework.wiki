@@ -13,23 +13,23 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[GpLineGradientParameter.ColorEnd|ColorEnd]]</td>
+<td><a href="GpLineGradientParameter.ColorEnd">ColorEnd</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GpLineGradientParameter.ColorStart|ColorStart]]</td>
+<td><a href="GpLineGradientParameter.ColorStart">ColorStart</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GpLineGradientParameter.PointFrom|PointFrom]]</td>
+<td><a href="GpLineGradientParameter.PointFrom">PointFrom</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GpLineGradientParameter.PointTo|PointTo]]</td>
+<td><a href="GpLineGradientParameter.PointTo">PointTo</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GpLineGradientParameter.WrapModes|WrapModes]]</td>
+<td><a href="GpLineGradientParameter.WrapModes">WrapModes</a></td>
 <td></td>
 </tr>
 </tbody>

@@ -13,11 +13,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[POINTL.x|x]]</td>
+<td><a href="POINTL.x">x</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[POINTL.y|y]]</td>
+<td><a href="POINTL.y">y</a></td>
 <td></td>
 </tr>
 </tbody>

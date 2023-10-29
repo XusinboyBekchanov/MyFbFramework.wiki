@@ -13,15 +13,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[GridRows.Count|Count]]</td>
+<td><a href="GridRows.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRows.Item|Item]]</td>
+<td><a href="GridRows.Item">Item</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridRows.Parent|Parent]]</td>
+<td><a href="GridRows.Parent">Parent</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -36,31 +36,31 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[GridRows.Add|Add]]</td>
+<td><a href="GridRows.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRows.Clear|Clear]]</td>
+<td><a href="GridRows.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRows.FindByIterUser_Data|FindByIterUser_Data]]</td>
+<td><a href="GridRows.FindByIterUser_Data">FindByIterUser_Data</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRows.IndexOf|IndexOf]]</td>
+<td><a href="GridRows.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRows.Insert|Insert]]</td>
+<td><a href="GridRows.Insert">Insert</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRows.Remove|Remove]]</td>
+<td><a href="GridRows.Remove">Remove</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridRows.Sort|Sort]]</td>
+<td><a href="GridRows.Sort">Sort</a></td>
 <td></td>
 </tr>
 </tbody>

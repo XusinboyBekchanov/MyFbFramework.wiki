@@ -13,39 +13,39 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[GridCell.BackColor|BackColor]]</td>
+<td><a href="GridCell.BackColor">BackColor</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridCell.Column|Column]]</td>
+<td><a href="GridCell.Column">Column</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridCell.Editable|Editable]]</td>
+<td><a href="GridCell.Editable">Editable</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridCell.ForeColor|ForeColor]]</td>
+<td><a href="GridCell.ForeColor">ForeColor</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridCell.Parent|Parent]]</td>
+<td><a href="GridCell.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridCell.Row|Row]]</td>
+<td><a href="GridCell.Row">Row</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridCell.Tag|Tag]]</td>
+<td><a href="GridCell.Tag">Tag</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridCell.Text|Text]]</td>
+<td><a href="GridCell.Text">Text</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -60,11 +60,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -74,23 +74,23 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
+<td><a href="My.Sys.Object.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridCell.SelectItem|SelectItem]]</td>
+<td><a href="GridCell.SelectItem">SelectItem</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ToString|ToString]]</td>
+<td><a href="My.Sys.Object.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
+<td><a href="My.Sys.Object.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>

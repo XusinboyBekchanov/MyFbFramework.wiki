@@ -13,31 +13,31 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Pen.Color|Color]]</td>
+<td><a href="Pen.Color">Color</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen.Handle|Handle]]</td>
+<td><a href="Pen.Handle">Handle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen.Mode|Mode]]</td>
+<td><a href="Pen.Mode">Mode</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen.Parent|Parent]]</td>
+<td><a href="Pen.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen.Size|Size]]</td>
+<td><a href="Pen.Size">Size</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Pen.Style|Style]]</td>
+<td><a href="Pen.Style">Style</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -52,11 +52,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -66,19 +66,19 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Pen.ReadProperty|ReadProperty]]</td>
+<td><a href="Pen.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ToString|ToString]]</td>
+<td><a href="My.Sys.Object.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Pen.WriteProperty|WriteProperty]]</td>
+<td><a href="Pen.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -93,7 +93,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Pen.OnCreate|OnCreate]]</td>
+<td><a href="Pen.OnCreate">OnCreate</a></td>
 <td></td>
 </tr>
 </tbody>

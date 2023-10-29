@@ -13,15 +13,15 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[DoubleList.Count|Count]]</td>
+<td><a href="DoubleList.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[DoubleList.Item|Item]]</td>
+<td><a href="DoubleList.Item">Item</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[DoubleList.Object|Object]]</td>
+<td><a href="DoubleList.Object">Object</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -36,39 +36,39 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[DoubleList.Add|Add]]</td>
+<td><a href="DoubleList.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[DoubleList.Clear|Clear]]</td>
+<td><a href="DoubleList.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[DoubleList.Contains|Contains]]</td>
+<td><a href="DoubleList.Contains">Contains</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[DoubleList.Exchange|Exchange]]</td>
+<td><a href="DoubleList.Exchange">Exchange</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[DoubleList.IndexOf|IndexOf]]</td>
+<td><a href="DoubleList.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[DoubleList.IndexOfObject|IndexOfObject]]</td>
+<td><a href="DoubleList.IndexOfObject">IndexOfObject</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[DoubleList.Insert|Insert]]</td>
+<td><a href="DoubleList.Insert">Insert</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[DoubleList.Remove|Remove]]</td>
+<td><a href="DoubleList.Remove">Remove</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[DoubleList.Sort|Sort]]</td>
+<td><a href="DoubleList.Sort">Sort</a></td>
 <td></td>
 </tr>
 </tbody>

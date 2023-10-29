@@ -13,39 +13,39 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[tSerie.CustomColors|CustomColors]]</td>
+<td><a href="tSerie.CustomColors">CustomColors</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[tSerie.LegendRect|LegendRect]]</td>
+<td><a href="tSerie.LegendRect">LegendRect</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[tSerie.PT|PT]]</td>
+<td><a href="tSerie.PT">PT</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[tSerie.Rects|Rects]]</td>
+<td><a href="tSerie.Rects">Rects</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[tSerie.SerieColor|SerieColor]]</td>
+<td><a href="tSerie.SerieColor">SerieColor</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[tSerie.SerieName|SerieName]]</td>
+<td><a href="tSerie.SerieName">SerieName</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[tSerie.TextHeight|TextHeight]]</td>
+<td><a href="tSerie.TextHeight">TextHeight</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[tSerie.TextWidth|TextWidth]]</td>
+<td><a href="tSerie.TextWidth">TextWidth</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[tSerie.Values|Values]]</td>
+<td><a href="tSerie.Values">Values</a></td>
 <td></td>
 </tr>
 </tbody>

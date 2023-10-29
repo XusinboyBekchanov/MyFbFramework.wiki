@@ -13,11 +13,11 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[StringListItem.Object|Object]]</td>
+<td><a href="StringListItem.Object">Object</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[StringListItem.Value|Value]]</td>
+<td><a href="StringListItem.Value">Value</a></td>
 <td></td>
 </tr>
 </tbody>

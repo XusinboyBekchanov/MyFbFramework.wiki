@@ -13,87 +13,87 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[GridDataItem.BackColor|BackColor]]</td>
+<td><a href="GridDataItem.BackColor">BackColor</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.ForeColor|ForeColor]]</td>
+<td><a href="GridDataItem.ForeColor">ForeColor</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.HANDLE|HANDLE]]</td>
+<td><a href="GridDataItem.HANDLE">HANDLE</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.Hint|Hint]]</td>
+<td><a href="GridDataItem.Hint">Hint</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.ImageIndex|ImageIndex]]</td>
+<td><a href="GridDataItem.ImageIndex">ImageIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.ImageKey|ImageKey]]</td>
+<td><a href="GridDataItem.ImageKey">ImageKey</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.Indent|Indent]]</td>
+<td><a href="GridDataItem.Indent">Indent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.Items|Items]]</td>
+<td><a href="GridDataItem.Items">Items</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.Locked|Locked]]</td>
+<td><a href="GridDataItem.Locked">Locked</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.Parent|Parent]]</td>
+<td><a href="GridDataItem.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.ParentItem|ParentItem]]</td>
+<td><a href="GridDataItem.ParentItem">ParentItem</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.SelectedImageIndex|SelectedImageIndex]]</td>
+<td><a href="GridDataItem.SelectedImageIndex">SelectedImageIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.SelectedImageKey|SelectedImageKey]]</td>
+<td><a href="GridDataItem.SelectedImageKey">SelectedImageKey</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.SmallImageIndex|SmallImageIndex]]</td>
+<td><a href="GridDataItem.SmallImageIndex">SmallImageIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.SmallImageKey|SmallImageKey]]</td>
+<td><a href="GridDataItem.SmallImageKey">SmallImageKey</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.State|State]]</td>
+<td><a href="GridDataItem.State">State</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.Tag|Tag]]</td>
+<td><a href="GridDataItem.Tag">Tag</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.Text|Text]]</td>
+<td><a href="GridDataItem.Text">Text</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.TreeIter|TreeIter]]</td>
+<td><a href="GridDataItem.TreeIter">TreeIter</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[GridDataItem.Visible|Visible]]</td>
+<td><a href="GridDataItem.Visible">Visible</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -108,19 +108,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridDataItem.Collapse|Collapse]]</td>
+<td><a href="GridDataItem.Collapse">Collapse</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridDataItem.Expand|Expand]]</td>
+<td><a href="GridDataItem.Expand">Expand</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -130,35 +130,35 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[GridDataItem.GetItemIndex|GetItemIndex]]</td>
+<td><a href="GridDataItem.GetItemIndex">GetItemIndex</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridDataItem.Index|Index]]</td>
+<td><a href="GridDataItem.Index">Index</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridDataItem.IsExpanded|IsExpanded]]</td>
+<td><a href="GridDataItem.IsExpanded">IsExpanded</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
+<td><a href="My.Sys.Object.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[GridDataItem.SelectItem|SelectItem]]</td>
+<td><a href="GridDataItem.SelectItem">SelectItem</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ToString|ToString]]</td>
+<td><a href="My.Sys.Object.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
+<td><a href="My.Sys.Object.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>

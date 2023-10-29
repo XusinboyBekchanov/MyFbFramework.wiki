@@ -13,75 +13,75 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[TreeNode.Bold|Bold]]</td>
+<td><a href="TreeNode.Bold">Bold</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Checked|Checked]]</td>
+<td><a href="TreeNode.Checked">Checked</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Handle|Handle]]</td>
+<td><a href="TreeNode.Handle">Handle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Hint|Hint]]</td>
+<td><a href="TreeNode.Hint">Hint</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.ImageIndex|ImageIndex]]</td>
+<td><a href="TreeNode.ImageIndex">ImageIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.ImageKey|ImageKey]]</td>
+<td><a href="TreeNode.ImageKey">ImageKey</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.IsUpdated|IsUpdated]]</td>
+<td><a href="TreeNode.IsUpdated">IsUpdated</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Name|Name]]</td>
+<td><a href="TreeNode.Name">Name</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Nodes|Nodes]]</td>
+<td><a href="TreeNode.Nodes">Nodes</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Parent|Parent]]</td>
+<td><a href="TreeNode.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.ParentNode|ParentNode]]</td>
+<td><a href="TreeNode.ParentNode">ParentNode</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.SelectedImageIndex|SelectedImageIndex]]</td>
+<td><a href="TreeNode.SelectedImageIndex">SelectedImageIndex</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.SelectedImageKey|SelectedImageKey]]</td>
+<td><a href="TreeNode.SelectedImageKey">SelectedImageKey</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Tag|Tag]]</td>
+<td><a href="TreeNode.Tag">Tag</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Text|Text]]</td>
+<td><a href="TreeNode.Text">Text</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.TreeIter|TreeIter]]</td>
+<td><a href="TreeNode.TreeIter">TreeIter</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeNode.Visible|Visible]]</td>
+<td><a href="TreeNode.Visible">Visible</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -96,19 +96,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNode.Collapse|Collapse]]</td>
+<td><a href="TreeNode.Collapse">Collapse</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNode.Expand|Expand]]</td>
+<td><a href="TreeNode.Expand">Expand</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -118,35 +118,35 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[TreeNode.Index|Index]]</td>
+<td><a href="TreeNode.Index">Index</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNode.IsDisposed|IsDisposed]]</td>
+<td><a href="TreeNode.IsDisposed">IsDisposed</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNode.IsExpanded|IsExpanded]]</td>
+<td><a href="TreeNode.IsExpanded">IsExpanded</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ReadProperty|ReadProperty]]</td>
+<td><a href="My.Sys.Object.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNode.SelectItem|SelectItem]]</td>
+<td><a href="TreeNode.SelectItem">SelectItem</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeNode.ToString|ToString]]</td>
+<td><a href="TreeNode.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.WriteProperty|WriteProperty]]</td>
+<td><a href="My.Sys.Object.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -161,11 +161,11 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[TreeNode.OnClick|OnClick]]</td>
+<td><a href="TreeNode.OnClick">OnClick</a></td>
 <td></td>
 </tr>
 <tr class="event">
-<td>[[TreeNode.OnDblClick|OnDblClick]]</td>
+<td><a href="TreeNode.OnDblClick">OnDblClick</a></td>
 <td></td>
 </tr>
 </tbody>

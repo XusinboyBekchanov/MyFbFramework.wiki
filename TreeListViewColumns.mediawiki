@@ -13,15 +13,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[TreeListViewColumns.Column|Column]]</td>
+<td><a href="TreeListViewColumns.Column">Column</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumns.Count|Count]]</td>
+<td><a href="TreeListViewColumns.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[TreeListViewColumns.Parent|Parent]]</td>
+<td><a href="TreeListViewColumns.Parent">Parent</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -36,23 +36,23 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[TreeListViewColumns.Add|Add]]</td>
+<td><a href="TreeListViewColumns.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumns.Clear|Clear]]</td>
+<td><a href="TreeListViewColumns.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumns.IndexOf|IndexOf]]</td>
+<td><a href="TreeListViewColumns.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumns.Insert|Insert]]</td>
+<td><a href="TreeListViewColumns.Insert">Insert</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[TreeListViewColumns.Remove|Remove]]</td>
+<td><a href="TreeListViewColumns.Remove">Remove</a></td>
 <td></td>
 </tr>
 </tbody>

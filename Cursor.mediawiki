@@ -13,35 +13,35 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Cursor.Ctrl|Ctrl]]</td>
+<td><a href="Cursor.Ctrl">Ctrl</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor.Graphic|Graphic]]</td>
+<td><a href="Cursor.Graphic">Graphic</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor.Handle|Handle]]</td>
+<td><a href="Cursor.Handle">Handle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor.Height|Height]]</td>
+<td><a href="Cursor.Height">Height</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor.HotSpotX|HotSpotX]]</td>
+<td><a href="Cursor.HotSpotX">HotSpotX</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor.HotSpotY|HotSpotY]]</td>
+<td><a href="Cursor.HotSpotY">HotSpotY</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Cursor.Width|Width]]</td>
+<td><a href="Cursor.Width">Width</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -56,11 +56,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -70,39 +70,39 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor.LoadFromFile|LoadFromFile]]</td>
+<td><a href="Cursor.LoadFromFile">LoadFromFile</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor.LoadFromResourceID|LoadFromResourceID]]</td>
+<td><a href="Cursor.LoadFromResourceID">LoadFromResourceID</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor.LoadFromResourceName|LoadFromResourceName]]</td>
+<td><a href="Cursor.LoadFromResourceName">LoadFromResourceName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor.ReadProperty|ReadProperty]]</td>
+<td><a href="Cursor.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor.SaveToFile|SaveToFile]]</td>
+<td><a href="Cursor.SaveToFile">SaveToFile</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor.ToBitmap|ToBitmap]]</td>
+<td><a href="Cursor.ToBitmap">ToBitmap</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor.ToString|ToString]]</td>
+<td><a href="Cursor.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Cursor.WriteProperty|WriteProperty]]</td>
+<td><a href="Cursor.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -117,7 +117,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Cursor.Changed|Changed]]</td>
+<td><a href="Cursor.Changed">Changed</a></td>
 <td></td>
 </tr>
 </tbody>

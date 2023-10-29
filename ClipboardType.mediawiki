@@ -13,11 +13,11 @@ Namespace: My.Sys
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ClipboardType.Format|Format]]</td>
+<td><a href="ClipboardType.Format">Format</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ClipboardType.FormatCount|FormatCount]]</td>
+<td><a href="ClipboardType.FormatCount">FormatCount</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -32,35 +32,35 @@ Namespace: My.Sys
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ClipboardType.Clear|Clear]]</td>
+<td><a href="ClipboardType.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ClipboardType.Close|Close]]</td>
+<td><a href="ClipboardType.Close">Close</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ClipboardType.GetAsHandle|GetAsHandle]]</td>
+<td><a href="ClipboardType.GetAsHandle">GetAsHandle</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ClipboardType.GetAsText|GetAsText]]</td>
+<td><a href="ClipboardType.GetAsText">GetAsText</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ClipboardType.HasFormat|HasFormat]]</td>
+<td><a href="ClipboardType.HasFormat">HasFormat</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ClipboardType.Open|Open]]</td>
+<td><a href="ClipboardType.Open">Open</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ClipboardType.SetAsHandle|SetAsHandle]]</td>
+<td><a href="ClipboardType.SetAsHandle">SetAsHandle</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ClipboardType.SetAsText|SetAsText]]</td>
+<td><a href="ClipboardType.SetAsText">SetAsText</a></td>
 <td></td>
 </tr>
 </tbody>

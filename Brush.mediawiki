@@ -13,27 +13,27 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Brush.Color|Color]]</td>
+<td><a href="Brush.Color">Color</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush.Handle|Handle]]</td>
+<td><a href="Brush.Handle">Handle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush.HatchStyle|HatchStyle]]</td>
+<td><a href="Brush.HatchStyle">HatchStyle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush.Parent|Parent]]</td>
+<td><a href="Brush.Parent">Parent</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Brush.Style|Style]]</td>
+<td><a href="Brush.Style">Style</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -48,11 +48,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -62,19 +62,19 @@ Namespace: My.Sys.Drawing
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Brush.ReadProperty|ReadProperty]]</td>
+<td><a href="Brush.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ToString|ToString]]</td>
+<td><a href="My.Sys.Object.ToString">ToString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Brush.WriteProperty|WriteProperty]]</td>
+<td><a href="Brush.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -89,7 +89,7 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="event">
-<td>[[Brush.OnCreate|OnCreate]]</td>
+<td><a href="Brush.OnCreate">OnCreate</a></td>
 <td></td>
 </tr>
 </tbody>

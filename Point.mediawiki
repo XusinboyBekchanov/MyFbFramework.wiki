@@ -13,11 +13,11 @@ Namespace: My.Sys.Drawing
 </thead>
 <tbody>
 <tr class="property">
-<td>[[Point.X|X]]</td>
+<td><a href="Point.X">X</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Point.Y|Y]]</td>
+<td><a href="Point.Y">Y</a></td>
 <td></td>
 </tr>
 </tbody>

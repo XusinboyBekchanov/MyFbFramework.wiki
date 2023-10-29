@@ -14,108 +14,108 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ImageList.BackColor|BackColor]]</td>
+<td><a href="ImageList.BackColor">BackColor</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ImageList.Count|Count]]</td>
+<td><a href="ImageList.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[My.Sys.Object.Designer|Designer]]</td>
+<td><a href="My.Sys.Object.Designer">Designer</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Component.DesignMode|DesignMode]]</td>
+<td><a href="Component.DesignMode">DesignMode</a></td>
 <td>Gets a value that indicates whether the Component is currently in design mode.
 </td>
 </tr>
 <tr class="property">
-<td>[[ImageList.DrawingStyle|DrawingStyle]]</td>
+<td><a href="ImageList.DrawingStyle">DrawingStyle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Component.ExtraMargins|ExtraMargins]]</td>
+<td><a href="Component.ExtraMargins">ExtraMargins</a></td>
 <td>Returns/sets the extra space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[ImageList.GrowCount|GrowCount]]</td>
+<td><a href="ImageList.GrowCount">GrowCount</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ImageList.Handle|Handle]]</td>
+<td><a href="ImageList.Handle">Handle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Component.Height|Height]]</td>
+<td><a href="Component.Height">Height</a></td>
 <td>Returns/sets the height of an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[ImageList.ImageHeight|ImageHeight]]</td>
+<td><a href="ImageList.ImageHeight">ImageHeight</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ImageList.ImageType|ImageType]]</td>
+<td><a href="ImageList.ImageType">ImageType</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ImageList.ImageWidth|ImageWidth]]</td>
+<td><a href="ImageList.ImageWidth">ImageWidth</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ImageList.InitialCount|InitialCount]]</td>
+<td><a href="ImageList.InitialCount">InitialCount</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ImageList.Items|Items]]</td>
+<td><a href="ImageList.Items">Items</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Component.LayoutHandle|LayoutHandle]]</td>
+<td><a href="Component.LayoutHandle">LayoutHandle</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Component.Left|Left]]</td>
+<td><a href="Component.Left">Left</a></td>
 <td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[Component.Margins|Margins]]</td>
+<td><a href="Component.Margins">Margins</a></td>
 <td>Returns/sets the space between controls.
 </td>
 </tr>
 <tr class="property">
-<td>[[ImageList.MaskColor|MaskColor]]</td>
+<td><a href="ImageList.MaskColor">MaskColor</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Component.Name|Name]]</td>
+<td><a href="Component.Name">Name</a></td>
 <td>Returns the name used in code to identify an object.
 </td>
 </tr>
 <tr class="property">
-<td>[[Component.Parent|Parent]]</td>
+<td><a href="Component.Parent">Parent</a></td>
 <td>Gets or sets the parent container of the control.
 </td>
 </tr>
 <tr class="property">
-<td>[[ImageList.ParentWindow|ParentWindow]]</td>
+<td><a href="ImageList.ParentWindow">ParentWindow</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[Component.Tag|Tag]]</td>
+<td><a href="Component.Tag">Tag</a></td>
 <td>Stores any extra data needed for your program.
 </td>
 </tr>
 <tr class="property">
-<td>[[Component.Top|Top]]</td>
+<td><a href="Component.Top">Top</a></td>
 <td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
 </td>
 </tr>
 <tr class="property">
-<td>[[Component.Width|Width]]</td>
+<td><a href="Component.Width">Width</a></td>
 <td>Returns/sets the width of an object.
 </td>
 </tr>
@@ -131,36 +131,36 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ImageList.Add|Add]]</td>
+<td><a href="ImageList.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ImageList.AddFromFile|AddFromFile]]</td>
+<td><a href="ImageList.AddFromFile">AddFromFile</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ImageList.AddMasked|AddMasked]]</td>
+<td><a href="ImageList.AddMasked">AddMasked</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Component.ClassAncestor|ClassAncestor]]</td>
+<td><a href="Component.ClassAncestor">ClassAncestor</a></td>
 <td>Returns ancestor class of control.
 </td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.ClassName|ClassName]]</td>
+<td><a href="My.Sys.Object.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ImageList.Clear|Clear]]</td>
+<td><a href="ImageList.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ImageList.Draw|Draw]]</td>
+<td><a href="ImageList.Draw">Draw</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.FullTypeName|FullTypeName]]</td>
+<td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
 <td> Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
@@ -170,45 +170,45 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[ImageList.GetBitmap|GetBitmap]]</td>
+<td><a href="ImageList.GetBitmap">GetBitmap</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Component.GetBounds|GetBounds]]</td>
+<td><a href="Component.GetBounds">GetBounds</a></td>
 <td>Gets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[ImageList.GetCursor|GetCursor]]</td>
+<td><a href="ImageList.GetCursor">GetCursor</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ImageList.GetIcon|GetIcon]]</td>
+<td><a href="ImageList.GetIcon">GetIcon</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ImageList.GetMask|GetMask]]</td>
+<td><a href="ImageList.GetMask">GetMask</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[Component.GetTopLevel|GetTopLevel]]</td>
+<td><a href="Component.GetTopLevel">GetTopLevel</a></td>
 <td>Determines if the control is a top-level control.
 </td>
 </tr>
 <tr class="method">
-<td>[[ImageList.IndexOf|IndexOf]]</td>
+<td><a href="ImageList.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[My.Sys.Object.IsEmpty|IsEmpty]]</td>
+<td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ImageList.ReadProperty|ReadProperty]]</td>
+<td><a href="ImageList.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ImageList.Remove|Remove]]</td>
+<td><a href="ImageList.Remove">Remove</a></td>
 <td>  Declare Sub AddPng(ByRef ResName As WString, ByRef Key As WString = "", ModuleHandle As Any Ptr = 0)
   Declare Sub Set(Index As Integer, Bitmap As My.Sys.Drawing.BitmapType, Mask As My.Sys.Drawing.BitmapType, ByRef Key As WString = "")
   Declare Sub Set(ByRef Key As WString, Bitmap As My.Sys.Drawing.BitmapType, Mask As My.Sys.Drawing.BitmapType, ByRef Key As WString = "")
@@ -223,17 +223,17 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
-<td>[[Component.SetBounds|SetBounds]]</td>
+<td><a href="Component.SetBounds">SetBounds</a></td>
 <td>Sets the bounds of the control to the specified location and size.
 </td>
 </tr>
 <tr class="method">
-<td>[[Component.ToString|ToString]]</td>
+<td><a href="Component.ToString">ToString</a></td>
 <td>Returns a string that represents the current object.
 </td>
 </tr>
 <tr class="method">
-<td>[[ImageList.WriteProperty|WriteProperty]]</td>
+<td><a href="ImageList.WriteProperty">WriteProperty</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -248,7 +248,7 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="event">
-<td>[[ImageList.OnChange|OnChange]]</td>
+<td><a href="ImageList.OnChange">OnChange</a></td>
 <td></td>
 </tr>
 </tbody>

@@ -13,15 +13,15 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ToolGroupButtons.Count|Count]]</td>
+<td><a href="ToolGroupButtons.Count">Count</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroupButtons.Item|Item]]</td>
+<td><a href="ToolGroupButtons.Item">Item</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ToolGroupButtons.Parent|Parent]]</td>
+<td><a href="ToolGroupButtons.Parent">Parent</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -36,19 +36,19 @@ Namespace: My.Sys.Forms
 </thead>
 <tbody>
 <tr class="method">
-<td>[[ToolGroupButtons.Add|Add]]</td>
+<td><a href="ToolGroupButtons.Add">Add</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroupButtons.Clear|Clear]]</td>
+<td><a href="ToolGroupButtons.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroupButtons.IndexOf|IndexOf]]</td>
+<td><a href="ToolGroupButtons.IndexOf">IndexOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[ToolGroupButtons.Remove|Remove]]</td>
+<td><a href="ToolGroupButtons.Remove">Remove</a></td>
 <td></td>
 </tr>
 </tbody>

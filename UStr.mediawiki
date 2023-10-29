@@ -13,23 +13,23 @@ Namespace:
 </thead>
 <tbody>
 <tr class="property">
-<td>[[UString.Length|Length]]</td>
+<td><a href="UString.Length">Length</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[UString.m_BufferLen|m_BufferLen]]</td>
+<td><a href="UString.m_BufferLen">m_BufferLen</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[UString.m_BytesCount|m_BytesCount]]</td>
+<td><a href="UString.m_BytesCount">m_BytesCount</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[UString.m_Data|m_Data]]</td>
+<td><a href="UString.m_Data">m_Data</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[UString.m_Length|m_Length]]</td>
+<td><a href="UString.m_Length">m_Length</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -44,51 +44,51 @@ Namespace:
 </thead>
 <tbody>
 <tr class="method">
-<td>[[UString.AppendBuffer|AppendBuffer]]</td>
+<td><a href="UString.AppendBuffer">AppendBuffer</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.Contains|Contains]]</td>
+<td><a href="UString.Contains">Contains</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.EndsWith|EndsWith]]</td>
+<td><a href="UString.EndsWith">EndsWith</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.Resize|Resize]]</td>
+<td><a href="UString.Resize">Resize</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.StartsWith|StartsWith]]</td>
+<td><a href="UString.StartsWith">StartsWith</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.SubString|SubString]]</td>
+<td><a href="UString.SubString">SubString</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.ToLower|ToLower]]</td>
+<td><a href="UString.ToLower">ToLower</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.ToUpper|ToUpper]]</td>
+<td><a href="UString.ToUpper">ToUpper</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.TrimAll|TrimAll]]</td>
+<td><a href="UString.TrimAll">TrimAll</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.TrimEnd|TrimEnd]]</td>
+<td><a href="UString.TrimEnd">TrimEnd</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.TrimStart|TrimStart]]</td>
+<td><a href="UString.TrimStart">TrimStart</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>[[UString.vptr|vptr]]</td>
+<td><a href="UString.vptr">vptr</a></td>
 <td></td>
 </tr>
 </tbody>

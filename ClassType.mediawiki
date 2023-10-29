@@ -13,15 +13,15 @@ Namespace: ClassContainer
 </thead>
 <tbody>
 <tr class="property">
-<td>[[ClassType.ClassAncestor|ClassAncestor]]</td>
+<td><a href="ClassType.ClassAncestor">ClassAncestor</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ClassType.ClassName|ClassName]]</td>
+<td><a href="ClassType.ClassName">ClassName</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td>[[ClassType.ClassProc|ClassProc]]</td>
+<td><a href="ClassType.ClassProc">ClassProc</a></td>
 <td></td>
 </tr>
 </tbody>
