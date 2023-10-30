@@ -55,4 +55,4 @@ Sleep
 
 ## See also
 
-- [[Replace]]
+- [[Replace function]]
