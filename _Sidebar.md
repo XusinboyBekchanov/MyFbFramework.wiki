@@ -79,9 +79,9 @@
 <ul>
 <li>Functions and methods
     <ul>
-      <li>[[Join function|Join]]</li>
-      <li>[[Replace function|Replace]]</li>
-      <li>[[Split method|Split]]</li>
+      <li>[[Join|Join function]]</li>
+      <li>[[Replace|Replace function]]</li>
+      <li>[[Split|Split method]]</li>
     </ul>
 </li>
 </ul>
