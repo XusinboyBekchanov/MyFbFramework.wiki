@@ -79,9 +79,14 @@
 <ul>
 <li>Functions and methods
     <ul>
+      <li>String functions
+          <ul>
       <li>[[Join|Join function]]</li>
       <li>[[Replace|Replace function]]</li>
-      <li>[[Split|Split method]]</li>
+          <li>[[Split|Split method]]</li>
+          </ul>
+      </li>
     </ul>
 </li>
 </ul>
+<ul>
