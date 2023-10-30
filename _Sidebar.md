@@ -77,9 +77,14 @@
 </li>
 </ul>
 <ul>
-  <li>Functions
+<li>Functions
     <ul>
       <li>[[Replace function]]</li>
+    </ul>
+</li>
+<li>Methods
+    <ul>
+      <li>[[Split method]]</li>
     </ul>
 </li>
 </ul>
