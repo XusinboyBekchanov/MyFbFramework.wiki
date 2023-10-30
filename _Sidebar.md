@@ -79,11 +79,23 @@
 <ul>
 <li>Functions and methods
     <ul>
+      <li>Integer functions
+          <ul>
+          <li>[[_Abs|_Abs function]]</li>
+          </ul>
+      </li>
       <li>String functions
           <ul>
-      <li>[[Join|Join function]]</li>
-      <li>[[Replace|Replace function]]</li>
+          <li>[[Join|Join function]]</li>
+          <li>[[Replace|Replace function]]</li>
           <li>[[Split|Split method]]</li>
+          </ul>
+      </li>
+      <li>Pointer functions
+          <ul>
+          <li>[[iGet|iGet function]]</li>
+          <li>[[WGet|WGet function]]</li>
+          <li>[[ZGet|ZGet function]]</li>
           </ul>
       </li>
     </ul>
