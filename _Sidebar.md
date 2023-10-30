@@ -86,15 +86,28 @@
       </li>
       <li>String functions
           <ul>
+          <li>[[FromUtf8|FromUtf8 function]]</li>
+          <li>[[EndsWith|EndsWith function]]</li>
+          <li>[[InStrCount|InStrCount function]]</li>
+          <li>[[InStrMatch|InStrMatch function]]</li>
           <li>[[Join|Join function]]</li>
+          <li>[[Match|Match function]]</li>
           <li>[[Replace|Replace function]]</li>
+          <li>[[StartsWith|StartsWith function]]</li>
           <li>[[Split|Split method]]</li>
+          <li>[[ToUtf8|ToUtf8 function]]</li>
           </ul>
       </li>
       <li>Pointer functions
           <ul>
           <li>[[iGet|iGet function]]</li>
+          <li>[[WAdd|WAdd method]]</li>
+          <li>[[WDeAllocate|WDeAllocate method]]</li>
+          <li>[[WDeAllocateEx|WDeAllocateEx method]]</li>
           <li>[[WGet|WGet function]]</li>
+          <li>[[WLet|WLet method]]</li>
+          <li>[[WLetEx|WLetEx method]]</li>
+          <li>[[WReAllocate|WReAllocate method]]</li>
           <li>[[ZGet|ZGet function]]</li>
           </ul>
       </li>
