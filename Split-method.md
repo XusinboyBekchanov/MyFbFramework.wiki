@@ -55,4 +55,5 @@ Sleep
 
 ## See also
 
+- [[Join function]]
 - [[Replace function]]
