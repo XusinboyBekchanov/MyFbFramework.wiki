@@ -1,9 +1,8 @@
 <ul>
-  <li>[[Table of Contents|Home]]
-</li>
-</ul>
-<ul>
-<li>Controls
+  <li>[[Table of Contents|Home]]</li>
+  <li>Controls and objects
+  <ul>
+  <li>Controls
     <ul>
       <li>[[Animate]]</li>
       <li>[[Chart]]</li>
@@ -76,7 +75,7 @@
     </ul>
 </li>
 </ul>
-<ul>
+</li>
 <li>Functions and methods
     <ul>
       <li>Numeric functions
