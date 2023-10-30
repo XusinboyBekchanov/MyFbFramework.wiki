@@ -35,5 +35,5 @@ Sleep
 
 ## See also
 
-- [[ZGet]]
-- [[WGet]]
+- [[ZGet function]]
+- [[WGet function]]
