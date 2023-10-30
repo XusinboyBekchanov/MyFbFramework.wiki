@@ -16,6 +16,8 @@ This example uses the **_Abs** function to compute the absolute value of a boole
 
 
 ```fb
+#include once "Integer.bi"
+
 Dim MyValue As Boolean = True
 MyNumber = _Abs(MyValue)    ' Returns 1.
 MyValue = False
