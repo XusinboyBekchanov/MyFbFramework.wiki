@@ -33,3 +33,5 @@ The **Replace** function syntax has these named arguments:
 The return value of the **Replace** function is a string, with substitutions made, that begins at the position specified by _start_ and concludes at the end of the _expression_ string. It's not a copy of the original string from start to finish.
 
 ## See also
+
+- [[Split method]]
