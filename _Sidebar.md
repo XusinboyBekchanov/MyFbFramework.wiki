@@ -106,6 +106,8 @@
           <li>[[Replace|Replace function]]</li>
           <li>[[StartsWith|StartsWith function]]</li>
           <li>[[Split|Split method]]</li>
+          <li>[[StrLSet|StrLSet function]]</li>
+          <li>[[StrRSet|StrRSet function]]</li>
           <li>[[ToUtf8|ToUtf8 function]]</li>
           </ul>
       </li>
