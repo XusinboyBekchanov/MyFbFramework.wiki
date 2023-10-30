@@ -79,9 +79,21 @@
 <ul>
 <li>Functions and methods
     <ul>
-      <li>Integer functions
+      <li>Numeric functions
           <ul>
           <li>[[_Abs|_Abs function]]</li>
+          <li>[[BGRToRGBA|BGRToRGBA function]]</li>
+          <li>[[ColorToRGB|ColorToRGB function]]</li>
+          <li>[[GetRed|GetRed function]]</li>
+          <li>[[GetGreen|GetGreen function]]</li>
+          <li>[[GetBlue|GetBlue function]]</li>
+          <li>[[GetRedD|GetRedD function]]</li>
+          <li>[[GetGreenD|GetGreenD function]]</li>
+          <li>[[GetBlueD|GetBlueD function]]</li>
+          <li>[[IsDarkColor|IsDarkColor function]]</li>
+          <li>[[RGBAToBGR|RGBAToBGR function]]</li>
+          <li>[[RGBtoARGB|RGBtoARGB function]]</li>
+          <li>[[ShiftColor|ShiftColor function]]</li>
           </ul>
       </li>
       <li>String functions
