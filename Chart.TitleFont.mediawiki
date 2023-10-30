@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.TitleFont Property''' - 
+
+<pre>
+TitleFont() ByRef As My.Sys.Drawing.Font
+</pre>
+
+== Property Value ==
+[[Font]]

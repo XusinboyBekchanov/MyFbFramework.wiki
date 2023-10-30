@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.Special Property''' - 
+
+<pre>
+Special(Index As Long, Value As Boolean)
+</pre>
+
+== Property Value ==
+[[]]

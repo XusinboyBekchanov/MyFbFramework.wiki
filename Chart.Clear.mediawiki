@@ -1,0 +1,10 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.Clear Method''' - 
+
+<pre>
+Sub Clear()
+</pre>
+
+<h4>Parameters</h4>

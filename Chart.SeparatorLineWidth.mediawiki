@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.SeparatorLineWidth Property''' - 
+
+<pre>
+SeparatorLineWidth() As Single
+</pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>

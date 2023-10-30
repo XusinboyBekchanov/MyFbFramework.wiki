@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.AddAxisItems Method''' - 
+
+<pre>
+Sub AddAxisItems(AxisItems As WStringList Ptr, ByVal WordWrap As Boolean = False, AxisAngle As Single = 0, AxisAlign As TextAlignmentH = cCenter)
+</pre>
+
+<h4>Parameters</h4>
+<code>AxisItems</code> [[WStringList]]
+
+
+<code>WordWrap</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+<code>AxisAngle</code> <a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>
+
+
+<code>AxisAlign</code> [[TextAlignmentH]]
+
+

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.ChartOrientation Property''' - 
+
+<pre>
+ChartOrientation() As ChartOrientations
+</pre>
+
+== Property Value ==
+[[ChartOrientations]]

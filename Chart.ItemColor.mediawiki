@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.ItemColor Property''' - 
+
+<pre>
+ItemColor(Index As Long, Value As ULong)
+</pre>
+
+== Property Value ==
+[[]]

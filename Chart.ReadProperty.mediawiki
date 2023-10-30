@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.ReadProperty Method''' - 
+
+<pre>
+Function ReadProperty(PropertyName As String) As Any Ptr
+</pre>
+
+<h4>Parameters</h4>
+<code>PropertyName</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>

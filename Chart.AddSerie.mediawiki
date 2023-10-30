@@ -1,0 +1,22 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.AddSerie Method''' - 
+
+<pre>
+Sub AddSerie(ByVal SerieName As String, ByVal SerieColor As Long, Values As DoubleList Ptr, cCustomColors As IntegerList Ptr = 0)
+</pre>
+
+<h4>Parameters</h4>
+<code>SerieName</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>SerieColor</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+<code>Values</code> [[DoubleList]]
+
+
+<code>cCustomColors</code> [[IntegerList]]
+
+

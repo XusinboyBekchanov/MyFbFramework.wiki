@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.LegendAlign Property''' - 
+
+<pre>
+LegendAlign() As LegendAligns
+</pre>
+
+== Property Value ==
+[[LegendAligns]]

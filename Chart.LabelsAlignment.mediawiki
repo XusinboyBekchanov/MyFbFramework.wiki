@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.LabelsAlignment Property''' - 
+
+<pre>
+LabelsAlignment() As LabelsAlignments
+</pre>
+
+== Property Value ==
+[[LabelsAlignments]]

@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.BackColorOpacity Property''' - 
+
+<pre>
+BackColorOpacity() As Long
+</pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

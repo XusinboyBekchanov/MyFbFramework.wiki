@@ -1,0 +1,11 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''Chart.SeparatorLineColor Property''' - 
+
+<pre>
+SeparatorLineColor() As ULong
+</pre>
+
+== Property Value ==
+<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>

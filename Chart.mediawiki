@@ -29,9 +29,33 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="property">
+<td><a href="Chart.AxisMax">AxisMax</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.AxisMin">AxisMin</a></td>
+<td></td>
+</tr>
+<tr class="property">
 <td><a href="Control.BackColor">BackColor</a></td>
 <td>Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
 </td>
+</tr>
+<tr class="property">
+<td><a href="Chart.BackColorOpacity">BackColorOpacity</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.Border">Border</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.BorderColor">BorderColor</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.BorderRound">BorderRound</a></td>
+<td></td>
 </tr>
 <tr class="property">
 <td><a href="Control.BorderStyle">BorderStyle</a></td>
@@ -42,6 +66,14 @@ Namespace: My.Sys.Forms
 <td><a href="Control.Canvas">Canvas</a></td>
 <td>Canvas is all about drawing in a container (Windows, Linux).
 </td>
+</tr>
+<tr class="property">
+<td><a href="Chart.ChartOrientation">ChartOrientation</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.ChartStyle">ChartStyle</a></td>
+<td></td>
 </tr>
 <tr class="property">
 <td><a href="Control.Constraints">Constraints</a></td>
@@ -63,6 +95,10 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="property">
+<td><a href="Chart.Count">Count</a></td>
+<td></td>
+</tr>
+<tr class="property">
 <td><a href="Control.Cursor">Cursor</a></td>
 <td>Returns/sets the type of mouse pointer displayed when over part of an object (Windows, Linux).
 </td>
@@ -75,6 +111,10 @@ Namespace: My.Sys.Forms
 <td><a href="Component.DesignMode">DesignMode</a></td>
 <td>Gets a value that indicates whether the Component is currently in design mode.
 </td>
+</tr>
+<tr class="property">
+<td><a href="Chart.DonutWidth">DonutWidth</a></td>
+<td></td>
 </tr>
 <tr class="property">
 <td><a href="Control.DoubleBuffered">DoubleBuffered</a></td>
@@ -90,6 +130,14 @@ Namespace: My.Sys.Forms
 <td><a href="Component.ExtraMargins">ExtraMargins</a></td>
 <td>Returns/sets the extra space between controls.
 </td>
+</tr>
+<tr class="property">
+<td><a href="Chart.FillGradient">FillGradient</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.FillOpacity">FillOpacity</a></td>
+<td></td>
 </tr>
 <tr class="property">
 <td><a href="Control.Font">Font</a></td>
@@ -137,6 +185,30 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="property">
+<td><a href="Chart.ItemColor">ItemColor</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LabelsAlignment">LabelsAlignment</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LabelsFormat">LabelsFormat</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LabelsFormats">LabelsFormats</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LabelsPosition">LabelsPosition</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LabelsVisible">LabelsVisible</a></td>
+<td></td>
+</tr>
+<tr class="property">
 <td><a href="Component.LayoutHandle">LayoutHandle</a></td>
 <td></td>
 </tr>
@@ -144,6 +216,26 @@ Namespace: My.Sys.Forms
 <td><a href="Component.Left">Left</a></td>
 <td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
 </td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LegendAlign">LegendAlign</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LegendVisible">LegendVisible</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LinesColor">LinesColor</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LinesCurve">LinesCurve</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.LinesWidth">LinesWidth</a></td>
+<td></td>
 </tr>
 <tr class="property">
 <td><a href="Control.Location">Location</a></td>
@@ -166,6 +258,22 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="property">
+<td><a href="Chart.Rotation">Rotation</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.SeparatorLine">SeparatorLine</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.SeparatorLineColor">SeparatorLineColor</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.SeparatorLineWidth">SeparatorLineWidth</a></td>
+<td></td>
+</tr>
+<tr class="property">
 <td><a href="Control.ShowHint">ShowHint</a></td>
 <td>Returns/sets the value indicating show hint (Windows, Linux).
 </td>
@@ -174,6 +282,10 @@ Namespace: My.Sys.Forms
 <td><a href="Control.Size">Size</a></td>
 <td>Returns/sets the height and width of the control.
 </td>
+</tr>
+<tr class="property">
+<td><a href="Chart.Special">Special</a></td>
+<td></td>
 </tr>
 <tr class="property">
 <td><a href="Control.SubClass">SubClass</a></td>
@@ -191,9 +303,29 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="property">
+<td><a href="Chart.Title">Title</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.TitleFont">TitleFont</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.TitleForeColor">TitleForeColor</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="Chart.ToolTipsFormat">ToolTipsFormat</a></td>
+<td></td>
+</tr>
+<tr class="property">
 <td><a href="Component.Top">Top</a></td>
 <td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
 </td>
+</tr>
+<tr class="property">
+<td><a href="Chart.VerticalLines">VerticalLines</a></td>
+<td></td>
 </tr>
 <tr class="property">
 <td><a href="Control.Visible">Visible</a></td>
@@ -222,9 +354,25 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
+<td><a href="Chart.AddAxisItems">AddAxisItems</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="Chart.AddItem">AddItem</a></td>
+<td></td>
+</tr>
+<tr class="method">
 <td><a href="Control.AddRange">AddRange</a></td>
 <td>Adds the specified controls range to the control collection (Windows, Linux).
 </td>
+</tr>
+<tr class="method">
+<td><a href="Chart.AddSerie">AddSerie</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="Chart.AxisItemsCount">AxisItemsCount</a></td>
+<td></td>
 </tr>
 <tr class="method">
 <td><a href="Control.BringToFront">BringToFront</a></td>
@@ -238,6 +386,10 @@ Namespace: My.Sys.Forms
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="Chart.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
@@ -296,6 +448,10 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
+<td><a href="Chart.GetCenterPie">GetCenterPie</a></td>
+<td></td>
+</tr>
+<tr class="method">
 <td><a href="Control.GetForm">GetForm</a></td>
 <td>Retrieves the form that the control is on (Windows, Linux).
 </td>
@@ -309,6 +465,10 @@ Namespace: My.Sys.Forms
 <td><a href="Component.GetTopLevel">GetTopLevel</a></td>
 <td>Determines if the control is a top-level control.
 </td>
+</tr>
+<tr class="method">
+<td><a href="Chart.GetWindowsDPI">GetWindowsDPI</a></td>
+<td></td>
 </tr>
 <tr class="method">
 <td><a href="Control.Hide">Hide</a></td>
@@ -334,14 +494,17 @@ Namespace: My.Sys.Forms
 <td></td>
 </tr>
 <tr class="method">
-<td><a href="Control.ReadProperty">ReadProperty</a></td>
-<td>Reads value from the name of property (Windows, Linux).
-</td>
+<td><a href="Chart.ReadProperty">ReadProperty</a></td>
+<td></td>
 </tr>
 <tr class="method">
 <td><a href="Control.RecreateWnd">RecreateWnd</a></td>
 <td>Recreates the window (Windows only)
 </td>
+</tr>
+<tr class="method">
+<td><a href="Chart.Refresh">Refresh</a></td>
+<td></td>
 </tr>
 <tr class="method">
 <td><a href="Control.Remove">Remove</a></td>
@@ -359,6 +522,10 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
+<td><a href="Chart.RGBtoARGB">RGBtoARGB</a></td>
+<td></td>
+</tr>
+<tr class="method">
 <td><a href="Control.ScreenToClient">ScreenToClient</a></td>
 <td>Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
 </td>
@@ -372,6 +539,10 @@ Namespace: My.Sys.Forms
 <td><a href="Control.SendToBack">SendToBack</a></td>
 <td>Sends the control to the back of the z-order (Windows only).
 </td>
+</tr>
+<tr class="method">
+<td><a href="Chart.SeriesCount">SeriesCount</a></td>
+<td></td>
 </tr>
 <tr class="method">
 <td><a href="Component.SetBounds">SetBounds</a></td>
@@ -394,6 +565,10 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
+<td><a href="Chart.SumSerieValues">SumSerieValues</a></td>
+<td></td>
+</tr>
+<tr class="method">
 <td><a href="Control.TopLevelControl">TopLevelControl</a></td>
 <td>Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux).
 </td>
@@ -414,14 +589,21 @@ Namespace: My.Sys.Forms
 </td>
 </tr>
 <tr class="method">
+<td><a href="Chart.UpdateSerie">UpdateSerie</a></td>
+<td></td>
+</tr>
+<tr class="method">
 <td><a href="Control.UpdateUnLock">UpdateUnLock</a></td>
 <td>Enables drawing in the specified window (Windows only).
 </td>
 </tr>
 <tr class="method">
-<td><a href="Control.WriteProperty">WriteProperty</a></td>
-<td>Writes value to the name of property (Windows, Linux).
-</td>
+<td><a href="Chart.Wait">Wait</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="Chart.WriteProperty">WriteProperty</a></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -463,6 +645,10 @@ Namespace: My.Sys.Forms
 <td><a href="Control.OnGotFocus">OnGotFocus</a></td>
 <td>Occurs when the control receives focus (Windows, Linux).
 </td>
+</tr>
+<tr class="event">
+<td><a href="Chart.OnItemClick">OnItemClick</a></td>
+<td></td>
 </tr>
 <tr class="event">
 <td><a href="Control.OnKeyDown">OnKeyDown</a></td>
