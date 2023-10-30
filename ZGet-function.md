@@ -35,5 +35,5 @@ Sleep
 
 ## See also
 
-- [[iGet]]
-- [[WGet]]
+- [[iGet function]]
+- [[WGet function]]
