@@ -1045,31 +1045,11 @@
 <td></td>
 </tr>
 <tr class="method">
-<td>GridData_RowActivated</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>GridData_SelectionChanged</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>GridData_Map</td>
-<td></td>
-</tr>
-<tr class="method">
 <td>ListViewGetModel</td>
 <td></td>
 </tr>
 <tr class="method">
-<td>ListViewCompareFunc</td>
-<td></td>
-</tr>
-<tr class="method">
 <td>AllocateCommand</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TraverseItems</td>
 <td></td>
 </tr>
 <tr class="method">
@@ -1078,50 +1058,6 @@
 </tr>
 <tr class="method">
 <td>GetChrKeyCode</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>OnDraw</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>OnExposeEvent</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>ToolButtonClicked</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TextUnicode2Ansi</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TextAnsi2Unicode</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TextFromAnsi</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TextToAnsi</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TextFromUtf8</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TextToUtf8</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TextFromSciData</td>
-<td></td>
-</tr>
-<tr class="method">
-<td>TextToSciData</td>
 <td></td>
 </tr>
 </tbody>
