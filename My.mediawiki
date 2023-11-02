@@ -1,0 +1,48 @@
+
+
+== Namespaces ==
+<table>
+<tbody>
+<tr class="namespace">
+<td>Sys</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Types ==
+<table>
+<tbody>
+<tr class="type">
+<td>Application</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Defines ==
+<table>
+<tbody>
+<tr class="define">
+<td>QApplication</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>APP_TITLE</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>VER_MAJOR</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>VER_MINOR</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>VER_PATCH</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

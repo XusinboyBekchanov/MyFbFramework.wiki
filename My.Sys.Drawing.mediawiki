@@ -1,0 +1,148 @@
+
+
+== Types ==
+<table>
+<tbody>
+<tr class="type">
+<td>BitmapType</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Brush</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Rect</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Point</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Size</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GpLineGradientParameter</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Canvas</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Cursor</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Font</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GraphicType</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Icon</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Pen</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Enums ==
+<table>
+<tbody>
+<tr class="enum">
+<td>BrushStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>HatchStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>BrushStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>HatchStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>FillStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>CopyMode</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>BrushFillMode</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>FillStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>CopyMode</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>BrushFillMode</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ImageTypes</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PenStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PenMode</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PenStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PenMode</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Defines ==
+<table>
+<tbody>
+<tr class="define">
+<td>QBitmapType</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QCanvas</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QCursor</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QFont</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGraphic</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

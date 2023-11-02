@@ -1,0 +1,53 @@
+
+
+== Types ==
+<table>
+<tbody>
+<tr class="type">
+<td>MarginsType</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Component</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Printer</td>
+<td>Enables you to communicate with a system printer (initially the default printer).
+</td>
+</tr>
+</tbody>
+</table>
+
+== Enums ==
+<table>
+<tbody>
+<tr class="enum">
+<td>PrinterOrientation</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PrinterQuality</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PrinterDuplexMode</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PrinterPaperSize</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Defines ==
+<table>
+<tbody>
+<tr class="define">
+<td>QComponent</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

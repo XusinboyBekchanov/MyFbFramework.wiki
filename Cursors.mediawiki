@@ -1,0 +1,208 @@
+
+
+== Defines ==
+<table>
+<tbody>
+<tr class="define">
+<td>crDefault</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crArrow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crAppStarting</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crCross</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crIBeam</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crIcon</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crNo</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSize</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeAll</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNESW</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNESW</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNS</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNS</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNWSE</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNWSE</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeWE</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeWE</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crUpArrow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crWait</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crDrag</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crMultiDrag</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crHandPoint</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSQLWait</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crHSplit</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crVSplit</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crNoDrop</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crDefault</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crArrow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crAppStarting</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crCross</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crIBeam</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crIcon</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crNo</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSize</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeAll</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNESW</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNS</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeNWSE</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSizeWE</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crUpArrow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crWait</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crHand</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crHelp</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crDrag</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crMultiDrag</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crHandPoint</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crSQLWait</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crHSplit</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crVSplit</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>crNoDrop</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

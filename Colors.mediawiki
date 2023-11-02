@@ -1,0 +1,785 @@
+Namespace My.Sys.Drawing
+
+
+== Defines ==
+<table>
+<tbody>
+<tr class="define">
+<td>clScrollBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBackground</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clActiveCaption</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInactiveCaption</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMenu</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWindow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWindowFrame</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMenuText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWindowText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clCaptionText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clActiveBorder</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInactiveBorder</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clAppWorkSpace</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clHighlight</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clHighlightText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBtnFace</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBtnShadow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGrayText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBtnText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInactiveCaptionText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBtnHighlight</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>cl3DDkShadow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>cl3DLight</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInfoText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInfoBk</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clScrollBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBackground</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clActiveCaption</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInactiveCaption</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMenu</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWindow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWindowFrame</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMenuText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWindowText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clCaptionText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clActiveBorder</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInactiveBorder</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clAppWorkSpace</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clHighlight</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clHighlightText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBtnFace</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBtnShadow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGrayText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBtnText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInactiveCaptionText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBtnHighlight</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>cl3DDkShadow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>cl3DLight</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInfoText</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clInfoBk</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clAliceBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clAntiqueWhite</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clAqua</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clAquamarine</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clAzure</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBeige</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBisque</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBlack</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBlanchedAlmond</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBlueViolet</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBrown</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clBurlyWood</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clCadetBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clChartreuse</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clChocolate</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clCoral</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clCornflowerBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clCornsilk</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clCrimson</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clCyan</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkCyan</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkGoldenrod</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkGray</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkKhaki</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkMagenta</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkOliveGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkOrange</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkOrchid</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkRed</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkSalmon</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkSeaGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkSlateBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkSlateGray</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkTurquoise</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDarkViolet</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDeepPink</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDeepSkyBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDefault</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDimGray</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDkGray</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clDodgerBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clFireBrick</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clFloralWhite</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clForestGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clFuchsia</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGainsboro</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGhostWhite</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGold</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGoldenrod</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGray</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clGreenYellow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clHoneydew</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clHotPink</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clIndianRed</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clIndigo</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clIvory</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clKhaki</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLavender</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLavenderBlush</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLawnGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLemonChiffon</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightCoral</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightCyan</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightGoldenrodYellow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightGrey</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightPink</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightSalmon</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightSeaGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightSkyBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightSlateGray</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightSteelBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLightYellow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLime</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLimeGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLinen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clLtGray</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMagenta</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMaroon</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumAquamarine</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumOrchid</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumPurple</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumSeaGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumSlateBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumSpringGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumTurquoise</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMediumVioletRed</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMidnightBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMintCream</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMistyRose</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clMoccasin</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clNavajoWhite</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clNavy</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clNone</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clOldLace</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clOlive</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clOliveDrab</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clOrange</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clOrangeRed</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clOrchid</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPaleGoldenrod</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPaleGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPaleTurquoise</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPaleVioletRed</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPapayaWhip</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPeachPuff</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPeru</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPink</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPlum</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPowderBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clPurple</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clRed</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clRosyBrown</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clRoyalBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSaddleBrown</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSalmon</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSandyBrown</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSeaGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSeashell</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSienna</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSilver</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSkyBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSlateBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSlateGray</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSnow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSpringGreen</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clSteelBlue</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clTan</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clTeal</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clThistle</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clTomato</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clTurquoise</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clViolet</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWheat</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWhite</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clWhiteSmoke</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clYellow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>clYellowGreen</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

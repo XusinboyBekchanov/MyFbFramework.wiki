@@ -1,0 +1,1185 @@
+
+
+== Types ==
+<table>
+<tbody>
+<tr class="type">
+<td>Animate</td>
+<td>An animate control is a window that displays an Audio-Video Interleaved (AVI) clip.
+</td>
+</tr>
+<tr class="type">
+<td>RectL</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>RectF</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>POINTL</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>POINTF</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>SizeF</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Chart</td>
+<td>The Chart control is a chart object that exposes events.
+</td>
+</tr>
+<tr class="type">
+<td>CheckBox</td>
+<td>Displays an V when selected; the V disappears when the CheckBox is cleared.
+</td>
+</tr>
+<tr class="type">
+<td>CheckedListBox</td>
+<td>Displays a ListBox in which a check box is displayed to the left of each item.
+</td>
+</tr>
+<tr class="type">
+<td>ComboBoxEdit</td>
+<td>Combines the features of a [[TextBox]] and a [[ListControl]].
+</td>
+</tr>
+<tr class="type">
+<td>ComboBoxItem</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ComboBoxExItems</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ComboBoxEx</td>
+<td>ComboBoxEx controls are combo box controls that provide native support for item images.
+</td>
+</tr>
+<tr class="type">
+<td>CommandButton</td>
+<td>Looks like a push button and is used to begin, interrupt, or end a process.
+</td>
+</tr>
+<tr class="type">
+<td>ContainerControl</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>SizeConstraints</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ControlProperty</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>PControl</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>AnchorType</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ControlCollection</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>MouseHoverMessageType</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Control</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>DateTimePicker</td>
+<td>Represents a Windows control that allows the user to select a date and a time and to display the date and time with a specified format.
+</td>
+</tr>
+<tr class="type">
+<td>Form</td>
+<td>A window or dialog box that makes up part of an application's user interface.
+</td>
+</tr>
+<tr class="type">
+<td>PGridRow</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>PGridColumn</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridCell</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridRow</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridColumn</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridRows</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridColumns</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Grid</td>
+<td>Defines a flexible grid area that consists of columns and rows.
+</td>
+</tr>
+<tr class="type">
+<td>PGridDataItem</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridDataItems</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridDataItem</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridDataColumn</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridDataColumns</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GridData</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>GroupBox</td>
+<td>Provides an identifiable grouping for controls.
+</td>
+</tr>
+<tr class="type">
+<td>PHeaderControl</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>HeaderSection</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Header</td>
+<td>A header control is a window that is usually positioned above columns of text or numbers.
+</td>
+</tr>
+<tr class="type">
+<td>HorizontalBox</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>HotKey</td>
+<td>A hot key control is a window that enables the user to enter a combination of keystrokes to be used as a hot key.
+</td>
+</tr>
+<tr class="type">
+<td>HScrollBar</td>
+<td>Provides a horizontal scroll bar for easy navigation through long lists of items.
+</td>
+</tr>
+<tr class="type">
+<td>ImageBox</td>
+<td>Displays a graphic.
+</td>
+</tr>
+<tr class="type">
+<td>ImageList</td>
+<td>An image list is a collection of images of the same size, each of which can be referred to by its index.
+</td>
+</tr>
+<tr class="type">
+<td>IPAddress</td>
+<td>An Internet Protocol (IP) address control allows the user to enter an IP address in an easily understood format.
+</td>
+</tr>
+<tr class="type">
+<td>Label</td>
+<td>Displays text that a user can't change directly.
+</td>
+</tr>
+<tr class="type">
+<td>LinkLabel</td>
+<td>Represents a label control that can display hyperlinks.
+</td>
+</tr>
+<tr class="type">
+<td>ListControl</td>
+<td>Displays a list of items from which the user can select one or more.
+</td>
+</tr>
+<tr class="type">
+<td>ListViewItem</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ListViewColumn</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ListViewColumns</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ListViewItems</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ListView</td>
+<td>Represents a control that displays a list of data items.
+</td>
+</tr>
+<tr class="type">
+<td>PMenu</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>PMainMenu</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>PPopupMenu</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>PMenuItem</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>MenuItem</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Menu</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>MainMenu</td>
+<td>Represents the menu structure of a form.
+</td>
+</tr>
+<tr class="type">
+<td>PopupMenu</td>
+<td>Represents a context menu.
+</td>
+</tr>
+<tr class="type">
+<td>MonthCalendar</td>
+<td>Represents a Windows control that enables the user to select a date using a visual monthly calendar display.
+</td>
+</tr>
+<tr class="type">
+<td>NumericUpDown</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>OpenFileControl</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>PageScroller</td>
+<td>The PageScroller control is used to scroll a panel along with the components placed on it.
+</td>
+</tr>
+<tr class="type">
+<td>Panel</td>
+<td>Used to group collections of controls.
+</td>
+</tr>
+<tr class="type">
+<td>Picture</td>
+<td>Displays a graphic from a bitmap, icon or metafile.
+</td>
+</tr>
+<tr class="type">
+<td>ProgressBar</td>
+<td>A progress bar is a window that an application can use to indicate the progress of a lengthy operation.
+</td>
+</tr>
+<tr class="type">
+<td>RadioButton</td>
+<td>Displays an option that can be turned on or off.
+</td>
+</tr>
+<tr class="type">
+<td>PReBar</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ReBarBand</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ReBarBandCollection</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ReBar</td>
+<td>A Rebar control acts as a container for child windows. It can contain one or more bands, and each band can have any combination of a gripper bar, a bitmap, a text label, and one child window.
+</td>
+</tr>
+<tr class="type">
+<td>RichTextBox</td>
+<td>The RichTextBox control enables you to display or edit flow content including paragraphs, images, tables, and more.
+</td>
+</tr>
+<tr class="type">
+<td>ScrollBarControl</td>
+<td>Provides a horizontal and a vertical scroll bar for easy navigation through long lists of items.
+</td>
+</tr>
+<tr class="type">
+<td>ScrollControl</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>Splitter</td>
+<td>Represents a splitter control that enables the user to resize docked controls.
+</td>
+</tr>
+<tr class="type">
+<td>StatusPanel</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>StatusBar</td>
+<td>A status bar is a horizontal window at the bottom of a parent window in which an application can display various kinds of status information.
+</td>
+</tr>
+<tr class="type">
+<td>PTabControl</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TabPage</td>
+<td>Represents a single tab page in a TabControl.
+</td>
+</tr>
+<tr class="type">
+<td>TabControl</td>
+<td>Represents a control that contains multiple items that share the same space on the screen.
+</td>
+</tr>
+<tr class="type">
+<td>TextBox</td>
+<td>Displays information entered at design time by the user, or in code at run time.
+</td>
+</tr>
+<tr class="type">
+<td>TimerComponent</td>
+<td>A control which can execute code at regular intervals by causing a Timer event.
+</td>
+</tr>
+<tr class="type">
+<td>ToolButton</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ToolButtons</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ToolBar</td>
+<td>A toolbar is a control that contains one or more buttons.
+</td>
+</tr>
+<tr class="type">
+<td>ToolGroupButtons</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ToolGroup</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ToolGroups</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>ToolPalette</td>
+<td>A tool palette with categories.
+</td>
+</tr>
+<tr class="type">
+<td>ToolTips</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TrackBar</td>
+<td>A trackbar is a window that contains a slider (sometimes called a thumb) in a channel, and optional tick marks.
+</td>
+</tr>
+<tr class="type">
+<td>PTreeListViewItem</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TreeListViewItems</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TreeListViewItem</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TreeListViewColumn</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TreeListViewColumns</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TreeListView</td>
+<td>Combines the features of a [[TreeView]] and a [[ListView]].
+</td>
+</tr>
+<tr class="type">
+<td>PTreeNode</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TreeNodeCollection</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TreeNode</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>TreeView</td>
+<td>Represents a control that displays hierarchical data in a tree structure that has items that can expand and collapse.
+</td>
+</tr>
+<tr class="type">
+<td>UpDown</td>
+<td>An up-down control is a pair of arrow buttons that the user can click to increment or decrement a value, such as a scroll position or a number displayed in a companion control (called a buddy window).
+</td>
+</tr>
+<tr class="type">
+<td>UserControl</td>
+<td>Provides an empty control that can be used to create other controls. A Control authored in VisualFBEditor
+</td>
+</tr>
+<tr class="type">
+<td>VerticalBox</td>
+<td></td>
+</tr>
+<tr class="type">
+<td>VScrollBar</td>
+<td>Provides a vertical scroll bar.
+</td>
+</tr>
+<tr class="type">
+<td>WebBrowser</td>
+<td>Enables the user to navigate Web pages inside your form.
+</td>
+</tr>
+</tbody>
+</table>
+
+== Enums ==
+<table>
+<tbody>
+<tr class="enum">
+<td>CommonAVIs</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>TextAlignmentH</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>TextAlignmentV</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ChartStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ChartOrientations</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>LegendAligns</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>LabelsPositions</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>LabelsAlignments</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ComboBoxEditStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>BorderStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>DockStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>AnchorStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>AlignmentConstants</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>CheckAlignmentConstants</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>SortStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ListSortDirection</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ViewStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ColumnFormat</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ViewStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ColumnFormat</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>DateTimePickerFormat</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ModalResults</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>FormBorderStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>FormStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>FormStartPosition</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>WindowStates</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>HeaderSectionStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>HeaderStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ImageBoxStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>DrawingStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ImageTypes</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>DrawingStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ImageTypes</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>LabelStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>LabelBorder</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ListControlStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>SelectionModes</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PageScrollerStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>Bevel</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>PictureStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>StretchMode</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ProgressBarOrientation</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>GripperStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ScrollBarControlStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>SplitterAlignmentConstants</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>BevelStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>BevelStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>TabStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>TabPosition</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>CharCases</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ScrollBarsType</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ToolButtonStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ToolButtonState</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>ToolPaletteStyle</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>TrackBarOrientation</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>TickMarks</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>TickStyles</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>UpDownOrientation</td>
+<td></td>
+</tr>
+<tr class="enum">
+<td>UpDownAlignment</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Defines ==
+<table>
+<tbody>
+<tr class="define">
+<td>QAnimate</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QChart</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QCheckBox</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QCheckedListBox</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QComboBoxEdit</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QComboBoxEx</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QComboBoxItem</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QContainerControl</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QControl</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QDateTimePicker</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QForm</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGrid</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGridRow</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGridCell</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGridColumn</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGridData</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGridDataItem</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGridDataColumn</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QGroupBox</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QHeader</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QHeaderSection</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QHorizontalBox</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QHotKey</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QHScrollBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QImageBox</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QIPAddress</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QLabel</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QLinkLabel</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QListControl</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QListView</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QListViewItem</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QListViewColumn</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QMenuItem</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QMenu</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QPopupMenu</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QMainMenu</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QMonthCalendar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QNumericUpDown</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QPageScroller</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QPanel</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QPicture</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QProgressBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QRadioButton</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QReBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>REBAR_HEIGHT</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QRichTextBox</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QScrollBarControl</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QScrollControl</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QSplitter</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QStatusBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QStatusPanel</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTabControl</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTabPage</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTextBox</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QToolBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QToolButton</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QToolGroup</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QToolPalette</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QToolTips</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTrackBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTreeListView</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTreeListViewItem</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTreeListViewColumn</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTreeView</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QTreeNode</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QUpDown</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QUserControl</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QVerticalBox</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QVScrollBar</td>
+<td></td>
+</tr>
+<tr class="define">
+<td>QWebBrowser</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Methods ==
+<table>
+<tbody>
+<tr class="method">
+<td>GetAscKeyCode</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>GetChrKeyCode</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>ToolButtonClicked</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>GridGetModel</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>GridData_RowActivated</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>GridData_SelectionChanged</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>GridData_Map</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>ListViewGetModel</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>ListViewCompareFunc</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>AllocateCommand</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TraverseItems</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>GetAscKeyCode</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>GetChrKeyCode</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>OnDraw</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>OnExposeEvent</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>ToolButtonClicked</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TextUnicode2Ansi</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TextAnsi2Unicode</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TextFromAnsi</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TextToAnsi</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TextFromUtf8</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TextToUtf8</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TextFromSciData</td>
+<td></td>
+</tr>
+<tr class="method">
+<td>TextToSciData</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Constants ==
+<table>
+<tbody>
+<tr class="constant">
+<td></td>
+<td></td>
+</tr>
+<tr class="constant">
+<td></td>
+<td></td>
+</tr>
+<tr class="constant">
+<td></td>
+<td></td>
+</tr>
+<tr class="constant">
+<td></td>
+<td></td>
+</tr>
+<tr class="constant">
+<td></td>
+<td></td>
+</tr>
+<tr class="constant">
+<td></td>
+<td></td>
+</tr>
+<tr class="constant">
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Variables ==
+<table>
+<tbody>
+<tr class="variable">
+<td>MouseHoverMessage</td>
+<td></td>
+</tr>
+<tr class="variable">
+<td>hover_timer_id</td>
+<td></td>
+</tr>
+<tr class="variable">
+<td>CreationControl</td>
+<td></td>
+</tr>
+<tr class="variable">
+<td>AppMainForm</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+

@@ -1,0 +1,28 @@
+== Definition ==
+Namespace: 
+
+'''Debug._Assert Method''' - 
+
+<pre>
+Sub _Assert(ByRef sFile As WString, iLine As Integer, ByRef sFunction As WString, ByRef sExpression As WString, expression As Boolean, iType As Integer)
+</pre>
+
+<h4>Parameters</h4>
+<code>sFile</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>iLine</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>sFunction</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>sExpression</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>expression</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+<code>iType</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
