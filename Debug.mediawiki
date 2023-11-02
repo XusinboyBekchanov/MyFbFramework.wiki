@@ -4,11 +4,11 @@
 <table>
 <tbody>
 <tr class="define">
-<td>AssertError</td>
+<td><a href="Debug.AssertError">AssertError</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>AssertWarning</td>
+<td><a href="Debug.AssertWarning">AssertWarning</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -18,39 +18,39 @@
 <table>
 <tbody>
 <tr class="method">
-<td>Clear</td>
+<td><a href="Debug.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Print</td>
+<td><a href="Debug.Print">Print</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Print</td>
+<td><a href="Debug.Print">Print</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Print</td>
+<td><a href="Debug.Print">Print</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>_Assert</td>
+<td><a href="Debug._Assert">_Assert</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Clear</td>
+<td><a href="Debug.Clear">Clear</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Print</td>
+<td><a href="Debug.Print">Print</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Print</td>
+<td><a href="Debug.Print">Print</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Print</td>
+<td><a href="Debug.Print">Print</a></td>
 <td></td>
 </tr>
 </tbody>

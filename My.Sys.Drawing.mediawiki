@@ -4,51 +4,51 @@
 <table>
 <tbody>
 <tr class="type">
-<td>BitmapType</td>
+<td><a href="BitmapType">BitmapType</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Brush</td>
+<td><a href="Brush">Brush</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Rect</td>
+<td><a href="Rect">Rect</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Point</td>
+<td><a href="Point">Point</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Size</td>
+<td><a href="Size">Size</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>GpLineGradientParameter</td>
+<td><a href="GpLineGradientParameter">GpLineGradientParameter</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Canvas</td>
+<td><a href="Canvas">Canvas</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Cursor</td>
+<td><a href="Cursor">Cursor</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Font</td>
+<td><a href="Font">Font</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>GraphicType</td>
+<td><a href="GraphicType">GraphicType</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Icon</td>
+<td><a href="Icon">Icon</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Pen</td>
+<td><a href="Pen">Pen</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -58,63 +58,63 @@
 <table>
 <tbody>
 <tr class="enum">
-<td>BrushStyles</td>
+<td><a href="BrushStyles">BrushStyles</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>HatchStyles</td>
+<td><a href="HatchStyles">HatchStyles</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>BrushStyles</td>
+<td><a href="BrushStyles">BrushStyles</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>HatchStyles</td>
+<td><a href="HatchStyles">HatchStyles</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>FillStyle</td>
+<td><a href="FillStyle">FillStyle</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>CopyMode</td>
+<td><a href="CopyMode">CopyMode</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>BrushFillMode</td>
+<td><a href="BrushFillMode">BrushFillMode</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>FillStyle</td>
+<td><a href="FillStyle">FillStyle</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>CopyMode</td>
+<td><a href="CopyMode">CopyMode</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>BrushFillMode</td>
+<td><a href="BrushFillMode">BrushFillMode</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>ImageTypes</td>
+<td><a href="ImageTypes">ImageTypes</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>PenStyle</td>
+<td><a href="PenStyle">PenStyle</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>PenMode</td>
+<td><a href="PenMode">PenMode</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>PenStyle</td>
+<td><a href="PenStyle">PenStyle</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>PenMode</td>
+<td><a href="PenMode">PenMode</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -124,23 +124,23 @@
 <table>
 <tbody>
 <tr class="define">
-<td>QBitmapType</td>
+<td><a href="My.Sys.Drawing.QBitmapType">QBitmapType</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>QCanvas</td>
+<td><a href="My.Sys.Drawing.QCanvas">QCanvas</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>QCursor</td>
+<td><a href="My.Sys.Drawing.QCursor">QCursor</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>QFont</td>
+<td><a href="My.Sys.Drawing.QFont">QFont</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>QGraphic</td>
+<td><a href="My.Sys.Drawing.QGraphic">QGraphic</a></td>
 <td></td>
 </tr>
 </tbody>

@@ -4,7 +4,7 @@
 <table>
 <tbody>
 <tr class="namespace">
-<td>Sys</td>
+<td><a href="My.Sys">Sys</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -14,7 +14,7 @@
 <table>
 <tbody>
 <tr class="type">
-<td>Application</td>
+<td><a href="Application">Application</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -24,23 +24,23 @@
 <table>
 <tbody>
 <tr class="define">
-<td>QApplication</td>
+<td><a href="My.QApplication">QApplication</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>APP_TITLE</td>
+<td><a href="My.APP_TITLE">APP_TITLE</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>VER_MAJOR</td>
+<td><a href="My.VER_MAJOR">VER_MAJOR</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>VER_MINOR</td>
+<td><a href="My.VER_MINOR">VER_MINOR</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>VER_PATCH</td>
+<td><a href="My.VER_PATCH">VER_PATCH</a></td>
 <td></td>
 </tr>
 </tbody>

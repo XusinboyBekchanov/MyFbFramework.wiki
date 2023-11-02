@@ -4,19 +4,19 @@
 <table>
 <tbody>
 <tr class="namespace">
-<td>Forms</td>
+<td><a href="My.Sys.Forms">Forms</a></td>
 <td></td>
 </tr>
 <tr class="namespace">
-<td>Drawing</td>
+<td><a href="My.Sys.Drawing">Drawing</a></td>
 <td></td>
 </tr>
 <tr class="namespace">
-<td>ComponentModel</td>
+<td><a href="My.Sys.ComponentModel">ComponentModel</a></td>
 <td></td>
 </tr>
 <tr class="namespace">
-<td>Registry</td>
+<td><a href="My.Sys.Registry">Registry</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -26,15 +26,15 @@
 <table>
 <tbody>
 <tr class="type">
-<td>ClipboardType</td>
+<td><a href="ClipboardType">ClipboardType</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>My.Sys.Object</td>
+<td><a href="My.Sys.Object">My.Sys.Object</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>NotifyEvent</td>
+<td><a href="NotifyEvent">NotifyEvent</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -44,35 +44,35 @@
 <table>
 <tbody>
 <tr class="method">
-<td>Name</td>
+<td><a href="My.Sys.Name">Name</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Version</td>
+<td><a href="My.Sys.Version">Version</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Build</td>
+<td><a href="My.Sys.Build">Build</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Platform</td>
+<td><a href="My.Sys.Platform">Platform</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Name</td>
+<td><a href="My.Sys.Name">Name</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Version</td>
+<td><a href="My.Sys.Version">Version</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Build</td>
+<td><a href="My.Sys.Build">Build</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Platform</td>
+<td><a href="My.Sys.Platform">Platform</a></td>
 <td></td>
 </tr>
 </tbody>

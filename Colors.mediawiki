@@ -5,779 +5,779 @@ Namespace My.Sys.Drawing
 <table>
 <tbody>
 <tr class="define">
-<td>clScrollBar</td>
+<td><a href="Colors.clScrollBar">clScrollBar</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBackground</td>
+<td><a href="Colors.clBackground">clBackground</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clActiveCaption</td>
+<td><a href="Colors.clActiveCaption">clActiveCaption</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInactiveCaption</td>
+<td><a href="Colors.clInactiveCaption">clInactiveCaption</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMenu</td>
+<td><a href="Colors.clMenu">clMenu</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWindow</td>
+<td><a href="Colors.clWindow">clWindow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWindowFrame</td>
+<td><a href="Colors.clWindowFrame">clWindowFrame</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMenuText</td>
+<td><a href="Colors.clMenuText">clMenuText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWindowText</td>
+<td><a href="Colors.clWindowText">clWindowText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clCaptionText</td>
+<td><a href="Colors.clCaptionText">clCaptionText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clActiveBorder</td>
+<td><a href="Colors.clActiveBorder">clActiveBorder</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInactiveBorder</td>
+<td><a href="Colors.clInactiveBorder">clInactiveBorder</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clAppWorkSpace</td>
+<td><a href="Colors.clAppWorkSpace">clAppWorkSpace</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clHighlight</td>
+<td><a href="Colors.clHighlight">clHighlight</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clHighlightText</td>
+<td><a href="Colors.clHighlightText">clHighlightText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBtnFace</td>
+<td><a href="Colors.clBtnFace">clBtnFace</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBtnShadow</td>
+<td><a href="Colors.clBtnShadow">clBtnShadow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGrayText</td>
+<td><a href="Colors.clGrayText">clGrayText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBtnText</td>
+<td><a href="Colors.clBtnText">clBtnText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInactiveCaptionText</td>
+<td><a href="Colors.clInactiveCaptionText">clInactiveCaptionText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBtnHighlight</td>
+<td><a href="Colors.clBtnHighlight">clBtnHighlight</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>cl3DDkShadow</td>
+<td><a href="Colors.cl3DDkShadow">cl3DDkShadow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>cl3DLight</td>
+<td><a href="Colors.cl3DLight">cl3DLight</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInfoText</td>
+<td><a href="Colors.clInfoText">clInfoText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInfoBk</td>
+<td><a href="Colors.clInfoBk">clInfoBk</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clScrollBar</td>
+<td><a href="Colors.clScrollBar">clScrollBar</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBackground</td>
+<td><a href="Colors.clBackground">clBackground</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clActiveCaption</td>
+<td><a href="Colors.clActiveCaption">clActiveCaption</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInactiveCaption</td>
+<td><a href="Colors.clInactiveCaption">clInactiveCaption</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMenu</td>
+<td><a href="Colors.clMenu">clMenu</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWindow</td>
+<td><a href="Colors.clWindow">clWindow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWindowFrame</td>
+<td><a href="Colors.clWindowFrame">clWindowFrame</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMenuText</td>
+<td><a href="Colors.clMenuText">clMenuText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWindowText</td>
+<td><a href="Colors.clWindowText">clWindowText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clCaptionText</td>
+<td><a href="Colors.clCaptionText">clCaptionText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clActiveBorder</td>
+<td><a href="Colors.clActiveBorder">clActiveBorder</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInactiveBorder</td>
+<td><a href="Colors.clInactiveBorder">clInactiveBorder</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clAppWorkSpace</td>
+<td><a href="Colors.clAppWorkSpace">clAppWorkSpace</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clHighlight</td>
+<td><a href="Colors.clHighlight">clHighlight</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clHighlightText</td>
+<td><a href="Colors.clHighlightText">clHighlightText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBtnFace</td>
+<td><a href="Colors.clBtnFace">clBtnFace</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBtnShadow</td>
+<td><a href="Colors.clBtnShadow">clBtnShadow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGrayText</td>
+<td><a href="Colors.clGrayText">clGrayText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBtnText</td>
+<td><a href="Colors.clBtnText">clBtnText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInactiveCaptionText</td>
+<td><a href="Colors.clInactiveCaptionText">clInactiveCaptionText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBtnHighlight</td>
+<td><a href="Colors.clBtnHighlight">clBtnHighlight</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>cl3DDkShadow</td>
+<td><a href="Colors.cl3DDkShadow">cl3DDkShadow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>cl3DLight</td>
+<td><a href="Colors.cl3DLight">cl3DLight</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInfoText</td>
+<td><a href="Colors.clInfoText">clInfoText</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clInfoBk</td>
+<td><a href="Colors.clInfoBk">clInfoBk</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clAliceBlue</td>
+<td><a href="Colors.clAliceBlue">clAliceBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clAntiqueWhite</td>
+<td><a href="Colors.clAntiqueWhite">clAntiqueWhite</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clAqua</td>
+<td><a href="Colors.clAqua">clAqua</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clAquamarine</td>
+<td><a href="Colors.clAquamarine">clAquamarine</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clAzure</td>
+<td><a href="Colors.clAzure">clAzure</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBeige</td>
+<td><a href="Colors.clBeige">clBeige</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBisque</td>
+<td><a href="Colors.clBisque">clBisque</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBlack</td>
+<td><a href="Colors.clBlack">clBlack</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBlanchedAlmond</td>
+<td><a href="Colors.clBlanchedAlmond">clBlanchedAlmond</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBlue</td>
+<td><a href="Colors.clBlue">clBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBlueViolet</td>
+<td><a href="Colors.clBlueViolet">clBlueViolet</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBrown</td>
+<td><a href="Colors.clBrown">clBrown</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clBurlyWood</td>
+<td><a href="Colors.clBurlyWood">clBurlyWood</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clCadetBlue</td>
+<td><a href="Colors.clCadetBlue">clCadetBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clChartreuse</td>
+<td><a href="Colors.clChartreuse">clChartreuse</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clChocolate</td>
+<td><a href="Colors.clChocolate">clChocolate</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clCoral</td>
+<td><a href="Colors.clCoral">clCoral</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clCornflowerBlue</td>
+<td><a href="Colors.clCornflowerBlue">clCornflowerBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clCornsilk</td>
+<td><a href="Colors.clCornsilk">clCornsilk</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clCrimson</td>
+<td><a href="Colors.clCrimson">clCrimson</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clCyan</td>
+<td><a href="Colors.clCyan">clCyan</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkBlue</td>
+<td><a href="Colors.clDarkBlue">clDarkBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkCyan</td>
+<td><a href="Colors.clDarkCyan">clDarkCyan</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkGoldenrod</td>
+<td><a href="Colors.clDarkGoldenrod">clDarkGoldenrod</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkGray</td>
+<td><a href="Colors.clDarkGray">clDarkGray</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkGreen</td>
+<td><a href="Colors.clDarkGreen">clDarkGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkKhaki</td>
+<td><a href="Colors.clDarkKhaki">clDarkKhaki</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkMagenta</td>
+<td><a href="Colors.clDarkMagenta">clDarkMagenta</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkOliveGreen</td>
+<td><a href="Colors.clDarkOliveGreen">clDarkOliveGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkOrange</td>
+<td><a href="Colors.clDarkOrange">clDarkOrange</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkOrchid</td>
+<td><a href="Colors.clDarkOrchid">clDarkOrchid</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkRed</td>
+<td><a href="Colors.clDarkRed">clDarkRed</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkSalmon</td>
+<td><a href="Colors.clDarkSalmon">clDarkSalmon</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkSeaGreen</td>
+<td><a href="Colors.clDarkSeaGreen">clDarkSeaGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkSlateBlue</td>
+<td><a href="Colors.clDarkSlateBlue">clDarkSlateBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkSlateGray</td>
+<td><a href="Colors.clDarkSlateGray">clDarkSlateGray</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkTurquoise</td>
+<td><a href="Colors.clDarkTurquoise">clDarkTurquoise</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDarkViolet</td>
+<td><a href="Colors.clDarkViolet">clDarkViolet</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDeepPink</td>
+<td><a href="Colors.clDeepPink">clDeepPink</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDeepSkyBlue</td>
+<td><a href="Colors.clDeepSkyBlue">clDeepSkyBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDefault</td>
+<td><a href="Colors.clDefault">clDefault</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDimGray</td>
+<td><a href="Colors.clDimGray">clDimGray</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDkGray</td>
+<td><a href="Colors.clDkGray">clDkGray</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clDodgerBlue</td>
+<td><a href="Colors.clDodgerBlue">clDodgerBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clFireBrick</td>
+<td><a href="Colors.clFireBrick">clFireBrick</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clFloralWhite</td>
+<td><a href="Colors.clFloralWhite">clFloralWhite</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clForestGreen</td>
+<td><a href="Colors.clForestGreen">clForestGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clFuchsia</td>
+<td><a href="Colors.clFuchsia">clFuchsia</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGainsboro</td>
+<td><a href="Colors.clGainsboro">clGainsboro</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGhostWhite</td>
+<td><a href="Colors.clGhostWhite">clGhostWhite</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGold</td>
+<td><a href="Colors.clGold">clGold</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGoldenrod</td>
+<td><a href="Colors.clGoldenrod">clGoldenrod</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGray</td>
+<td><a href="Colors.clGray">clGray</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGreen</td>
+<td><a href="Colors.clGreen">clGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clGreenYellow</td>
+<td><a href="Colors.clGreenYellow">clGreenYellow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clHoneydew</td>
+<td><a href="Colors.clHoneydew">clHoneydew</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clHotPink</td>
+<td><a href="Colors.clHotPink">clHotPink</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clIndianRed</td>
+<td><a href="Colors.clIndianRed">clIndianRed</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clIndigo</td>
+<td><a href="Colors.clIndigo">clIndigo</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clIvory</td>
+<td><a href="Colors.clIvory">clIvory</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clKhaki</td>
+<td><a href="Colors.clKhaki">clKhaki</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLavender</td>
+<td><a href="Colors.clLavender">clLavender</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLavenderBlush</td>
+<td><a href="Colors.clLavenderBlush">clLavenderBlush</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLawnGreen</td>
+<td><a href="Colors.clLawnGreen">clLawnGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLemonChiffon</td>
+<td><a href="Colors.clLemonChiffon">clLemonChiffon</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightBlue</td>
+<td><a href="Colors.clLightBlue">clLightBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightCoral</td>
+<td><a href="Colors.clLightCoral">clLightCoral</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightCyan</td>
+<td><a href="Colors.clLightCyan">clLightCyan</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightGoldenrodYellow</td>
+<td><a href="Colors.clLightGoldenrodYellow">clLightGoldenrodYellow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightGreen</td>
+<td><a href="Colors.clLightGreen">clLightGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightGrey</td>
+<td><a href="Colors.clLightGrey">clLightGrey</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightPink</td>
+<td><a href="Colors.clLightPink">clLightPink</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightSalmon</td>
+<td><a href="Colors.clLightSalmon">clLightSalmon</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightSeaGreen</td>
+<td><a href="Colors.clLightSeaGreen">clLightSeaGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightSkyBlue</td>
+<td><a href="Colors.clLightSkyBlue">clLightSkyBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightSlateGray</td>
+<td><a href="Colors.clLightSlateGray">clLightSlateGray</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightSteelBlue</td>
+<td><a href="Colors.clLightSteelBlue">clLightSteelBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLightYellow</td>
+<td><a href="Colors.clLightYellow">clLightYellow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLime</td>
+<td><a href="Colors.clLime">clLime</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLimeGreen</td>
+<td><a href="Colors.clLimeGreen">clLimeGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLinen</td>
+<td><a href="Colors.clLinen">clLinen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clLtGray</td>
+<td><a href="Colors.clLtGray">clLtGray</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMagenta</td>
+<td><a href="Colors.clMagenta">clMagenta</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMaroon</td>
+<td><a href="Colors.clMaroon">clMaroon</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumAquamarine</td>
+<td><a href="Colors.clMediumAquamarine">clMediumAquamarine</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumBlue</td>
+<td><a href="Colors.clMediumBlue">clMediumBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumOrchid</td>
+<td><a href="Colors.clMediumOrchid">clMediumOrchid</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumPurple</td>
+<td><a href="Colors.clMediumPurple">clMediumPurple</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumSeaGreen</td>
+<td><a href="Colors.clMediumSeaGreen">clMediumSeaGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumSlateBlue</td>
+<td><a href="Colors.clMediumSlateBlue">clMediumSlateBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumSpringGreen</td>
+<td><a href="Colors.clMediumSpringGreen">clMediumSpringGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumTurquoise</td>
+<td><a href="Colors.clMediumTurquoise">clMediumTurquoise</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMediumVioletRed</td>
+<td><a href="Colors.clMediumVioletRed">clMediumVioletRed</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMidnightBlue</td>
+<td><a href="Colors.clMidnightBlue">clMidnightBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMintCream</td>
+<td><a href="Colors.clMintCream">clMintCream</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMistyRose</td>
+<td><a href="Colors.clMistyRose">clMistyRose</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clMoccasin</td>
+<td><a href="Colors.clMoccasin">clMoccasin</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clNavajoWhite</td>
+<td><a href="Colors.clNavajoWhite">clNavajoWhite</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clNavy</td>
+<td><a href="Colors.clNavy">clNavy</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clNone</td>
+<td><a href="Colors.clNone">clNone</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clOldLace</td>
+<td><a href="Colors.clOldLace">clOldLace</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clOlive</td>
+<td><a href="Colors.clOlive">clOlive</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clOliveDrab</td>
+<td><a href="Colors.clOliveDrab">clOliveDrab</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clOrange</td>
+<td><a href="Colors.clOrange">clOrange</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clOrangeRed</td>
+<td><a href="Colors.clOrangeRed">clOrangeRed</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clOrchid</td>
+<td><a href="Colors.clOrchid">clOrchid</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPaleGoldenrod</td>
+<td><a href="Colors.clPaleGoldenrod">clPaleGoldenrod</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPaleGreen</td>
+<td><a href="Colors.clPaleGreen">clPaleGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPaleTurquoise</td>
+<td><a href="Colors.clPaleTurquoise">clPaleTurquoise</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPaleVioletRed</td>
+<td><a href="Colors.clPaleVioletRed">clPaleVioletRed</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPapayaWhip</td>
+<td><a href="Colors.clPapayaWhip">clPapayaWhip</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPeachPuff</td>
+<td><a href="Colors.clPeachPuff">clPeachPuff</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPeru</td>
+<td><a href="Colors.clPeru">clPeru</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPink</td>
+<td><a href="Colors.clPink">clPink</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPlum</td>
+<td><a href="Colors.clPlum">clPlum</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPowderBlue</td>
+<td><a href="Colors.clPowderBlue">clPowderBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clPurple</td>
+<td><a href="Colors.clPurple">clPurple</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clRed</td>
+<td><a href="Colors.clRed">clRed</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clRosyBrown</td>
+<td><a href="Colors.clRosyBrown">clRosyBrown</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clRoyalBlue</td>
+<td><a href="Colors.clRoyalBlue">clRoyalBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSaddleBrown</td>
+<td><a href="Colors.clSaddleBrown">clSaddleBrown</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSalmon</td>
+<td><a href="Colors.clSalmon">clSalmon</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSandyBrown</td>
+<td><a href="Colors.clSandyBrown">clSandyBrown</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSeaGreen</td>
+<td><a href="Colors.clSeaGreen">clSeaGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSeashell</td>
+<td><a href="Colors.clSeashell">clSeashell</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSienna</td>
+<td><a href="Colors.clSienna">clSienna</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSilver</td>
+<td><a href="Colors.clSilver">clSilver</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSkyBlue</td>
+<td><a href="Colors.clSkyBlue">clSkyBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSlateBlue</td>
+<td><a href="Colors.clSlateBlue">clSlateBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSlateGray</td>
+<td><a href="Colors.clSlateGray">clSlateGray</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSnow</td>
+<td><a href="Colors.clSnow">clSnow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSpringGreen</td>
+<td><a href="Colors.clSpringGreen">clSpringGreen</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clSteelBlue</td>
+<td><a href="Colors.clSteelBlue">clSteelBlue</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clTan</td>
+<td><a href="Colors.clTan">clTan</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clTeal</td>
+<td><a href="Colors.clTeal">clTeal</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clThistle</td>
+<td><a href="Colors.clThistle">clThistle</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clTomato</td>
+<td><a href="Colors.clTomato">clTomato</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clTurquoise</td>
+<td><a href="Colors.clTurquoise">clTurquoise</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clViolet</td>
+<td><a href="Colors.clViolet">clViolet</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWheat</td>
+<td><a href="Colors.clWheat">clWheat</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWhite</td>
+<td><a href="Colors.clWhite">clWhite</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clWhiteSmoke</td>
+<td><a href="Colors.clWhiteSmoke">clWhiteSmoke</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clYellow</td>
+<td><a href="Colors.clYellow">clYellow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>clYellowGreen</td>
+<td><a href="Colors.clYellowGreen">clYellowGreen</a></td>
 <td></td>
 </tr>
 </tbody>

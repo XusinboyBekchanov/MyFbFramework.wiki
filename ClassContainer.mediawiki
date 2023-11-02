@@ -4,7 +4,7 @@
 <table>
 <tbody>
 <tr class="type">
-<td>ClassType</td>
+<td><a href="ClassType">ClassType</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -14,51 +14,51 @@
 <table>
 <tbody>
 <tr class="method">
-<td>FindClass</td>
+<td><a href="ClassContainer.FindClass">FindClass</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>StoreClass</td>
+<td><a href="ClassContainer.StoreClass">StoreClass</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>GetClassProc</td>
+<td><a href="ClassContainer.GetClassProc">GetClassProc</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>GetClassProc</td>
+<td><a href="ClassContainer.GetClassProc">GetClassProc</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>GetClassNameOf</td>
+<td><a href="ClassContainer.GetClassNameOf">GetClassNameOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Finalization</td>
+<td><a href="ClassContainer.Finalization">Finalization</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>FindClass</td>
+<td><a href="ClassContainer.FindClass">FindClass</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>StoreClass</td>
+<td><a href="ClassContainer.StoreClass">StoreClass</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>GetClassProc</td>
+<td><a href="ClassContainer.GetClassProc">GetClassProc</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>GetClassProc</td>
+<td><a href="ClassContainer.GetClassProc">GetClassProc</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>GetClassNameOf</td>
+<td><a href="ClassContainer.GetClassNameOf">GetClassNameOf</a></td>
 <td></td>
 </tr>
 <tr class="method">
-<td>Finalization</td>
+<td><a href="ClassContainer.Finalization">Finalization</a></td>
 <td></td>
 </tr>
 </tbody>

@@ -4,203 +4,203 @@
 <table>
 <tbody>
 <tr class="define">
-<td>crDefault</td>
+<td><a href="Cursors.crDefault">crDefault</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crArrow</td>
+<td><a href="Cursors.crArrow">crArrow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crAppStarting</td>
+<td><a href="Cursors.crAppStarting">crAppStarting</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crCross</td>
+<td><a href="Cursors.crCross">crCross</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crIBeam</td>
+<td><a href="Cursors.crIBeam">crIBeam</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crIcon</td>
+<td><a href="Cursors.crIcon">crIcon</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crNo</td>
+<td><a href="Cursors.crNo">crNo</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSize</td>
+<td><a href="Cursors.crSize">crSize</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeAll</td>
+<td><a href="Cursors.crSizeAll">crSizeAll</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNESW</td>
+<td><a href="Cursors.crSizeNESW">crSizeNESW</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNESW</td>
+<td><a href="Cursors.crSizeNESW">crSizeNESW</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNS</td>
+<td><a href="Cursors.crSizeNS">crSizeNS</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNS</td>
+<td><a href="Cursors.crSizeNS">crSizeNS</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNWSE</td>
+<td><a href="Cursors.crSizeNWSE">crSizeNWSE</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNWSE</td>
+<td><a href="Cursors.crSizeNWSE">crSizeNWSE</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeWE</td>
+<td><a href="Cursors.crSizeWE">crSizeWE</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeWE</td>
+<td><a href="Cursors.crSizeWE">crSizeWE</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crUpArrow</td>
+<td><a href="Cursors.crUpArrow">crUpArrow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crWait</td>
+<td><a href="Cursors.crWait">crWait</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crDrag</td>
+<td><a href="Cursors.crDrag">crDrag</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crMultiDrag</td>
+<td><a href="Cursors.crMultiDrag">crMultiDrag</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crHandPoint</td>
+<td><a href="Cursors.crHandPoint">crHandPoint</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSQLWait</td>
+<td><a href="Cursors.crSQLWait">crSQLWait</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crHSplit</td>
+<td><a href="Cursors.crHSplit">crHSplit</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crVSplit</td>
+<td><a href="Cursors.crVSplit">crVSplit</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crNoDrop</td>
+<td><a href="Cursors.crNoDrop">crNoDrop</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crDefault</td>
+<td><a href="Cursors.crDefault">crDefault</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crArrow</td>
+<td><a href="Cursors.crArrow">crArrow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crAppStarting</td>
+<td><a href="Cursors.crAppStarting">crAppStarting</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crCross</td>
+<td><a href="Cursors.crCross">crCross</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crIBeam</td>
+<td><a href="Cursors.crIBeam">crIBeam</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crIcon</td>
+<td><a href="Cursors.crIcon">crIcon</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crNo</td>
+<td><a href="Cursors.crNo">crNo</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSize</td>
+<td><a href="Cursors.crSize">crSize</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeAll</td>
+<td><a href="Cursors.crSizeAll">crSizeAll</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNESW</td>
+<td><a href="Cursors.crSizeNESW">crSizeNESW</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNS</td>
+<td><a href="Cursors.crSizeNS">crSizeNS</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeNWSE</td>
+<td><a href="Cursors.crSizeNWSE">crSizeNWSE</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSizeWE</td>
+<td><a href="Cursors.crSizeWE">crSizeWE</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crUpArrow</td>
+<td><a href="Cursors.crUpArrow">crUpArrow</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crWait</td>
+<td><a href="Cursors.crWait">crWait</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crHand</td>
+<td><a href="Cursors.crHand">crHand</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crHelp</td>
+<td><a href="Cursors.crHelp">crHelp</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crDrag</td>
+<td><a href="Cursors.crDrag">crDrag</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crMultiDrag</td>
+<td><a href="Cursors.crMultiDrag">crMultiDrag</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crHandPoint</td>
+<td><a href="Cursors.crHandPoint">crHandPoint</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crSQLWait</td>
+<td><a href="Cursors.crSQLWait">crSQLWait</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crHSplit</td>
+<td><a href="Cursors.crHSplit">crHSplit</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crVSplit</td>
+<td><a href="Cursors.crVSplit">crVSplit</a></td>
 <td></td>
 </tr>
 <tr class="define">
-<td>crNoDrop</td>
+<td><a href="Cursors.crNoDrop">crNoDrop</a></td>
 <td></td>
 </tr>
 </tbody>

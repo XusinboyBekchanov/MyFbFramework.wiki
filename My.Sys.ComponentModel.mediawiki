@@ -4,15 +4,15 @@
 <table>
 <tbody>
 <tr class="type">
-<td>MarginsType</td>
+<td><a href="MarginsType">MarginsType</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Component</td>
+<td><a href="Component">Component</a></td>
 <td></td>
 </tr>
 <tr class="type">
-<td>Printer</td>
+<td><a href="Printer">Printer</a></td>
 <td>Enables you to communicate with a system printer (initially the default printer).
 </td>
 </tr>
@@ -23,19 +23,19 @@
 <table>
 <tbody>
 <tr class="enum">
-<td>PrinterOrientation</td>
+<td><a href="PrinterOrientation">PrinterOrientation</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>PrinterQuality</td>
+<td><a href="PrinterQuality">PrinterQuality</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>PrinterDuplexMode</td>
+<td><a href="PrinterDuplexMode">PrinterDuplexMode</a></td>
 <td></td>
 </tr>
 <tr class="enum">
-<td>PrinterPaperSize</td>
+<td><a href="PrinterPaperSize">PrinterPaperSize</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -45,7 +45,7 @@
 <table>
 <tbody>
 <tr class="define">
-<td>QComponent</td>
+<td><a href="My.Sys.ComponentModel.QComponent">QComponent</a></td>
 <td></td>
 </tr>
 </tbody>
