@@ -21,14 +21,6 @@
 <td><a href="My.Sys.Registry.WriteRegistry">WriteRegistry</a></td>
 <td></td>
 </tr>
-<tr class="method">
-<td><a href="My.Sys.Registry.ReadRegistry">ReadRegistry</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="My.Sys.Registry.WriteRegistry">WriteRegistry</a></td>
-<td></td>
-</tr>
 </tbody>
 </table>
 

@@ -37,30 +37,6 @@
 <td><a href="ClassContainer.Finalization">Finalization</a></td>
 <td></td>
 </tr>
-<tr class="method">
-<td><a href="ClassContainer.FindClass">FindClass</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="ClassContainer.StoreClass">StoreClass</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="ClassContainer.GetClassProc">GetClassProc</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="ClassContainer.GetClassProc">GetClassProc</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="ClassContainer.GetClassNameOf">GetClassNameOf</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="ClassContainer.Finalization">Finalization</a></td>
-<td></td>
-</tr>
 </tbody>
 </table>
 

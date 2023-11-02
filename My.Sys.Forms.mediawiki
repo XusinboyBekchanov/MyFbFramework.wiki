@@ -1029,18 +1029,6 @@
 <table>
 <tbody>
 <tr class="method">
-<td><a href="My.Sys.Forms.GetAscKeyCode">GetAscKeyCode</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="My.Sys.Forms.GetChrKeyCode">GetChrKeyCode</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="My.Sys.Forms.ToolButtonClicked">ToolButtonClicked</a></td>
-<td></td>
-</tr>
-<tr class="method">
 <td><a href="My.Sys.Forms.GridGetModel">GridGetModel</a></td>
 <td></td>
 </tr>

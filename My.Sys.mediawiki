@@ -59,22 +59,6 @@
 <td><a href="My.Sys.Platform">Platform</a></td>
 <td></td>
 </tr>
-<tr class="method">
-<td><a href="My.Sys.Name">Name</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="My.Sys.Version">Version</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="My.Sys.Build">Build</a></td>
-<td></td>
-</tr>
-<tr class="method">
-<td><a href="My.Sys.Platform">Platform</a></td>
-<td></td>
-</tr>
 </tbody>
 </table>
 
