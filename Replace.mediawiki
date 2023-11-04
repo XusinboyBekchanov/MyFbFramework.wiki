@@ -1,6 +1,7 @@
 == Definition ==
 
-'''Replace Function''' - 
+'''Replace Function''' - Returns a string, which is a substring of a string expression beginning at the start position (defaults to 1), in which a specified substring has been replaced with another substring a specified number of times.
+
 
 <pre>
 Function Replace(ByRef Expression As WString, ByRef FindingText As WString, ByRef ReplacingText As WString, ByVal Start As Integer = 1, ByRef Count As Integer = 0, MatchCase As Boolean = True) As UString
