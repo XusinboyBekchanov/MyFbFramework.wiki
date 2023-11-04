@@ -1,0 +1,12 @@
+== Definition ==
+
+'''QList Define''' - 
+
+<pre>
+#define QList(__Ptr__) (*Cast(List Ptr,__Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

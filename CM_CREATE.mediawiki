@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_CREATE Define''' - 
+
+<pre>
+#define CM_CREATE      40012
+</pre>
+

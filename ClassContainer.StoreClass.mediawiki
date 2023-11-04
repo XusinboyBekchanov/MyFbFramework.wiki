@@ -1,0 +1,19 @@
+== Definition ==
+Namespace: ClassContainer
+
+'''ClassContainer.StoreClass Method''' - 
+
+<pre>
+Sub StoreClass(ByRef ClassName As WString, ByRef ClassAncestor As WString, ClassProc As Any Ptr)
+</pre>
+
+<h4>Parameters</h4>
+<code>ClassName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>ClassAncestor</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>ClassProc</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+

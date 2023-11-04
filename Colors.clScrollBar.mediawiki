@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clScrollBar Define''' - 
+
+<pre>
+#define clScrollBar           &H000000
+</pre>
+

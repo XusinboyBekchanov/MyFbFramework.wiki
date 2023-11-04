@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My
+
+'''My.APP_TITLE Define''' - 
+
+<pre>
+#define APP_TITLE ""
+</pre>
+

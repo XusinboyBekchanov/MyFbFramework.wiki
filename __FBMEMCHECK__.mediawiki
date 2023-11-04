@@ -1,0 +1,8 @@
+== Definition ==
+
+'''__FBMEMCHECK__ Define''' - 
+
+<pre>
+#define __FBMEMCHECK__
+</pre>
+

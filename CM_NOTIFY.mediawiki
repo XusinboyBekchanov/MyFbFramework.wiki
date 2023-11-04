@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_NOTIFY Define''' - 
+
+<pre>
+#define CM_NOTIFY      40002
+</pre>
+

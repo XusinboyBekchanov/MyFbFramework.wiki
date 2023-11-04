@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Forms.QPopupMenu Define''' - 
+
+<pre>
+#define QPopupMenu(__Ptr__) (*Cast(PPopupMenu, __Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

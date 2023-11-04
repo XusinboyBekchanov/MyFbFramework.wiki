@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: Cursors
+
+'''Cursors.crAppStarting Define''' - 
+
+<pre>
+#define crAppStarting LoadCursor(0,IDC_APPSTARTING)
+</pre>
+
+<h4>Parameters</h4>
+<code>0</code> [[]]
+
+
+<code>IDC_APPSTARTING</code> [[]]
+
+

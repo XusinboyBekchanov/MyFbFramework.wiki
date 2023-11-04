@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Forms.QGridDataColumn Define''' - 
+
+<pre>
+#define QGridDataColumn(__Ptr__) (*Cast(GridDataColumn Ptr,__Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

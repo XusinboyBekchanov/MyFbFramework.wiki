@@ -1,0 +1,18 @@
+== Definition ==
+
+'''ImageListAddFromResourceName Method''' - 
+
+<pre>
+Sub ImageListAddFromResourceName Alias "ImageListAddFromResourceName" (imgList As My.Sys.Forms.ImageList Ptr, ByRef ResName As WString, ByRef Key As WString = "")
+</pre>
+
+<h4>Parameters</h4>
+<code>imgList</code> [[ImageList]]
+
+
+<code>ResName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+

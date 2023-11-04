@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Cursors
+
+'''Cursors.crDefault Define''' - 
+
+<pre>
+#define crDefault     0
+</pre>
+

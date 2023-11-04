@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My
+
+'''My.VER_MAJOR Define''' - 
+
+<pre>
+#define VER_MAJOR "0"
+</pre>
+

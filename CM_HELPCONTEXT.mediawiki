@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_HELPCONTEXT Define''' - 
+
+<pre>
+#define CM_HELPCONTEXT 40007
+</pre>
+

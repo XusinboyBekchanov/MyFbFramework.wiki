@@ -1,0 +1,27 @@
+== Definition ==
+
+'''StringExtract Function''' - 
+
+<pre>
+Function StringExtract(ByRef wszMainStr As WString, ByRef wszDelim1 As Const WString, ByRef wszDelim2 As Const WString, ByVal nStart As Long = 1, ByVal MatchCase As Boolean = True) As UString
+</pre>
+
+<h4>Parameters</h4>
+<code>wszMainStr</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>wszDelim1</code> [[Const WString]]
+
+
+<code>wszDelim2</code> [[Const WString]]
+
+
+<code>nStart</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+<code>MatchCase</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+
+<h4>Returns</h4>
+[[UString]]

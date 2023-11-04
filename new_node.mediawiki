@@ -1,0 +1,11 @@
+== Definition ==
+
+'''new_node Function''' - 
+
+<pre>
+Function new_node _
+</pre>
+
+
+<h4>Returns</h4>
+[[vate Function new_node _]]

@@ -1,26 +1,14 @@
 == Definition ==
-Namespace: 
+Namespace: Debug
 
 '''Debug.Print Method''' - 
 
 <pre>
-Sub Print Overload(ByRef Msg As WString, ByRef Msg1 As Const WString = "", ByRef Msg2 As Const WString = "", ByRef Msg3 As Const WString = "", ByRef Msg4 As Const WString = "", bWriteLog As Boolean = False, bPrintMsg As Boolean = False, bShowMsg As Boolean = False, bPrintToDebugWindow As Boolean = True)
+Sub Print Overload(ByRef Msg As UString, bWriteLog As Boolean = False, bPrintMsg As Boolean = False, bShowMsg As Boolean = False, bPrintToDebugWindow As Boolean = True)
 </pre>
 
 <h4>Parameters</h4>
-<code>Msg</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>Msg1</code> [[Const WString]]
-
-
-<code>Msg2</code> [[Const WString]]
-
-
-<code>Msg3</code> [[Const WString]]
-
-
-<code>Msg4</code> [[Const WString]]
+<code>Msg</code> [[UString]]
 
 
 <code>bWriteLog</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

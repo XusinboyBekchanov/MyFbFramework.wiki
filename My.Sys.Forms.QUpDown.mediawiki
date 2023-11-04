@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Forms.QUpDown Define''' - 
+
+<pre>
+#define QUpDown(__Ptr__) (*Cast(UpDown Ptr,__Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

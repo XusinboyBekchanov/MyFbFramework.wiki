@@ -1,0 +1,8 @@
+== Definition ==
+
+'''__USE_GTK2__ Define''' - 
+
+<pre>
+#define __USE_GTK2__
+</pre>
+

@@ -1,0 +1,12 @@
+== Definition ==
+
+'''QStringListItem Define''' - 
+
+<pre>
+#define QStringListItem(__Ptr__) (*Cast(StringListItem Ptr, __Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

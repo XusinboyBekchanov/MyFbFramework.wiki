@@ -1,0 +1,12 @@
+== Definition ==
+
+'''QCommandButton Define''' - 
+
+<pre>
+#define QCommandButton(__Ptr__) (*Cast(CommandButton Ptr,__Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

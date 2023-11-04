@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_COMMAND Define''' - 
+
+<pre>
+#define CM_COMMAND     40001
+</pre>
+

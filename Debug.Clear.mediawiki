@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: Debug
 
 '''Debug.Clear Method''' - 
 

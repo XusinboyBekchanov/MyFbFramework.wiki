@@ -1,0 +1,8 @@
+== Definition ==
+
+'''__FBFILENUMCHECK__ Define''' - 
+
+<pre>
+#define __FBFILENUMCHECK__
+</pre>
+

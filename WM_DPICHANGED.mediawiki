@@ -1,0 +1,8 @@
+== Definition ==
+
+'''WM_DPICHANGED Define''' - 
+
+<pre>
+#define WM_DPICHANGED       &h02E0
+</pre>
+

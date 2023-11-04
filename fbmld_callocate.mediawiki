@@ -1,0 +1,24 @@
+== Definition ==
+
+'''fbmld_callocate Function''' - 
+
+<pre>
+Function fbmld_callocate(ByVal bytes As UInteger, ByRef file As String, ByRef funcname As String, ByVal linenum As Integer) As Any Ptr
+</pre>
+
+<h4>Parameters</h4>
+<code>bytes</code> <a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>
+
+
+<code>file</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>funcname</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>linenum</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>

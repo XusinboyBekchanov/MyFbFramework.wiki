@@ -1,0 +1,30 @@
+== Definition ==
+
+'''Replace Function''' - 
+
+<pre>
+Function Replace(ByRef Expression As WString, ByRef FindingText As WString, ByRef ReplacingText As WString, ByVal Start As Integer = 1, ByRef Count As Integer = 0, MatchCase As Boolean = True) As UString
+</pre>
+
+<h4>Parameters</h4>
+<code>Expression</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>FindingText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>ReplacingText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Start</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>Count</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>MatchCase</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+
+
+
+<h4>Returns</h4>
+[[UString]]

@@ -1,0 +1,9 @@
+== Definition ==
+
+'''fbmld_mutexunlock Method''' - 
+
+<pre>
+Sub fbmld_mutexunlock( )
+</pre>
+
+<h4>Parameters</h4>

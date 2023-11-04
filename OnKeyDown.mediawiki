@@ -1,0 +1,18 @@
+== Definition ==
+
+'''OnKeyDown Method''' - 
+
+<pre>
+Sub OnKeyDown(Id As Integer, Key As Integer, Shift As Integer) Export
+</pre>
+
+<h4>Parameters</h4>
+<code>Id</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>Shift</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+

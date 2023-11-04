@@ -1,0 +1,18 @@
+== Definition ==
+
+'''FullTypeName Function''' - 
+
+<pre>
+Function FullTypeName Alias "FullTypeName" (Obj As My.Sys.Object Ptr, ByVal baseIndex As Integer = 0) As UString Export
+</pre>
+
+<h4>Parameters</h4>
+<code>Obj</code> <a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>
+
+
+<code>baseIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[UString Export]]

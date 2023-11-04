@@ -1,0 +1,8 @@
+== Definition ==
+
+'''__USE_JNI__ Define''' - 
+
+<pre>
+#define __USE_JNI__
+</pre>
+

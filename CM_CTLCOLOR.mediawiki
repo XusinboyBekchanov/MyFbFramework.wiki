@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_CTLCOLOR Define''' - 
+
+<pre>
+#define CM_CTLCOLOR    40000
+</pre>
+

@@ -1,0 +1,18 @@
+== Definition ==
+
+'''EndsWith Function''' - 
+
+<pre>
+Function EndsWith(ByRef a As Const WString, ByRef b As Const WString) As Boolean
+</pre>
+
+<h4>Parameters</h4>
+<code>a</code> [[Const WString]]
+
+
+<code>b</code> [[Const WString]]
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

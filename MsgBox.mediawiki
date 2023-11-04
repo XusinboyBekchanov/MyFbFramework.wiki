@@ -1,0 +1,24 @@
+== Definition ==
+
+'''MsgBox Function''' - 
+
+<pre>
+Function MsgBox Alias "MsgBox" (ByRef MsgStr As WString, ByRef Caption As WString = "", MsgType As MessageType = MessageType.mtInfo, ButtonsType As ButtonsTypes = ButtonsTypes.btOK) As MessageResult
+</pre>
+
+<h4>Parameters</h4>
+<code>MsgStr</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Caption</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>MsgType</code> [[MessageType]]
+
+
+<code>ButtonsType</code> [[ButtonsTypes]]
+
+
+
+<h4>Returns</h4>
+[[MessageResult]]

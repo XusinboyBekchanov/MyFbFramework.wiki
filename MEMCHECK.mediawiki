@@ -1,0 +1,8 @@
+== Definition ==
+
+'''MEMCHECK Define''' - 
+
+<pre>
+#define MEMCHECK 0
+</pre>
+

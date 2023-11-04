@@ -1,0 +1,12 @@
+== Definition ==
+
+'''_CAllocate Define''' - 
+
+<pre>
+#define _CAllocate(bytes) fbmld_callocate(bytes, __FILE__, __FUNCTION__, __LINE__)
+</pre>
+
+<h4>Parameters</h4>
+<code>bytes</code> [[]]
+
+

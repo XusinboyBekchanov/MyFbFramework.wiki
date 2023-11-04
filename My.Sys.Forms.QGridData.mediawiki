@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Forms.QGridData Define''' - 
+
+<pre>
+#define QGridData(__Ptr__) (*Cast(GridData Ptr,__Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

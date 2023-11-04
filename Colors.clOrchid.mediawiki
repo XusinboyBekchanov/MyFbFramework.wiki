@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clOrchid Define''' - 
+
+<pre>
+#define clOrchid                   &HD670DA
+</pre>
+

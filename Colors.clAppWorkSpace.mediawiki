@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clAppWorkSpace Define''' - 
+
+<pre>
+#define clAppWorkSpace        &H000000
+</pre>
+

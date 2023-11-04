@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Forms.QHeaderSection Define''' - 
+
+<pre>
+#define QHeaderSection(__Ptr__) (*Cast(HeaderSection Ptr, __Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

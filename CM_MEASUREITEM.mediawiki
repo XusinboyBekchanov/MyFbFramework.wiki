@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_MEASUREITEM Define''' - 
+
+<pre>
+#define CM_MEASUREITEM 40005
+</pre>
+

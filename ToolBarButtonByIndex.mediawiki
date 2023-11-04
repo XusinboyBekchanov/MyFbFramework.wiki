@@ -1,0 +1,18 @@
+== Definition ==
+
+'''ToolBarButtonByIndex Function''' - 
+
+<pre>
+Function ToolBarButtonByIndex Alias "ToolBarButtonByIndex" (tb As My.Sys.Forms.ToolBar Ptr, Index As Integer) As My.Sys.Forms.ToolButton Ptr Export
+</pre>
+
+<h4>Parameters</h4>
+<code>tb</code> [[ToolBar]]
+
+
+<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[My.Sys.Forms.ToolButton Ptr Export]]

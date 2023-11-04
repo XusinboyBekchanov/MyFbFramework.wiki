@@ -1,0 +1,15 @@
+== Definition ==
+
+'''ShowPropertyPage Function''' - 
+
+<pre>
+Function ShowPropertyPage Alias "ShowPropertyPage"(Ctrl As Any Ptr) As Boolean Export
+</pre>
+
+<h4>Parameters</h4>
+<code>Ctrl</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+
+
+<h4>Returns</h4>
+[[Boolean Export]]

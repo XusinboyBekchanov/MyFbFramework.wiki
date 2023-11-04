@@ -1,0 +1,8 @@
+== Definition ==
+
+'''__USE_WINAPI__ Define''' - 
+
+<pre>
+#define __USE_WINAPI__
+</pre>
+

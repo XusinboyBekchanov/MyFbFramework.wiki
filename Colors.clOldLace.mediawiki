@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clOldLace Define''' - 
+
+<pre>
+#define clOldLace                  &HE6F5FD
+</pre>
+

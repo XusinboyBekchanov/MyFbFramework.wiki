@@ -1,0 +1,15 @@
+== Definition ==
+
+'''CheckUTF8NoBOM Function''' - 
+
+<pre>
+Function CheckUTF8NoBOM(ByRef SourceStr As String) As Boolean
+</pre>
+
+<h4>Parameters</h4>
+<code>SourceStr</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

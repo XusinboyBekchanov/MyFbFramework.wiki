@@ -1,0 +1,18 @@
+== Definition ==
+
+'''ImageListIndexOf Function''' - 
+
+<pre>
+Function ImageListIndexOf Alias "ImageListIndexOf" (imgList As My.Sys.Forms.ImageList Ptr, ByRef Key As WString) As Integer
+</pre>
+
+<h4>Parameters</h4>
+<code>imgList</code> [[ImageList]]
+
+
+<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+
+<h4>Returns</h4>
+[[Integer __EXPORT__]]

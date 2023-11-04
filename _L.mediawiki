@@ -1,0 +1,15 @@
+== Definition ==
+
+'''_L Define''' - 
+
+<pre>
+#define _L Print __LINE__, __FILE__, __FUNCTION__, GetErrorString(GetLastError, , True)
+</pre>
+
+<h4>Parameters</h4>
+<code>GetLastError</code> [[]]
+
+
+<code>True</code> [[]]
+
+

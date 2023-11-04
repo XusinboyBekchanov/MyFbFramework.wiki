@@ -1,0 +1,12 @@
+== Definition ==
+
+'''QWStringListItem Define''' - 
+
+<pre>
+#define QWStringListItem(__Ptr__) (*Cast(WStringListItem Ptr,__Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

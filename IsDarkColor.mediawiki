@@ -1,0 +1,15 @@
+== Definition ==
+
+'''IsDarkColor Function''' - 
+
+<pre>
+Function IsDarkColor(lColor As Long) As Boolean
+</pre>
+
+<h4>Parameters</h4>
+<code>lColor</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

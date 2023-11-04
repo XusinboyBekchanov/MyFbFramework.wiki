@@ -1,0 +1,15 @@
+== Definition ==
+
+'''EventbuttonInputBoxSub Method''' - 
+
+<pre>
+Sub EventbuttonInputBoxSub cdecl(Gwindow As GtkWidget Ptr,  data_ As gpointer) Export
+</pre>
+
+<h4>Parameters</h4>
+<code>Gwindow</code> [[GtkWidget]]
+
+
+<code>data_</code> [[gpointer]]
+
+

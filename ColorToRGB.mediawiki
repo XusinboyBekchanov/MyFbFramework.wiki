@@ -1,0 +1,15 @@
+== Definition ==
+
+'''ColorToRGB Function''' - 
+
+<pre>
+Function ColorToRGB(FColor As Integer) As Integer
+</pre>
+
+<h4>Parameters</h4>
+<code>FColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>

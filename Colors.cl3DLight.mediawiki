@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.cl3DLight Define''' - 
+
+<pre>
+#define cl3DLight             &H000000
+</pre>
+

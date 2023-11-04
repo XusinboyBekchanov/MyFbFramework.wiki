@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_NEEDTEXT Define''' - 
+
+<pre>
+#define CM_NEEDTEXT    40011
+</pre>
+

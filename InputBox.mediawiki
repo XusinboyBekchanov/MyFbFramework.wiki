@@ -1,0 +1,30 @@
+== Definition ==
+
+'''InputBox Function''' - 
+
+<pre>
+Function InputBox(ByRef sCaption As WString  = "" , ByRef sMessageText As WString = "Enter text:" , ByRef sDefaultText As WString = "" , iFlag As Long = 0 , iFlag2 As Long = 0, hParentWin As Any Ptr = 0) As UString
+</pre>
+
+<h4>Parameters</h4>
+<code>sCaption</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>sMessageText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>sDefaultText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>iFlag</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+<code>iFlag2</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+<code>hParentWin</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+
+
+<h4>Returns</h4>
+[[UString __EXPORT__]]

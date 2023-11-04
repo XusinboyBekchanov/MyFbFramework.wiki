@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clSienna Define''' - 
+
+<pre>
+#define clSienna                   &H2D52A0
+</pre>
+

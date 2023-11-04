@@ -1,0 +1,21 @@
+== Definition ==
+
+'''ThreadCreate_ Function''' - 
+
+<pre>
+Function ThreadCreate_(ByVal ProcPtr_ As Sub ( ByVal userdata As Any Ptr ), ByVal param As Any Ptr = 0, ByVal stack_size As Integer = 0) As Any Ptr
+</pre>
+
+<h4>Parameters</h4>
+<code>ProcPtr_</code> [[Sub ( ByVal userdata As Any Ptr )]]
+
+
+<code>param</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
+
+<code>stack_size</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[Any Ptr = 0, ByVal stack_size As Integer = 0) As Any]]

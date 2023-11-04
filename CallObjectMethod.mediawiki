@@ -1,0 +1,24 @@
+== Definition ==
+
+'''CallObjectMethod Function''' - 
+
+<pre>
+Function CallObjectMethod(obj As jobject, className As String, methodName As String, typeName As String) As jobject
+</pre>
+
+<h4>Parameters</h4>
+<code>obj</code> [[jobject]]
+
+
+<code>className</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>methodName</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>typeName</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+
+<h4>Returns</h4>
+[[jobject]]

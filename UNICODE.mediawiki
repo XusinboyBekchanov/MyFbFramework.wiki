@@ -1,0 +1,8 @@
+== Definition ==
+
+'''UNICODE Define''' - 
+
+<pre>
+#define UNICODE
+</pre>
+

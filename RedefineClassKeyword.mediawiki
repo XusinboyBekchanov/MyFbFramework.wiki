@@ -1,0 +1,8 @@
+== Definition ==
+
+'''RedefineClassKeyword Macro''' - 
+
+<pre>
+#macro RedefineClassKeyword
+</pre>
+

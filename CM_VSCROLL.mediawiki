@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_VSCROLL Define''' - 
+
+<pre>
+#define CM_VSCROLL     40004
+</pre>
+

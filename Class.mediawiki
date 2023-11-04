@@ -1,0 +1,8 @@
+== Definition ==
+
+'''Class Define''' - 
+
+<pre>
+#define Class Type
+</pre>
+

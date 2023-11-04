@@ -1,0 +1,21 @@
+== Definition ==
+
+'''ShiftColor Function''' - 
+
+<pre>
+Function ShiftColor(ByVal clrFirst As Long, ByVal clrSecond As Long, ByVal lAlpha As Long) As Long
+</pre>
+
+<h4>Parameters</h4>
+<code>clrFirst</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+<code>clrSecond</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+<code>lAlpha</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

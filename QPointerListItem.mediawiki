@@ -1,0 +1,12 @@
+== Definition ==
+
+'''QPointerListItem Define''' - 
+
+<pre>
+#define QPointerListItem(__Ptr__) (*Cast(PointerListItem Ptr,__Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

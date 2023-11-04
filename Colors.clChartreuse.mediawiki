@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clChartreuse Define''' - 
+
+<pre>
+#define clChartreuse               &H00FF7F
+</pre>
+

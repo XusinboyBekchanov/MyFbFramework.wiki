@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Forms.QListControl Define''' - 
+
+<pre>
+#define QListControl(__Ptr__) (*Cast(ListControl Ptr, __Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

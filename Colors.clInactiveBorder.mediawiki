@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clInactiveBorder Define''' - 
+
+<pre>
+#define clInactiveBorder      &H000000
+</pre>
+

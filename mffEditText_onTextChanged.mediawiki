@@ -1,0 +1,15 @@
+== Definition ==
+
+'''mffEditText_onTextChanged Method''' - 
+
+<pre>
+Sub mffEditText_onTextChanged Alias AddToPackage(Package, mffEditText_onTextChanged) (ByVal env As JNIEnv Ptr, This_ As jobject, s As jobject, start As Integer, before As Integer, Count As Integer) Export
+</pre>
+
+<h4>Parameters</h4>
+<code>Package</code> [[]]
+
+
+<code>mffEditText_onTextChanged</code> [[]]
+
+

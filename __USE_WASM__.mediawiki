@@ -1,0 +1,8 @@
+== Definition ==
+
+'''__USE_WASM__ Define''' - 
+
+<pre>
+#define __USE_WASM__
+</pre>
+

@@ -1,0 +1,21 @@
+== Definition ==
+
+'''StrRSet Function''' - 
+
+<pre>
+Function StrRSet(ByRef MainStr As Const WString, ByVal StringLength As Long, ByRef PadCharacter As Const WString = " ") As UString
+</pre>
+
+<h4>Parameters</h4>
+<code>MainStr</code> [[Const WString]]
+
+
+<code>StringLength</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+
+<code>PadCharacter</code> [[Const WString]]
+
+
+
+<h4>Returns</h4>
+[[UString]]

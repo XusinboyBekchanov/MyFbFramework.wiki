@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clLinen Define''' - 
+
+<pre>
+#define clLinen                    &HE6F0FA
+</pre>
+

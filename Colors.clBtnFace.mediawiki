@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clBtnFace Define''' - 
+
+<pre>
+#define clBtnFace             &H808080
+</pre>
+

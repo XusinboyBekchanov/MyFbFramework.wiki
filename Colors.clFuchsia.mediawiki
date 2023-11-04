@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clFuchsia Define''' - 
+
+<pre>
+#define clFuchsia                  &HFF00FF
+</pre>
+

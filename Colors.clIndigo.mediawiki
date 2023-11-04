@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clIndigo Define''' - 
+
+<pre>
+#define clIndigo                   &H82004B
+</pre>
+

@@ -1,0 +1,15 @@
+== Definition ==
+
+'''ApplicationMainForm Function''' - 
+
+<pre>
+Function ApplicationMainForm Alias "ApplicationMainForm" (App As My.Application Ptr) As My.Sys.Forms.Control Ptr
+</pre>
+
+<h4>Parameters</h4>
+<code>App</code> [[Application]]
+
+
+
+<h4>Returns</h4>
+[[My.Sys.Forms.Control Ptr __EXPORT__]]

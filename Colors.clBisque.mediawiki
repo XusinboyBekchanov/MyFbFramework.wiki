@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clBisque Define''' - 
+
+<pre>
+#define clBisque                   &HC4E4FF
+</pre>
+

@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My
+
+'''My.VER_PATCH Define''' - 
+
+<pre>
+#define VER_PATCH "0"
+</pre>
+

@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clDeepPink Define''' - 
+
+<pre>
+#define clDeepPink                 &H9314FF
+</pre>
+

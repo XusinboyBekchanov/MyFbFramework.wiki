@@ -1,0 +1,13 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Forms.QListViewColumn Define''' - 
+
+<pre>
+#define QListViewColumn(__Ptr__) (*Cast(ListViewColumn Ptr,__Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

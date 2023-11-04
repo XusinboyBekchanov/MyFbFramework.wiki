@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_DRAWITEM Define''' - 
+
+<pre>
+#define CM_DRAWITEM    40006
+</pre>
+

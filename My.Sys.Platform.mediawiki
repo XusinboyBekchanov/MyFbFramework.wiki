@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys
+
+'''My.Sys.Platform Function''' - 
+
+<pre>
+Function Platform As Long
+</pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>

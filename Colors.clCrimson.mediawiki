@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clCrimson Define''' - 
+
+<pre>
+#define clCrimson                  &H3C14DC
+</pre>
+

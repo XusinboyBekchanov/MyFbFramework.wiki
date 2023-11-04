@@ -1,0 +1,8 @@
+== Definition ==
+
+'''PublicOrPrivate Define''' - 
+
+<pre>
+#define PublicOrPrivate Private
+</pre>
+

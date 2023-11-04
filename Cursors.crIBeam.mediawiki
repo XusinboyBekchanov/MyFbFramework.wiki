@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: Cursors
+
+'''Cursors.crIBeam Define''' - 
+
+<pre>
+#define crIBeam       LoadCursor(0,IDC_IBEAM)
+</pre>
+
+<h4>Parameters</h4>
+<code>0</code> [[]]
+
+
+<code>IDC_IBEAM</code> [[]]
+
+

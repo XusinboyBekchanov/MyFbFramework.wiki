@@ -1,0 +1,8 @@
+== Definition ==
+
+'''__StartOfClassBody__ Define''' - 
+
+<pre>
+#define __StartOfClassBody__ End Type
+</pre>
+

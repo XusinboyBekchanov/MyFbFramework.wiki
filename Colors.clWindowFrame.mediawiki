@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clWindowFrame Define''' - 
+
+<pre>
+#define clWindowFrame         &H000000
+</pre>
+

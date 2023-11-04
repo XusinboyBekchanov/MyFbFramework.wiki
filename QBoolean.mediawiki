@@ -1,0 +1,12 @@
+== Definition ==
+
+'''QBoolean Define''' - 
+
+<pre>
+#define QBoolean(__Ptr__) (*Cast(Boolean Ptr, __Ptr__))
+</pre>
+
+<h4>Parameters</h4>
+<code>__Ptr__</code> [[]]
+
+

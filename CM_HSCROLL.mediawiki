@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_HSCROLL Define''' - 
+
+<pre>
+#define CM_HSCROLL     40003
+</pre>
+

@@ -1,0 +1,15 @@
+== Definition ==
+
+'''_Reallocate Define''' - 
+
+<pre>
+#define _Reallocate(pt, bytes) fbmld_reallocate(pt, bytes, __FILE__, __FUNCTION__, __LINE__, #pt)
+</pre>
+
+<h4>Parameters</h4>
+<code>pt</code> [[]]
+
+
+<code>bytes</code> [[]]
+
+

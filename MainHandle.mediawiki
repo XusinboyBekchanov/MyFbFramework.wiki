@@ -1,0 +1,11 @@
+== Definition ==
+
+'''MainHandle Function''' - 
+
+<pre>
+Function MainHandle As HWND
+</pre>
+
+
+<h4>Returns</h4>
+[[HWND]]

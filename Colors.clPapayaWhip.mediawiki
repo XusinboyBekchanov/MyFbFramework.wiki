@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clPapayaWhip Define''' - 
+
+<pre>
+#define clPapayaWhip               &HD5EFFF
+</pre>
+

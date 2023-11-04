@@ -1,0 +1,24 @@
+== Definition ==
+
+'''Join Function''' - 
+
+<pre>
+Function Join(Subject() As String, ByRef Delimiter As Const WString, iStart As Integer = 0, iStep As Integer = 1) As String
+</pre>
+
+<h4>Parameters</h4>
+<code>Subject</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>Delimiter</code> [[Const WString]]
+
+
+<code>iStart</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>iStep</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[String, ByRef Delimiter As Const WString, iStart As Integer = 0, iStep As Integer = 1) As String]]

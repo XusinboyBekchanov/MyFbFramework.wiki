@@ -1,0 +1,12 @@
+== Definition ==
+
+'''_Delete Macro''' - 
+
+<pre>
+#macro _Delete(pt)
+</pre>
+
+<h4>Parameters</h4>
+<code>pt</code> [[]]
+
+

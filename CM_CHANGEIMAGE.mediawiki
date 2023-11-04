@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_CHANGEIMAGE Define''' - 
+
+<pre>
+#define CM_CHANGEIMAGE 39999
+</pre>
+

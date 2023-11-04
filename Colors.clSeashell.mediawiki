@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clSeashell Define''' - 
+
+<pre>
+#define clSeashell                 &HEEF5FF
+</pre>
+

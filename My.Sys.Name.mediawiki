@@ -1,0 +1,12 @@
+== Definition ==
+Namespace: My.Sys
+
+'''My.Sys.Name Function''' - 
+
+<pre>
+Function Name As String
+</pre>
+
+
+<h4>Returns</h4>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

@@ -1,0 +1,8 @@
+== Definition ==
+
+'''CM_CANCELMODE Define''' - 
+
+<pre>
+#define CM_CANCELMODE  40008
+</pre>
+

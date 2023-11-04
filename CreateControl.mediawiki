@@ -1,0 +1,36 @@
+== Definition ==
+
+'''CreateControl Function''' - 
+
+<pre>
+Function CreateControl Alias "CreateControl" (ByRef ClassName As String, ByRef sName As WString, ByRef Text As WString, lLeft As Integer, lTop As Integer, lWidth As Integer, lHeight As Integer, Parent As Control Ptr) As Control Ptr Export
+</pre>
+
+<h4>Parameters</h4>
+<code>ClassName</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+
+<code>sName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>Text</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>lLeft</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>lTop</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>lWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>lHeight</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>Parent</code> [[Control]]
+
+
+
+<h4>Returns</h4>
+[[Control Ptr Export]]

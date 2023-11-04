@@ -1,0 +1,15 @@
+== Definition ==
+
+'''mffActivity_onCreate Method''' - 
+
+<pre>
+Sub mffActivity_onCreate Alias AddToPackage(Package, mffActivity_onCreate) (ByVal env1 As JNIEnv Ptr, This_ As jobject, layout As jobject) Export
+</pre>
+
+<h4>Parameters</h4>
+<code>Package</code> [[]]
+
+
+<code>mffActivity_onCreate</code> [[]]
+
+

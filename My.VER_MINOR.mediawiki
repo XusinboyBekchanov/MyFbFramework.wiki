@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: My
+
+'''My.VER_MINOR Define''' - 
+
+<pre>
+#define VER_MINOR "0"
+</pre>
+

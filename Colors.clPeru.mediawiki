@@ -1,0 +1,9 @@
+== Definition ==
+Namespace: Colors
+
+'''Colors.clPeru Define''' - 
+
+<pre>
+#define clPeru                     &H3F85CD
+</pre>
+

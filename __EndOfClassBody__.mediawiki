@@ -1,0 +1,8 @@
+== Definition ==
+
+'''__EndOfClassBody__ Macro''' - 
+
+<pre>
+#macro __EndOfClassBody__
+</pre>
+

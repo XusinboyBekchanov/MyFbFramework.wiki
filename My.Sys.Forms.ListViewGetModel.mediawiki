@@ -1,0 +1,16 @@
+== Definition ==
+Namespace: My.Sys.Forms
+
+'''My.Sys.Forms.ListViewGetModel Function''' - 
+
+<pre>
+Function ListViewGetModel(widget As GtkWidget Ptr) As GtkTreeModel Ptr
+</pre>
+
+<h4>Parameters</h4>
+<code>widget</code> [[GtkWidget]]
+
+
+
+<h4>Returns</h4>
+[[GtkTreeModel]]

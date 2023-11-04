@@ -1,0 +1,24 @@
+== Definition ==
+
+'''BitmapTypeLoadFromFile Function''' - 
+
+<pre>
+Function BitmapTypeLoadFromFile Alias "BitmapTypeLoadFromFile"(Bitm As My.Sys.Drawing.BitmapType Ptr, ByRef File As WString, cxDesired As Integer = 0, cyDesired As Integer = 0) As Boolean
+</pre>
+
+<h4>Parameters</h4>
+<code>Bitm</code> [[BitmapType]]
+
+
+<code>File</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+
+
+<code>cxDesired</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+<code>cyDesired</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
+
+
+<h4>Returns</h4>
+[[Boolean __EXPORT__]]
