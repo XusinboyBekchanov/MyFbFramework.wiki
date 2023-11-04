@@ -80,48 +80,48 @@
     <ul>
       <li>Numeric functions
           <ul>
-          <li>[[_Abs|_Abs function]]</li>
-          <li>[[BGRToRGBA|BGRToRGBA function]]</li>
-          <li>[[ColorToRGB|ColorToRGB function]]</li>
-          <li>[[GetRed|GetRed function]]</li>
-          <li>[[GetGreen|GetGreen function]]</li>
-          <li>[[GetBlue|GetBlue function]]</li>
-          <li>[[GetRedD|GetRedD function]]</li>
-          <li>[[GetGreenD|GetGreenD function]]</li>
-          <li>[[GetBlueD|GetBlueD function]]</li>
-          <li>[[IsDarkColor|IsDarkColor function]]</li>
-          <li>[[RGBAToBGR|RGBAToBGR function]]</li>
-          <li>[[RGBtoARGB|RGBtoARGB function]]</li>
-          <li>[[ShiftColor|ShiftColor function]]</li>
+          <li>[[_Abs]]</li>
+          <li>[[BGRToRGBA]]</li>
+          <li>[[ColorToRGB]]</li>
+          <li>[[GetRed]]</li>
+          <li>[[GetGreen]]</li>
+          <li>[[GetBlue]]</li>
+          <li>[[GetRedD]]</li>
+          <li>[[GetGreenD]]</li>
+          <li>[[GetBlueD]]</li>
+          <li>[[IsDarkColor]]</li>
+          <li>[[RGBAToBGR]]</li>
+          <li>[[RGBtoARGB]]</li>
+          <li>[[ShiftColor]]</li>
           </ul>
       </li>
       <li>String functions
           <ul>
-          <li>[[FromUtf8|FromUtf8 function]]</li>
-          <li>[[EndsWith|EndsWith function]]</li>
-          <li>[[InStrCount|InStrCount function]]</li>
-          <li>[[InStrMatch|InStrMatch function]]</li>
-          <li>[[Join|Join function]]</li>
-          <li>[[Match|Match function]]</li>
-          <li>[[Replace|Replace function]]</li>
-          <li>[[StartsWith|StartsWith function]]</li>
-          <li>[[Split|Split method]]</li>
-          <li>[[StrLSet|StrLSet function]]</li>
-          <li>[[StrRSet|StrRSet function]]</li>
-          <li>[[ToUtf8|ToUtf8 function]]</li>
+          <li>[[FromUtf8]]</li>
+          <li>[[EndsWith]]</li>
+          <li>[[InStrCount]]</li>
+          <li>[[InStrMatch]]</li>
+          <li>[[Join]]</li>
+          <li>[[Match]]</li>
+          <li>[[Replace]]</li>
+          <li>[[StartsWith]]</li>
+          <li>[[Split]]</li>
+          <li>[[StrLSet]]</li>
+          <li>[[StrRSet]]</li>
+          <li>[[ToUtf8]]</li>
           </ul>
       </li>
       <li>Pointer functions
           <ul>
-          <li>[[iGet|iGet function]]</li>
-          <li>[[WAdd|WAdd method]]</li>
-          <li>[[WDeAllocate|WDeAllocate method]]</li>
-          <li>[[WDeAllocateEx|WDeAllocateEx method]]</li>
-          <li>[[WGet|WGet function]]</li>
-          <li>[[WLet|WLet method]]</li>
-          <li>[[WLetEx|WLetEx method]]</li>
-          <li>[[WReAllocate|WReAllocate method]]</li>
-          <li>[[ZGet|ZGet function]]</li>
+          <li>[[iGet]]</li>
+          <li>[[WAdd]]</li>
+          <li>[[WDeAllocate]]</li>
+          <li>[[WDeAllocateEx]]</li>
+          <li>[[WGet]]</li>
+          <li>[[WLet]]</li>
+          <li>[[WLetEx]]</li>
+          <li>[[WReAllocate]]</li>
+          <li>[[ZGet]]</li>
           </ul>
       </li>
     </ul>
