@@ -919,10 +919,6 @@
 <td></td>
 </tr>
 <tr class="define">
-<td><a href="My.Sys.Forms.REBAR_HEIGHT">REBAR_HEIGHT</a></td>
-<td></td>
-</tr>
-<tr class="define">
 <td><a href="My.Sys.Forms.QRichTextBox">QRichTextBox</a></td>
 <td></td>
 </tr>
