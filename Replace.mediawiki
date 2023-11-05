@@ -1,6 +1,43 @@
 == Definition ==
 
-'''Replace Function''' - Returns a string, which is a substring of a string expression beginning at the start position (defaults to 1), in which a specified substring has been replaced with another substring a specified number of times.
+'''Replace Function''' -    Returns a string, which is a substring of a string expression beginning at the start position (defaults to 1), in which a specified substring has been replaced with another substring a specified number of times.
+
+Parameters
+   Expression
+       String expression containing substring to replace.
+   FindingText
+       Substring being searched for.
+   ReplacingText
+       Replacement substring.
+   Start
+       Start position for the substring of Expression to be searched and returned. If omitted, 1 is assumed.
+   Count
+       Number of substring substitutions to perform. If omitted, the default value is -1, which means, make all possible substitutions.
+   MatchCase
+       Boolean value indicating the kind of comparison to use when evaluating substrings.
+
+Return Value
+   **Replace** returns the following values:
+   |If|Replace returns|
+   |:-----|:-----|
+   |_expression_ Is zero-length|Zero-length string ("")|
+   |_expression_ Is **NULL**|An error.|
+   |_find_ is zero-length|Copy of _expression_.|
+   |_replace_ is zero-length|Copy of _expression_ with all occurrences of _find_ removed.|
+   |_start_ > **Len**(_expression_)|Zero-length string. String replacement begins at the position indicated by _start_.|
+   |_count_ is 0|Copy of _expression_.|
+
+Remarks
+   The Return value of the **Replace** Function Is a String, With substitutions made, that begins at the position specified by _start_ And concludes at the End of the _expression_ String. It's not a copy of the original string from start to finish.
+
+Example
+   #include "mff/UString.bi"
+   Dim strFull As String = "My name is Adam"
+   Print Replace(strFull, "Adam", "Victor")
+   Sleep
+
+See also
+   Split
 
 
 <pre>
