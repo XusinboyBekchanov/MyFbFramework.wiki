@@ -1,9 +1,8 @@
-<h2>Definition</h2>
-Namespace: My.Sys.Forms
-
+<h2>Control.OnClick Event</h2>
 Occurs when the control is clicked (Windows, Linux).
 
-
+<h2>Definition</h2>
+Namespace: My.Sys.Forms
 <h2>Syntax</h2>
 ```fb
 OnClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control)
@@ -18,5 +17,5 @@ OnClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control)
 |<code>Sender</code>||[[Control]]||The object which received the signal
 |}
 
-<h2>See Also</h2>
-* [[Animate]]
+<h2>See also</h2>
+* [[Control]]
