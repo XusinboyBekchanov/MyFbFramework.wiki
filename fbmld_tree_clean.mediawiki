@@ -1,8 +1,9 @@
-== Definition ==
+<h2>fbmld_tree_clean Method</h2>
 
-'''fbmld_tree_clean Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub fbmld_tree_clean _
-</pre>
+```
 

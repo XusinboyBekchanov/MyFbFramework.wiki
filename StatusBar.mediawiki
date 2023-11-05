@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''StatusBar''' - A status bar is a horizontal window at the bottom of a parent window in which an application can display various kinds of status information.
 
@@ -467,7 +467,7 @@ Namespace: My.Sys.Forms
 <tbody>
 <tr class="event">
 <td><a href="Control.OnClick">OnClick</a></td>
-<td>Occurs when the control is clicked (Windows, Linux).
+<td>Occurs when the control is clicked (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="event">
@@ -577,4 +577,5 @@ Namespace: My.Sys.Forms
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

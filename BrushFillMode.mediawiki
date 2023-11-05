@@ -1,9 +1,8 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>BrushFillMode Enum</h2>
 
-'''BrushFillMode Enum''' - 
-
-== Fields ==
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Fields</h2>
 <table>
 <tbody>
 <tr class="property">
@@ -18,4 +17,5 @@ Namespace: My.Sys.Drawing
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Drawing]]

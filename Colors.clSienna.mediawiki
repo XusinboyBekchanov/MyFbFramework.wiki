@@ -1,9 +1,13 @@
-== Definition ==
-Namespace: Colors
+<h2>Colors.clSienna Define</h2>
 
-'''Colors.clSienna Define''' - 
+<h2>Definition</h2>
+Namespace: [[Colors]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define clSienna                   &H2D52A0
-</pre>
+```
 
+<h2>See also</h2>
+* [[My.Sys]]

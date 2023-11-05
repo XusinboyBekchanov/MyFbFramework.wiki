@@ -1,13 +1,17 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>OpenFileControl.CreateWnd Method</h2>
 
-'''OpenFileControl.CreateWnd Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub CreateWnd(Param As Any Ptr)
+```
 
-<pre>
-Sub CreateWnd(Param As Any Ptr)
-</pre>
-
-<h4>Parameters</h4>
-<code>Param</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Param</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|}
+<h2>See also</h2>
+* [[OpenFileControl]]

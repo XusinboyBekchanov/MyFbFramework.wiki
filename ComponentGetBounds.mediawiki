@@ -1,24 +1,23 @@
-== Definition ==
+<h2>ComponentGetBounds Method</h2>
 
-'''ComponentGetBounds Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub ComponentGetBounds Alias "ComponentGetBounds" (Cpnt As My.Sys.ComponentModel.Component Ptr, ByRef ALeft As Integer, ByRef ATop As Integer, ByRef AWidth As Integer, ByRef AHeight As Integer)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Cpnt</code> [[Component]]
-
-
-<code>ALeft</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ATop</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>AWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>AHeight</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Cpnt</code>||[[Component]]||
+|-
+|<code>ALeft</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ATop</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>AWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>AHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}

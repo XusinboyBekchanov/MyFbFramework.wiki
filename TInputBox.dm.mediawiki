@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>TInputBox.dm Property</h2>
 
-'''TInputBox.dm Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 dm As DEVMODE
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[DEVMODE]]
+<h2>See also</h2>
+* [[TInputBox]]

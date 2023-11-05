@@ -1,12 +1,14 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TreeNode.IsDisposed Method</h2>
 
-'''TreeNode.IsDisposed Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function IsDisposed As Boolean
+```
 
-<pre>
-Function IsDisposed As Boolean
-</pre>
 
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[TreeNode]]

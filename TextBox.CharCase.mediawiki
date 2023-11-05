@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TextBox.CharCase Property</h2>
 
-'''TextBox.CharCase Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 CharCase As CharCases
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[CharCases]]
+<h2>See also</h2>
+* [[TextBox]]

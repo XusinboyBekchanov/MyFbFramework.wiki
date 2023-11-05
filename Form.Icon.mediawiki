@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.Icon Property</h2>
+Returns the icon displayed when a form is minimized at run time (Windows, Linux).
 
-'''Form.Icon Property''' - Returns the icon displayed when a form is minimized at run time (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Icon As Icon
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Icon]]
+<h2>See also</h2>
+* [[Form]]

@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_CANCELMODE Define</h2>
 
-'''CM_CANCELMODE Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_CANCELMODE  40008
-</pre>
+```
 

@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>StatusPanel.Bevel Property</h2>
 
-'''StatusPanel.Bevel Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Bevel As BevelStyle
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[BevelStyle]]
+<h2>See also</h2>
+* [[StatusPanel]]

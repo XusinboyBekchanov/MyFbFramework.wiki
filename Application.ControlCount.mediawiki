@@ -1,7 +1,5 @@
-== Definition ==
-Namespace: My
-
-'''Application.ControlCount Property''' -   Declare Property HintColor As Integer
+<h2>Application.ControlCount Property</h2>
+  Declare Property HintColor As Integer
   Declare Property HintColor(value As Integer)
   Declare Property HintPause As Integer
   Declare Property HintPause (value As Integer)
@@ -10,10 +8,13 @@ Namespace: My
   Declare Property HintHidePause As Integer
   Declare Property HintHidePause(value As Integer)
 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
 ControlCount As Integer
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[Application]]

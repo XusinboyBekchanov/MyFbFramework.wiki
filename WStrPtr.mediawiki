@@ -1,15 +1,18 @@
-== Definition ==
+<h2>WStrPtr Function</h2>
 
-'''WStrPtr Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function WStrPtr(ByRef Value As UString) As WString Ptr
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Value</code> [[UString]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Value</code>||[[UString]]||
+|}
 
 <h4>Returns</h4>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>

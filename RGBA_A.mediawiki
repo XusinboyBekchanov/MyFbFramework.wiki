@@ -1,12 +1,15 @@
-== Definition ==
+<h2>RGBA_A Define</h2>
 
-'''RGBA_A Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define RGBA_A( c ) ( CUInt( c ) Shr 24         )
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>c</code> [[]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>c</code>||[[]]||
+|}

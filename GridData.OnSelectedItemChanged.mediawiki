@@ -1,25 +1,26 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridData.OnSelectedItemChanged Event</h2>
 
-'''GridData.OnSelectedItemChanged Event''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 OnSelectedItemChanged As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As GridData, RowIndex As Integer, ColIndex As Integer, tGridDCC As HDC)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Designer</code> [[My.Sys.Object]]
-The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[GridData]]||The object which received the signal
+|-
+|<code>RowIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ColIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>tGridDCC</code>||[[HDC]]||
+|}
 
-<code>Sender</code> [[GridData]]
-The object which received the signal
-
-<code>RowIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ColIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>tGridDCC</code> [[HDC]]
-
-
+<h2>See also</h2>
+* [[GridData]]

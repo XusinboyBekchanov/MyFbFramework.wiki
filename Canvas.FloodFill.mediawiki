@@ -1,22 +1,23 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.FloodFill Method</h2>
 
-'''Canvas.FloodFill Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+Declare Sub FloodFill(x As Double, y As Double, FillColorBK As Integer = -1, FillStyleBK As FillStyle)
+```
 
-<pre>
-Sub FloodFill(x As Double, y As Double, FillColorBK As Integer = -1, FillStyleBK As FillStyle)
-</pre>
-
-<h4>Parameters</h4>
-<code>x</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
-
-
-<code>y</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
-
-
-<code>FillColorBK</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>FillStyleBK</code> [[FillStyle]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>x</code>||<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>||
+|-
+|<code>y</code>||<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>||
+|-
+|<code>FillColorBK</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>FillStyleBK</code>||[[FillStyle]]||
+|}
+<h2>See also</h2>
+* [[Canvas]]

@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My
+<h2>Application.Instance Property</h2>
 
-'''Application.Instance Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
 Instance As HINSTANCE
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[HINSTANCE]]
+<h2>See also</h2>
+* [[Application]]

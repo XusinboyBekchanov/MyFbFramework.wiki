@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Splitter.Align Property</h2>
 
-'''Splitter.Align Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Align As SplitterAlignmentConstants
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[SplitterAlignmentConstants]]
+<h2>See also</h2>
+* [[Splitter]]

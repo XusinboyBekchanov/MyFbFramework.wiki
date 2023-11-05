@@ -1,18 +1,20 @@
-== Definition ==
+<h2>MenuItemFindByName Function</h2>
 
-'''MenuItemFindByName Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function MenuItemFindByName Alias "MenuItemFindByName"(PMenuItem As My.Sys.Forms.MenuItem Ptr, ByRef FName As WString) As My.Sys.Forms.MenuItem Ptr Export
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>PMenuItem</code> [[MenuItem]]
-
-
-<code>FName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>PMenuItem</code>||[[MenuItem]]||
+|-
+|<code>FName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
 
 <h4>Returns</h4>
 [[My.Sys.Forms.MenuItem Ptr Export]]

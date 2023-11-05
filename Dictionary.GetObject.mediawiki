@@ -1,19 +1,20 @@
-== Definition ==
-Namespace: 
+<h2>Dictionary.GetObject Method</h2>
 
-'''Dictionary.GetObject Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Function GetObject(ByRef iKey As WString, ByVal MatchCase As Boolean = False) As Any Ptr
+```
 
-<pre>
-Function GetObject(ByRef iKey As WString, ByVal MatchCase As Boolean = False) As Any Ptr
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>iKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
 
-<h4>Parameters</h4>
-<code>iKey</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>MatchCase</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+<h2>See also</h2>
+* [[Dictionary]]

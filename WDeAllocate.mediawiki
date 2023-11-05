@@ -1,12 +1,15 @@
-== Definition ==
+<h2>WDeAllocate Method</h2>
 
-'''WDeAllocate Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub WDeAllocate Overload(ByRef subject As WString Ptr)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>subject</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}

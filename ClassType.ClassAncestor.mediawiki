@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: ClassContainer
+<h2>ClassType.ClassAncestor Property</h2>
 
-'''ClassType.ClassAncestor Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[ClassContainer]]
+<h2>Syntax</h2>
+```fb
 ClassAncestor ByRef As WString
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[ClassType]]

@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>GpLineGradientParameter.WrapModes Property</h2>
 
-'''GpLineGradientParameter.WrapModes Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 WrapModes As WrapMode
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[WrapMode]]
+<h2>See also</h2>
+* [[GpLineGradientParameter]]

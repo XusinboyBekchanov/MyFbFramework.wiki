@@ -1,23 +1,24 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.CenterToScreen Method</h2>
+Centers the form on the current screen (Windows, Linux).
 
-'''Form.CenterToScreen Method''' - Centers the form on the current screen (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub CenterToScreen(ByVal ScrLeft As Integer = 0, ByVal ScrTop As Integer = 0, ByVal ScrWidth As Integer = 0, ByVal ScrHeight As Integer = 0)
+```
 
-
-<pre>
-Sub CenterToScreen(ByVal ScrLeft As Integer = 0, ByVal ScrTop As Integer = 0, ByVal ScrWidth As Integer = 0, ByVal ScrHeight As Integer = 0)
-</pre>
-
-<h4>Parameters</h4>
-<code>ScrLeft</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ScrTop</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ScrWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ScrHeight</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>ScrLeft</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ScrTop</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ScrWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ScrHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[Form]]

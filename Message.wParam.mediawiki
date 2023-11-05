@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>Message.wParam Property</h2>
 
-'''Message.wParam Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 wParam As WPARAM
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[WPARAM]]
+<h2>See also</h2>
+* [[Message]]

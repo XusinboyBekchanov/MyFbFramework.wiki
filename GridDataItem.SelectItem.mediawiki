@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridDataItem.SelectItem Method</h2>
 
-'''GridDataItem.SelectItem Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub SelectItem
+```
 
-<pre>
-Sub SelectItem
-</pre>
-
+<h2>See also</h2>
+* [[GridDataItem]]

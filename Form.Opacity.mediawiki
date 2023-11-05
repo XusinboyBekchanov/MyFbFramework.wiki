@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.Opacity Property</h2>
+Returns/sets the opacity level of the form (Windows, Linux).
 
-'''Form.Opacity Property''' - Returns/sets the opacity level of the form (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Opacity As Integer
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[Form]]

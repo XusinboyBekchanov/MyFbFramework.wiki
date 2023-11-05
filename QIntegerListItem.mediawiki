@@ -1,12 +1,15 @@
-== Definition ==
+<h2>QIntegerListItem Define</h2>
 
-'''QIntegerListItem Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define QIntegerListItem(__Ptr__) (*Cast(IntegerListItem Ptr,__Ptr__))
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>__Ptr__</code> [[]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>__Ptr__</code>||[[]]||
+|}

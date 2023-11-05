@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.Hide Method</h2>
+Conceals the control from the user.
 
-'''Form.Hide Method''' - Conceals the control from the user.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Hide
+```
 
-
-<pre>
-Sub Hide
-</pre>
-
+<h2>See also</h2>
+* [[Form]]

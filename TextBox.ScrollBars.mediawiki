@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TextBox.ScrollBars Property</h2>
 
-'''TextBox.ScrollBars Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ScrollBars As ScrollBarsType
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ScrollBarsType]]
+<h2>See also</h2>
+* [[TextBox]]

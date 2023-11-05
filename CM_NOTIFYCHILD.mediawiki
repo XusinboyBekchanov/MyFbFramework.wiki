@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_NOTIFYCHILD Define</h2>
 
-'''CM_NOTIFYCHILD Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_NOTIFYCHILD 39998
-</pre>
+```
 

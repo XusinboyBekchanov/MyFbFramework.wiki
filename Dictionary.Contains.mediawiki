@@ -1,19 +1,20 @@
-== Definition ==
-Namespace: 
+<h2>Dictionary.Contains Method</h2>
 
-'''Dictionary.Contains Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Function Contains(ByRef wText As WString, ByVal MatchCase As Boolean = False) As Boolean
+```
 
-<pre>
-Function Contains(ByRef wText As WString, ByVal MatchCase As Boolean = False) As Boolean
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>wText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
 
-<h4>Parameters</h4>
-<code>wText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>MatchCase</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Dictionary]]

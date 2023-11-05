@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''DoubleList''' - 
 
@@ -84,4 +84,3 @@ Namespace:
 <tbody>
 </tbody>
 </table>
-

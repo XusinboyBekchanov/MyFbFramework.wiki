@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.ComponentModel
+<h2>Printer.ScaleFactorX Property</h2>
 
-'''Printer.ScaleFactorX Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
 ScaleFactorX() As Long
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[Printer]]

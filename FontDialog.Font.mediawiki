@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>FontDialog.Font Property</h2>
 
-'''FontDialog.Font Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Font As Font
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Font]]
+<h2>See also</h2>
+* [[FontDialog]]

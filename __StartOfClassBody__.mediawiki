@@ -1,8 +1,9 @@
-== Definition ==
+<h2>__StartOfClassBody__ Define</h2>
 
-'''__StartOfClassBody__ Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define __StartOfClassBody__ End Type
-</pre>
+```
 

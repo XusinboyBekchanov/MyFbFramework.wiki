@@ -1,12 +1,14 @@
-== Definition ==
-Namespace: My
+<h2>My.Sys.Object.ToString Method</h2>
 
-'''My.Sys.Object.ToString Method''' - 
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
+Declare Function ToString ByRef As WString
+```
 
-<pre>
-Function ToString ByRef As WString
-</pre>
 
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[My]]

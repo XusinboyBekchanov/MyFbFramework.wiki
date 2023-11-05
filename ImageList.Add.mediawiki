@@ -1,22 +1,23 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ImageList.Add Method</h2>
 
-'''ImageList.Add Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Add(ByRef ResName As WString, ByRef Key As WString = "", ModuleHandle As Any Ptr = 0, iMaskColor As Integer = 255)
+```
 
-<pre>
-Sub Add(ByRef ResName As WString, ByRef Key As WString = "", ModuleHandle As Any Ptr = 0, iMaskColor As Integer = 255)
-</pre>
-
-<h4>Parameters</h4>
-<code>ResName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>ModuleHandle</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
-<code>iMaskColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>ResName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>ModuleHandle</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|-
+|<code>iMaskColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[ImageList]]

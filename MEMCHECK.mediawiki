@@ -1,8 +1,9 @@
-== Definition ==
+<h2>MEMCHECK Define</h2>
 
-'''MEMCHECK Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define MEMCHECK 0
-</pre>
+```
 

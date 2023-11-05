@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>RadioButton.Caption Property</h2>
 
-'''RadioButton.Caption Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Caption ByRef As WString
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[RadioButton]]

@@ -1,16 +1,20 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TabControl.ItemWidth Method</h2>
 
-'''TabControl.ItemWidth Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function ItemWidth(Index As Integer) As Integer
+```
 
-<pre>
-Function ItemWidth(Index As Integer) As Integer
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
-<h4>Parameters</h4>
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[TabControl]]

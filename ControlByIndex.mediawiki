@@ -1,18 +1,20 @@
-== Definition ==
+<h2>ControlByIndex Function</h2>
 
-'''ControlByIndex Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function ControlByIndex Alias "ControlByIndex"(Parent As My.Sys.Forms.Control Ptr, Index As Integer) As My.Sys.Forms.Control Ptr Export
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Parent</code> [[Control]]
-
-
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Parent</code>||[[Control]]||
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
 <h4>Returns</h4>
 [[My.Sys.Forms.Control Ptr Export]]

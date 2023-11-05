@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.CancelButton Property</h2>
+Returns/sets the cancel button for dialog, acts on the Esc key (Windows, Linux)
 
-'''Form.CancelButton Property''' - Returns/sets the cancel button for dialog, acts on the Esc key (Windows, Linux)
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 CancelButton As Control Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Control]]
+<h2>See also</h2>
+* [[Form]]

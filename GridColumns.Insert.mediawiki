@@ -1,40 +1,35 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridColumns.Insert Method</h2>
 
-'''GridColumns.Insert Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Insert(Index As Integer, ByRef FCaption As WString = "", FImageIndex As Integer = -1, iWidth As Integer = -1, Format As ColumnFormat = cfLeft, InsertBefore As Boolean = True, ColEditable As Boolean = False, ColBackColor As Integer = -1, ColForeColor As Integer = -1, DuplicateIndex As Integer = -1)
+```
 
-<pre>
-Sub Insert(Index As Integer, ByRef FCaption As WString = "", FImageIndex As Integer = -1, iWidth As Integer = -1, Format As ColumnFormat = cfLeft, InsertBefore As Boolean = True, ColEditable As Boolean = False, ColBackColor As Integer = -1, ColForeColor As Integer = -1, DuplicateIndex As Integer = -1)
-</pre>
-
-<h4>Parameters</h4>
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>FCaption</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>FImageIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>iWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>Format</code> [[ColumnFormat]]
-
-
-<code>InsertBefore</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-<code>ColEditable</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-<code>ColBackColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ColForeColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>DuplicateIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>FCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>FImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>iWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>Format</code>||[[ColumnFormat]]||
+|-
+|<code>InsertBefore</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>ColEditable</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>ColBackColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ColForeColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>DuplicateIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[GridColumns]]

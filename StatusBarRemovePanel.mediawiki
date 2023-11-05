@@ -1,15 +1,17 @@
-== Definition ==
+<h2>StatusBarRemovePanel Method</h2>
 
-'''StatusBarRemovePanel Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub StatusBarRemovePanel Alias "StatusBarRemovePanel" (sb As My.Sys.Forms.StatusBar Ptr, Index As Integer) Export
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>sb</code> [[StatusBar]]
-
-
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>sb</code>||[[StatusBar]]||
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}

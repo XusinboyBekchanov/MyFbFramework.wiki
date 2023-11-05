@@ -1,37 +1,33 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridData.SetFontHeader Method</h2>
 
-'''GridData.SetFontHeader Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub SetFontHeader(tFontColor As Integer=-1,tFontColorBK As Integer=-1,tNameHeader As WString="",tSizeHeader As Integer=-1,tCharSetHeader As Integer=FontCharset.Default,tBoldsHeader As Boolean=False,tItalicHeader As Boolean=False,tUnderlineHeader As Boolean=False,tStrikeoutHeader As Boolean=False)
+```
 
-<pre>
-Sub SetFontHeader(tFontColor As Integer=-1,tFontColorBK As Integer=-1,tNameHeader As WString="",tSizeHeader As Integer=-1,tCharSetHeader As Integer=FontCharset.Default,tBoldsHeader As Boolean=False,tItalicHeader As Boolean=False,tUnderlineHeader As Boolean=False,tStrikeoutHeader As Boolean=False)
-</pre>
-
-<h4>Parameters</h4>
-<code>tFontColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>tFontColorBK</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>tNameHeader</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>tSizeHeader</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>tCharSetHeader</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>tBoldsHeader</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-<code>tItalicHeader</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-<code>tUnderlineHeader</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-<code>tStrikeoutHeader</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>tFontColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>tFontColorBK</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>tNameHeader</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>tSizeHeader</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>tCharSetHeader</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>tBoldsHeader</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>tItalicHeader</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>tUnderlineHeader</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>tStrikeoutHeader</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+<h2>See also</h2>
+* [[GridData]]

@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Size Property</h2>
+Returns/sets the height and width of the control.
 
-'''Control.Size Property''' - Returns/sets the height and width of the control.
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Size As My.Sys.Drawing.Size
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Size]]
+<h2>See also</h2>
+* [[Control]]

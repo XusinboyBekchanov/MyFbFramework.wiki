@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ListControl.SelectionMode Property</h2>
 
-'''ListControl.SelectionMode Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 SelectionMode As SelectionModes
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[SelectionModes]]
+<h2>See also</h2>
+* [[ListControl]]

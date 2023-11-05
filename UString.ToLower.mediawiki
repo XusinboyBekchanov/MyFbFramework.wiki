@@ -1,12 +1,12 @@
-== Definition ==
-Namespace: 
+<h2>UString.ToLower Method</h2>
 
-'''UString.ToLower Method''' - 
-
-<pre>
-Function ToLower As UString
-</pre>
+<h2>Syntax</h2>
+```fb
+Declare Function ToLower As UString
+```
 
 
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[UString]]
+<h2>See also</h2>
+* [[UString]]

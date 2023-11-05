@@ -1,18 +1,20 @@
-== Definition ==
+<h2>Match Function</h2>
 
-'''Match Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function Match(ByRef subject As WString Ptr, ByRef pattern As WString Ptr) As Boolean
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>subject</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>pattern</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>pattern</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
 
 <h4>Returns</h4>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

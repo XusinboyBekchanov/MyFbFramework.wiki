@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>FolderBrowserDialog.Title Property</h2>
 
-'''FolderBrowserDialog.Title Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Title ByRef As WString
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[FolderBrowserDialog]]

@@ -1,19 +1,21 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.CopyRect Method</h2>
 
-'''Canvas.CopyRect Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+Declare Sub CopyRect(Dest As Rect, Canvas As Canvas, Source As Rect)
+```
 
-<pre>
-Sub CopyRect(Dest As Rect, Canvas As Canvas, Source As Rect)
-</pre>
-
-<h4>Parameters</h4>
-<code>Dest</code> [[Rect]]
-
-
-<code>Canvas</code> [[Canvas]]
-
-
-<code>Source</code> [[Rect]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Dest</code>||[[Rect]]||
+|-
+|<code>Canvas</code>||[[Canvas]]||
+|-
+|<code>Source</code>||[[Rect]]||
+|}
+<h2>See also</h2>
+* [[Canvas]]

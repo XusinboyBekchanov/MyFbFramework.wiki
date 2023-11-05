@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''Form''' - A window or dialog box that makes up part of an application's user interface.
 
@@ -589,7 +589,7 @@ Namespace: My.Sys.Forms
 </tr>
 <tr class="event">
 <td><a href="Control.OnClick">OnClick</a></td>
-<td>Occurs when the control is clicked (Windows, Linux).
+<td>Occurs when the control is clicked (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="event">
@@ -724,4 +724,5 @@ Namespace: My.Sys.Forms
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

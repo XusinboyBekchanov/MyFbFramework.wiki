@@ -1,21 +1,21 @@
-== Definition ==
+<h2>IconLoadFromFile Method</h2>
 
-'''IconLoadFromFile Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub IconLoadFromFile Alias "IconLoadFromFile"(Ico As My.Sys.Drawing.Icon Ptr, ByRef File As WString, cx As Integer = 0, cy As Integer = 0)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Ico</code> [[Icon]]
-
-
-<code>File</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>cx</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>cy</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Ico</code>||[[Icon]]||
+|-
+|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>cx</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>cy</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}

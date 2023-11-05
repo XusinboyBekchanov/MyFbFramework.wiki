@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>PrintDialog.xSetupDialog Property</h2>
 
-'''PrintDialog.xSetupDialog Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 xSetupDialog As Integer
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[PrintDialog]]

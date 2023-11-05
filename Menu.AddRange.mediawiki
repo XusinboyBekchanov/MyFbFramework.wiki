@@ -1,16 +1,19 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Menu.AddRange Method</h2>
 
-'''Menu.AddRange Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub AddRange cdecl(CountArgs As Integer, ...)
+```
 
-<pre>
-Sub AddRange cdecl(CountArgs As Integer, ...)
-</pre>
-
-<h4>Parameters</h4>
-<code>CountArgs</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>...</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>CountArgs</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>...</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[Menu]]

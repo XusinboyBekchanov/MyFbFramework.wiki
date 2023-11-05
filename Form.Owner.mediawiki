@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.Owner Property</h2>
+Returns/sets the form that owns this form (Windows, Linux).
 
-'''Form.Owner Property''' - Returns/sets the form that owns this form (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Owner As Form Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Form]]
+<h2>See also</h2>
+* [[Form]]

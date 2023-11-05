@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>StatusPanel.label Property</h2>
 
-'''StatusPanel.label Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 label As GtkWidget Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GtkWidget]]
+<h2>See also</h2>
+* [[StatusPanel]]

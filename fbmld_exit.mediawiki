@@ -1,8 +1,9 @@
-== Definition ==
+<h2>fbmld_exit Method</h2>
 
-'''fbmld_exit Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub fbmld_exit _
-</pre>
+```
 

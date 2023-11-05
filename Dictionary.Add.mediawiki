@@ -1,19 +1,19 @@
-== Definition ==
-Namespace: 
+<h2>Dictionary.Add Method</h2>
 
-'''Dictionary.Add Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Sub Add(ByRef iKey As WString = "", ByRef wText As WString = "", iObject As Any Ptr = 0)
+```
 
-<pre>
-Sub Add(ByRef iKey As WString = "", ByRef wText As WString = "", iObject As Any Ptr = 0)
-</pre>
-
-<h4>Parameters</h4>
-<code>iKey</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>wText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>iObject</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>iKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>wText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>iObject</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|}
+<h2>See also</h2>
+* [[Dictionary]]

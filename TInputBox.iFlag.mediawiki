@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>TInputBox.iFlag Property</h2>
 
-'''TInputBox.iFlag Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 iFlag As Long
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[TInputBox]]

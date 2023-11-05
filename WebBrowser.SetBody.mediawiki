@@ -1,16 +1,19 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>WebBrowser.SetBody Method</h2>
 
-'''WebBrowser.SetBody Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub SetBody(ByRef tText As WString, ByVal flag As Long = 0)
+```
 
-<pre>
-Sub SetBody(ByRef tText As WString, ByVal flag As Long = 0)
-</pre>
-
-<h4>Parameters</h4>
-<code>tText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>flag</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>tText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>flag</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|}
+<h2>See also</h2>
+* [[WebBrowser]]

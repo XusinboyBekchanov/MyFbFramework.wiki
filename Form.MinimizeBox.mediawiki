@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.MinimizeBox Property</h2>
+Determines whether a form has a Minimize button (Windows only)
 
-'''Form.MinimizeBox Property''' - Determines whether a form has a Minimize button (Windows only)
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 MinimizeBox As Boolean
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Form]]

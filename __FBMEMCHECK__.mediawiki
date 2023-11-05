@@ -1,8 +1,9 @@
-== Definition ==
+<h2>__FBMEMCHECK__ Define</h2>
 
-'''__FBMEMCHECK__ Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define __FBMEMCHECK__
-</pre>
+```
 

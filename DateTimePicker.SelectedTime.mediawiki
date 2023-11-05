@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>DateTimePicker.SelectedTime Property</h2>
 
-'''DateTimePicker.SelectedTime Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 SelectedTime As Double
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+<h2>See also</h2>
+* [[DateTimePicker]]

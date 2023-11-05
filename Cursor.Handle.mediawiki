@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Cursor.Handle Property</h2>
 
-'''Cursor.Handle Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 Handle As GdkCursor Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GdkCursor]]
+<h2>See also</h2>
+* [[Cursor]]

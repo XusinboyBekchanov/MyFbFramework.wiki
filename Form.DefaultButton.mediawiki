@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.DefaultButton Property</h2>
+Returns/sets the default button for dialog, acts on the Enter / Return key (Windows, Linux)
 
-'''Form.DefaultButton Property''' - Returns/sets the default button for dialog, acts on the Enter / Return key (Windows, Linux)
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 DefaultButton As Control Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Control]]
+<h2>See also</h2>
+* [[Form]]

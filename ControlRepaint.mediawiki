@@ -1,12 +1,15 @@
-== Definition ==
+<h2>ControlRepaint Method</h2>
 
-'''ControlRepaint Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub ControlRepaint Alias "ControlRepaint" (Ctrl As My.Sys.Forms.Control Ptr) Export
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Ctrl</code> [[Control]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Ctrl</code>||[[Control]]||
+|}

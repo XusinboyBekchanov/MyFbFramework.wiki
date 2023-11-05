@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Brush.Handle Property</h2>
 
-'''Brush.Handle Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 Handle As HBRUSH
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[HBRUSH]]
+<h2>See also</h2>
+* [[Brush]]

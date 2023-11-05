@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ListView.Sort Property</h2>
 
-'''ListView.Sort Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Sort As SortStyle
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[SortStyle]]
+<h2>See also</h2>
+* [[ListView]]

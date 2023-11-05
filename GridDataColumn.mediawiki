@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''GridDataColumn''' - 
 
@@ -142,4 +142,5 @@ Namespace: My.Sys.Forms
 <tbody>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

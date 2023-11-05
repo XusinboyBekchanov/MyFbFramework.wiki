@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''MenuItem''' - 
 
@@ -228,4 +228,5 @@ declare property Menu(value as HMENU)
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

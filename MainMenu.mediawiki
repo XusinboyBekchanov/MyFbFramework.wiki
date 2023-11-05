@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''MainMenu''' - Represents the menu structure of a form.
 
@@ -222,4 +222,5 @@ Namespace: My.Sys.Forms
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

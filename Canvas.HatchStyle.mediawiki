@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.HatchStyle Property</h2>
 
-'''Canvas.HatchStyle Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 HatchStyle As HatchStyles
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[HatchStyles]]
+<h2>See also</h2>
+* [[Canvas]]

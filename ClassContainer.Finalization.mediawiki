@@ -1,9 +1,13 @@
-== Definition ==
-Namespace: ClassContainer
+<h2>ClassContainer.Finalization Method</h2>
 
-'''ClassContainer.Finalization Method''' - 
+<h2>Definition</h2>
+Namespace: [[ClassContainer]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub Finalization Destructor
-</pre>
+```
 
+<h2>See also</h2>
+* [[My.Sys]]

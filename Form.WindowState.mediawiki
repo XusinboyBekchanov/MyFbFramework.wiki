@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.WindowState Property</h2>
+Returns/sets a value that indicates whether form is minimized, maximized, or normal (Windows, Linux).
 
-'''Form.WindowState Property''' - Returns/sets a value that indicates whether form is minimized, maximized, or normal (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 WindowState As Integer
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[Form]]

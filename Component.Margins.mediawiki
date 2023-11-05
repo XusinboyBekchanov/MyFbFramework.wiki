@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Component.Margins Property</h2>
+Returns/sets the space between controls.
 
-'''Component.Margins Property''' - Returns/sets the space between controls.
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Margins As MarginsType
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[MarginsType]]
+<h2>See also</h2>
+* [[Component]]

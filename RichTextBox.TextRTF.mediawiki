@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>RichTextBox.TextRTF Property</h2>
 
-'''RichTextBox.TextRTF Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 TextRTF As String
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[RichTextBox]]

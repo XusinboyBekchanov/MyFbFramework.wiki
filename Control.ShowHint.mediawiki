@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.ShowHint Property</h2>
+Returns/sets the value indicating show hint (Windows, Linux).
 
-'''Control.ShowHint Property''' - Returns/sets the value indicating show hint (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ShowHint As Boolean
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Control]]

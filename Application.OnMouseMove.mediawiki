@@ -1,16 +1,20 @@
-== Definition ==
-Namespace: My
+<h2>Application.OnMouseMove Event</h2>
 
-'''Application.OnMouseMove Event''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
 OnMouseMove As Sub(ByRef X As Integer, ByRef Y As Integer)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>X</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>X</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>Y</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
-
-<code>Y</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>See also</h2>
+* [[Application]]

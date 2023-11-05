@@ -1,16 +1,18 @@
-== Definition ==
-Namespace: 
+<h2>WStringList.OnRemove Event</h2>
 
-'''WStringList.OnRemove Event''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 OnRemove As Sub(ByRef Sender As WStringList, Index As Integer)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Sender</code> [[WStringList]]
-The object which received the signal
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Sender</code>||[[WStringList]]||The object which received the signal
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>See also</h2>
+* [[WStringList]]

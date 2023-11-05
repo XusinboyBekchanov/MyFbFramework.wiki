@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ListViewColumns.Column Property</h2>
 
-'''ListViewColumns.Column Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Column(Index As Integer) As ListViewColumn Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ListViewColumn]]
+<h2>See also</h2>
+* [[ListViewColumns]]

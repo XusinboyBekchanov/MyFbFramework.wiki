@@ -1,10 +1,11 @@
-== Definition ==
+<h2>new_node Function</h2>
 
-'''new_node Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function new_node _
-</pre>
+```
 
 
 <h4>Returns</h4>

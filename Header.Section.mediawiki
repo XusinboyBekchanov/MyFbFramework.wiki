@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Header.Section Property</h2>
 
-'''Header.Section Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Section(Index As Integer) As HeaderSection Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[HeaderSection]]
+<h2>See also</h2>
+* [[Header]]

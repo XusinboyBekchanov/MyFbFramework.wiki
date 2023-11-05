@@ -1,24 +1,23 @@
-== Definition ==
+<h2>fbmld_deallocate Method</h2>
 
-'''fbmld_deallocate Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub fbmld_deallocate(ByVal pt As Any Ptr, ByRef file As String, ByRef funcname As String, ByVal linenum As Integer, ByRef varname As String)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>pt</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
-<code>file</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
-
-
-<code>funcname</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
-
-
-<code>linenum</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>varname</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pt</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|-
+|<code>file</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|-
+|<code>funcname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|-
+|<code>linenum</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>varname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|}

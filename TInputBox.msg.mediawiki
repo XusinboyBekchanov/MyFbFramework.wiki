@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>TInputBox.msg Property</h2>
 
-'''TInputBox.msg Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 msg As MSG
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[MSG]]
+<h2>See also</h2>
+* [[TInputBox]]

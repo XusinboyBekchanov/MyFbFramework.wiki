@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ProgressBar.Orientation Property</h2>
 
-'''ProgressBar.Orientation Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Orientation As ProgressBarOrientation
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ProgressBarOrientation]]
+<h2>See also</h2>
+* [[ProgressBar]]

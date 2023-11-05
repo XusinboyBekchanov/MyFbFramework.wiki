@@ -1,19 +1,19 @@
-== Definition ==
-Namespace: 
+<h2>IniFile.WriteString Method</h2>
 
-'''IniFile.WriteString Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Sub WriteString(ByRef Section As WString, ByRef Key As WString, ByRef Value As WString)
+```
 
-<pre>
-Sub WriteString(ByRef Section As WString, ByRef Key As WString, ByRef Value As WString)
-</pre>
-
-<h4>Parameters</h4>
-<code>Section</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>Value</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Section</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>Value</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
+<h2>See also</h2>
+* [[IniFile]]

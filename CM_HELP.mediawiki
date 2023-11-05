@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_HELP Define</h2>
 
-'''CM_HELP Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_HELP        40010
-</pre>
+```
 

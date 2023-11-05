@@ -1,20 +1,23 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.OnDropFile Event</h2>
+Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
 
-'''Control.OnDropFile Event''' - Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 OnDropFile As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef Filename As WString)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Designer</code> [[My.Sys.Object]]
-The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[Control]]||The object which received the signal
+|-
+|<code>Filename</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
 
-<code>Sender</code> [[Control]]
-The object which received the signal
-
-<code>Filename</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>See also</h2>
+* [[Control]]

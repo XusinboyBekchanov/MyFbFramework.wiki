@@ -1,13 +1,15 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Focused Method</h2>
+Returns a value indicating whether the control has input focus (Windows, Linux).
 
-'''Control.Focused Method''' - Returns a value indicating whether the control has input focus (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function Focused As Boolean
+```
 
 
-<pre>
-Function Focused As Boolean
-</pre>
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Control]]

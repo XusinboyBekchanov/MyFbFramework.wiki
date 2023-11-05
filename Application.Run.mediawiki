@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My
+<h2>Application.Run Method</h2>
 
-'''Application.Run Method''' - 
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Run
+```
 
-<pre>
-Sub Run
-</pre>
-
+<h2>See also</h2>
+* [[Application]]

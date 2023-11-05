@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>fbmld_t.value Property</h2>
 
-'''fbmld_t.value Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 value As String
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[fbmld_t]]

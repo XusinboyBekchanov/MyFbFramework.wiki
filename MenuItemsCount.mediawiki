@@ -1,15 +1,18 @@
-== Definition ==
+<h2>MenuItemsCount Function</h2>
 
-'''MenuItemsCount Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function MenuItemsCount Alias "MenuItemsCount" (PMenu As My.Sys.Forms.Menu Ptr) As Integer Export
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>PMenu</code> [[Menu]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>PMenu</code>||[[Menu]]||
+|}
 
 <h4>Returns</h4>
 [[Integer Export]]

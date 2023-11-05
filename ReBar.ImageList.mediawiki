@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ReBar.ImageList Property</h2>
 
-'''ReBar.ImageList Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ImageList As ImageList Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ImageList]]
+<h2>See also</h2>
+* [[ReBar]]

@@ -1,21 +1,22 @@
-== Definition ==
+<h2>BitmapTypeLoadFromResourceName Function</h2>
 
-'''BitmapTypeLoadFromResourceName Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function BitmapTypeLoadFromResourceName Alias "BitmapTypeLoadFromResourceName"(Bitm As My.Sys.Drawing.BitmapType Ptr, ResName As String, ModuleHandle As Any Ptr = 0) As Boolean
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Bitm</code> [[BitmapType]]
-
-
-<code>ResName</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
-
-
-<code>ModuleHandle</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Bitm</code>||[[BitmapType]]||
+|-
+|<code>ResName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|-
+|<code>ModuleHandle</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|}
 
 <h4>Returns</h4>
 [[Boolean  __EXPORT__]]

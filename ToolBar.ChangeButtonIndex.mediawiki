@@ -1,17 +1,20 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ToolBar.ChangeButtonIndex Method</h2>
+Declare Function Buttons(Index As Integer) As ToolButton
 
-'''ToolBar.ChangeButtonIndex Method''' - Declare Function Buttons(Index As Integer) As ToolButton
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub ChangeButtonIndex(Btn As ToolButton Ptr, Index As Integer)
+```
 
-
-<pre>
-Sub ChangeButtonIndex(Btn As ToolButton Ptr, Index As Integer)
-</pre>
-
-<h4>Parameters</h4>
-<code>Btn</code> [[ToolButton]]
-
-
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Btn</code>||[[ToolButton]]||
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[ToolBar]]

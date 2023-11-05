@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''PrintDialog''' - Lets users select a printer and choose which sections of the document to print from an application.
 
@@ -197,4 +197,3 @@ Declare Property Top(value As Integer)
 <tbody>
 </tbody>
 </table>
-

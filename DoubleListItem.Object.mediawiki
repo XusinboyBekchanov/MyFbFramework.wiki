@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>DoubleListItem.Object Property</h2>
 
-'''DoubleListItem.Object Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Object As Any Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+<h2>See also</h2>
+* [[DoubleListItem]]

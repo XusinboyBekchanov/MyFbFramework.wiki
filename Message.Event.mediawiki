@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>Message.Event Property</h2>
 
-'''Message.Event Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Event As GdkEvent Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GdkEvent]]
+<h2>See also</h2>
+* [[Message]]

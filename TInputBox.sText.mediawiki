@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>TInputBox.sText Property</h2>
 
-'''TInputBox.sText Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 sText As ZString*1024
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ZString*1024]]
+<h2>See also</h2>
+* [[TInputBox]]

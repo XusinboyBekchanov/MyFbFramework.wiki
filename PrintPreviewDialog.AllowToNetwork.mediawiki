@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>PrintPreviewDialog.AllowToNetwork Property</h2>
 
-'''PrintPreviewDialog.AllowToNetwork Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 AllowToNetwork As Integer
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[PrintPreviewDialog]]

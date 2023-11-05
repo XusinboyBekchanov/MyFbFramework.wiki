@@ -1,13 +1,19 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>My.Sys.Drawing.QGraphic Define</h2>
 
-'''My.Sys.Drawing.QGraphic Define''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define QGraphic(__Ptr__) (*Cast(GraphicType Ptr,__Ptr__))
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>__Ptr__</code> [[]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>__Ptr__</code>||[[]]||
+|}
+<h2>See also</h2>
+* [[My.Sys]]

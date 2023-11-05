@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>GraphicType.Icon Property</h2>
 
-'''GraphicType.Icon Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 Icon As Icon
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Icon]]
+<h2>See also</h2>
+* [[GraphicType]]

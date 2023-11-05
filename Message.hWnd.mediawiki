@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>Message.hWnd Property</h2>
 
-'''Message.hWnd Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 hWnd As HWND
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[HWND]]
+<h2>See also</h2>
+* [[Message]]

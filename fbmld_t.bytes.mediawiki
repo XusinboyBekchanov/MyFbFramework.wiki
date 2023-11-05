@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>fbmld_t.bytes Property</h2>
 
-'''fbmld_t.bytes Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 bytes As UInteger
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>
+<h2>See also</h2>
+* [[fbmld_t]]

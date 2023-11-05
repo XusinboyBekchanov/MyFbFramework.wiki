@@ -1,19 +1,20 @@
-== Definition ==
-Namespace: 
+<h2>UString.AppendBuffer Method</h2>
 
-'''UString.AppendBuffer Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Function AppendBuffer(ByVal addrMemory As Any Ptr, ByVal NumBytes As ULong) As Boolean
+```
 
-<pre>
-Function AppendBuffer(ByVal addrMemory As Any Ptr, ByVal NumBytes As ULong) As Boolean
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>addrMemory</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|-
+|<code>NumBytes</code>||<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>||
+|}
 
-<h4>Parameters</h4>
-<code>addrMemory</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
-<code>NumBytes</code> <a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[UString]]

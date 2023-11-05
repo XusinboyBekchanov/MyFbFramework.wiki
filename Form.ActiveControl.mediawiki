@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.ActiveControl Property</h2>
+Returns/sets the active control on the container control (Windows, Linux).
 
-'''Form.ActiveControl Property''' - Returns/sets the active control on the container control (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ActiveControl As Control Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Control]]
+<h2>See also</h2>
+* [[Form]]

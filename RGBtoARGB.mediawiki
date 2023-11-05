@@ -1,18 +1,20 @@
-== Definition ==
+<h2>RGBtoARGB Function</h2>
 
-'''RGBtoARGB Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function RGBtoARGB(ByVal RGBColor As ULong, ByVal Opacity As Long) As ULong
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>RGBColor</code> <a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>
-
-
-<code>Opacity</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>RGBColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>||
+|-
+|<code>Opacity</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|}
 
 <h4>Returns</h4>
 <a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>

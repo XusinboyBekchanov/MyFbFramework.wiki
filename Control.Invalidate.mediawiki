@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Invalidate Method</h2>
+Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
 
-'''Control.Invalidate Method''' - Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Invalidate
+```
 
-
-<pre>
-Sub Invalidate
-</pre>
-
+<h2>See also</h2>
+* [[Control]]

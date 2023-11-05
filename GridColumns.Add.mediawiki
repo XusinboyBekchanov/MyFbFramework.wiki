@@ -1,34 +1,32 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridColumns.Add Method</h2>
 
-'''GridColumns.Add Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function Add(ByRef FCaption As WString = "", FImageIndex As Integer = -1, iWidth As Integer = 100, Format As ColumnFormat = cfLeft, ColEditable As Boolean = False, ColBackColor As Integer = -1, ColForeColor As Integer = -1) As GridColumn Ptr
+```
 
-<pre>
-Function Add(ByRef FCaption As WString = "", FImageIndex As Integer = -1, iWidth As Integer = 100, Format As ColumnFormat = cfLeft, ColEditable As Boolean = False, ColBackColor As Integer = -1, ColForeColor As Integer = -1) As GridColumn Ptr
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>FImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>iWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>Format</code>||[[ColumnFormat]]||
+|-
+|<code>ColEditable</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>ColBackColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ColForeColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
-<h4>Parameters</h4>
-<code>FCaption</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>FImageIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>iWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>Format</code> [[ColumnFormat]]
-
-
-<code>ColEditable</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-<code>ColBackColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ColForeColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[GridColumn]]
+<h2>See also</h2>
+* [[GridColumns]]

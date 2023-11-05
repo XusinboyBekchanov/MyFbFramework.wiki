@@ -1,12 +1,14 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Animate.Ratio Method</h2>
 
-'''Animate.Ratio Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function Ratio As Double
+```
 
-<pre>
-Function Ratio As Double
-</pre>
 
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+<h2>See also</h2>
+* [[Animate]]

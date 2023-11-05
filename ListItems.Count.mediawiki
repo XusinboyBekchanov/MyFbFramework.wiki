@@ -1,12 +1,11 @@
-== Definition ==
-Namespace: 
+<h2>ListItems.Count Property</h2>
+Parent   As My.Sys.Forms.Control Ptr
 
-'''ListItems.Count Property''' - Parent   As My.Sys.Forms.Control Ptr
-
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Count As Integer
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[ListItems]]

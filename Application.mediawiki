@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My
+Namespace: [[My]]
 
 '''Application''' - 
 
@@ -198,4 +198,5 @@ Namespace: My
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My]]

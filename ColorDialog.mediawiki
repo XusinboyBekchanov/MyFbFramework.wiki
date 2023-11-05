@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''ColorDialog''' - Represents a common dialog box that displays available colors along with controls that enable the user to define custom colors.
 
@@ -178,4 +178,3 @@ Namespace:
 <tbody>
 </tbody>
 </table>
-

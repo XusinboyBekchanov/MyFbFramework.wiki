@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ToolTips.Show Method</h2>
+Displays the ToolTip to the user (Windows only).
 
-'''ToolTips.Show Method''' - Displays the ToolTip to the user (Windows only).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Show
+```
 
-
-<pre>
-Sub Show
-</pre>
-
+<h2>See also</h2>
+* [[ToolTips]]

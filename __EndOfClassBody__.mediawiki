@@ -1,8 +1,9 @@
-== Definition ==
+<h2>__EndOfClassBody__ Macro</h2>
 
-'''__EndOfClassBody__ Macro''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #macro __EndOfClassBody__
-</pre>
+```
 

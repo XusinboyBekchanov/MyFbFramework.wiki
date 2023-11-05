@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Component.DesignMode Property</h2>
+Gets a value that indicates whether the Component is currently in design mode.
 
-'''Component.DesignMode Property''' - Gets a value that indicates whether the Component is currently in design mode.
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 DesignMode As Boolean
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Component]]

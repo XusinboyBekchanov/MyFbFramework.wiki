@@ -1,8 +1,9 @@
-== Definition ==
+<h2>GrowLength Define</h2>
 
-'''GrowLength Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define GrowLength 1
-</pre>
+```
 

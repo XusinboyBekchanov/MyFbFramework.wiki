@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Chart.ChartOrientation Property</h2>
 
-'''Chart.ChartOrientation Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ChartOrientation() As ChartOrientations
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ChartOrientations]]
+<h2>See also</h2>
+* [[Chart]]

@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Align Property</h2>
+Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
 
-'''Control.Align Property''' - Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Align As DockStyle
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[DockStyle]]
+<h2>See also</h2>
+* [[Control]]

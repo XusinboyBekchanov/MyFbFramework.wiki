@@ -1,17 +1,21 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.IndexOf Method</h2>
+Retrieves the index of a specified Control object in the collection (Windows, Linux).
 
-'''Control.IndexOf Method''' - Retrieves the index of a specified Control object in the collection (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function IndexOf(Ctrl As Control Ptr) As Integer
+```
 
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Ctrl</code>||[[Control]]||
+|}
 
-<pre>
-Function IndexOf(Ctrl As Control Ptr) As Integer
-</pre>
-
-<h4>Parameters</h4>
-<code>Ctrl</code> [[Control]]
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[Control]]

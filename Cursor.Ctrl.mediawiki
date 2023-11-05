@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Cursor.Ctrl Property</h2>
 
-'''Cursor.Ctrl Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 Ctrl As Component Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Component]]
+<h2>See also</h2>
+* [[Cursor]]

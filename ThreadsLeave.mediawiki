@@ -1,8 +1,9 @@
-== Definition ==
+<h2>ThreadsLeave Method</h2>
 
-'''ThreadsLeave Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub ThreadsLeave
-</pre>
+```
 

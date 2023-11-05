@@ -1,16 +1,20 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridRows.FindByIterUser_Data Method</h2>
 
-'''GridRows.FindByIterUser_Data Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function FindByIterUser_Data(User_Data As Any Ptr) As GridRow Ptr
+```
 
-<pre>
-Function FindByIterUser_Data(User_Data As Any Ptr) As GridRow Ptr
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>User_Data</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|}
 
-<h4>Parameters</h4>
-<code>User_Data</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[GridRow]]
+<h2>See also</h2>
+* [[GridRows]]

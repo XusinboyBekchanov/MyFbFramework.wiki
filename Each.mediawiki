@@ -1,15 +1,17 @@
-== Definition ==
+<h2>Each Define</h2>
 
-'''Each Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define Each(iter, col) __index__ As Integer = 0 To col.Count - 1
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>iter</code> [[]]
-
-
-<code>col</code> [[]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>iter</code>||[[]]||
+|-
+|<code>col</code>||[[]]||
+|}

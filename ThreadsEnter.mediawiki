@@ -1,8 +1,9 @@
-== Definition ==
+<h2>ThreadsEnter Method</h2>
 
-'''ThreadsEnter Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub ThreadsEnter
-</pre>
+```
 

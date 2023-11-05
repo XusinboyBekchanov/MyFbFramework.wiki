@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''PageSetupDialog''' - Enables users to change page-related print settings, including margins and paper orientation.
 
@@ -209,4 +209,3 @@ Declare Property Left(value As Integer)
 <tbody>
 </tbody>
 </table>
-

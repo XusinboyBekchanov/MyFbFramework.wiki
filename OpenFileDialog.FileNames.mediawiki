@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>OpenFileDialog.FileNames Property</h2>
 
-'''OpenFileDialog.FileNames Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 FileNames As WStringList
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[WStringList]]
+<h2>See also</h2>
+* [[OpenFileDialog]]

@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_CHANGEIMAGE Define</h2>
 
-'''CM_CHANGEIMAGE Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_CHANGEIMAGE 39999
-</pre>
+```
 

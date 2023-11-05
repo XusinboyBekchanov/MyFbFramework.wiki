@@ -1,22 +1,24 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ImageBox.OnDraw Event</h2>
 
-'''ImageBox.OnDraw Event''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ImageBox, ByRef R As My.Sys.Drawing.Rect, DC As HDC ` 0)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Designer</code> [[My.Sys.Object]]
-The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[ImageBox]]||The object which received the signal
+|-
+|<code>R</code>||[[Rect]]||
+|-
+|<code>DC</code>||[[HDC = 0]]||
+|}
 
-<code>Sender</code> [[ImageBox]]
-The object which received the signal
-
-<code>R</code> [[Rect]]
-
-
-<code>DC</code> [[HDC = 0]]
-
-
+<h2>See also</h2>
+* [[ImageBox]]

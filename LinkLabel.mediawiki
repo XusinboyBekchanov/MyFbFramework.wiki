@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''LinkLabel''' - Represents a label control that can display hyperlinks.
 
@@ -441,7 +441,7 @@ Namespace: My.Sys.Forms
 <tbody>
 <tr class="event">
 <td><a href="Control.OnClick">OnClick</a></td>
-<td>Occurs when the control is clicked (Windows, Linux).
+<td>Occurs when the control is clicked (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="event">
@@ -555,4 +555,5 @@ Namespace: My.Sys.Forms
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

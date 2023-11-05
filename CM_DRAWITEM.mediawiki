@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_DRAWITEM Define</h2>
 
-'''CM_DRAWITEM Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_DRAWITEM    40006
-</pre>
+```
 

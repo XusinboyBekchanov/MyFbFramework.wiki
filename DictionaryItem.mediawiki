@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''DictionaryItem''' - 
 
@@ -48,4 +48,3 @@ Namespace:
 <tbody>
 </tbody>
 </table>
-

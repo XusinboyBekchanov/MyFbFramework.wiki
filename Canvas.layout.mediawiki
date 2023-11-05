@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.layout Property</h2>
 
-'''Canvas.layout Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 layout As PangoLayout Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[PangoLayout]]
+<h2>See also</h2>
+* [[Canvas]]

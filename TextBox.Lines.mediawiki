@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TextBox.Lines Property</h2>
 
-'''TextBox.Lines Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Lines(Index As Integer) ByRef As WString
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[TextBox]]

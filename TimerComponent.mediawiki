@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''TimerComponent''' - A control which can execute code at regular intervals by causing a Timer event.
 
@@ -167,4 +167,5 @@ Namespace: My.Sys.Forms
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

@@ -1,8 +1,9 @@
-== Definition ==
+<h2>WM_DPICHANGED Define</h2>
 
-'''WM_DPICHANGED Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define WM_DPICHANGED       &h02E0
-</pre>
+```
 

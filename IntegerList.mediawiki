@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''IntegerList''' - 
 
@@ -92,4 +92,3 @@ Namespace:
 <tbody>
 </tbody>
 </table>
-

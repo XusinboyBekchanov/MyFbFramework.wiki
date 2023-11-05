@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Brush.Style Property</h2>
 
-'''Brush.Style Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 Style As BrushStyles
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[BrushStyles]]
+<h2>See also</h2>
+* [[Brush]]

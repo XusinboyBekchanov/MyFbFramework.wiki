@@ -1,16 +1,20 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TreeListViewItem.OnClick Event</h2>
 
-'''TreeListViewItem.OnClick Event''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 OnClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As My.Sys.Object)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Designer</code> [[My.Sys.Object]]
-The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[My.Sys.Object]]||The object which received the signal
+|}
 
-<code>Sender</code> [[My.Sys.Object]]
-The object which received the signal
-
+<h2>See also</h2>
+* [[TreeListViewItem]]

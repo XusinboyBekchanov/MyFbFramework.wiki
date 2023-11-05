@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Component.Top Property</h2>
+Returns/sets the distance between the internal top edge of an object and the top edge of its container.
 
-'''Component.Top Property''' - Returns/sets the distance between the internal top edge of an object and the top edge of its container.
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Top As Integer
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[Component]]

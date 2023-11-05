@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.CopyMode Property</h2>
 
-'''Canvas.CopyMode Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 CopyMode As CopyMode
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[CopyMode]]
+<h2>See also</h2>
+* [[Canvas]]

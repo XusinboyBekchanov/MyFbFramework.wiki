@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>StatusBar.Panels Property</h2>
+Font          As My.Sys.Drawing.Font
 
-'''StatusBar.Panels Property''' - Font          As My.Sys.Drawing.Font
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Panels As StatusPanel Ptr Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[StatusPanel]]
+<h2>See also</h2>
+* [[StatusBar]]

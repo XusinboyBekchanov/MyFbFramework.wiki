@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''Grid''' - Defines a flexible grid area that consists of columns and rows.
 
@@ -578,7 +578,7 @@ Namespace: My.Sys.Forms
 </tr>
 <tr class="event">
 <td><a href="Control.OnClick">OnClick</a></td>
-<td>Occurs when the control is clicked (Windows, Linux).
+<td>Occurs when the control is clicked (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="event">
@@ -724,4 +724,5 @@ Namespace: My.Sys.Forms
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

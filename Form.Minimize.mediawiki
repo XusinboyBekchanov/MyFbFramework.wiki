@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.Minimize Method</h2>
+Minimizes the window (Windows, Linux).
 
-'''Form.Minimize Method''' - Minimizes the window (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Minimize
+```
 
-
-<pre>
-Sub Minimize
-</pre>
-
+<h2>See also</h2>
+* [[Form]]

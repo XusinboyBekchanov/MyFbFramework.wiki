@@ -1,17 +1,21 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.SelectNextControl Method</h2>
+Activates the next control (Windows only).
 
-'''Control.SelectNextControl Method''' - Activates the next control (Windows only).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function SelectNextControl(Prev As Boolean = False) As Control Ptr
+```
 
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Prev</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
 
-<pre>
-Function SelectNextControl(Prev As Boolean = False) As Control Ptr
-</pre>
-
-<h4>Parameters</h4>
-<code>Prev</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[Control]]
+<h2>See also</h2>
+* [[Control]]

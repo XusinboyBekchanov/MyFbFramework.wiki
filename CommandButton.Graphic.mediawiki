@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>CommandButton.Graphic Property</h2>
 
-'''CommandButton.Graphic Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Graphic As GraphicType
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GraphicType]]
+<h2>See also</h2>
+* [[CommandButton]]

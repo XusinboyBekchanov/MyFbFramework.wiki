@@ -1,10 +1,11 @@
-== Definition ==
+<h2>fbmld_search Function</h2>
 
-'''fbmld_search Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function fbmld_search _
-</pre>
+```
 
 
 <h4>Returns</h4>

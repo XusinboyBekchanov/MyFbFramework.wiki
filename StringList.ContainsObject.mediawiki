@@ -1,16 +1,18 @@
-== Definition ==
-Namespace: 
+<h2>StringList.ContainsObject Method</h2>
 
-'''StringList.ContainsObject Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Function ContainsObject(FObj As Any Ptr) As Boolean
+```
 
-<pre>
-Function ContainsObject(FObj As Any Ptr) As Boolean
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FObj</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|}
 
-<h4>Parameters</h4>
-<code>FObj</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[StringList]]

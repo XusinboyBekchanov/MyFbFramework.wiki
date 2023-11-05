@@ -1,25 +1,26 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>RichTextBox.OnProtectChange Event</h2>
 
-'''RichTextBox.OnProtectChange Event''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 OnProtectChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As RichTextBox, SelStart As Integer, SelEnd As Integer, ByRef AllowChange As Boolean)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Designer</code> [[My.Sys.Object]]
-The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[RichTextBox]]||The object which received the signal
+|-
+|<code>SelStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>SelEnd</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>AllowChange</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
 
-<code>Sender</code> [[RichTextBox]]
-The object which received the signal
-
-<code>SelStart</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>SelEnd</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>AllowChange</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
+<h2>See also</h2>
+* [[RichTextBox]]

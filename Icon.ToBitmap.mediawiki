@@ -1,13 +1,18 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Icon.ToBitmap Method</h2>
 
-'''Icon.ToBitmap Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+Declare Function ToBitmap() As HBITMAP
+```
 
-<pre>
-Function ToBitmap() As HBITMAP
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}
 
-<h4>Parameters</h4>
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[HBITMAP]]
+<h2>See also</h2>
+* [[Icon]]

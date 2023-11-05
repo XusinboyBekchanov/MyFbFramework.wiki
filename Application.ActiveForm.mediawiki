@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My
+<h2>Application.ActiveForm Property</h2>
 
-'''Application.ActiveForm Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
 ActiveForm As My.Sys.Forms.Form Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Form]]
+<h2>See also</h2>
+* [[Application]]

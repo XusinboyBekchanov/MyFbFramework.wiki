@@ -1,15 +1,17 @@
-== Definition ==
+<h2>CursorLoadFromFile Method</h2>
 
-'''CursorLoadFromFile Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub CursorLoadFromFile Alias "CursorLoadFromFile"(Cur As My.Sys.Drawing.Cursor Ptr, ByRef File As WString)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Cur</code> [[Cursor]]
-
-
-<code>File</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Cur</code>||[[Cursor]]||
+|-
+|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}

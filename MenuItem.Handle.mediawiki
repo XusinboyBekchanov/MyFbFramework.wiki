@@ -1,13 +1,14 @@
-== Definition ==
-Namespace: My.Sys.Forms
-
-'''MenuItem.Handle Property''' - declare property Menu as HMENU
+<h2>MenuItem.Handle Property</h2>
+declare property Menu as HMENU
 declare property Menu(value as HMENU)
 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Handle As HMENU
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[HMENU]]
+<h2>See also</h2>
+* [[MenuItem]]

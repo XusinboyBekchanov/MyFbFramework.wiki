@@ -1,8 +1,9 @@
-== Definition ==
+<h2>__USE_WASM__ Define</h2>
 
-'''__USE_WASM__ Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define __USE_WASM__
-</pre>
+```
 

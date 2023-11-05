@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ToolTips.Hide Method</h2>
+Conceals the ToolTip from the user (Windows only).
 
-'''ToolTips.Hide Method''' - Conceals the ToolTip from the user (Windows only).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Hide
+```
 
-
-<pre>
-Sub Hide
-</pre>
-
+<h2>See also</h2>
+* [[ToolTips]]

@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_NEEDTEXT Define</h2>
 
-'''CM_NEEDTEXT Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_NEEDTEXT    40011
-</pre>
+```
 

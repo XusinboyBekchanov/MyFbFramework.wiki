@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ControlProperty.Type Property</h2>
 
-'''ControlProperty.Type Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Type As String * 50
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[String * 50]]
+<h2>See also</h2>
+* [[ControlProperty]]

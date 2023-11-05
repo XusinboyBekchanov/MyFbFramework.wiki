@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''UString''' - 
 
@@ -104,4 +104,3 @@ Namespace:
 <tbody>
 </tbody>
 </table>
-

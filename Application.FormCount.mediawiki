@@ -1,12 +1,14 @@
-== Definition ==
-Namespace: My
+<h2>Application.FormCount Method</h2>
 
-'''Application.FormCount Method''' - 
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
+Declare Function FormCount As Integer
+```
 
-<pre>
-Function FormCount As Integer
-</pre>
 
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[Application]]

@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''PrintPreviewDialog''' - Represents the raw preview part of print previewing from an application.
 
@@ -199,4 +199,3 @@ Declare Property Top(value As Integer)
 <tbody>
 </tbody>
 </table>
-

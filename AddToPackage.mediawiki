@@ -1,15 +1,17 @@
-== Definition ==
+<h2>AddToPackage Define</h2>
 
-'''AddToPackage Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define AddToPackage(Package, EventName) __FB_QUOTE__(Java_##Package##_##EventName)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Package</code> [[]]
-
-
-<code>EventName</code> [[]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Package</code>||[[]]||
+|-
+|<code>EventName</code>||[[]]||
+|}

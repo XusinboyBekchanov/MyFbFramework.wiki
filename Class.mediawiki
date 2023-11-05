@@ -1,8 +1,9 @@
-== Definition ==
+<h2>Class Define</h2>
 
-'''Class Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define Class Type
-</pre>
+```
 

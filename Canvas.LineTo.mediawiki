@@ -1,16 +1,19 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.LineTo Method</h2>
 
-'''Canvas.LineTo Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+Declare Sub LineTo(x As Double,y As Double)
+```
 
-<pre>
-Sub LineTo(x As Double,y As Double)
-</pre>
-
-<h4>Parameters</h4>
-<code>x</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
-
-
-<code>y</code> <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>x</code>||<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>||
+|-
+|<code>y</code>||<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>||
+|}
+<h2>See also</h2>
+* [[Canvas]]

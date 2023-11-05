@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Font Property</h2>
+Returns a Font object (Windows, Linux).
 
-'''Control.Font Property''' - Returns a Font object (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Font As Font
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Font]]
+<h2>See also</h2>
+* [[Control]]

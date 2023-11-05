@@ -1,6 +1,5 @@
-== Definition ==
-
-'''StringPathName Function''' -  ========================================================================================
+<h2>StringPathName Function</h2>
+ ========================================================================================
   Parses a path/file name to extract component parts.
   This function evaluates a text path/file text name, and returns a requested part of the
   name. The functionality is strictly one of string parsing alone.
@@ -23,17 +22,20 @@
  ========================================================================================
 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function StringPathName(ByRef wszFileSpec As WString, ByRef wszOption As Const WString = "PATH") As UString
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>wszFileSpec</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>wszOption</code> [[Const WString]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>wszFileSpec</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>wszOption</code>||[[Const WString]]||
+|}
 
 <h4>Returns</h4>
 [[UString]]

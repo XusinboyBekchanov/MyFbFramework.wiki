@@ -1,16 +1,19 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridRow.ColumnEvents Method</h2>
 
-'''GridRow.ColumnEvents Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub ColumnEvents(ColumnIndex As Integer, ColumnDelete As Boolean = False)
+```
 
-<pre>
-Sub ColumnEvents(ColumnIndex As Integer, ColumnDelete As Boolean = False)
-</pre>
-
-<h4>Parameters</h4>
-<code>ColumnIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ColumnDelete</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>ColumnIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ColumnDelete</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+<h2>See also</h2>
+* [[GridRow]]

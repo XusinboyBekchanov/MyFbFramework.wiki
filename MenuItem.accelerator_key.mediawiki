@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>MenuItem.accelerator_key Property</h2>
 
-'''MenuItem.accelerator_key Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 accelerator_key As guint
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[guint]]
+<h2>See also</h2>
+* [[MenuItem]]

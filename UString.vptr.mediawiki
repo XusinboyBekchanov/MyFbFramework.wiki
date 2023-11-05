@@ -1,12 +1,12 @@
-== Definition ==
-Namespace: 
+<h2>UString.vptr Method</h2>
 
-'''UString.vptr Method''' - 
-
-<pre>
-Function vptr As WString Ptr
-</pre>
+<h2>Syntax</h2>
+```fb
+Declare Function vptr As WString Ptr
+```
 
 
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[UString]]

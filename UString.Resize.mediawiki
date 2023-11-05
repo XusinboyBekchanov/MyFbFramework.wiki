@@ -1,13 +1,15 @@
-== Definition ==
-Namespace: 
+<h2>UString.Resize Method</h2>
 
-'''UString.Resize Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Sub Resize(NewLength As Integer)
+```
 
-<pre>
-Sub Resize(NewLength As Integer)
-</pre>
-
-<h4>Parameters</h4>
-<code>NewLength</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>NewLength</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[UString]]

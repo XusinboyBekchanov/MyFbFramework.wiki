@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Parent Property</h2>
+Returns/sets the parent container of the control (Windows, Linux).
 
-'''Control.Parent Property''' - Returns/sets the parent container of the control (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Parent As Control Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Control]]
+<h2>See also</h2>
+* [[Control]]

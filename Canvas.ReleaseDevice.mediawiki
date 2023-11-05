@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.ReleaseDevice Method</h2>
 
-'''Canvas.ReleaseDevice Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+Declare Sub ReleaseDevice
+```
 
-<pre>
-Sub ReleaseDevice
-</pre>
-
+<h2>See also</h2>
+* [[Canvas]]

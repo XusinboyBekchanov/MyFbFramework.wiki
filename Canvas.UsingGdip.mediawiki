@@ -1,13 +1,17 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.UsingGdip Method</h2>
 
-'''Canvas.UsingGdip Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+Declare Sub UsingGdip(Vaule As Boolean = True)
+```
 
-<pre>
-Sub UsingGdip(Vaule As Boolean = True)
-</pre>
-
-<h4>Parameters</h4>
-<code>Vaule</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Vaule</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+<h2>See also</h2>
+* [[Canvas]]

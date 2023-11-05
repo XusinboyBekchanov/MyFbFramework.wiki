@@ -1,13 +1,15 @@
-== Definition ==
-Namespace: 
+<h2>WStringList.SaveToFile Method</h2>
 
-'''WStringList.SaveToFile Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Sub SaveToFile(ByRef FileName As WString)
+```
 
-<pre>
-Sub SaveToFile(ByRef FileName As WString)
-</pre>
-
-<h4>Parameters</h4>
-<code>FileName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
+<h2>See also</h2>
+* [[WStringList]]

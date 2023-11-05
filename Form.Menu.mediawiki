@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.Menu Property</h2>
+Gets or sets the MainMenu that is displayed in the form (Windows, Linux)
 
-'''Form.Menu Property''' - Gets or sets the MainMenu that is displayed in the form (Windows, Linux)
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Menu As MainMenu Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[MainMenu]]
+<h2>See also</h2>
+* [[Form]]

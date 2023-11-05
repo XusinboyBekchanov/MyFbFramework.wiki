@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Canvas.GdipGraphics Property</h2>
 
-'''Canvas.GdipGraphics Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 GdipGraphics As GpGraphics Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GpGraphics]]
+<h2>See also</h2>
+* [[Canvas]]

@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Canvas Property</h2>
+Canvas is all about drawing in a container (Windows, Linux).
 
-'''Control.Canvas Property''' - Canvas is all about drawing in a container (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Canvas As Canvas
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Canvas]]
+<h2>See also</h2>
+* [[Control]]

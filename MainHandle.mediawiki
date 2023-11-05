@@ -1,10 +1,11 @@
-== Definition ==
+<h2>MainHandle Function</h2>
 
-'''MainHandle Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function MainHandle As HWND
-</pre>
+```
 
 
 <h4>Returns</h4>

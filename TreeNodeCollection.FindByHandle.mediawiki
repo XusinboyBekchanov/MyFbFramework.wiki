@@ -1,16 +1,20 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TreeNodeCollection.FindByHandle Method</h2>
 
-'''TreeNodeCollection.FindByHandle Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function FindByHandle(hti As HTREEITEM) As PTreeNode
+```
 
-<pre>
-Function FindByHandle(hti As HTREEITEM) As PTreeNode
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>hti</code>||[[HTREEITEM]]||
+|}
 
-<h4>Parameters</h4>
-<code>hti</code> [[HTREEITEM]]
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[PTreeNode]]
+<h2>See also</h2>
+* [[TreeNodeCollection]]

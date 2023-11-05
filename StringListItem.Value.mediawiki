@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>StringListItem.Value Property</h2>
 
-'''StringListItem.Value Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Value As String
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[StringListItem]]

@@ -1,15 +1,17 @@
-== Definition ==
+<h2>ToolBarRemoveButton Method</h2>
 
-'''ToolBarRemoveButton Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub ToolBarRemoveButton Alias "ToolBarRemoveButton" (tb As My.Sys.Forms.ToolBar Ptr, Index As Integer) Export
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>tb</code> [[ToolBar]]
-
-
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>tb</code>||[[ToolBar]]||
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}

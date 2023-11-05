@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Anchor Property</h2>
+Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
 
-'''Control.Anchor Property''' - Returns/sets the edges of the container to which a control is bound and determines how a control is resized with its parent (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Anchor As AnchorType
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[AnchorType]]
+<h2>See also</h2>
+* [[Control]]

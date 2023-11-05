@@ -1,14 +1,18 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.ScreenToClient Method</h2>
+Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
 
-'''Control.ScreenToClient Method''' - Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub ScreenToClient(ByRef P As Point)
+```
 
-
-<pre>
-Sub ScreenToClient(ByRef P As Point)
-</pre>
-
-<h4>Parameters</h4>
-<code>P</code> [[Point]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>P</code>||[[Point]]||
+|}
+<h2>See also</h2>
+* [[Control]]

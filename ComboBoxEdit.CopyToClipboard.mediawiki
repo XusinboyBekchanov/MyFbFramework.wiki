@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ComboBoxEdit.CopyToClipboard Method</h2>
 
-'''ComboBoxEdit.CopyToClipboard Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub CopyToClipboard
+```
 
-<pre>
-Sub CopyToClipboard
-</pre>
-
+<h2>See also</h2>
+* [[ComboBoxEdit]]

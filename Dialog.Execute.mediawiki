@@ -1,12 +1,12 @@
-== Definition ==
-Namespace: 
+<h2>Dialog.Execute Method</h2>
 
-'''Dialog.Execute Method''' - 
-
-<pre>
-Function Execute As Boolean
-</pre>
+<h2>Syntax</h2>
+```fb
+Declare Function Execute As Boolean
+```
 
 
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Dialog]]

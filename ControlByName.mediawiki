@@ -1,18 +1,20 @@
-== Definition ==
+<h2>ControlByName Function</h2>
 
-'''ControlByName Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function ControlByName Alias "ControlByName"(Parent As My.Sys.Forms.Control Ptr, CtrlName As String) As My.Sys.Forms.Control Ptr Export
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Parent</code> [[Control]]
-
-
-<code>CtrlName</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Parent</code>||[[Control]]||
+|-
+|<code>CtrlName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|}
 
 <h4>Returns</h4>
 [[My.Sys.Forms.Control Ptr Export]]

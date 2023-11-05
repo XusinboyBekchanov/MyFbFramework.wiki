@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Location Property</h2>
+Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
 
-'''Control.Location Property''' - Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Location As My.Sys.Drawing.Point
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Point]]
+<h2>See also</h2>
+* [[Control]]

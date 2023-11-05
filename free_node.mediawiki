@@ -1,8 +1,9 @@
-== Definition ==
+<h2>free_node Method</h2>
 
-'''free_node Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub free_node _
-</pre>
+```
 

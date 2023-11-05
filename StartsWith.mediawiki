@@ -1,21 +1,22 @@
-== Definition ==
+<h2>StartsWith Function</h2>
 
-'''StartsWith Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function StartsWith(ByRef a As Const WString, ByRef b As Const WString, Start As Integer = 0) As Boolean
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>a</code> [[Const WString]]
-
-
-<code>b</code> [[Const WString]]
-
-
-<code>Start</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>a</code>||[[Const WString]]||
+|-
+|<code>b</code>||[[Const WString]]||
+|-
+|<code>Start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
 <h4>Returns</h4>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

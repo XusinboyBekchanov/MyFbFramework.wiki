@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ScrollBarControl.Style Property</h2>
 
-'''ScrollBarControl.Style Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Style As ScrollBarControlStyle
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ScrollBarControlStyle]]
+<h2>See also</h2>
+* [[ScrollBarControl]]

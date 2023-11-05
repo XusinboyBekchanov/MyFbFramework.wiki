@@ -1,12 +1,15 @@
-== Definition ==
+<h2>QCommandButton Define</h2>
 
-'''QCommandButton Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define QCommandButton(__Ptr__) (*Cast(CommandButton Ptr,__Ptr__))
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>__Ptr__</code> [[]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>__Ptr__</code>||[[]]||
+|}

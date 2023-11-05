@@ -1,16 +1,21 @@
-== Definition ==
-Namespace: Cursors
+<h2>Cursors.crUpArrow Define</h2>
 
-'''Cursors.crUpArrow Define''' - 
+<h2>Definition</h2>
+Namespace: [[Cursors]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define crUpArrow     LoadCursor(0,IDC_UPARROW)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>0</code> [[]]
-
-
-<code>IDC_UPARROW</code> [[]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>0</code>||[[]]||
+|-
+|<code>IDC_UPARROW</code>||[[]]||
+|}
+<h2>See also</h2>
+* [[My.Sys]]

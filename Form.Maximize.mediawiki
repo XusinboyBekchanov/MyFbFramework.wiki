@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.Maximize Method</h2>
+Maximizes the window (Windows, Linux).
 
-'''Form.Maximize Method''' - Maximizes the window (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Maximize
+```
 
-
-<pre>
-Sub Maximize
-</pre>
-
+<h2>See also</h2>
+* [[Form]]

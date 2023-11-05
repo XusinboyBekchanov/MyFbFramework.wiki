@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Forms
+Namespace: [[My.Sys.Forms]]
 
 '''TextBox''' - Displays information entered at design time by the user, or in code at run time.
 
@@ -632,7 +632,7 @@ Namespace: My.Sys.Forms
 </tr>
 <tr class="event">
 <td><a href="Control.OnClick">OnClick</a></td>
-<td>Occurs when the control is clicked (Windows, Linux).
+<td>Occurs when the control is clicked (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="event">
@@ -759,4 +759,5 @@ OnVScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

@@ -1,16 +1,20 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridDataItems.FindByHandle Method</h2>
 
-'''GridDataItems.FindByHandle Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function FindByHandle(Value As LPARAM) As PGridDataItem
+```
 
-<pre>
-Function FindByHandle(Value As LPARAM) As PGridDataItem
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Value</code>||[[LPARAM]]||
+|}
 
-<h4>Parameters</h4>
-<code>Value</code> [[LPARAM]]
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[PGridDataItem]]
+<h2>See also</h2>
+* [[GridDataItems]]

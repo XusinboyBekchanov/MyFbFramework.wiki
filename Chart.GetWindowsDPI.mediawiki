@@ -1,13 +1,18 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Chart.GetWindowsDPI Method</h2>
 
-'''Chart.GetWindowsDPI Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function GetWindowsDPI() As Double
+```
 
-<pre>
-Function GetWindowsDPI() As Double
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}
 
-<h4>Parameters</h4>
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+<h2>See also</h2>
+* [[Chart]]

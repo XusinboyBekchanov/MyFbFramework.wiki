@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>TInputBox.font Property</h2>
 
-'''TInputBox.font Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 font As HFONT
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[HFONT]]
+<h2>See also</h2>
+* [[TInputBox]]

@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridData.SelectedItem Property</h2>
 
-'''GridData.SelectedItem Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 SelectedItem As GridDataItem Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GridDataItem]]
+<h2>See also</h2>
+* [[GridData]]

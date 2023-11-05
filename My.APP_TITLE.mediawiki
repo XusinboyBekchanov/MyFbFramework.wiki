@@ -1,9 +1,13 @@
-== Definition ==
-Namespace: My
+<h2>My.APP_TITLE Define</h2>
 
-'''My.APP_TITLE Define''' - 
+<h2>Definition</h2>
+Namespace: [[My]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define APP_TITLE ""
-</pre>
+```
 
+<h2>See also</h2>
+* [[My.Sys]]

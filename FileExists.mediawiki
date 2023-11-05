@@ -1,15 +1,18 @@
-== Definition ==
+<h2>FileExists Function</h2>
 
-'''FileExists Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function FileExists Overload(ByRef FileName As WString) As Boolean
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>FileName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
 
 <h4>Returns</h4>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>

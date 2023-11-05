@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Component.Handle Property</h2>
+Gets the window handle that the control is bound to.
 
-'''Component.Handle Property''' - Gets the window handle that the control is bound to.
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Handle As GtkWidget Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GtkWidget]]
+<h2>See also</h2>
+* [[Component]]

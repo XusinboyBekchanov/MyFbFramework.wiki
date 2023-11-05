@@ -1,16 +1,20 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridRows.IndexOf Method</h2>
 
-'''GridRows.IndexOf Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function IndexOf(ByRef FItem As GridRow Ptr) As Integer
+```
 
-<pre>
-Function IndexOf(ByRef FItem As GridRow Ptr) As Integer
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FItem</code>||[[GridRow]]||
+|}
 
-<h4>Parameters</h4>
-<code>FItem</code> [[GridRow]]
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[GridRows]]

@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>OpenFileDialog.Options Property</h2>
 
-'''OpenFileDialog.Options Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Options As OpenFileOptions
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[OpenFileOptions]]
+<h2>See also</h2>
+* [[OpenFileDialog]]

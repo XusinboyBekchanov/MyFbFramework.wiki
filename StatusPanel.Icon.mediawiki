@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>StatusPanel.Icon Property</h2>
 
-'''StatusPanel.Icon Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Icon As Icon
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Icon]]
+<h2>See also</h2>
+* [[StatusPanel]]

@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.Show Method</h2>
+Displays the control to the user (Windows, Linux).
 
-'''Form.Show Method''' - Displays the control to the user (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Show
+```
 
-
-<pre>
-Sub Show
-</pre>
-
+<h2>See also</h2>
+* [[Form]]

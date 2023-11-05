@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ComboBoxEdit.PasteFromClipboard Method</h2>
 
-'''ComboBoxEdit.PasteFromClipboard Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub PasteFromClipboard
+```
 
-<pre>
-Sub PasteFromClipboard
-</pre>
-
+<h2>See also</h2>
+* [[ComboBoxEdit]]

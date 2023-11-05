@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Repaint Method</h2>
+Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
 
-'''Control.Repaint Method''' - Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Repaint
+```
 
-
-<pre>
-Sub Repaint
-</pre>
-
+<h2>See also</h2>
+* [[Control]]

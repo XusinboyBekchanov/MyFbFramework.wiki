@@ -1,12 +1,14 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ReBarBand.GetRect Method</h2>
 
-'''ReBarBand.GetRect Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function GetRect As My.Sys.Drawing.Rect
+```
 
-<pre>
-Function GetRect As My.Sys.Drawing.Rect
-</pre>
 
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[Rect]]
+<h2>See also</h2>
+* [[ReBarBand]]

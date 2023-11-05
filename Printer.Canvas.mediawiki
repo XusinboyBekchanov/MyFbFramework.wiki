@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.ComponentModel
+<h2>Printer.Canvas Property</h2>
 
-'''Printer.Canvas Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
 Canvas As Canvas
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Canvas]]
+<h2>See also</h2>
+* [[Printer]]

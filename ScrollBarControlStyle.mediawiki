@@ -1,9 +1,8 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ScrollBarControlStyle Enum</h2>
 
-'''ScrollBarControlStyle Enum''' - 
-
-== Fields ==
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Fields</h2>
 <table>
 <tbody>
 <tr class="property">
@@ -18,4 +17,5 @@ Namespace: My.Sys.Forms
 </tr>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Forms]]

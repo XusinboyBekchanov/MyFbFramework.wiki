@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: ClassContainer
+<h2>ClassType.ClassProc Property</h2>
 
-'''ClassType.ClassProc Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[ClassContainer]]
+<h2>Syntax</h2>
+```fb
 ClassProc As Any Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+<h2>See also</h2>
+* [[ClassType]]

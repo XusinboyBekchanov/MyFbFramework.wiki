@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>Message.Msg Property</h2>
 
-'''Message.Msg Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Msg As UINT
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[UINT]]
+<h2>See also</h2>
+* [[Message]]

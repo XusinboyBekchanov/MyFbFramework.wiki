@@ -1,13 +1,17 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ListControl.LoadFromFile Method</h2>
 
-'''ListControl.LoadFromFile Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub LoadFromFile(ByRef FileName As WString)
+```
 
-<pre>
-Sub LoadFromFile(ByRef FileName As WString)
-</pre>
-
-<h4>Parameters</h4>
-<code>FileName</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
+<h2>See also</h2>
+* [[ListControl]]

@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>TInputBox.dialog Property</h2>
 
-'''TInputBox.dialog Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 dialog As GtkWidget Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GtkWidget]]
+<h2>See also</h2>
+* [[TInputBox]]

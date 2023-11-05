@@ -1,13 +1,15 @@
-== Definition ==
-Namespace: 
+<h2>StringList.Remove Method</h2>
 
-'''StringList.Remove Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Sub Remove(Index As Integer)
+```
 
-<pre>
-Sub Remove(Index As Integer)
-</pre>
-
-<h4>Parameters</h4>
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[StringList]]

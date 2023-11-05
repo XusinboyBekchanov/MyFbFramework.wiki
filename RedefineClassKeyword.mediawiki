@@ -1,8 +1,9 @@
-== Definition ==
+<h2>RedefineClassKeyword Macro</h2>
 
-'''RedefineClassKeyword Macro''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #macro RedefineClassKeyword
-</pre>
+```
 

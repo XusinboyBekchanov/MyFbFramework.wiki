@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: ClassContainer
+Namespace: [[ClassContainer]]
 
 '''ClassType''' - 
 
@@ -48,4 +48,5 @@ Namespace: ClassContainer
 <tbody>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[ClassContainer]]

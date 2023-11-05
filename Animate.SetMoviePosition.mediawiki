@@ -1,22 +1,23 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Animate.SetMoviePosition Method</h2>
 
-'''Animate.SetMoviePosition Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub SetMoviePosition(ByVal ALeft As Long, ByVal ATop As  Long, ByVal AWidth As Long, ByVal AHeight As Long)
+```
 
-<pre>
-Sub SetMoviePosition(ByVal ALeft As Long, ByVal ATop As  Long, ByVal AWidth As Long, ByVal AHeight As Long)
-</pre>
-
-<h4>Parameters</h4>
-<code>ALeft</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
-
-
-<code>ATop</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
-
-
-<code>AWidth</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
-
-
-<code>AHeight</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>ALeft</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|-
+|<code>ATop</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|-
+|<code>AWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|-
+|<code>AHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|}
+<h2>See also</h2>
+* [[Animate]]

@@ -1,19 +1,19 @@
-== Definition ==
-Namespace: 
+<h2>IniFile.WriteBool Method</h2>
 
-'''IniFile.WriteBool Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Sub WriteBool(ByRef Section As WString, ByRef Key As WString, Value As Boolean)
+```
 
-<pre>
-Sub WriteBool(ByRef Section As WString, ByRef Key As WString, Value As Boolean)
-</pre>
-
-<h4>Parameters</h4>
-<code>Section</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>Value</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Section</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>Value</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+<h2>See also</h2>
+* [[IniFile]]

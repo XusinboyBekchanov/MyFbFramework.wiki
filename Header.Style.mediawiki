@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Header.Style Property</h2>
 
-'''Header.Style Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Style As HeaderStyle
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[HeaderStyle]]
+<h2>See also</h2>
+* [[Header]]

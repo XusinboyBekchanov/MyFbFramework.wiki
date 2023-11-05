@@ -1,22 +1,26 @@
-== Definition ==
-Namespace: My.Sys.Forms
-
-'''My.Sys.Object.FullTypeName Method''' -  Function to get any typename in the inheritance up hierarchy
+<h2>My.Sys.Object.FullTypeName Method</h2>
+ Function to get any typename in the inheritance up hierarchy
  of the type of an instance (address: 'po') compatible with the built-in 'Object'
 
  ('baseIndex =  0' to get the typename of the instance)
  ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
  ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function FullTypeName(ByVal baseIndex As Integer = 0) As UString
+```
 
-<pre>
-Function FullTypeName(ByVal baseIndex As Integer = 0) As UString
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>baseIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
-<h4>Parameters</h4>
-<code>baseIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[UString]]
+<h2>See also</h2>
+* [[My]]

@@ -1,6 +1,5 @@
-== Definition ==
-
-'''Replace Function''' -    Returns a string, which is a substring of a string expression beginning at the start position (defaults to 1), in which a specified substring has been replaced with another substring a specified number of times.
+<h2>Replace Function</h2>
+Returns a string, which is a substring of a string expression beginning at the start position (defaults to 1), in which a specified substring has been replaced with another substring a specified number of times.
 
 Parameters
    Expression
@@ -28,7 +27,7 @@ Return Value
    |_count_ is 0|Copy of _expression_.|
 
 Remarks
-   The Return value of the **Replace** Function Is a String, With substitutions made, that begins at the position specified by _start_ And concludes at the End of the _expression_ String. It's not a copy of the original string from start to finish.
+   The Return value of the **Replace** function is a string, with substitutions made, that begins at the position specified by _start_ and concludes at the End of the _expression_ string. It's not a copy of the original string from start to finish.
 
 Example
    #include "mff/UString.bi"
@@ -40,29 +39,28 @@ See also
    Split
 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function Replace(ByRef Expression As WString, ByRef FindingText As WString, ByRef ReplacingText As WString, ByVal Start As Integer = 1, ByRef Count As Integer = 0, MatchCase As Boolean = True) As UString
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Expression</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>FindingText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>ReplacingText</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-<code>Start</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>Count</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>MatchCase</code> <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Expression</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>FindingText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>ReplacingText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>Start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>Count</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
 
 <h4>Returns</h4>
 [[UString]]

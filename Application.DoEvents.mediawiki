@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My
+<h2>Application.DoEvents Method</h2>
 
-'''Application.DoEvents Method''' - 
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
+Declare Sub DoEvents
+```
 
-<pre>
-Sub DoEvents
-</pre>
-
+<h2>See also</h2>
+* [[Application]]

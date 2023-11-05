@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>OpenFileControl.FileNames Property</h2>
 
-'''OpenFileControl.FileNames Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 FileNames As WStringList
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[WStringList]]
+<h2>See also</h2>
+* [[OpenFileControl]]

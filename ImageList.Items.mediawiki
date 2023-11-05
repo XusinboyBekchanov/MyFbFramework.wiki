@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ImageList.Items Property</h2>
 
-'''ImageList.Items Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Items As Dictionary
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Dictionary]]
+<h2>See also</h2>
+* [[ImageList]]

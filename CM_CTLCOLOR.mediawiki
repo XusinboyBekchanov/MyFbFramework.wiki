@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_CTLCOLOR Define</h2>
 
-'''CM_CTLCOLOR Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_CTLCOLOR    40000
-</pre>
+```
 

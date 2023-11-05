@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TreeListViewItem.Handle Property</h2>
 
-'''TreeListViewItem.Handle Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Handle As LPARAM
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[LPARAM]]
+<h2>See also</h2>
+* [[TreeListViewItem]]

@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ToolPalette.Groups Property</h2>
 
-'''ToolPalette.Groups Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Groups As ToolGroups
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ToolGroups]]
+<h2>See also</h2>
+* [[ToolPalette]]

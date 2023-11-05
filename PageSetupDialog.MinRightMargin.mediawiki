@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>PageSetupDialog.MinRightMargin Property</h2>
 
-'''PageSetupDialog.MinRightMargin Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 MinRightMargin As Single
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>
+<h2>See also</h2>
+* [[PageSetupDialog]]

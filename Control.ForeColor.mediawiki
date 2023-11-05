@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.ForeColor Property</h2>
+Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
 
-'''Control.ForeColor Property''' - Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ForeColor As Integer
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[Control]]

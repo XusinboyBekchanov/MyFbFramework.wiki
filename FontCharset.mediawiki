@@ -1,9 +1,6 @@
-== Definition ==
-Namespace: 
+<h2>FontCharset Enum</h2>
 
-'''FontCharset Enum''' - 
-
-== Fields ==
+<h2>Fields</h2>
 <table>
 <tbody>
 <tr class="property">
@@ -103,4 +100,3 @@ Namespace:
 </tr>
 </tbody>
 </table>
-

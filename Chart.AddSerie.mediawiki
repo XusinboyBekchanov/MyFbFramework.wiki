@@ -1,22 +1,23 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Chart.AddSerie Method</h2>
 
-'''Chart.AddSerie Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub AddSerie(ByVal SerieName As String, ByVal SerieColor As Long, Values As DoubleList Ptr, cCustomColors As IntegerList Ptr = 0)
+```
 
-<pre>
-Sub AddSerie(ByVal SerieName As String, ByVal SerieColor As Long, Values As DoubleList Ptr, cCustomColors As IntegerList Ptr = 0)
-</pre>
-
-<h4>Parameters</h4>
-<code>SerieName</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
-
-
-<code>SerieColor</code> <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
-
-
-<code>Values</code> [[DoubleList]]
-
-
-<code>cCustomColors</code> [[IntegerList]]
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>SerieName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|-
+|<code>SerieColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|-
+|<code>Values</code>||[[DoubleList]]||
+|-
+|<code>cCustomColors</code>||[[IntegerList]]||
+|}
+<h2>See also</h2>
+* [[Chart]]

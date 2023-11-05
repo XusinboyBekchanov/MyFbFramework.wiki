@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_VSCROLL Define</h2>
 
-'''CM_VSCROLL Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_VSCROLL     40004
-</pre>
+```
 

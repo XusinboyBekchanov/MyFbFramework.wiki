@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>UString.m_Data Property</h2>
 
-'''UString.m_Data Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 m_Data As WString Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[UString]]

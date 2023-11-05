@@ -1,9 +1,13 @@
-== Definition ==
-Namespace: Colors
+<h2>Colors.clPowderBlue Define</h2>
 
-'''Colors.clPowderBlue Define''' - 
+<h2>Definition</h2>
+Namespace: [[Colors]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define clPowderBlue               &HE6E0B0
-</pre>
+```
 
+<h2>See also</h2>
+* [[My.Sys]]

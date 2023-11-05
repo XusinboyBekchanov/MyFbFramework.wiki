@@ -1,15 +1,18 @@
-== Definition ==
+<h2>Q_Control Function</h2>
 
-'''Q_Control Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function Q_Control Alias "QControl" (Ctrl As Any Ptr) As My.Sys.Forms.Control Ptr
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Ctrl</code> <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Ctrl</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|}
 
 <h4>Returns</h4>
 [[My.Sys.Forms.Control Ptr __EXPORT__]]

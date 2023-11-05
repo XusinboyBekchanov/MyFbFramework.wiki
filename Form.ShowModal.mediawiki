@@ -1,13 +1,15 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.ShowModal Method</h2>
+Shows the form as a modal dialog box (Windows, Linux).
 
-'''Form.ShowModal Method''' - Shows the form as a modal dialog box (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function ShowModal As Integer
+```
 
 
-<pre>
-Function ShowModal As Integer
-</pre>
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[Form]]

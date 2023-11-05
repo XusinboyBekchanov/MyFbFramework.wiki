@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.ContextMenu Property</h2>
+Returns/sets the PopupMenu associated with this control (Windows, Linux).
 
-'''Control.ContextMenu Property''' - Returns/sets the PopupMenu associated with this control (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ContextMenu As PopupMenu Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[PopupMenu]]
+<h2>See also</h2>
+* [[Control]]

@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Form.ControlBox Property</h2>
+Returns/sets a value indicating whether a Control-menu box is displayed on a form at run time (Windows only)
 
-'''Form.ControlBox Property''' - Returns/sets a value indicating whether a Control-menu box is displayed on a form at run time (Windows only)
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ControlBox As Boolean
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Form]]

@@ -1,13 +1,12 @@
-== Definition ==
-Namespace: 
-
-'''PageSetupDialog.PrinterName Property''' - Declare Property Left() As Integer
+<h2>PageSetupDialog.PrinterName Property</h2>
+Declare Property Left() As Integer
 Declare Property Left(value As Integer)
 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 PrinterName() As String
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[PageSetupDialog]]

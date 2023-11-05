@@ -1,9 +1,13 @@
-== Definition ==
+<h2>fbmld_mutexunlock Method</h2>
 
-'''fbmld_mutexunlock Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub fbmld_mutexunlock( )
-</pre>
+```
 
-<h4>Parameters</h4>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}

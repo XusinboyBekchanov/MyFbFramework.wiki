@@ -1,8 +1,9 @@
-== Definition ==
+<h2>PublicOrPrivate Define</h2>
 
-'''PublicOrPrivate Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define PublicOrPrivate Private
-</pre>
+```
 

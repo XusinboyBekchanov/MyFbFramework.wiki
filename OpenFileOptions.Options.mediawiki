@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>OpenFileOptions.Options Property</h2>
 
-'''OpenFileOptions.Options Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Options As Integer Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[OpenFileOptions]]

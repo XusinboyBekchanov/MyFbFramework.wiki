@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''PointerList''' - 
 
@@ -92,4 +92,3 @@ Namespace:
 <tbody>
 </tbody>
 </table>
-

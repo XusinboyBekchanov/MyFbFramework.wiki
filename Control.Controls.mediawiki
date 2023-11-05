@@ -1,12 +1,13 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Controls Property</h2>
+Gets the collection of controls contained within the control (Windows, Linux).
 
-'''Control.Controls Property''' - Gets the collection of controls contained within the control (Windows, Linux).
-
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 Controls As Control Ptr Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Control]]
+<h2>See also</h2>
+* [[Control]]

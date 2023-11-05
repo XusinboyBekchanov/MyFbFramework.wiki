@@ -1,18 +1,20 @@
-== Definition ==
+<h2>MenuByIndex Function</h2>
 
-'''MenuByIndex Function''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function MenuByIndex Alias "MenuByIndex"(PMenu As My.Sys.Forms.Menu Ptr, Index As Integer) As My.Sys.Forms.MenuItem Ptr Export
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>PMenu</code> [[Menu]]
-
-
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>PMenu</code>||[[Menu]]||
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
 <h4>Returns</h4>
 [[My.Sys.Forms.MenuItem Ptr Export]]

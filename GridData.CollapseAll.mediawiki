@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridData.CollapseAll Method</h2>
 
-'''GridData.CollapseAll Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub CollapseAll
+```
 
-<pre>
-Sub CollapseAll
-</pre>
-
+<h2>See also</h2>
+* [[GridData]]

@@ -1,13 +1,18 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>GraphicType.ToString Method</h2>
 
-'''GraphicType.ToString Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+Declare Function ToString() ByRef As WString
+```
 
-<pre>
-Function ToString() ByRef As WString
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}
 
-<h4>Parameters</h4>
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[GraphicType]]

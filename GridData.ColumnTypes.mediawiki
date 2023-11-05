@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridData.ColumnTypes Property</h2>
 
-'''GridData.ColumnTypes Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ColumnTypes As GType Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GType]]
+<h2>See also</h2>
+* [[GridData]]

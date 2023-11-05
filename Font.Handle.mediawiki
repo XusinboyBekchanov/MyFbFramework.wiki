@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>Font.Handle Property</h2>
 
-'''Font.Handle Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 Handle As PangoFontDescription Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[PangoFontDescription]]
+<h2>See also</h2>
+* [[Font]]

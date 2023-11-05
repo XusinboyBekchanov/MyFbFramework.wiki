@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My.Sys
+<h2>ClipboardType.Open Method</h2>
 
-'''ClipboardType.Open Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Open
+```
 
-<pre>
-Sub Open
-</pre>
-
+<h2>See also</h2>
+* [[ClipboardType]]

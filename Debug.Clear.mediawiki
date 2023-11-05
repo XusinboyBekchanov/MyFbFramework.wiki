@@ -1,9 +1,13 @@
-== Definition ==
-Namespace: Debug
+<h2>Debug.Clear Method</h2>
 
-'''Debug.Clear Method''' - 
+<h2>Definition</h2>
+Namespace: [[Debug]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub Clear
-</pre>
+```
 
+<h2>See also</h2>
+* [[My.Sys]]

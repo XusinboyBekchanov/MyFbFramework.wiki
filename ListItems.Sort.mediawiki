@@ -1,9 +1,9 @@
-== Definition ==
-Namespace: 
+<h2>ListItems.Sort Method</h2>
 
-'''ListItems.Sort Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Sub Sort
+```
 
-<pre>
-Sub Sort
-</pre>
-
+<h2>See also</h2>
+* [[ListItems]]

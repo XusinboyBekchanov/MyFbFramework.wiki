@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>RichTextBox.Redo Method</h2>
 
-'''RichTextBox.Redo Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Redo
+```
 
-<pre>
-Sub Redo
-</pre>
-
+<h2>See also</h2>
+* [[RichTextBox]]

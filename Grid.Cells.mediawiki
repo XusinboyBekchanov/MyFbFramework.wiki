@@ -1,19 +1,22 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Grid.Cells Method</h2>
 
-'''Grid.Cells Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function Cells(RowIndex As Integer, ColumnIndex As Integer) As GridCell Ptr
+```
 
-<pre>
-Function Cells(RowIndex As Integer, ColumnIndex As Integer) As GridCell Ptr
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>RowIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ColumnIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
-<h4>Parameters</h4>
-<code>RowIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>ColumnIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[GridCell]]
+<h2>See also</h2>
+* [[Grid]]

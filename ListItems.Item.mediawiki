@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>ListItems.Item Property</h2>
 
-'''ListItems.Item Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 Item(Index As Integer) ByRef As WString
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[ListItems]]

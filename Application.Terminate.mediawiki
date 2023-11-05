@@ -1,9 +1,11 @@
-== Definition ==
-Namespace: My
+<h2>Application.Terminate Method</h2>
 
-'''Application.Terminate Method''' - 
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Terminate
+```
 
-<pre>
-Sub Terminate
-</pre>
-
+<h2>See also</h2>
+* [[Application]]

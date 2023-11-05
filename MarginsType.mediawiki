@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.ComponentModel
+Namespace: [[My.Sys.ComponentModel]]
 
 '''MarginsType''' - 
 
@@ -86,4 +86,5 @@ Namespace: My.Sys.ComponentModel
 <tbody>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.ComponentModel]]

@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridDataColumn.SortOrder Property</h2>
 
-'''GridDataColumn.SortOrder Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 SortOrder As SortStyle
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[SortStyle]]
+<h2>See also</h2>
+* [[GridDataColumn]]

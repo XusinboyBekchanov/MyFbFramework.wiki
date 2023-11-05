@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys.Drawing
+Namespace: [[My.Sys.Drawing]]
 
 '''Canvas''' - 
 
@@ -358,4 +358,5 @@ Namespace: My.Sys.Drawing
 <tbody>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys.Drawing]]

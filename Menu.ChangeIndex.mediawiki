@@ -1,16 +1,19 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Menu.ChangeIndex Method</h2>
 
-'''Menu.ChangeIndex Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub ChangeIndex(value As PMenuItem, Index As Integer)
+```
 
-<pre>
-Sub ChangeIndex(value As PMenuItem, Index As Integer)
-</pre>
-
-<h4>Parameters</h4>
-<code>value</code> [[PMenuItem]]
-
-
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>value</code>||[[PMenuItem]]||
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[Menu]]

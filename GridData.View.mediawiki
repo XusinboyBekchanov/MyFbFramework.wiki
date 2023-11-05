@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>GridData.View Property</h2>
 
-'''GridData.View Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 View As ViewStyle
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ViewStyle]]
+<h2>See also</h2>
+* [[GridData]]

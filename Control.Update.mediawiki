@@ -1,10 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.Update Method</h2>
+Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
 
-'''Control.Update Method''' - Causes the control to redraw the invalidated regions within its client area (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Update
+```
 
-
-<pre>
-Sub Update
-</pre>
-
+<h2>See also</h2>
+* [[Control]]

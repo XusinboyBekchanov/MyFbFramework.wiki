@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>TInputBox.flag Property</h2>
 
-'''TInputBox.flag Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 flag As BOOL
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[BOOL]]
+<h2>See also</h2>
+* [[TInputBox]]

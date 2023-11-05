@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''StringListItem''' - 
 
@@ -44,4 +44,3 @@ Namespace:
 <tbody>
 </tbody>
 </table>
-

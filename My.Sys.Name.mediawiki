@@ -1,12 +1,16 @@
-== Definition ==
-Namespace: My.Sys
+<h2>My.Sys.Name Function</h2>
 
-'''My.Sys.Name Function''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Function Name As String
-</pre>
+```
 
 
 <h4>Returns</h4>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[My.Sys]]

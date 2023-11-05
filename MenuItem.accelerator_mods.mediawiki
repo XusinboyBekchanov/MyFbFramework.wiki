@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>MenuItem.accelerator_mods Property</h2>
 
-'''MenuItem.accelerator_mods Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 accelerator_mods As GdkModifierType
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GdkModifierType]]
+<h2>See also</h2>
+* [[MenuItem]]

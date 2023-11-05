@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>PopupMenu.ParentWindow Property</h2>
 
-'''PopupMenu.ParentWindow Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ParentWindow As Component Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[Component]]
+<h2>See also</h2>
+* [[PopupMenu]]

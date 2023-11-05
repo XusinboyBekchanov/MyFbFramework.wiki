@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Grid.SelectedImages Property</h2>
 
-'''Grid.SelectedImages Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 SelectedImages As ImageList Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ImageList]]
+<h2>See also</h2>
+* [[Grid]]

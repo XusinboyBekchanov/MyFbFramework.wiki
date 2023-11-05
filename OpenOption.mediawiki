@@ -1,9 +1,6 @@
-== Definition ==
-Namespace: 
+<h2>OpenOption Enum</h2>
 
-'''OpenOption Enum''' - 
-
-== Fields ==
+<h2>Fields</h2>
 <table>
 <tbody>
 <tr class="property">
@@ -108,4 +105,3 @@ Namespace:
 </tr>
 </tbody>
 </table>
-

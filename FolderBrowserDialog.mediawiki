@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: 
+Namespace: [[]]
 
 '''FolderBrowserDialog''' - Prompts the user to select a folder.
 
@@ -175,4 +175,3 @@ Namespace:
 <tbody>
 </tbody>
 </table>
-

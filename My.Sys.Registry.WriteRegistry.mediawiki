@@ -1,25 +1,27 @@
-== Definition ==
-Namespace: My.Sys.Registry
+<h2>My.Sys.Registry.WriteRegistry Method</h2>
 
-'''My.Sys.Registry.WriteRegistry Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Registry]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub WriteRegistry(ByVal Group As HKEY, ByVal Section As LPCWSTR, ByVal Key As LPCWSTR, ByVal ValType As InTypes, value As String)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Group</code> [[HKEY]]
-
-
-<code>Section</code> [[LPCWSTR]]
-
-
-<code>Key</code> [[LPCWSTR]]
-
-
-<code>ValType</code> [[InTypes]]
-
-
-<code>value</code> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Group</code>||[[HKEY]]||
+|-
+|<code>Section</code>||[[LPCWSTR]]||
+|-
+|<code>Key</code>||[[LPCWSTR]]||
+|-
+|<code>ValType</code>||[[InTypes]]||
+|-
+|<code>value</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|}
+<h2>See also</h2>
+* [[My.Sys]]

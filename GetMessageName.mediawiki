@@ -1,16 +1,19 @@
-== Definition ==
+<h2>GetMessageName Function</h2>
+#ifdef GetMN
 
-'''GetMessageName Function''' - #ifdef GetMN
 
+<h2>Syntax</h2>
 
-<pre>
+```fb
 Function GetMessageName(Message As Integer) As String
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Message</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Message</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
 <h4>Returns</h4>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>

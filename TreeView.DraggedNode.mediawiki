@@ -1,12 +1,14 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>TreeView.DraggedNode Method</h2>
 
-'''TreeView.DraggedNode Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function DraggedNode As TreeNode Ptr
+```
 
-<pre>
-Function DraggedNode As TreeNode Ptr
-</pre>
 
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[TreeNode]]
+<h2>See also</h2>
+* [[TreeView]]

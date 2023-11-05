@@ -1,23 +1,24 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>Control.SetMargins Method</h2>
+Sets the left, top, right, bottom margins for a container control (Windows, Linux).
 
-'''Control.SetMargins Method''' - Sets the left, top, right, bottom margins for a container control (Windows, Linux).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub SetMargins(mLeft As Integer, mTop As Integer, mRight As Integer, mBottom As Integer)
+```
 
-
-<pre>
-Sub SetMargins(mLeft As Integer, mTop As Integer, mRight As Integer, mBottom As Integer)
-</pre>
-
-<h4>Parameters</h4>
-<code>mLeft</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>mTop</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>mRight</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>mBottom</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>mLeft</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>mTop</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>mRight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>mBottom</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[Control]]

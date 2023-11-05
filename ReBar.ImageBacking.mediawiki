@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ReBar.ImageBacking Property</h2>
 
-'''ReBar.ImageBacking Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
 ImageBacking As BitmapType
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[BitmapType]]
+<h2>See also</h2>
+* [[ReBar]]

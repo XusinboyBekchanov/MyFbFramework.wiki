@@ -1,8 +1,9 @@
-== Definition ==
+<h2>__USE_JNI__ Define</h2>
 
-'''__USE_JNI__ Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define __USE_JNI__
-</pre>
+```
 

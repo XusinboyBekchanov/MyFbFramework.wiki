@@ -1,19 +1,22 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ToolButtons.Add Method</h2>
 
-'''ToolButtons.Add Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Function Add(Value As ToolButton Ptr, Index As Integer = -1) As ToolButton Ptr
+```
 
-<pre>
-Function Add(Value As ToolButton Ptr, Index As Integer = -1) As ToolButton Ptr
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Value</code>||[[ToolButton]]||
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
 
-<h4>Parameters</h4>
-<code>Value</code> [[ToolButton]]
-
-
-<code>Index</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 [[ToolButton]]
+<h2>See also</h2>
+* [[ToolButtons]]

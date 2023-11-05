@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>GpLineGradientParameter.PointTo Property</h2>
 
-'''GpLineGradientParameter.PointTo Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 PointTo As GpPointF
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GpPointF]]
+<h2>See also</h2>
+* [[GpLineGradientParameter]]

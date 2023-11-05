@@ -1,19 +1,21 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ImageList.AddMasked Method</h2>
 
-'''ImageList.AddMasked Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub AddMasked(ByRef Bitmap As My.Sys.Drawing.BitmapType, MaskColor As Integer, ByRef Key As WString = "")
+```
 
-<pre>
-Sub AddMasked(ByRef Bitmap As My.Sys.Drawing.BitmapType, MaskColor As Integer, ByRef Key As WString = "")
-</pre>
-
-<h4>Parameters</h4>
-<code>Bitmap</code> [[BitmapType]]
-
-
-<code>MaskColor</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
-<code>Key</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Bitmap</code>||[[BitmapType]]||
+|-
+|<code>MaskColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
+<h2>See also</h2>
+* [[ImageList]]

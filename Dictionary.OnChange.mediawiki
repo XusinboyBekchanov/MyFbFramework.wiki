@@ -1,13 +1,16 @@
-== Definition ==
-Namespace: 
+<h2>Dictionary.OnChange Event</h2>
 
-'''Dictionary.OnChange Event''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 OnChange As Sub(ByRef Sender As Dictionary)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Sender</code> [[Dictionary]]
-The object which received the signal
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Sender</code>||[[Dictionary]]||The object which received the signal
+|}
 
+<h2>See also</h2>
+* [[Dictionary]]

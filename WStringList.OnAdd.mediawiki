@@ -1,19 +1,20 @@
-== Definition ==
-Namespace: 
+<h2>WStringList.OnAdd Event</h2>
 
-'''WStringList.OnAdd Event''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 OnAdd As Sub(ByRef Sender As WStringList, iValue As Const WString, FObj As Any Ptr ` 0)
-</pre>
+```
 
-<h4>Parameters</h4>
-<code>Sender</code> [[WStringList]]
-The object which received the signal
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Sender</code>||[[WStringList]]||The object which received the signal
+|-
+|<code>iValue</code>||[[Const WString]]||
+|-
+|<code>FObj</code>||[[Any Ptr = 0]]||
+|}
 
-<code>iValue</code> [[Const WString]]
-
-
-<code>FObj</code> [[Any Ptr = 0]]
-
-
+<h2>See also</h2>
+* [[WStringList]]

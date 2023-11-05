@@ -1,5 +1,5 @@
 == Definition ==
-Namespace: My.Sys
+Namespace: [[My.Sys]]
 
 '''ClipboardType''' - 
 
@@ -76,4 +76,5 @@ Namespace: My.Sys
 <tbody>
 </tbody>
 </table>
-
+<h2>See also</h2>
+* [[My.Sys]]

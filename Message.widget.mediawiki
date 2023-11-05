@@ -1,11 +1,10 @@
-== Definition ==
-Namespace: 
+<h2>Message.widget Property</h2>
 
-'''Message.widget Property''' - 
-
-<pre>
+<h2>Syntax</h2>
+```fb
 widget As GtkWidget Ptr
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[GtkWidget]]
+<h2>See also</h2>
+* [[Message]]

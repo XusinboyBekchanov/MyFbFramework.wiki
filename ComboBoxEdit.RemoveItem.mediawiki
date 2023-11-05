@@ -1,13 +1,17 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>ComboBoxEdit.RemoveItem Method</h2>
 
-'''ComboBoxEdit.RemoveItem Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub RemoveItem(FIndex As Integer)
+```
 
-<pre>
-Sub RemoveItem(FIndex As Integer)
-</pre>
-
-<h4>Parameters</h4>
-<code>FIndex</code> <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[ComboBoxEdit]]

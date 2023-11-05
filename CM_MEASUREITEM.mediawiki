@@ -1,8 +1,9 @@
-== Definition ==
+<h2>CM_MEASUREITEM Define</h2>
 
-'''CM_MEASUREITEM Define''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define CM_MEASUREITEM 40005
-</pre>
+```
 

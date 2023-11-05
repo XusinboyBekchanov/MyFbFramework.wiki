@@ -1,16 +1,18 @@
-== Definition ==
-Namespace: 
+<h2>UString.EndsWith Method</h2>
 
-'''UString.EndsWith Method''' - 
+<h2>Syntax</h2>
+```fb
+Declare Function EndsWith(ByRef Value As WString) As Boolean
+```
 
-<pre>
-Function EndsWith(ByRef Value As WString) As Boolean
-</pre>
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Value</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
 
-<h4>Parameters</h4>
-<code>Value</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
-
-<h4>Returns</h4>
+<h2>Returns</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[UString]]

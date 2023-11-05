@@ -1,8 +1,9 @@
-== Definition ==
+<h2>fbmld_init Method</h2>
 
-'''fbmld_init Method''' - 
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 Sub fbmld_init _
-</pre>
+```
 

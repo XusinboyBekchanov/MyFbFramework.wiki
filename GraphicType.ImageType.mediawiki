@@ -1,11 +1,12 @@
-== Definition ==
-Namespace: My.Sys.Drawing
+<h2>GraphicType.ImageType Property</h2>
 
-'''GraphicType.ImageType Property''' - 
-
-<pre>
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
 ImageType As ImageTypes
-</pre>
-
-== Property Value ==
+```
+<h2>Property Value</h2>
 [[ImageTypes]]
+<h2>See also</h2>
+* [[GraphicType]]

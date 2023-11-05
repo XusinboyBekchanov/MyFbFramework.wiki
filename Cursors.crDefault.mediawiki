@@ -1,9 +1,13 @@
-== Definition ==
-Namespace: Cursors
+<h2>Cursors.crDefault Define</h2>
 
-'''Cursors.crDefault Define''' - 
+<h2>Definition</h2>
+Namespace: [[Cursors]]
 
-<pre>
+<h2>Syntax</h2>
+
+```fb
 #define crDefault     0
-</pre>
+```
 
+<h2>See also</h2>
+* [[My.Sys]]

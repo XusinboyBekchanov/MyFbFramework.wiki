@@ -1,13 +1,17 @@
-== Definition ==
-Namespace: My.Sys.Forms
+<h2>WebBrowser.Navigate Method</h2>
 
-'''WebBrowser.Navigate Method''' - 
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Navigate(ByVal URL As WString Ptr)
+```
 
-<pre>
-Sub Navigate(ByVal URL As WString Ptr)
-</pre>
-
-<h4>Parameters</h4>
-<code>URL</code> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>URL</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
+<h2>See also</h2>
+* [[WebBrowser]]
