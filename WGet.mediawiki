@@ -11,15 +11,11 @@ Function WGet(ByRef subject As WString Ptr) ByRef As WString
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. WString Pointer to dereference. If the value is NULL, zero-length string ("") is returned.
 |}
 
 <h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
-Parameters
-subject|Required. WString Pointer to dereference. If the value is NULL, zero-length string ("") is returned.
-WString Pointer to dereference. If the value is NULL, zero-length string ("") is returned.
 
 <h2>Example</h2>
 ```fb
