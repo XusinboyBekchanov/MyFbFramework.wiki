@@ -1,6 +1,5 @@
 <h2>RemoveControl Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub RemoveControl Alias "RemoveControl"(Parent As My.Sys.Forms.Control Ptr, Ctrl
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Parent</code>||[[Control]]||
+|<code>Parent</code>||[[Control]]||Required. 
 |-
-|<code>Ctrl</code>||[[Control]]||
+|<code>Ctrl</code>||[[Control]]||Required. 
 |}

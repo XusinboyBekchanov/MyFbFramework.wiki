@@ -1,6 +1,5 @@
 <h2>ApplicationFileName Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function ApplicationFileName Alias "ApplicationFileName"(App As My.Application P
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>App</code>||[[Application]]||
+|<code>App</code>||[[Application]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[WString __EXPORT__]]
+

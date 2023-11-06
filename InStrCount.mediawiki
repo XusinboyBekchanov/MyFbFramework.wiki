@@ -1,6 +1,5 @@
 <h2>InStrCount Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,14 +10,15 @@ Function InStrCount(ByRef subject As WString, ByRef searchtext As WString, start
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>searchtext</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>searchtext</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |-
-|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+

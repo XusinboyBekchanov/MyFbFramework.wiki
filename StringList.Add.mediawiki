@@ -14,7 +14,7 @@ Declare Function Add(Item As String, FObj As Any Ptr = 0) As Integer
 |<code>FObj</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[StringList]]

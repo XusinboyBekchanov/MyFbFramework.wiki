@@ -1,6 +1,5 @@
 <h2>MainHandle Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -8,5 +7,6 @@ Function MainHandle As HWND
 ```
 
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[HWND]]
+

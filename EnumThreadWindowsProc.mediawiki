@@ -1,6 +1,5 @@
 <h2>EnumThreadWindowsProc Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function EnumThreadWindowsProc(FWindow As HWND, LData As LPARAM) As BOOL
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>FWindow</code>||[[HWND]]||
+|<code>FWindow</code>||[[HWND]]||Required. 
 |-
-|<code>LData</code>||[[LPARAM]]||
+|<code>LData</code>||[[LPARAM]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[BOOL]]
+

@@ -16,7 +16,7 @@ Declare Function SubString(ByVal start As Integer, ByVal n As Integer, ByRef exp
 |<code>expression</code>||[[Const String]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[UString]]
 <h2>See also</h2>
 * [[UString]]

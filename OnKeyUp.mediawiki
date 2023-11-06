@@ -1,6 +1,5 @@
 <h2>OnKeyUp Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,9 +10,9 @@ Sub OnKeyUp(Id As Integer, Key As Integer, Shift As Integer) Export
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Id</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Id</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>Shift</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Shift</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}

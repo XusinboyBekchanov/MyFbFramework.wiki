@@ -1,6 +1,5 @@
 <h2>WLetEx Method</h2>
- Using WLetEx if the length of target is longer than the length of source.
-
+Using WLetEx if the length of target is longer than the length of source.
 
 <h2>Syntax</h2>
 
@@ -12,9 +11,9 @@ Sub WLetEx(ByRef subject As WString Ptr, ByRef txt As WString, ExistsSubjectInTx
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>ExistsSubjectInTxt</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>ExistsSubjectInTxt</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}

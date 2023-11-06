@@ -1,6 +1,5 @@
 <h2>fbmld_print Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,5 +10,5 @@ Sub fbmld_print(ByRef s As String)
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>s</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>s</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |}

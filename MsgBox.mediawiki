@@ -1,6 +1,5 @@
 <h2>MsgBox Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,14 +10,15 @@ Function MsgBox Alias "MsgBox" (ByRef MsgStr As WString, ByRef Caption As WStrin
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>MsgStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>MsgStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>Caption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>Caption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |-
-|<code>MsgType</code>||[[MessageType]]||
+|<code>MsgType</code>||[[MessageType]]||Optional. 
 |-
-|<code>ButtonsType</code>||[[ButtonsTypes]]||
+|<code>ButtonsType</code>||[[ButtonsTypes]]||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[MessageResult]]
+

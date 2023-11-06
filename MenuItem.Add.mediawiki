@@ -14,7 +14,7 @@ Declare Function Add(ByRef sCaption As WString) As MenuItem Ptr
 |<code>sCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[MenuItem]]
 <h2>See also</h2>
 * [[MenuItem]]

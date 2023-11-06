@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[Cursors]]
-
 <h2>Syntax</h2>
 
 ```fb

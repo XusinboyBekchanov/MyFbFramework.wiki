@@ -1,6 +1,5 @@
 <h2>ToolBarAddButtonWithImageKey Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,26 +10,27 @@ Function ToolBarAddButtonWithImageKey Alias "ToolBarAddButtonWithImageKey"(tb As
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>tb</code>||[[ToolBar]]||
+|<code>tb</code>||[[ToolBar]]||Required. 
 |-
-|<code>FStyle</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>FStyle</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |-
-|<code>ImageKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>ImageKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |-
-|<code>FClick</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>FClick</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Optional. 
 |-
-|<code>FKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>FKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |-
-|<code>FCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>FCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |-
-|<code>FHint</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>FHint</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |-
-|<code>FShowHint</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>FShowHint</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |-
-|<code>FState</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>FState</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.ToolButton Ptr Export]]
+

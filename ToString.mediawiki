@@ -1,6 +1,5 @@
 <h2>ToString Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function ToString Alias "ToString"(Obj As My.Sys.Object Ptr) ByRef As WString Ex
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>||
+|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[WString Export]]
+

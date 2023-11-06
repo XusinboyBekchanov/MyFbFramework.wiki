@@ -1,6 +1,5 @@
 <h2>mffActivity_onDestroy Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub mffActivity_onDestroy Alias AddToPackage(Package, mffActivity_onDestroy) (By
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Package</code>||[[]]||
+|<code>Package</code>||[[]]||Required. 
 |-
-|<code>mffActivity_onDestroy</code>||[[]]||
+|<code>mffActivity_onDestroy</code>||[[]]||Required. 
 |}

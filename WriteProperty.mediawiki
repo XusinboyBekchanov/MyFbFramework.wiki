@@ -1,6 +1,5 @@
 <h2>WriteProperty Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function WriteProperty Alias "WriteProperty" (Obj As My.Sys.Object Ptr, ByRef Pr
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>||
+|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>||Required. 
 |-
-|<code>PropertyName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>PropertyName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>Value</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>Value</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Boolean Export]]
+

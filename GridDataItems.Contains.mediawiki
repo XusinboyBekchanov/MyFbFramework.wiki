@@ -18,7 +18,7 @@ Declare Function Contains(ByRef FCaption As WString, ByVal WholeWords As Boolean
 |<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[GridDataItems]]

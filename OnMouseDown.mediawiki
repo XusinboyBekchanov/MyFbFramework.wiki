@@ -1,6 +1,5 @@
 <h2>OnMouseDown Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,13 +10,13 @@ Sub OnMouseDown(Id As Integer, MouseButton As Integer, x As Integer, y As Intege
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Id</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Id</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>MouseButton</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>MouseButton</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>x</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>x</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>y</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>y</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>Shift</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Shift</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}

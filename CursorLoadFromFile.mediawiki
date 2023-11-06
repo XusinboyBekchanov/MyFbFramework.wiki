@@ -1,6 +1,5 @@
 <h2>CursorLoadFromFile Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub CursorLoadFromFile Alias "CursorLoadFromFile"(Cur As My.Sys.Drawing.Cursor P
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Cur</code>||[[Cursor]]||
+|<code>Cur</code>||[[Cursor]]||Required. 
 |-
-|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}

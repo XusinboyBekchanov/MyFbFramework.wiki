@@ -1,6 +1,5 @@
 <h2>Q_Component Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function Q_Component Alias "Q_Component"(Cpnt As Any Ptr) As My.Sys.ComponentMod
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Cpnt</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>Cpnt</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.ComponentModel.Component Ptr __EXPORT__]]
+

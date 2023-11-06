@@ -22,7 +22,7 @@ Declare Function Contains(FItem As String, ByVal MatchCase As Boolean = False, B
 |<code>ListItem</code>||[[StringListItem]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[StringList]]

@@ -14,7 +14,7 @@ Declare Function GetIcon(Index As Integer) As My.Sys.Drawing.Icon
 |<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[Icon]]
 <h2>See also</h2>
 * [[ImageList]]

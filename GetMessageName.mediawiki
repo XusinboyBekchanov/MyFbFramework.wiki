@@ -1,7 +1,6 @@
 <h2>GetMessageName Function</h2>
 #ifdef GetMN
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -12,8 +11,9 @@ Function GetMessageName(Message As Integer) As String
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Message</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Message</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+

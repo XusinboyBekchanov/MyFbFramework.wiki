@@ -1,6 +1,5 @@
 <h2>StringExtract Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,16 +10,17 @@ Function StringExtract(ByRef wszMainStr As WString, ByRef wszDelim1 As Const WSt
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>wszMainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>wszMainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>wszDelim1</code>||[[Const WString]]||
+|<code>wszDelim1</code>||[[Const WString]]||Required. 
 |-
-|<code>wszDelim2</code>||[[Const WString]]||
+|<code>wszDelim2</code>||[[Const WString]]||Required. 
 |-
-|<code>nStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|<code>nStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Optional. 
 |-
-|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[UString]]
+

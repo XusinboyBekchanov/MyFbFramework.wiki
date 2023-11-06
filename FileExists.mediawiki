@@ -1,6 +1,5 @@
 <h2>FileExists Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function FileExists Overload(ByRef FileName As WString) As Boolean
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+

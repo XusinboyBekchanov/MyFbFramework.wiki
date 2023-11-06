@@ -8,7 +8,7 @@ Declare Function GetRect As My.Sys.Drawing.Rect
 ```
 
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[Rect]]
 <h2>See also</h2>
 * [[ReBarBand]]

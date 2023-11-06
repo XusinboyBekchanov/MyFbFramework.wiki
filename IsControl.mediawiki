@@ -1,6 +1,5 @@
 <h2>IsControl Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function IsControl Alias "IsControl"(Cpnt As My.Sys.ComponentModel.Component Ptr
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Cpnt</code>||[[Component]]||
+|<code>Cpnt</code>||[[Component]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Boolean Export]]
+

@@ -16,7 +16,7 @@ Declare Function RGBtoARGB(ByVal RGBColor As ULong, ByVal Opacity As Long) As UL
 |<code>Opacity</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>
 <h2>See also</h2>
 * [[Chart]]

@@ -1,6 +1,5 @@
 <h2>StatusBarRemovePanel Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub StatusBarRemovePanel Alias "StatusBarRemovePanel" (sb As My.Sys.Forms.Status
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>sb</code>||[[StatusBar]]||
+|<code>sb</code>||[[StatusBar]]||Required. 
 |-
-|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}

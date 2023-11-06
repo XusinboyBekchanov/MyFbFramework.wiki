@@ -15,7 +15,7 @@ Declare Function IndexOf(Ctrl As Control Ptr) As Integer
 |<code>Ctrl</code>||[[Control]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Control]]

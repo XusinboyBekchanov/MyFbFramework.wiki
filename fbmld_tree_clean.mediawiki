@@ -1,6 +1,5 @@
 <h2>fbmld_tree_clean Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb

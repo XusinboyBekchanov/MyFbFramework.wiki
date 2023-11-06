@@ -1,6 +1,5 @@
 <h2>WAdd Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,9 +10,9 @@ Sub WAdd(ByRef subject As WString Ptr, ByRef txt As WString, AddBefore As Boolea
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>AddBefore</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>AddBefore</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}

@@ -14,7 +14,7 @@ Declare Function AppendBuffer(ByVal addrMemory As Any Ptr, ByVal NumBytes As ULo
 |<code>NumBytes</code>||<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[UString]]

@@ -1,6 +1,5 @@
 <h2>StatusBarPanelByIndex Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function StatusBarPanelByIndex Alias "StatusBarPanelByIndex" (sb As My.Sys.Forms
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>sb</code>||[[StatusBar]]||
+|<code>sb</code>||[[StatusBar]]||Required. 
 |-
-|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.StatusPanel Ptr Export]]
+

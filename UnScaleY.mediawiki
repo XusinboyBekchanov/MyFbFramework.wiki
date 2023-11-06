@@ -1,6 +1,5 @@
 <h2>UnScaleY Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function UnScaleY(ByVal cy As Single) As Single
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>cy</code>||<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>||
+|<code>cy</code>||<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>
+

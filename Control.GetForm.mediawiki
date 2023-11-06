@@ -13,7 +13,7 @@ Declare Function GetForm() As Control Ptr
 |'''Part'''||'''Type'''||'''Description'''
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[Control]]
 <h2>See also</h2>
 * [[Control]]

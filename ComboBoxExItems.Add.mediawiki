@@ -26,7 +26,7 @@ Declare Function Add(ByRef Caption As WString = "", Obj As Any Ptr = 0, ImageInd
 |<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[ComboBoxItem]]
 <h2>See also</h2>
 * [[ComboBoxExItems]]

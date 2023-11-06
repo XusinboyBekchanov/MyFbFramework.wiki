@@ -12,7 +12,7 @@ Declare Function GetWindowsDPI() As Double
 |'''Part'''||'''Type'''||'''Description'''
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
 <h2>See also</h2>
 * [[Chart]]

@@ -1,6 +1,5 @@
 <h2>RedefineClassKeyword Macro</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb

@@ -14,7 +14,7 @@ Declare Function LoadFromHICON(IcoHandle As HICON) As Boolean
 |<code>IcoHandle</code>||[[HICON]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[BitmapType]]

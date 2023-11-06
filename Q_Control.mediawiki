@@ -1,6 +1,5 @@
 <h2>Q_Control Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function Q_Control Alias "QControl" (Ctrl As Any Ptr) As My.Sys.Forms.Control Pt
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Ctrl</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>Ctrl</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.Control Ptr __EXPORT__]]
+

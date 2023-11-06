@@ -1,6 +1,5 @@
 <h2>gtk_dialog_response_sub Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub gtk_dialog_response_sub(dialog As GtkDialog Ptr, response_id As gint)
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>dialog</code>||[[GtkDialog]]||
+|<code>dialog</code>||[[GtkDialog]]||Required. 
 |-
-|<code>response_id</code>||[[gint]]||
+|<code>response_id</code>||[[gint]]||Required. 
 |}

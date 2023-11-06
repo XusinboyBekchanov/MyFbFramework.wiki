@@ -1,6 +1,5 @@
 <h2>MenuByIndex Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function MenuByIndex Alias "MenuByIndex"(PMenu As My.Sys.Forms.Menu Ptr, Index A
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>PMenu</code>||[[Menu]]||
+|<code>PMenu</code>||[[Menu]]||Required. 
 |-
-|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.MenuItem Ptr Export]]
+

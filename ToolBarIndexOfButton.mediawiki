@@ -1,6 +1,5 @@
 <h2>ToolBarIndexOfButton Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function ToolBarIndexOfButton Alias "ToolBarIndexOfButton"(tb As My.Sys.Forms.To
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>tb</code>||[[ToolBar]]||
+|<code>tb</code>||[[ToolBar]]||Required. 
 |-
-|<code>Btn</code>||[[ToolButton]]||
+|<code>Btn</code>||[[ToolButton]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Integer Export]]
+

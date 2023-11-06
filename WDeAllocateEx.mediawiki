@@ -1,6 +1,5 @@
 <h2>WDeAllocateEx Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,5 +10,5 @@ Sub WDeAllocateEx Overload(subject() As WString Ptr)
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}

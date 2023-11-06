@@ -18,7 +18,7 @@ Declare Function IndexOf(ByRef wText As Const WString, ByVal MatchCase As Boolea
 |<code>iStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Dictionary]]

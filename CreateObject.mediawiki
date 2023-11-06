@@ -1,6 +1,5 @@
 <h2>CreateObject Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function CreateObject Alias "CreateObject"(ByRef ClassName As String) As Object 
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>ClassName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>ClassName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Object Ptr Export]]
+

@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[ClassContainer]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -13,10 +12,11 @@ Function GetClassProc(FWindow As HWND) As Any Ptr
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>FWindow</code>||[[HWND]]||
+|<code>FWindow</code>||[[HWND]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+
 <h2>See also</h2>
 * [[My.Sys]]

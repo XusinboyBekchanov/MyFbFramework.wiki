@@ -14,7 +14,7 @@ Declare Function Contains(Item As Any Ptr, ByRef Idx As Integer = -1) As Boolean
 |<code>Idx</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[PointerList]]

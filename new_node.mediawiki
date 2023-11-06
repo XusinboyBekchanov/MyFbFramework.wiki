@@ -1,6 +1,5 @@
 <h2>new_node Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -8,5 +7,6 @@ Function new_node _
 ```
 
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[vate Function new_node _]]
+

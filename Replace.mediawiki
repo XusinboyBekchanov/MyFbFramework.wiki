@@ -11,17 +11,17 @@ Function Replace(ByRef Expression As WString, ByRef FindingText As WString, ByRe
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Expression</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||String expression containing substring to replace.
+|<code>Expression</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. String expression containing substring to replace.
 |-
-|<code>FindingText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Substring being searched for.
+|<code>FindingText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. Substring being searched for.
 |-
-|<code>ReplacingText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Replacement substring.
+|<code>ReplacingText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. Replacement substring.
 |-
-|<code>Start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Start position for the substring of Expression to be searched and returned. If omitted, 1 is assumed.
+|<code>Start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. Start position for the substring of Expression to be searched and returned. If omitted, 1 is assumed.
 |-
-|<code>Count</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Number of substring substitutions to perform. If omitted, the default value is -1, which means, make all possible substitutions.
+|<code>Count</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. Number of substring substitutions to perform. If omitted, the default value is -1, which means, make all possible substitutions.
 |-
-|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Boolean value indicating the kind of comparison to use when evaluating substrings.
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. Boolean value indicating the kind of comparison to use when evaluating substrings.
 |}
 
 <h2>Return Value</h2>
@@ -49,13 +49,13 @@ The Return value of the '''Replace''' function is a string, with substitutions m
 
 <h2>Example</h2>
 ```fb
-#include "mff/UString.bi"
+   #include "mff/UString.bi"
 
-Dim strFull As String = "My name is Adam"
+   Dim strFull As String = "My name is Adam"
 
-Print Replace(strFull, "Adam", "Victor")
+   Print Replace(strFull, "Adam", "Victor")
 
-Sleep
+   Sleep
 
 ```
 <h2>See also</h2>

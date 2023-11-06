@@ -14,7 +14,7 @@ Declare Function GetText(ByRef iKey As WString, ByVal MatchCase As Boolean = Fal
 |<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[Dictionary]]

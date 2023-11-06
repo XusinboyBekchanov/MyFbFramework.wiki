@@ -1,6 +1,5 @@
 <h2>SaveToFile Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,14 +10,15 @@ Function SaveToFile(ByRef FileName As WString, ByRef wData As WString, ByRef Fil
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>wData</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>wData</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>FileEncoding</code>||[[FileEncodings]]||
+|<code>FileEncoding</code>||[[FileEncodings]]||Optional. 
 |-
-|<code>NewLineType</code>||[[NewLineTypes]]||
+|<code>NewLineType</code>||[[NewLineTypes]]||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+

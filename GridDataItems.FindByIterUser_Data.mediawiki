@@ -14,7 +14,7 @@ Declare Function FindByIterUser_Data(User_Data As Any Ptr) As PGridDataItem
 |<code>User_Data</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[PGridDataItem]]
 <h2>See also</h2>
 * [[GridDataItems]]

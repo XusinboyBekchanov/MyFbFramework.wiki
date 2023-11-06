@@ -1,6 +1,5 @@
 <h2>EventEntryInputBoxFunc Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function EventEntryInputBoxFunc cdecl( Gwindow As GtkWidget Ptr, gEvent As GdkEv
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Gwindow</code>||[[GtkWidget]]||
+|<code>Gwindow</code>||[[GtkWidget]]||Required. 
 |-
-|<code>gEvent</code>||[[GdkEvent]]||
+|<code>gEvent</code>||[[GdkEvent]]||Required. 
 |-
-|<code>data_</code>||[[gpointer]]||
+|<code>data_</code>||[[gpointer]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[gboolean Export]]
+

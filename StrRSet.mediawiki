@@ -1,6 +1,5 @@
 <h2>StrRSet Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function StrRSet(ByRef MainStr As Const WString, ByVal StringLength As Long, ByR
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>MainStr</code>||[[Const WString]]||
+|<code>MainStr</code>||[[Const WString]]||Required. 
 |-
-|<code>StringLength</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|<code>StringLength</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Required. 
 |-
-|<code>PadCharacter</code>||[[Const WString]]||
+|<code>PadCharacter</code>||[[Const WString]]||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[UString]]
+

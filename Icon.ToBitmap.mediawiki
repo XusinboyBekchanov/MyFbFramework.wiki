@@ -12,7 +12,7 @@ Declare Function ToBitmap() As HBITMAP
 |'''Part'''||'''Type'''||'''Description'''
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[HBITMAP]]
 <h2>See also</h2>
 * [[Icon]]

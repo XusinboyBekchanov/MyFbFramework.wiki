@@ -20,7 +20,7 @@ Declare Function Add(Value As Control Ptr, ByRef Caption As WString = "", ImageI
 |<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[ReBarBand]]
 <h2>See also</h2>
 * [[ReBarBandCollection]]

@@ -1,6 +1,5 @@
 <h2>ErrDescription Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function ErrDescription(Code As Integer) ByRef As WString
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Code</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Code</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+

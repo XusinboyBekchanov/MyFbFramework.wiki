@@ -14,7 +14,7 @@ Declare Function IndexOf(value As PMenuItem) As Integer
 |<code>value</code>||[[PMenuItem]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[MenuItem]]

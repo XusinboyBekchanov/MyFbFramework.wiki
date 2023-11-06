@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[Cursors]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -13,9 +12,9 @@ Namespace: [[Cursors]]
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>0</code>||[[]]||
+|<code>0</code>||[[]]||Required. 
 |-
-|<code>IDC_CROSS</code>||[[]]||
+|<code>IDC_CROSS</code>||[[]]||Required. 
 |}
 <h2>See also</h2>
 * [[My.Sys]]

@@ -1,6 +1,5 @@
 <h2>ControlFreeWnd Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,5 +10,5 @@ Sub ControlFreeWnd Alias "ControlFreeWnd"(Ctrl As My.Sys.Forms.Control Ptr) Expo
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Ctrl</code>||[[Control]]||
+|<code>Ctrl</code>||[[Control]]||Required. 
 |}

@@ -14,7 +14,7 @@ Declare Function Add(ByRef wText As WString) As StatusPanel Ptr
 |<code>wText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[StatusPanel]]
 <h2>See also</h2>
 * [[StatusBar]]

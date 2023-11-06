@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Registry]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -13,14 +12,15 @@ Function ReadRegistry(ByVal Group As HKEY, ByVal Section As LPCWSTR, ByVal Key A
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Group</code>||[[HKEY]]||
+|<code>Group</code>||[[HKEY]]||Required. 
 |-
-|<code>Section</code>||[[LPCWSTR]]||
+|<code>Section</code>||[[LPCWSTR]]||Required. 
 |-
-|<code>Key</code>||[[LPCWSTR]]||
+|<code>Key</code>||[[LPCWSTR]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
 <h2>See also</h2>
 * [[My.Sys]]

@@ -14,7 +14,7 @@ Declare Function AddImage(ByRef Bitm As My.Sys.Drawing.BitmapType) As Boolean
 |<code>Bitm</code>||[[BitmapType]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[RichTextBox]]

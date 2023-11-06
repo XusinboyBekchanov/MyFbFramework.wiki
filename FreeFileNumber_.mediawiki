@@ -1,6 +1,5 @@
 <h2>FreeFileNumber_ Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function FreeFileNumber_(ByRef file As String, ByRef funcname As String, ByVal l
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>file</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>file</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>funcname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>funcname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>linenum</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>linenum</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+

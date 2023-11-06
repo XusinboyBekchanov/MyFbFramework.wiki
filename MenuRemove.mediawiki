@@ -1,6 +1,5 @@
 <h2>MenuRemove Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub MenuRemove Alias "MenuRemove"(ParentMenu As My.Sys.Forms.Menu Ptr, PMenuItem
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>ParentMenu</code>||[[Menu]]||
+|<code>ParentMenu</code>||[[Menu]]||Required. 
 |-
-|<code>PMenuItem</code>||[[MenuItem]]||
+|<code>PMenuItem</code>||[[MenuItem]]||Required. 
 |}

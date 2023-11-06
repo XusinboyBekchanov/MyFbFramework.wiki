@@ -1,6 +1,5 @@
 <h2>DeleteAllObjects Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -12,5 +11,6 @@ Function DeleteAllObjects Alias "DeleteAllObjects"() As Boolean Export
 |'''Part'''||'''Type'''||'''Description'''
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Boolean Export]]
+

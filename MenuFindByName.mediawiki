@@ -1,6 +1,5 @@
 <h2>MenuFindByName Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function MenuFindByName Alias "MenuFindByName"(PMenu As My.Sys.Forms.Menu Ptr, B
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>PMenu</code>||[[Menu]]||
+|<code>PMenu</code>||[[Menu]]||Required. 
 |-
-|<code>FName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>FName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.MenuItem Ptr Export]]
+

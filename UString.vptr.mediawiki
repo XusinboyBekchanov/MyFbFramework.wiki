@@ -6,7 +6,7 @@ Declare Function vptr As WString Ptr
 ```
 
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[UString]]

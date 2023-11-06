@@ -1,6 +1,5 @@
 <h2>BitmapTypeLoadFromResourceName Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function BitmapTypeLoadFromResourceName Alias "BitmapTypeLoadFromResourceName"(B
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Bitm</code>||[[BitmapType]]||
+|<code>Bitm</code>||[[BitmapType]]||Required. 
 |-
-|<code>ResName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>ResName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>ModuleHandle</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>ModuleHandle</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Boolean  __EXPORT__]]
+

@@ -1,6 +1,5 @@
 <h2>StringSubStringAll Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,16 +10,17 @@ Function StringSubStringAll(ByRef wszMainStr As WString, ByRef ParseStart As Con
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>wszMainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>wszMainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>ParseStart</code>||[[Const WString]]||
+|<code>ParseStart</code>||[[Const WString]]||Required. 
 |-
-|<code>ParseEnd</code>||[[Const WString]]||
+|<code>ParseEnd</code>||[[Const WString]]||Required. 
 |-
-|<code>Result</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>Result</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[WString Ptr, MatchCase As Boolean = True) As Long]]
+

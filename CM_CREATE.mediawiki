@@ -1,6 +1,5 @@
 <h2>CM_CREATE Define</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb

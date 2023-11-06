@@ -1,6 +1,5 @@
 <h2>BGRToRGBA Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function BGRToRGBA(FColor As UInteger) As UInteger
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>FColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>||
+|<code>FColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>
+

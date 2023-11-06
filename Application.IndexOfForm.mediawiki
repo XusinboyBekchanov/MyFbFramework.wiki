@@ -14,7 +14,7 @@ Declare Function IndexOfForm(Form As My.Sys.Forms.Form Ptr) As Integer
 |<code>Form</code>||[[Form]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Application]]

@@ -12,7 +12,7 @@ Declare Function IndexOfObject(FObj As Any Ptr) As Integer
 |<code>FObj</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[IntegerList]]

@@ -1,13 +1,12 @@
 <h2>StringParseCount Function</h2>
- ========================================================================================
- * Returns the count of delimited fields from a string expression.
- If wszMainStr is empty (a null string) or contains no delimiter character(s), the string
- is considered to contain exactly one sub-field. In this case, AfxStrParseCount returns the value 0.
- Delimiter contains a string (one or more characters) that must be fully matched.
- Delimiters are case-sensitive.
- Example: StringParseCount("one,two,three", ",")   -> 3
- ========================================================================================
-
+========================================================================================
+* Returns the count of delimited fields from a string expression.
+If wszMainStr is empty (a null string) or contains no delimiter character(s), the string
+is considered to contain exactly one sub-field. In this case, AfxStrParseCount returns the value 0.
+Delimiter contains a string (one or more characters) that must be fully matched.
+Delimiters are case-sensitive.
+Example: StringParseCount("one,two,three", ",")   -> 3
+========================================================================================
 
 <h2>Syntax</h2>
 
@@ -19,12 +18,13 @@ Function StringParseCount(ByRef MainStr As WString, ByRef Delimiter As Const WSt
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>MainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>MainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>Delimiter</code>||[[Const WString]]||
+|<code>Delimiter</code>||[[Const WString]]||Optional. 
 |-
-|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+

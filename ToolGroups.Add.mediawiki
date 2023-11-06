@@ -16,7 +16,7 @@ Declare Function Add(ByRef Caption As WString, ByRef Key As WString = "") As Too
 |<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[ToolGroup]]
 <h2>See also</h2>
 * [[ToolGroups]]

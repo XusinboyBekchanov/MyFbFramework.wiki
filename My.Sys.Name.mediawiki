@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -10,7 +9,8 @@ Function Name As String
 ```
 
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
 <h2>See also</h2>
 * [[My.Sys]]

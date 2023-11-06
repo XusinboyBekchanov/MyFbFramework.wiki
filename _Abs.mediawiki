@@ -1,6 +1,5 @@
 <h2>_Abs Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function _Abs(Value As Boolean) As Integer
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Value</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>Value</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+

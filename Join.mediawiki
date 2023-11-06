@@ -1,6 +1,5 @@
 <h2>Join Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,14 +10,15 @@ Function Join(Subject() As String, ByRef Delimiter As Const WString, iStart As I
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>Subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>Delimiter</code>||[[Const WString]]||
+|<code>Delimiter</code>||[[Const WString]]||Required. 
 |-
-|<code>iStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>iStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |-
-|<code>iStep</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>iStep</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[String, ByRef Delimiter As Const WString, iStart As Integer = 0, iStep As Integer = 1) As String]]
+

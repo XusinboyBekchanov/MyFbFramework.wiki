@@ -1,6 +1,5 @@
 <h2>StartsWith Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function StartsWith(ByRef a As Const WString, ByRef b As Const WString, Start As
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>a</code>||[[Const WString]]||
+|<code>a</code>||[[Const WString]]||Required. 
 |-
-|<code>b</code>||[[Const WString]]||
+|<code>b</code>||[[Const WString]]||Required. 
 |-
-|<code>Start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+

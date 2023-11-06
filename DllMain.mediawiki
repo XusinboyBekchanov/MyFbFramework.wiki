@@ -1,6 +1,5 @@
 <h2>DllMain Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function DllMain(hinstDLL As HINSTANCE, fdwReason As DWORD, lpvReserved As LPVOI
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>hinstDLL</code>||[[HINSTANCE]]||
+|<code>hinstDLL</code>||[[HINSTANCE]]||Required. 
 |-
-|<code>fdwReason</code>||[[DWORD]]||
+|<code>fdwReason</code>||[[DWORD]]||Required. 
 |-
-|<code>lpvReserved</code>||[[LPVOID]]||
+|<code>lpvReserved</code>||[[LPVOID]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+

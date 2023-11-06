@@ -8,7 +8,7 @@ Declare Function Index As Integer
 ```
 
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ComboBoxItem]]

@@ -1,6 +1,5 @@
 <h2>GetErrorString Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function GetErrorString(ByVal Code As UInteger, ByVal MaxLen  As UShort = 1024, 
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Code</code>||<a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>||
+|<code>Code</code>||<a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>||Required. 
 |-
-|<code>MaxLen</code>||<a href="https://www.freebasic.net/wiki/KeyPgUShort">UShort</a>||
+|<code>MaxLen</code>||<a href="https://www.freebasic.net/wiki/KeyPgUShort">UShort</a>||Optional. 
 |-
-|<code>WithCode</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>WithCode</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[UString]]
+

@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[ClassContainer]]
-
 <h2>Syntax</h2>
 
 ```fb

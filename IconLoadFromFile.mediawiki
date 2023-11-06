@@ -1,6 +1,5 @@
 <h2>IconLoadFromFile Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,11 +10,11 @@ Sub IconLoadFromFile Alias "IconLoadFromFile"(Ico As My.Sys.Drawing.Icon Ptr, By
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Ico</code>||[[Icon]]||
+|<code>Ico</code>||[[Icon]]||Required. 
 |-
-|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>cx</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>cx</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |-
-|<code>cy</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>cy</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}

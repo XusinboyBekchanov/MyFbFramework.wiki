@@ -14,7 +14,7 @@ Declare Function IndexOf(Value As ReBarBand Ptr) As Integer
 |<code>Value</code>||[[ReBarBand]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ReBarBandCollection]]

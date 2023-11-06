@@ -1,6 +1,5 @@
 <h2>BitmapTypeLoadFromFile Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,14 +10,15 @@ Function BitmapTypeLoadFromFile Alias "BitmapTypeLoadFromFile"(Bitm As My.Sys.Dr
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Bitm</code>||[[BitmapType]]||
+|<code>Bitm</code>||[[BitmapType]]||Required. 
 |-
-|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>cxDesired</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>cxDesired</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |-
-|<code>cyDesired</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>cyDesired</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Boolean __EXPORT__]]
+

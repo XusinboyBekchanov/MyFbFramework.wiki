@@ -16,7 +16,7 @@ Declare Function ContainsKey(ByRef iKey As WString, iObject As Any Ptr = 0, ByVa
 |<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Dictionary]]

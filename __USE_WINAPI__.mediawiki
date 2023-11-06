@@ -1,6 +1,5 @@
 <h2>__USE_WINAPI__ Define</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb

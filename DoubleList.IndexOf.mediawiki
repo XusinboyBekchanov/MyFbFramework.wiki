@@ -12,7 +12,7 @@ Declare Function IndexOf(FItem As Double) As Integer
 |<code>FItem</code>||<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[DoubleList]]

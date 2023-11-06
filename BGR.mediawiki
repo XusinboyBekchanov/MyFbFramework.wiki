@@ -1,6 +1,5 @@
 <h2>BGR Define</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,9 +10,9 @@
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>r</code>||[[]]||
+|<code>r</code>||[[]]||Required. 
 |-
-|<code>g</code>||[[]]||
+|<code>g</code>||[[]]||Required. 
 |-
-|<code>b</code>||[[]]||
+|<code>b</code>||[[]]||Required. 
 |}

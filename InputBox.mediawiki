@@ -1,6 +1,5 @@
 <h2>InputBox Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,18 +10,19 @@ Function InputBox(ByRef sCaption As WString  = "" , ByRef sMessageText As WStrin
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>sCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |-
-|<code>sMessageText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sMessageText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |-
-|<code>sDefaultText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sDefaultText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |-
-|<code>iFlag</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|<code>iFlag</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Optional. 
 |-
-|<code>iFlag2</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|<code>iFlag2</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Optional. 
 |-
-|<code>hParentWin</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>hParentWin</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[UString __EXPORT__]]
+

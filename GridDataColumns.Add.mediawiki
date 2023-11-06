@@ -30,7 +30,7 @@ Declare Function Add(ByRef FCaption As WString = "", FImageIndex As Integer = -1
 |<code>tSortOrder</code>||[[SortStyle]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[GridDataColumn]]
 <h2>See also</h2>
 * [[GridDataColumns]]

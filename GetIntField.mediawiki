@@ -1,6 +1,5 @@
 <h2>GetIntField Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,14 +10,15 @@ Function GetIntField(obj As jobject, className As String, fieldName As String, t
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>obj</code>||[[jobject]]||
+|<code>obj</code>||[[jobject]]||Required. 
 |-
-|<code>className</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>className</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>fieldName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>fieldName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>typeName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>typeName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+

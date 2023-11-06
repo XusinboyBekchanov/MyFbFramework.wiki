@@ -1,6 +1,5 @@
 <h2>ApplicationMainForm Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function ApplicationMainForm Alias "ApplicationMainForm" (App As My.Application 
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>App</code>||[[Application]]||
+|<code>App</code>||[[Application]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.Control Ptr __EXPORT__]]
+

@@ -22,7 +22,7 @@ Declare Function newFont(fName As String="times new Roman", fSize As Long=12,ibo
 |<code>iitalic</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[HFONT]]
 <h2>See also</h2>
 * [[Printer]]

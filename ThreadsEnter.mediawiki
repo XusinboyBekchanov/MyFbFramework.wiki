@@ -1,6 +1,5 @@
 <h2>ThreadsEnter Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb

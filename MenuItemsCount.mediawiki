@@ -1,6 +1,5 @@
 <h2>MenuItemsCount Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function MenuItemsCount Alias "MenuItemsCount" (PMenu As My.Sys.Forms.Menu Ptr) 
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>PMenu</code>||[[Menu]]||
+|<code>PMenu</code>||[[Menu]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Integer Export]]
+

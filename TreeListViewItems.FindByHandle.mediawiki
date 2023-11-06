@@ -14,7 +14,7 @@ Declare Function FindByHandle(Value As LPARAM) As PTreeListViewItem
 |<code>Value</code>||[[LPARAM]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[PTreeListViewItem]]
 <h2>See also</h2>
 * [[TreeListViewItems]]

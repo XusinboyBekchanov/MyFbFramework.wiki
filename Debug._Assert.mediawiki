@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[Debug]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -13,17 +12,17 @@ Sub _Assert(ByRef sFile As WString, iLine As Integer, ByRef sFunction As WString
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>sFile</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sFile</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>iLine</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>iLine</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>sFunction</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sFunction</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>sExpression</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sExpression</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>expression</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>expression</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Required. 
 |-
-|<code>iType</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>iType</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 <h2>See also</h2>
 * [[My.Sys]]

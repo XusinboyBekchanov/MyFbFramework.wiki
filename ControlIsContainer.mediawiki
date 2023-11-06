@@ -1,6 +1,5 @@
 <h2>ControlIsContainer Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function ControlIsContainer Alias "ControlIsContainer"(Ctrl As My.Sys.Forms.Cont
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Ctrl</code>||[[Control]]||
+|<code>Ctrl</code>||[[Control]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Boolean Export]]
+

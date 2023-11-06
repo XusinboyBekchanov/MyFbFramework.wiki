@@ -14,7 +14,7 @@ Declare Function FindControl Overload(ControlHandle As HWND) As My.Sys.Forms.Con
 |<code>ControlHandle</code>||[[HWND]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[Control]]
 <h2>See also</h2>
 * [[Application]]

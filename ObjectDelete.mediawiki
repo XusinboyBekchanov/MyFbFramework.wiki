@@ -1,6 +1,5 @@
 <h2>ObjectDelete Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function ObjectDelete Alias "ObjectDelete"(Obj As Any Ptr) As Boolean Export
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Boolean Export]]
+

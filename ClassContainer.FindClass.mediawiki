@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[ClassContainer]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -13,10 +12,11 @@ Function FindClass(ByRef ClassName As WString) As Integer
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>ClassName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>ClassName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+
 <h2>See also</h2>
 * [[My.Sys]]

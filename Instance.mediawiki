@@ -1,6 +1,5 @@
 <h2>Instance Define</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,5 +10,5 @@
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>NULL</code>||[[]]||
+|<code>NULL</code>||[[]]||Required. 
 |}

@@ -1,6 +1,5 @@
 <h2>EventbuttonInputBoxSub Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub EventbuttonInputBoxSub cdecl(Gwindow As GtkWidget Ptr,  data_ As gpointer) E
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Gwindow</code>||[[GtkWidget]]||
+|<code>Gwindow</code>||[[GtkWidget]]||Required. 
 |-
-|<code>data_</code>||[[gpointer]]||
+|<code>data_</code>||[[gpointer]]||Required. 
 |}

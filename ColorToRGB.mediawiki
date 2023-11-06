@@ -1,6 +1,5 @@
 <h2>ColorToRGB Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,8 +10,9 @@ Function ColorToRGB(FColor As Integer) As Integer
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>FColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>FColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+

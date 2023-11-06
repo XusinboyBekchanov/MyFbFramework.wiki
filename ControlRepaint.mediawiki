@@ -1,6 +1,5 @@
 <h2>ControlRepaint Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,5 +10,5 @@ Sub ControlRepaint Alias "ControlRepaint" (Ctrl As My.Sys.Forms.Control Ptr) Exp
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Ctrl</code>||[[Control]]||
+|<code>Ctrl</code>||[[Control]]||Required. 
 |}

@@ -6,7 +6,7 @@ Declare Function TrimEnd As UString
 ```
 
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[UString]]
 <h2>See also</h2>
 * [[UString]]

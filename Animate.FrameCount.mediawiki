@@ -8,7 +8,7 @@ Declare Function FrameCount As Long
 ```
 
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[Animate]]

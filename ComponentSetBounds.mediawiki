@@ -1,6 +1,5 @@
 <h2>ComponentSetBounds Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,13 +10,13 @@ Sub ComponentSetBounds Alias "ComponentSetBounds"(Cpnt As My.Sys.ComponentModel.
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Cpnt</code>||[[Component]]||
+|<code>Cpnt</code>||[[Component]]||Required. 
 |-
-|<code>ALeft</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>ALeft</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>ATop</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>ATop</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>AWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>AWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>AHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>AHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}

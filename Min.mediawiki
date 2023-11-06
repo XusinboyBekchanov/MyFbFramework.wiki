@@ -1,6 +1,5 @@
 <h2>Min Define</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>a</code>||[[]]||
+|<code>a</code>||[[]]||Required. 
 |-
-|<code>b</code>||[[]]||
+|<code>b</code>||[[]]||Required. 
 |}

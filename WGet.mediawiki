@@ -39,7 +39,6 @@ Sleep
 - [[iGet function]]
 - [[ZGet function]]'
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -50,8 +49,9 @@ Function WGet(ByRef subject As WString Ptr) ByRef As WString
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+

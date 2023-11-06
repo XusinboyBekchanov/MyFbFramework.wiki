@@ -28,7 +28,7 @@ Declare Function Add(ByRef FCaption As WString = "", FImageIndex As Integer = -1
 |<code>ColorText</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[GridRow]]
 <h2>See also</h2>
 * [[GridRows]]

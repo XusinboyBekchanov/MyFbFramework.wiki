@@ -1,6 +1,5 @@
 <h2>mffEditText_onTextChanged Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub mffEditText_onTextChanged Alias AddToPackage(Package, mffEditText_onTextChan
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Package</code>||[[]]||
+|<code>Package</code>||[[]]||Required. 
 |-
-|<code>mffEditText_onTextChanged</code>||[[]]||
+|<code>mffEditText_onTextChanged</code>||[[]]||Required. 
 |}

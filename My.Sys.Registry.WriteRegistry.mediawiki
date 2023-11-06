@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Registry]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -13,15 +12,15 @@ Sub WriteRegistry(ByVal Group As HKEY, ByVal Section As LPCWSTR, ByVal Key As LP
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Group</code>||[[HKEY]]||
+|<code>Group</code>||[[HKEY]]||Required. 
 |-
-|<code>Section</code>||[[LPCWSTR]]||
+|<code>Section</code>||[[LPCWSTR]]||Required. 
 |-
-|<code>Key</code>||[[LPCWSTR]]||
+|<code>Key</code>||[[LPCWSTR]]||Required. 
 |-
-|<code>ValType</code>||[[InTypes]]||
+|<code>ValType</code>||[[InTypes]]||Required. 
 |-
-|<code>value</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>value</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |}
 <h2>See also</h2>
 * [[My.Sys]]

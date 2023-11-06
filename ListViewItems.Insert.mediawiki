@@ -22,7 +22,7 @@ Declare Function Insert(Index As Integer, ByRef FCaption As WString = "", FImage
 |<code>Indent</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[ListViewItem]]
 <h2>See also</h2>
 * [[ListViewItems]]

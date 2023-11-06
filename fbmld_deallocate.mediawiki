@@ -1,6 +1,5 @@
 <h2>fbmld_deallocate Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,13 +10,13 @@ Sub fbmld_deallocate(ByVal pt As Any Ptr, ByRef file As String, ByRef funcname A
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>pt</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>pt</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Required. 
 |-
-|<code>file</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>file</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>funcname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>funcname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>linenum</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>linenum</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>varname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>varname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |}

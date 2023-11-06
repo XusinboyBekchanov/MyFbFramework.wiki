@@ -1,6 +1,5 @@
 <h2>ShiftColor Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,12 +10,13 @@ Function ShiftColor(ByVal clrFirst As Long, ByVal clrSecond As Long, ByVal lAlph
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>clrFirst</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|<code>clrFirst</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Required. 
 |-
-|<code>clrSecond</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|<code>clrSecond</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Required. 
 |-
-|<code>lAlpha</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|<code>lAlpha</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+

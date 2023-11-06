@@ -22,7 +22,7 @@ Declare Function AddSection(ByRef FCaption As WString = "", FImageIndex As Integ
 |<code>bResizable</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[HeaderSection]]
 <h2>See also</h2>
 * [[Header]]

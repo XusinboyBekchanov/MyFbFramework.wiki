@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[Debug]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -13,15 +12,15 @@ Sub Print Overload(ByRef Msg As UString, bWriteLog As Boolean = False, bPrintMsg
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Msg</code>||[[UString]]||
+|<code>Msg</code>||[[UString]]||Required. 
 |-
-|<code>bWriteLog</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>bWriteLog</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |-
-|<code>bPrintMsg</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>bPrintMsg</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |-
-|<code>bShowMsg</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>bShowMsg</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |-
-|<code>bPrintToDebugWindow</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|<code>bPrintToDebugWindow</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}
 <h2>See also</h2>
 * [[My.Sys]]

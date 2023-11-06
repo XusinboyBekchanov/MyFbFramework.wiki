@@ -1,6 +1,5 @@
 <h2>FullTypeName Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function FullTypeName Alias "FullTypeName" (Obj As My.Sys.Object Ptr, ByVal base
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>||
+|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>||Required. 
 |-
-|<code>baseIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>baseIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[UString Export]]
+

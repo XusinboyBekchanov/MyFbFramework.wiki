@@ -1,6 +1,5 @@
 <h2>ReadProperty Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function ReadProperty Alias "ReadProperty" (Obj As My.Sys.Object Ptr, ByRef Prop
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>||
+|<code>Obj</code>||<a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>||Required. 
 |-
-|<code>PropertyName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>PropertyName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Any Ptr Export]]
+

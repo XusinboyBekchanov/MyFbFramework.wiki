@@ -14,7 +14,7 @@ Declare Function IndexOf(ByRef FItem As GridRow Ptr) As Integer
 |<code>FItem</code>||[[GridRow]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[GridRows]]

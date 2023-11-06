@@ -1,6 +1,5 @@
 <h2>CreateControl Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,22 +10,23 @@ Function CreateControl Alias "CreateControl" (ByRef ClassName As String, ByRef s
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>ClassName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>ClassName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>sName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>Text</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>Text</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>lLeft</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>lLeft</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>lTop</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>lTop</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>lWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>lWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>lHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>lHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |-
-|<code>Parent</code>||[[Control]]||
+|<code>Parent</code>||[[Control]]||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[Control Ptr Export]]
+

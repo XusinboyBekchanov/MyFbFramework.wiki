@@ -15,7 +15,7 @@ Declare Function ControlByName(CtrlName As String) As Control Ptr
 |<code>CtrlName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[Control]]
 <h2>See also</h2>
 * [[Control]]

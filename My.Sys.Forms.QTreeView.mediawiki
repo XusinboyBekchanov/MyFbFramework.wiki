@@ -2,7 +2,6 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
-
 <h2>Syntax</h2>
 
 ```fb
@@ -13,7 +12,7 @@ Namespace: [[My.Sys.Forms]]
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>__Ptr__</code>||[[]]||
+|<code>__Ptr__</code>||[[]]||Required. 
 |}
 <h2>See also</h2>
 * [[My.Sys]]

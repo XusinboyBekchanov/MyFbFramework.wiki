@@ -1,6 +1,5 @@
 <h2>ImageListAddFromFile Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,9 +10,9 @@ Sub ImageListAddFromFile Alias "ImageListAddFromFile"(imgList As My.Sys.Forms.Im
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>imgList</code>||[[ImageList]]||
+|<code>imgList</code>||[[ImageList]]||Required. 
 |-
-|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |}

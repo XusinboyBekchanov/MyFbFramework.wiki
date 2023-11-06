@@ -1,6 +1,5 @@
 <h2>ControlByIndex Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function ControlByIndex Alias "ControlByIndex"(Parent As My.Sys.Forms.Control Pt
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Parent</code>||[[Control]]||
+|<code>Parent</code>||[[Control]]||Required. 
 |-
-|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.Control Ptr Export]]
+

@@ -1,6 +1,5 @@
 <h2>PublicOrPrivate Define</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb

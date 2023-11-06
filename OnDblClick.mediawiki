@@ -1,6 +1,5 @@
 <h2>OnDblClick Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,5 +10,5 @@ Sub OnDblClick(Id As Integer) Export
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Id</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Id</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}

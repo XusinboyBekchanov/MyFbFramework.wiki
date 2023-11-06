@@ -20,7 +20,7 @@ Declare Function FullTypeName(ByVal baseIndex As Integer = 0) As UString
 |<code>baseIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[UString]]
 <h2>See also</h2>
 * [[My]]

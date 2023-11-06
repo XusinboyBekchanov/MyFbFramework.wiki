@@ -1,6 +1,5 @@
 <h2>ImageListClear Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,5 +10,5 @@ Sub ImageListClear Alias "ImageListClear" (imgList As My.Sys.Forms.ImageList Ptr
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>imgList</code>||[[ImageList]]||
+|<code>imgList</code>||[[ImageList]]||Required. 
 |}

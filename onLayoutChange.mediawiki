@@ -1,6 +1,5 @@
 <h2>onLayoutChange Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub onLayoutChange Alias AddToPackage(Package, mffActivity_onLayoutChange) (ByVa
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Package</code>||[[]]||
+|<code>Package</code>||[[]]||Required. 
 |-
-|<code>mffActivity_onLayoutChange</code>||[[]]||
+|<code>mffActivity_onLayoutChange</code>||[[]]||Required. 
 |}

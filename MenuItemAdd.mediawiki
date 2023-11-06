@@ -1,6 +1,5 @@
 <h2>MenuItemAdd Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,18 +10,19 @@ Function MenuItemAdd Alias "MenuItemAdd"(PMenuItem As My.Sys.Forms.MenuItem Ptr,
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>PMenuItem</code>||[[MenuItem]]||
+|<code>PMenuItem</code>||[[MenuItem]]||Required. 
 |-
-|<code>sCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>sImageKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>sImageKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>sKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>sKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Optional. 
 |-
-|<code>eClick</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|<code>eClick</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Optional. 
 |-
-|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.MenuItem Ptr Export]]
+

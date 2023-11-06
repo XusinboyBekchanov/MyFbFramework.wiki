@@ -1,6 +1,5 @@
 <h2>mffActivity_onCreate Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub mffActivity_onCreate Alias AddToPackage(Package, mffActivity_onCreate) (ByVa
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Package</code>||[[]]||
+|<code>Package</code>||[[]]||Required. 
 |-
-|<code>mffActivity_onCreate</code>||[[]]||
+|<code>mffActivity_onCreate</code>||[[]]||Required. 
 |}

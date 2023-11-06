@@ -1,6 +1,5 @@
 <h2>CallObjectMethod Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,14 +10,15 @@ Function CallObjectMethod(obj As jobject, className As String, methodName As Str
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>obj</code>||[[jobject]]||
+|<code>obj</code>||[[jobject]]||Required. 
 |-
-|<code>className</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>className</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>methodName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>methodName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |-
-|<code>typeName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|<code>typeName</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[jobject]]
+

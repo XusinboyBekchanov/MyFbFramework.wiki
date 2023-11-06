@@ -12,7 +12,7 @@ Declare Function GetURL() As UString
 |'''Part'''||'''Type'''||'''Description'''
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[UString]]
 <h2>See also</h2>
 * [[WebBrowser]]

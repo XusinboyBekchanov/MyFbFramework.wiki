@@ -1,6 +1,5 @@
 <h2>FreeFile_ Define</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,9 +10,9 @@
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>__FILE__</code>||[[]]||
+|<code>__FILE__</code>||[[]]||Required. 
 |-
-|<code>__FUNCTION__</code>||[[]]||
+|<code>__FUNCTION__</code>||[[]]||Required. 
 |-
-|<code>__LINE__</code>||[[]]||
+|<code>__LINE__</code>||[[]]||Required. 
 |}

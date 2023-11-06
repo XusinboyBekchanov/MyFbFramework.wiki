@@ -1,6 +1,5 @@
 <h2>WLet Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,7 +10,7 @@ Sub WLet(ByRef subject As WString Ptr, ByRef txt As WString)
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}

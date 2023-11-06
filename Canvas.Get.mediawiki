@@ -22,7 +22,7 @@ Declare Function Get(x As Double, y As Double, nWidth As Integer, nHeight As Int
 |<code>ImageSource</code>||[[BitmapType]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[Canvas]]

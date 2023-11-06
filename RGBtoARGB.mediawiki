@@ -1,6 +1,5 @@
 <h2>RGBtoARGB Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function RGBtoARGB(ByVal RGBColor As ULong, ByVal Opacity As Long) As ULong
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>RGBColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>||
+|<code>RGBColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>||Required. 
 |-
-|<code>Opacity</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|<code>Opacity</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>
+

@@ -1,6 +1,5 @@
 <h2>ToolBarButtonByIndex Function</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,10 +10,11 @@ Function ToolBarButtonByIndex Alias "ToolBarButtonByIndex" (tb As My.Sys.Forms.T
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>tb</code>||[[ToolBar]]||
+|<code>tb</code>||[[ToolBar]]||Required. 
 |-
-|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
 |}
 
-<h4>Returns</h4>
+<h2>Return Value</h2>
 [[My.Sys.Forms.ToolButton Ptr Export]]
+

@@ -14,7 +14,7 @@ Declare Function GetMask(Index As Integer) As My.Sys.Drawing.BitmapType
 |<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[BitmapType]]
 <h2>See also</h2>
 * [[ImageList]]

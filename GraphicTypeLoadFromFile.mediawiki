@@ -1,6 +1,5 @@
 <h2>GraphicTypeLoadFromFile Method</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb
@@ -11,11 +10,11 @@ Sub GraphicTypeLoadFromFile Alias "GraphicTypeLoadFromFile"(Graphic As My.Sys.Dr
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Graphic</code>||[[GraphicType]]||
+|<code>Graphic</code>||[[GraphicType]]||Required. 
 |-
-|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>File</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>cxDesired</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>cxDesired</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |-
-|<code>cyDesired</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>cyDesired</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}

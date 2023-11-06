@@ -1,6 +1,5 @@
 <h2>__EndOfClassBody__ Macro</h2>
 
-
 <h2>Syntax</h2>
 
 ```fb

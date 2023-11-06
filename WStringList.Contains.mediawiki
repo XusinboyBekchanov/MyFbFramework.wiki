@@ -22,7 +22,7 @@ Declare Function Contains(ByRef iValue As Const WString, ByVal bMatchCase As Boo
 |<code>ListItem</code>||[[WStringListItem]]||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[WStringList]]

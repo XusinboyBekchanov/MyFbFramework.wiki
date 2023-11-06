@@ -24,7 +24,7 @@ Declare Function Insert(Index As Integer, ByRef FText As WString = "", ByRef FKe
 |<code>FSelectedImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 [[PTreeNode]]
 <h2>See also</h2>
 * [[TreeNodeCollection]]

@@ -12,7 +12,7 @@ Declare Function Contains(FItem As Double) As Boolean
 |<code>FItem</code>||<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>||
 |}
 
-<h2>Returns</h2>
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[DoubleList]]
