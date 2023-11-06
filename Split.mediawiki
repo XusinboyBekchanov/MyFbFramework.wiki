@@ -13,7 +13,7 @@ Sub Split Overload(ByRef subject As WString, ByRef Delimiter As Const WString, R
 |-
 |<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. String expression containing substrings and delimiters. If expression is a zero-length string(""), Split returns an empty array, that is, an array with no elements and no data.
 |-
-|<code>Delimiter</code>||[[Const WString]]||Required. String character used to identify substring limits. If delimiter is a zero-length string, a single-element array containing the entire expression string is returned.
+|<code>Delimiter</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. String character used to identify substring limits. If delimiter is a zero-length string, a single-element array containing the entire expression string is returned.
 |-
 |<code>Result</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. Variable where the result is returned.
 |-

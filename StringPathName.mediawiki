@@ -33,7 +33,7 @@ Function StringPathName(ByRef wszFileSpec As WString, ByRef wszOption As Const W
 |-
 |<code>wszFileSpec</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>wszOption</code>||[[Const WString]]||Optional. 
+|<code>wszOption</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |}
 
 <h2>Return Value</h2>

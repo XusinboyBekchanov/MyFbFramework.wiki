@@ -20,7 +20,7 @@ Function StringParseCount(ByRef MainStr As WString, ByRef Delimiter As Const WSt
 |-
 |<code>MainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>Delimiter</code>||[[Const WString]]||Optional. 
+|<code>Delimiter</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |-
 |<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}

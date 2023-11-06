@@ -13,7 +13,7 @@ OnInsert As Sub(ByRef Sender As WStringList, Index As Integer, ByRef iValue As C
 |-
 |<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |-
-|<code>iValue</code>||[[Const WString]]||
+|<code>iValue</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
 |<code>FObj</code>||[[Any Ptr = 0]]||
 |}

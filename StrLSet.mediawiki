@@ -10,11 +10,11 @@ Function StrLSet(ByRef MainStr As Const WString, ByVal StringLength As Long, ByR
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>MainStr</code>||[[Const WString]]||Required. 
+|<code>MainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
 |<code>StringLength</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Required. 
 |-
-|<code>PadCharacter</code>||[[Const WString]]||Optional. 
+|<code>PadCharacter</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Optional. 
 |}
 
 <h2>Return Value</h2>

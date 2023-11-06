@@ -12,9 +12,9 @@ Function StringSubStringAll(ByRef wszMainStr As WString, ByRef ParseStart As Con
 |-
 |<code>wszMainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>ParseStart</code>||[[Const WString]]||Required. 
+|<code>ParseStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>ParseEnd</code>||[[Const WString]]||Required. 
+|<code>ParseEnd</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
 |<code>Result</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
@@ -22,5 +22,5 @@ Function StringSubStringAll(ByRef wszMainStr As WString, ByRef ParseStart As Con
 |}
 
 <h2>Return Value</h2>
-[[WString Ptr, MatchCase As Boolean = True) As Long]]
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 

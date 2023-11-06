@@ -1,20 +1,27 @@
 <h2>WGet Function</h2>
 Dereferences a WString pointer to <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>.
 
-## Syntax
+<h2>Syntax</h2>
 
-Private Function ***WGet***(ByRef subject As WString Ptr) ByRef As WString
+```fb
+Function WGet(ByRef subject As WString Ptr) ByRef As WString
+```
 
-The **WGet** function syntax has these named arguments:
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
+|}
 
-|Part|Description|
-|:-----|:-----|
-|subject|Required. WString Pointer to dereference. If the value is NULL, zero-length string ("") is returned.|
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 
-## Example
+Parameters
+subject|Required. WString Pointer to dereference. If the value is NULL, zero-length string ("") is returned.
+WString Pointer to dereference. If the value is NULL, zero-length string ("") is returned.
 
-This example shows how to use the **WGet** function.
-
+<h2>Example</h2>
 ```fb
 #include "mff/UString.bi"
 
@@ -33,25 +40,6 @@ Delete p
 Sleep
 
 ```
-
-## See also
-
-- [[iGet function]]
-- [[ZGet function]]'
-
-<h2>Syntax</h2>
-
-```fb
-Function WGet(ByRef subject As WString Ptr) ByRef As WString
-```
-
-<h2>Parameters</h2>
-{|
-|'''Part'''||'''Type'''||'''Description'''
-|-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
-|}
-
-<h2>Return Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
-
+<h2>See also</h2>
+* [[iGet]]
+* [[ZGet]]

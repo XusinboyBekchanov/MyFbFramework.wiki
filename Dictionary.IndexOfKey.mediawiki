@@ -9,7 +9,7 @@ Declare Function IndexOfKey(ByRef iKey As Const WString, iObject As Any Ptr = 0,
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>iKey</code>||[[Const WString]]||
+|<code>iKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
 |<code>iObject</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
 |-

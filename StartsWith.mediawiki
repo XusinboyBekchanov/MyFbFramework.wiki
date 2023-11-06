@@ -10,9 +10,9 @@ Function StartsWith(ByRef a As Const WString, ByRef b As Const WString, Start As
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>a</code>||[[Const WString]]||Required. 
+|<code>a</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>b</code>||[[Const WString]]||Required. 
+|<code>b</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
 |<code>Start</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}

@@ -13,7 +13,7 @@ Declare Function SubString(ByVal start As Integer, ByVal n As Integer, ByRef exp
 |-
 |<code>n</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |-
-|<code>expression</code>||[[Const String]]||
+|<code>expression</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
 |}
 
 <h2>Return Value</h2>

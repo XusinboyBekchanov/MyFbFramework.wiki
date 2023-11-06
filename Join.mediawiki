@@ -1,4 +1,5 @@
 <h2>Join Function</h2>
+Returns a string created by joining a number of substrings contained in an array.
 
 <h2>Syntax</h2>
 
@@ -10,15 +11,17 @@ Function Join(Subject() As String, ByRef Delimiter As Const WString, iStart As I
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
+|<code>Subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. One-dimensional array containing substrings to be joined.
 |-
-|<code>Delimiter</code>||[[Const WString]]||Required. 
+|<code>Delimiter</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. String character used to separate the substrings in the returned string.If delimiter is a zero-length string (""), all items in the list are concatenated with no delimiters.
 |-
-|<code>iStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
+|<code>iStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. Set from what position to install the separator
 |-
-|<code>iStep</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
+|<code>iStep</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. Determines with what step to combine
 |}
 
 <h2>Return Value</h2>
-[[String, ByRef Delimiter As Const WString, iStart As Integer = 0, iStep As Integer = 1) As String]]
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
 
+<h2>See also</h2>
+* [[Split]]

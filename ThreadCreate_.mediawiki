@@ -18,5 +18,5 @@ Function ThreadCreate_(ByVal ProcPtr_ As Sub ( ByVal userdata As Any Ptr ), ByVa
 |}
 
 <h2>Return Value</h2>
-[[Any Ptr = 0, ByVal stack_size As Integer = 0) As Any]]
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 

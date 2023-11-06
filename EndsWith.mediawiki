@@ -10,9 +10,9 @@ Function EndsWith(ByRef a As Const WString, ByRef b As Const WString) As Boolean
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>a</code>||[[Const WString]]||Required. 
+|<code>a</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>b</code>||[[Const WString]]||Required. 
+|<code>b</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}
 
 <h2>Return Value</h2>

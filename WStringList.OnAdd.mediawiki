@@ -11,7 +11,7 @@ OnAdd As Sub(ByRef Sender As WStringList, iValue As Const WString, FObj As Any P
 |-
 |<code>Sender</code>||[[WStringList]]||The object which received the signal
 |-
-|<code>iValue</code>||[[Const WString]]||
+|<code>iValue</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
 |<code>FObj</code>||[[Any Ptr = 0]]||
 |}

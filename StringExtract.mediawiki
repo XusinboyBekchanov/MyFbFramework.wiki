@@ -12,9 +12,9 @@ Function StringExtract(ByRef wszMainStr As WString, ByRef wszDelim1 As Const WSt
 |-
 |<code>wszMainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>wszDelim1</code>||[[Const WString]]||Required. 
+|<code>wszDelim1</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>wszDelim2</code>||[[Const WString]]||Required. 
+|<code>wszDelim2</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
 |<code>nStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Optional. 
 |-

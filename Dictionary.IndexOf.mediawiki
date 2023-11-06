@@ -9,7 +9,7 @@ Declare Function IndexOf(ByRef wText As Const WString, ByVal MatchCase As Boolea
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>wText</code>||[[Const WString]]||
+|<code>wText</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
 |<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |-

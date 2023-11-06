@@ -9,7 +9,7 @@ Declare Function Contains(ByRef iValue As Const WString, ByVal bMatchCase As Boo
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>iValue</code>||[[Const WString]]||
+|<code>iValue</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
 |<code>bMatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |-
