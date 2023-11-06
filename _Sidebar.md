@@ -1,77 +1,77 @@
 <ul>
-  <li>[[Table of Contents|Home]]</li>
+  <li><a href="Home">Table of Contents</a></li>
   <li>Controls and objects
   <ul>
   <li>Controls
     <ul>
-      <li>[[Animate]]</li>
-      <li>[[Chart]]</li>
-      <li>[[CheckBox]]</li>
-      <li>[[CheckedListBox]]</li>
-      <li>[[ComboBoxEdit]]</li>
-      <li>[[ComboBoxEx]]</li>
-      <li>[[CommandButton]]</li>
-      <li>[[DateTimePicker]]</li>
-      <li>[[Grid]]</li>
-      <li>[[Header]]</li>
-      <li>[[HotKey]]</li>
-      <li>[[HScrollBar]]</li>
-      <li>[[ImageBox]]</li>
-      <li>[[IPAddress]]</li>
-      <li>[[Label]]</li>
-      <li>[[LinkLabel]]</li>
-      <li>[[ListControl]]</li>
-      <li>[[ListView]]</li>
-      <li>[[MonthCalendar]]</li>
-      <li>[[PageScroller]]</li>
-      <li>[[ProgressBar]]</li>
-      <li>[[RadioButton]]</li>
-      <li>[[ReBar]]</li>
-      <li>[[RichTextBox]]</li>
-      <li>[[ScrollBarControl]]</li>
-      <li>[[Splitter]]</li>
-      <li>[[StatusBar]]</li>
-      <li>[[TextBox]]</li>
-      <li>[[ToolBar]]</li>
-      <li>[[ToolPalette]]</li>
-      <li>[[TrackBar]]</li>
-      <li>[[TreeListView]]</li>
-      <li>[[TreeView]]</li>
-      <li>[[UpDown]]</li>
-      <li>[[VScrollBar]]</li>
-      <li>[[WebBrowser]]</li>
+      <li><a href="Animate">Animate</a></li>
+      <li><a href="Chart">Chart</a></li>
+      <li><a href="CheckBox">CheckBox</a></li>
+      <li><a href="CheckedListBox">CheckedListBox</a></li>
+      <li><a href="ComboBoxEdit">ComboBoxEdit</a></li>
+      <li><a href="ComboBoxEx">ComboBoxEx</a></li>
+      <li><a href="CommandButton">CommandButton</a></li>
+      <li><a href="DateTimePicker">DateTimePicker</a></li>
+      <li><a href="Grid">Grid</a></li>
+      <li><a href="Header">Header</a></li>
+      <li><a href="HotKey">HotKey</a></li>
+      <li><a href="HScrollBar">HScrollBar</a></li>
+      <li><a href="ImageBox">ImageBox</a></li>
+      <li><a href="IPAddress">IPAddress</a></li>
+      <li><a href="Label">Label</a></li>
+      <li><a href="LinkLabel">LinkLabel</a></li>
+      <li><a href="ListControl">ListControl</a></li>
+      <li><a href="ListView">ListView</a></li>
+      <li><a href="MonthCalendar">MonthCalendar</a></li>
+      <li><a href="PageScroller">PageScroller</a></li>
+      <li><a href="ProgressBar">ProgressBar</a></li>
+      <li><a href="RadioButton">RadioButton</a></li>
+      <li><a href="ReBar">ReBar</a></li>
+      <li><a href="RichTextBox">RichTextBox</a></li>
+      <li><a href="ScrollBarControl">ScrollBarControl</a></li>
+      <li><a href="Splitter">Splitter</a></li>
+      <li><a href="StatusBar">StatusBar</a></li>
+      <li><a href="TextBox">TextBox</a></li>
+      <li><a href="ToolBar">ToolBar</a></li>
+      <li><a href="ToolPalette">ToolPalette</a></li>
+      <li><a href="TrackBar">TrackBar</a></li>
+      <li><a href="TreeListView">TreeListView</a></li>
+      <li><a href="TreeView">TreeView</a></li>
+      <li><a href="UpDown">UpDown</a></li>
+      <li><a href="VScrollBar">VScrollBar</a></li>
+      <li><a href="WebBrowser">WebBrowser</a></li>
     </ul>
 </li>
 <li>Containers
     <ul>
-      <li>[[Form]]</li>
-      <li>[[GroupBox]]</li>
-      <li>[[Panel]]</li>
-      <li>[[Picture]]</li>
-      <li>[[TabControl]]</li>
-      <li>[[TabPage]]</li>
-      <li>[[UserControl]]</li>
+      <li><a href="Form">Form</a></li>
+      <li><a href="GroupBox">GroupBox</a></li>
+      <li><a href="Panel">Panel</a></li>
+      <li><a href="Picture">Picture</a></li>
+      <li><a href="TabControl">TabControl</a></li>
+      <li><a href="TabPage">TabPage</a></li>
+      <li><a href="UserControl">UserControl</a></li>
     </ul>
 </li>
 <li>Components
     <ul>
-      <li>[[ImageList]]</li>
-      <li>[[MainMenu]]</li>
-      <li>[[PopUpMenu]]</li>
-      <li>[[Printer]]</li>
-      <li>[[TimerComponent]]</li>
+      <li><a href="ImageList">ImageList</a></li>
+      <li><a href="MainMenu">MainMenu</a></li>
+      <li><a href="PopUpMenu">PopUpMenu</a></li>
+      <li><a href="Printer">Printer</a></li>
+      <li><a href="TimerComponent">TimerComponent</a></li>
     </ul>
 </li>
 <li>Dialogs
     <ul>
-      <li>[[ColorDialog]]</li>
-      <li>[[FolderBrowserDialog]]</li>
-      <li>[[FontDialog]]</li>
-      <li>[[OpenFileDialog]]</li>
-      <li>[[PageSetupDialog]]</li>
-      <li>[[PrintDialog]]</li>
-      <li>[[PrintPreviewDialog]]</li>
-      <li>[[SaveFileDialog]]</li>
+      <li><a href="ColorDialog">ColorDialog</a></li>
+      <li><a href="FolderBrowserDialog">FolderBrowserDialog</a></li>
+      <li><a href="FontDialog">FontDialog</a></li>
+      <li><a href="OpenFileDialog">OpenFileDialog</a></li>
+      <li><a href="PageSetupDialog">PageSetupDialog</a></li>
+      <li><a href="PrintDialog">PrintDialog</a></li>
+      <li><a href="PrintPreviewDialog">PrintPreviewDialog</a></li>
+      <li><a href="SaveFileDialog">SaveFileDialog</a></li>
     </ul>
 </li>
 </ul>
@@ -80,48 +80,48 @@
     <ul>
       <li>Numeric functions
           <ul>
-          <li>[[_Abs]]</li>
-          <li>[[BGRToRGBA]]</li>
-          <li>[[ColorToRGB]]</li>
-          <li>[[GetRed]]</li>
-          <li>[[GetGreen]]</li>
-          <li>[[GetBlue]]</li>
-          <li>[[GetRedD]]</li>
-          <li>[[GetGreenD]]</li>
-          <li>[[GetBlueD]]</li>
-          <li>[[IsDarkColor]]</li>
-          <li>[[RGBAToBGR]]</li>
-          <li>[[RGBtoARGB]]</li>
-          <li>[[ShiftColor]]</li>
+          <li><a href="_Abs">"_Abs</a></li>
+          <li><a href="BGRToRGBA">BGRToRGBA</a></li>
+          <li><a href="ColorToRGB">ColorToRGB</a></li>
+          <li><a href="GetRed">GetRed</a></li>
+          <li><a href="GetGreen">GetGreen</a></li>
+          <li><a href="GetBlue">GetBlue</a></li>
+          <li><a href="GetRedD">GetRedD</a></li>
+          <li><a href="GetGreenD">GetGreenD</a></li>
+          <li><a href="GetBlueD">GetBlueD</a></li>
+          <li><a href="IsDarkColor">IsDarkColor</a></li>
+          <li><a href="RGBAToBGR">RGBAToBGR</a></li>
+          <li><a href="RGBtoARGB">RGBtoARGB</a></li>
+          <li><a href="ShiftColor">ShiftColor</a></li>
           </ul>
       </li>
       <li>String functions
           <ul>
-          <li>[[FromUtf8]]</li>
-          <li>[[EndsWith]]</li>
-          <li>[[InStrCount]]</li>
-          <li>[[InStrMatch]]</li>
-          <li>[[Join]]</li>
-          <li>[[Match]]</li>
-          <li>[[Replace]]</li>
-          <li>[[StartsWith]]</li>
-          <li>[[Split]]</li>
-          <li>[[StrLSet]]</li>
-          <li>[[StrRSet]]</li>
-          <li>[[ToUtf8]]</li>
+          <li><a href="FromUtf8">FromUtf8</a></li>
+          <li><a href="EndsWith">EndsWith</a></li>
+          <li><a href="InStrCount">InStrCount</a></li>
+          <li><a href="InStrMatch">InStrMatch</a></li>
+          <li><a href="Join">Join</a></li>
+          <li><a href="Match">Match</a></li>
+          <li><a href="Replace">Replace</a></li>
+          <li><a href="StartsWith">StartsWith</a></li>
+          <li><a href="Split">Split</a></li>
+          <li><a href="StrLSet">StrLSet</a></li>
+          <li><a href="StrRSet">StrRSet</a></li>
+          <li><a href="ToUtf8">ToUtf8</a></li>
           </ul>
       </li>
       <li>Pointer functions
           <ul>
-          <li>[[iGet]]</li>
-          <li>[[WAdd]]</li>
-          <li>[[WDeAllocate]]</li>
-          <li>[[WDeAllocateEx]]</li>
-          <li>[[WGet]]</li>
-          <li>[[WLet]]</li>
-          <li>[[WLetEx]]</li>
-          <li>[[WReAllocate]]</li>
-          <li>[[ZGet]]</li>
+          <li><a href="iGet">iGet</a></li>
+          <li><a href="WAdd">WAdd</a></li>
+          <li><a href="WDeAllocate">WDeAllocate</a></li>
+          <li><a href="WDeAllocateEx">WDeAllocateEx</a></li>
+          <li><a href="WGet">WGet</a></li>
+          <li><a href="WLet">WLet</a></li>
+          <li><a href="WLetEx">WLetEx</a></li>
+          <li><a href="WReAllocate">WReAllocate</a></li>
+          <li><a href="ZGet">ZGet</a></li>
           </ul>
       </li>
     </ul>
