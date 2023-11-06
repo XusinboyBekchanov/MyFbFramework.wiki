@@ -13,6 +13,6 @@ Declare Function Version() As Const String
 |}
 
 <h2>Return Value</h2>
-[[Const String]]
+<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
 <h2>See also</h2>
 * [[Application]]
