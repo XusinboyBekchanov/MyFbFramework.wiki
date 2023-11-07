@@ -80,7 +80,7 @@
     <ul>
       <li>Numeric functions
           <ul>
-          <li><a href="_Abs">"_Abs</a></li>
+          <li><a href="_Abs">_Abs</a></li>
           <li><a href="BGRToRGBA">BGRToRGBA</a></li>
           <li><a href="ColorToRGB">ColorToRGB</a></li>
           <li><a href="GetRed">GetRed</a></li>
