@@ -1,12 +1,14 @@
-<h2>Application.FileName Property</h2>
+<h2>Application.FileName Method</h2>
 
 <h2>Definition</h2>
 Namespace: [[My]]
 <h2>Syntax</h2>
 ```fb
-FileName ByRef As WString
+Declare Function FileName ByRef As WString
 ```
-<h2>Property Value</h2>
+
+
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[Application]]

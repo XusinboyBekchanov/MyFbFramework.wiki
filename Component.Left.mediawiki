@@ -1,5 +1,5 @@
 <h2>Component.Left Property</h2>
-Returns/sets the distance between the internal left edge of an object and the left edge of its container.
+Returns/sets the distance between the internal left edge of an object and the left edge of its container (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

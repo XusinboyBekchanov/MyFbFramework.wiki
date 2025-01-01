@@ -4,7 +4,7 @@
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-OnButtonClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ToolPalette,ByRef Button As ToolButton)
+OnButtonClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ToolPalette, ByRef Button As ToolButton)
 ```
 
 <h2>Parameters</h2>

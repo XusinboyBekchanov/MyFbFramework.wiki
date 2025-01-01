@@ -1,0 +1,8 @@
+<h2>WM_GETDPISCALEDSIZE Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define WM_GETDPISCALEDSIZE         &h02E4
+```
+

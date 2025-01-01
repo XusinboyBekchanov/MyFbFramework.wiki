@@ -2,9 +2,9 @@
 
 <h2>Syntax</h2>
 ```fb
-mess As WString
+mess As WString * 1024
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+[[WString * 1024]]
 <h2>See also</h2>
 * [[TInputBox]]

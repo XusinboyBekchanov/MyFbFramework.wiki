@@ -1,0 +1,12 @@
+<h2>PrintPreviewControl.Orientation Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Orientation As PrinterOrientation
+```
+<h2>Property Value</h2>
+[[PrinterOrientation]]
+<h2>See also</h2>
+* [[PrintPreviewControl]]

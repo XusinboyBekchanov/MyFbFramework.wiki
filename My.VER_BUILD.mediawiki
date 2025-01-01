@@ -1,0 +1,12 @@
+<h2>My.VER_BUILD Define</h2>
+
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+
+```fb
+#define VER_BUILD "0"
+```
+
+<h2>See also</h2>
+* [[My.Sys]]

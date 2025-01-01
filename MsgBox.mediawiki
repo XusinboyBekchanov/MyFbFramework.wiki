@@ -20,5 +20,5 @@ Function MsgBox Alias "MsgBox" (ByRef MsgStr As WString, ByRef Caption As WStrin
 |}
 
 <h2>Return Value</h2>
-[[MessageResult]]
+[[MessageResult __EXPORT__]]
 

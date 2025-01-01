@@ -4,7 +4,7 @@
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-Declare Function GetBody(ByVal flag As Long = 0) As String
+Declare Function GetBody(ByVal flag As Long = 0) As UString
 ```
 
 <h2>Parameters</h2>
@@ -15,6 +15,6 @@ Declare Function GetBody(ByVal flag As Long = 0) As String
 |}
 
 <h2>Return Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+[[UString]]
 <h2>See also</h2>
 * [[WebBrowser]]

@@ -1,0 +1,12 @@
+<h2>PaperSizeCollection.Item Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Item(Index As Integer) As PaperSize Ptr
+```
+<h2>Property Value</h2>
+[[PaperSize]]
+<h2>See also</h2>
+* [[PaperSizeCollection]]

@@ -1,10 +1,10 @@
-<h2>Printer.newFont Method</h2>
+<h2>Printer.NewFont Method</h2>
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
 <h2>Syntax</h2>
 ```fb
-Declare Function newFont(fName As String="times new Roman", fSize As Long=12,ibold As Long=False, iunderline As Long=False, iitalic As Long=False ) As HFONT
+Declare Function NewFont(fName As String = "times new Roman", fSize As Long = 12, ibold As Long = False, iunderline As Long = False, iitalic As Long = False ) As HFONT
 ```
 
 <h2>Parameters</h2>

@@ -1,5 +1,5 @@
 <h2>Control.OnLostFocus Event</h2>
-Occurs when the control loses focus (Windows, Linux).
+Occurs when the control loses focus (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

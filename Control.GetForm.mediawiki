@@ -1,5 +1,5 @@
 <h2>Control.GetForm Method</h2>
-Retrieves the form that the control is on (Windows, Linux).
+Retrieves the form that the control is on (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

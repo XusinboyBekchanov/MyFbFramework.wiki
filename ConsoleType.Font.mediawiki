@@ -1,0 +1,11 @@
+<h2>ConsoleType.Font Property</h2>
+Font Change the font name and size
+
+<h2>Syntax</h2>
+```fb
+Font(v As _CONSOLE_FONT_INFOEX)
+```
+<h2>Property Value</h2>
+[[]]
+<h2>See also</h2>
+* [[ConsoleType]]

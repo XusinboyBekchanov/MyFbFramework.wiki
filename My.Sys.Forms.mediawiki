@@ -71,6 +71,10 @@
 <td></td>
 </tr>
 <tr class="type">
+<td><a href="CompareParaType">CompareParaType</a></td>
+<td></td>
+</tr>
+<tr class="type">
 <td><a href="SizeConstraints">SizeConstraints</a></td>
 <td></td>
 </tr>
@@ -198,6 +202,34 @@
 </td>
 </tr>
 <tr class="type">
+<td><a href="HTTPRequest">HTTPRequest</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="HTTPResponce">HTTPResponce</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="HTTPConnection">HTTPConnection</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="HTTPServerRequest">HTTPServerRequest</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="HTTPServerResponce">HTTPServerResponce</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="CLIENT">CLIENT</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="HTTPServer">HTTPServer</a></td>
+<td></td>
+</tr>
+<tr class="type">
 <td><a href="ImageBox">ImageBox</a></td>
 <td>Displays a graphic.
 </td>
@@ -296,6 +328,11 @@
 <td></td>
 </tr>
 <tr class="type">
+<td><a href="PagePanel">PagePanel</a></td>
+<td>Used to group collections of controls.
+</td>
+</tr>
+<tr class="type">
 <td><a href="PageScroller">PageScroller</a></td>
 <td>The PageScroller control is used to scroll a panel along with the components placed on it.
 </td>
@@ -309,6 +346,10 @@
 <td><a href="Picture">Picture</a></td>
 <td>Displays a graphic from a bitmap, icon or metafile.
 </td>
+</tr>
+<tr class="type">
+<td><a href="PrintPreviewControl">PrintPreviewControl</a></td>
+<td></td>
 </tr>
 <tr class="type">
 <td><a href="ProgressBar">ProgressBar</a></td>
@@ -350,6 +391,11 @@
 <tr class="type">
 <td><a href="ScrollControl">ScrollControl</a></td>
 <td></td>
+</tr>
+<tr class="type">
+<td><a href="SearchBox">SearchBox</a></td>
+<td>The SearchBar is a control made to have a search entry.
+</td>
 </tr>
 <tr class="type">
 <td><a href="Splitter">Splitter</a></td>
@@ -490,6 +536,10 @@
 </td>
 </tr>
 <tr class="type">
+<td><a href="NewWindowRequestedEventArgs">NewWindowRequestedEventArgs</a></td>
+<td></td>
+</tr>
+<tr class="type">
 <td><a href="WebBrowser">WebBrowser</a></td>
 <td>Enables the user to navigate Web pages inside your form.
 </td>
@@ -561,7 +611,7 @@
 <td></td>
 </tr>
 <tr class="enum">
-<td><a href="ListSortDirection">ListSortDirection</a></td>
+<td><a href="StretchMode">StretchMode</a></td>
 <td></td>
 </tr>
 <tr class="enum">
@@ -658,10 +708,6 @@
 </tr>
 <tr class="enum">
 <td><a href="PictureStyle">PictureStyle</a></td>
-<td></td>
-</tr>
-<tr class="enum">
-<td><a href="StretchMode">StretchMode</a></td>
 <td></td>
 </tr>
 <tr class="enum">
@@ -895,6 +941,10 @@
 <td></td>
 </tr>
 <tr class="define">
+<td><a href="My.Sys.Forms.QPagePanel">QPagePanel</a></td>
+<td></td>
+</tr>
+<tr class="define">
 <td><a href="My.Sys.Forms.QPageScroller">QPageScroller</a></td>
 <td></td>
 </tr>
@@ -904,6 +954,10 @@
 </tr>
 <tr class="define">
 <td><a href="My.Sys.Forms.QPicture">QPicture</a></td>
+<td></td>
+</tr>
+<tr class="define">
+<td><a href="My.Sys.Forms.QPrintPreviewControl">QPrintPreviewControl</a></td>
 <td></td>
 </tr>
 <tr class="define">
@@ -928,6 +982,10 @@
 </tr>
 <tr class="define">
 <td><a href="My.Sys.Forms.QScrollControl">QScrollControl</a></td>
+<td></td>
+</tr>
+<tr class="define">
+<td><a href="My.Sys.Forms.QSearchBox">QSearchBox</a></td>
 <td></td>
 </tr>
 <tr class="define">
@@ -1044,6 +1102,14 @@
 <td><a href="My.Sys.Forms.GetChrKeyCode">GetChrKeyCode</a></td>
 <td></td>
 </tr>
+<tr class="method">
+<td><a href="My.Sys.Forms.on_menu_position">on_menu_position</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="My.Sys.Forms.on_popup_menu">on_popup_menu</a></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
@@ -1098,6 +1164,10 @@
 </tr>
 <tr class="variable">
 <td><a href="AppMainForm">AppMainForm</a></td>
+<td></td>
+</tr>
+<tr class="variable">
+<td><a href="Handles">Handles</a></td>
 <td></td>
 </tr>
 </tbody>

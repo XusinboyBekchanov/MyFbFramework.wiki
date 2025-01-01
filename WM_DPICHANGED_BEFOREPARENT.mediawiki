@@ -1,0 +1,8 @@
+<h2>WM_DPICHANGED_BEFOREPARENT Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define WM_DPICHANGED_BEFOREPARENT  &h02E2
+```
+

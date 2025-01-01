@@ -1,4 +1,5 @@
 <h2>CommandButton.Default Property</h2>
+Determines which CommandButton control is the default command button on a form (Windows, Linux).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

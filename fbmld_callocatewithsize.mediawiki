@@ -1,0 +1,26 @@
+<h2>fbmld_callocatewithsize Function</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Function fbmld_callocatewithsize(ByVal num_elements As UInteger, ByVal bytes As UInteger = 1, ByRef file As String, ByRef funcname As String, ByVal linenum As Integer) As Any Ptr
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>num_elements</code>||<a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>||Required. 
+|-
+|<code>bytes</code>||<a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>||Optional. 
+|-
+|<code>file</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
+|-
+|<code>funcname</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. 
+|-
+|<code>linenum</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
+

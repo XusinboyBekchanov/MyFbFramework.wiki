@@ -1,5 +1,5 @@
 <h2>Control.IndexOf Method</h2>
-Retrieves the index of a specified Control object in the collection (Windows, Linux).
+Retrieves the index of a specified Control object in the collection (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

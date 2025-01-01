@@ -1,0 +1,8 @@
+<h2>clDarkRed Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define clDarkRed              12
+```
+

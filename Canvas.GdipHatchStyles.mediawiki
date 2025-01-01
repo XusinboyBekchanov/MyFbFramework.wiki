@@ -1,0 +1,12 @@
+<h2>Canvas.GdipHatchStyles Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+GdipHatchStyles As GpHatchStyle
+```
+<h2>Property Value</h2>
+[[GpHatchStyle]]
+<h2>See also</h2>
+* [[Canvas]]

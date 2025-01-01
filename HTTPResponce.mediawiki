@@ -1,0 +1,60 @@
+== Definition ==
+Namespace: [[My.Sys.Forms]]
+
+'''HTTPResponce''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="HTTPResponce.Body">Body</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="HTTPResponce.BodyFileName">BodyFileName</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="HTTPResponce.Headers">Headers</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="HTTPResponce.Reason">Reason</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="HTTPResponce.StatusCode">StatusCode</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

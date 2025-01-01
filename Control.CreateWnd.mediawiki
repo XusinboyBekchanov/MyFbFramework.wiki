@@ -1,5 +1,5 @@
 <h2>Control.CreateWnd Method</h2>
-Creates the window (Windows only)
+Creates the window (Windows, Android, Web)
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

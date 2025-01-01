@@ -1,5 +1,5 @@
 <h2>Control.RequestAlign Method</h2>
-Instructs the parent of a control to reposition the control, enforcing its Align property (Windows, Linux).
+Instructs the parent of a control to reposition the control, enforcing its Align property (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

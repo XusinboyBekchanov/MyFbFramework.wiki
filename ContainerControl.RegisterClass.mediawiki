@@ -1,4 +1,5 @@
 <h2>ContainerControl.RegisterClass Method</h2>
+Function registers a window class for subsequent use in calls to the create window (Windows, Linux)
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

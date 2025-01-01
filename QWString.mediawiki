@@ -3,7 +3,7 @@
 <h2>Syntax</h2>
 
 ```fb
-#define QWString(__Ptr__) (*Cast(WString Ptr,__Ptr__))
+#define QWString(__Ptr__) (*Cast(WString Ptr, __Ptr__))
 ```
 
 <h2>Parameters</h2>

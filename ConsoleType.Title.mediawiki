@@ -1,0 +1,11 @@
+<h2>ConsoleType.Title Property</h2>
+ Console title
+
+<h2>Syntax</h2>
+```fb
+Title() As String
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[ConsoleType]]

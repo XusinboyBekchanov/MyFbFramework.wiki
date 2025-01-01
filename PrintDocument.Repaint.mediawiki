@@ -1,0 +1,11 @@
+<h2>PrintDocument.Repaint Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Repaint
+```
+
+<h2>See also</h2>
+* [[PrintDocument]]

@@ -1,5 +1,5 @@
 <h2>Component.Parent Property</h2>
-Gets or sets the parent container of the control.
+Gets or sets the parent container of the control (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

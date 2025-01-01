@@ -1,0 +1,26 @@
+<h2>My.Sys.Forms.on_menu_position Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+
+```fb
+Sub on_menu_position(ByVal menu_ As GtkMenu Ptr, ByVal x As gint Ptr, ByVal y As gint Ptr, ByVal push_in As gboolean Ptr, ByVal user_data As gpointer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>menu_</code>||[[GtkMenu]]||Required. 
+|-
+|<code>x</code>||[[gint]]||Required. 
+|-
+|<code>y</code>||[[gint]]||Required. 
+|-
+|<code>push_in</code>||[[gboolean]]||Required. 
+|-
+|<code>user_data</code>||[[gpointer]]||Required. 
+|}
+<h2>See also</h2>
+* [[My.Sys]]

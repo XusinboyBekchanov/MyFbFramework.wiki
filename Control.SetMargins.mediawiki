@@ -1,5 +1,5 @@
 <h2>Control.SetMargins Method</h2>
-Sets the left, top, right, bottom margins for a container control (Windows, Linux).
+Sets the left, top, right, bottom margins for a container control (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

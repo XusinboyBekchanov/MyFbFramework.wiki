@@ -1,4 +1,5 @@
 <h2>My.Sys.Object.ToString Method</h2>
+Returns a string that represents the current object (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My]]

@@ -1,5 +1,5 @@
 <h2>Control.Add Method</h2>
-Adds the specified control to the control collection (Windows, Linux).
+Adds the specified control to the control collection (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

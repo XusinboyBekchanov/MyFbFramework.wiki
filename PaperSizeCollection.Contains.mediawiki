@@ -1,0 +1,20 @@
+<h2>PaperSizeCollection.Contains Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Declare Function Contains(PaperSizeItem As PaperSize Ptr) As Boolean
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>PaperSizeItem</code>||[[PaperSize]]||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[PaperSizeCollection]]

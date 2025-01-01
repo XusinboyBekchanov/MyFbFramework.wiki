@@ -1,0 +1,12 @@
+<h2>CLIENT._socket Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+_socket As SOCKET
+```
+<h2>Property Value</h2>
+[[SOCKET]]
+<h2>See also</h2>
+* [[CLIENT]]

@@ -1,0 +1,17 @@
+<h2>PrintDocumentPages.Remove Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Declare Sub Remove(Index As Integer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[PrintDocumentPages]]

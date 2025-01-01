@@ -1,0 +1,12 @@
+<h2>Printer.PageSize Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+PageSize(vData As Integer)
+```
+<h2>Property Value</h2>
+[[]]
+<h2>See also</h2>
+* [[Printer]]

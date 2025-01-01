@@ -1,0 +1,11 @@
+<h2>ConsoleType.OutputModeWrapAtEol Property</h2>
+ Output mode: ENABLE_WRAP_AT_EOL_OUTPUT
+
+<h2>Syntax</h2>
+```fb
+OutputModeWrapAtEol() As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[ConsoleType]]

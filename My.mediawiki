@@ -43,6 +43,10 @@
 <td><a href="My.VER_PATCH">VER_PATCH</a></td>
 <td></td>
 </tr>
+<tr class="define">
+<td><a href="My.VER_BUILD">VER_BUILD</a></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 

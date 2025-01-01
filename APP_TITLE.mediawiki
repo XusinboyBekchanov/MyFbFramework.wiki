@@ -1,11 +1,8 @@
 <h2>APP_TITLE Define</h2>
-#ifndef __FB_WIN32__
-#include once "crt/linux/unistd.bi"
-#endif
 
 <h2>Syntax</h2>
 
 ```fb
-#define APP_TITLE ""
+#define APP_TITLE "Visual FB Editor"
 ```
 

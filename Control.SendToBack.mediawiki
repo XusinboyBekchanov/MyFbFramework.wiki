@@ -1,5 +1,5 @@
 <h2>Control.SendToBack Method</h2>
-Sends the control to the back of the z-order (Windows only).
+Sends the control to the back of the z-order (Windows, Linux).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

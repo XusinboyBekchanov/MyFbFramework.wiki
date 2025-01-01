@@ -1,0 +1,12 @@
+<h2>GraphicType.StartY Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+StartY As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[GraphicType]]

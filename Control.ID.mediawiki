@@ -1,5 +1,5 @@
 <h2>Control.ID Property</h2>
-Gets or sets the programmatic identifier assigned to the control (Windows only).
+Gets or sets the programmatic identifier assigned to the control (Windows, Android).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

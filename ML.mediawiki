@@ -1,0 +1,18 @@
+<h2>ML Function</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Function ML(ByRef V As WString) ByRef As WString
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>V</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+

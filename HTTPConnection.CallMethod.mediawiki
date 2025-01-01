@@ -1,0 +1,21 @@
+<h2>HTTPConnection.CallMethod Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub CallMethod(HTTPMethod As String, ByRef Request As HTTPRequest, ByRef Responce As HTTPResponce)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>HTTPMethod</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|-
+|<code>Request</code>||[[HTTPRequest]]||
+|-
+|<code>Responce</code>||[[HTTPResponce]]||
+|}
+<h2>See also</h2>
+* [[HTTPConnection]]

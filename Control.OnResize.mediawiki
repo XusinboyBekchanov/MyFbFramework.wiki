@@ -1,5 +1,5 @@
 <h2>Control.OnResize Event</h2>
-Occurs when the control is resized (Windows, Linux).
+Occurs when the control is resized (Windows, Linux, Android).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

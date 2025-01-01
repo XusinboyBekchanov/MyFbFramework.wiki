@@ -1,0 +1,23 @@
+<h2>ConsoleType.MakeAttribute Method</h2>
+ Composite character properties, return the properties of the composition
+
+<h2>Syntax</h2>
+```fb
+Declare Function MakeAttribute(ByVal pForeColor As Integer, ByVal pBackColor As Integer, ByVal pReverseColor As Integer) As Integer
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pForeColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pBackColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pReverseColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[ConsoleType]]

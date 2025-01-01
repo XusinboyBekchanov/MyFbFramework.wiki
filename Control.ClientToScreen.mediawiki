@@ -5,7 +5,7 @@ Converts the client-area coordinates of a specified point to screen coordinates 
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-Declare Sub ClientToScreen(ByRef P As Point)
+Declare Sub ClientToScreen(ByRef P As My.Sys.Drawing.Point)
 ```
 
 <h2>Parameters</h2>

@@ -1,5 +1,5 @@
 <h2>Control.OnMouseLeave Event</h2>
-Occurs when the mouse pointer leaves the control (Windows, Linux).
+Occurs when the mouse pointer leaves the control (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

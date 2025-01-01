@@ -1,0 +1,17 @@
+<h2>Canvas.SetHandle Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+Declare Sub SetHandle(CanvasHandle As cairo_t Ptr)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>CanvasHandle</code>||[[cairo_t]]||
+|}
+<h2>See also</h2>
+* [[Canvas]]

@@ -1,5 +1,5 @@
 <h2>Component.DesignMode Property</h2>
-Gets a value that indicates whether the Component is currently in design mode.
+Gets a value that indicates whether the Component is currently in design mode (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

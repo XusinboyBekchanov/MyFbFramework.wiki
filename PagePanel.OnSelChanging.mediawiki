@@ -1,0 +1,22 @@
+<h2>PagePanel.OnSelChanging Event</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+OnSelChanging As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As PagePanel, NewIndex As Integer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[PagePanel]]||The object which received the signal
+|-
+|<code>NewIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>See also</h2>
+* [[PagePanel]]

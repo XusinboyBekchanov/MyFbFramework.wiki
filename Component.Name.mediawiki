@@ -1,5 +1,5 @@
 <h2>Component.Name Property</h2>
-Returns the name used in code to identify an object.
+Returns the name used in code to identify an object (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

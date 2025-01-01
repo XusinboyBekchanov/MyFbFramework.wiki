@@ -1,4 +1,6 @@
 <h2>Picture.OnDraw Event</h2>
+OnClick    As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Picture)
+OnDblClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Picture)
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

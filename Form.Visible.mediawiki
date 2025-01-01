@@ -1,5 +1,5 @@
 <h2>Form.Visible Property</h2>
-Returns/sets a value that determines whether an object is visible or hidden (Windows, Linux).
+Returns/sets a value that determines whether an object is visible or hidden (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

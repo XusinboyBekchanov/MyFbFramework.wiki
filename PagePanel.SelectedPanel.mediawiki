@@ -1,0 +1,12 @@
+<h2>PagePanel.SelectedPanel Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+SelectedPanel As Control Ptr
+```
+<h2>Property Value</h2>
+[[Control]]
+<h2>See also</h2>
+* [[PagePanel]]

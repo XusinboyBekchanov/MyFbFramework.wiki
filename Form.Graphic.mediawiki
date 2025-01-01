@@ -1,5 +1,5 @@
 <h2>Form.Graphic Property</h2>
-Returns/sets a graphic to be displayed in a control (Windows, Linux).
+Returns/sets a graphic to be displayed in a control (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

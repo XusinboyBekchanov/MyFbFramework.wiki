@@ -4,7 +4,7 @@ Returns a string, which is a substring of a string expression beginning at the s
 <h2>Syntax</h2>
 
 ```fb
-Function Replace(ByRef Expression As WString, ByRef FindingText As WString, ByRef ReplacingText As WString, ByVal Start As Integer = 1, ByRef Count As Integer = 0, MatchCase As Boolean = True) As UString
+Function Replace(ByRef Expression As WString, ByRef FindingText As WString, ByRef ReplacingText As WString, ByVal Start As Integer = 1, ByVal Count As Integer = -1, MatchCase As Boolean = True, ByRef CountReplaced As Integer = 0) As UString
 ```
 
 <h2>Parameters</h2>
@@ -22,6 +22,8 @@ Function Replace(ByRef Expression As WString, ByRef FindingText As WString, ByRe
 |<code>Count</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. Number of substring substitutions to perform. If omitted, the default value is -1, which means, make all possible substitutions.
 |-
 |<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. Boolean value indicating the kind of comparison to use when evaluating substrings.
+|-
+|<code>CountReplaced</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
 <h2>Return Value</h2>

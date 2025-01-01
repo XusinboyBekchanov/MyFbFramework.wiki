@@ -2,7 +2,7 @@
 
 <h2>Syntax</h2>
 ```fb
-OnAdd As Sub(ByRef Sender As StringList, FItem As String, FObj As Any Ptr ` 0)
+OnAdd As Sub(ByRef Sender As StringList, FItem As String, FObj As Any Ptr = 0)
 ```
 
 <h2>Parameters</h2>
@@ -13,7 +13,7 @@ OnAdd As Sub(ByRef Sender As StringList, FItem As String, FObj As Any Ptr ` 0)
 |-
 |<code>FItem</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
 |-
-|<code>FObj</code>||[[Any Ptr = 0]]||
+|<code>FObj</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
 |}
 
 <h2>See also</h2>

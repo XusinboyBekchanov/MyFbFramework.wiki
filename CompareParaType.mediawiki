@@ -1,0 +1,64 @@
+== Definition ==
+Namespace: [[My.Sys.Forms]]
+
+'''CompareParaType''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="CompareParaType.MatchCase">MatchCase</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CompareParaType.Parent">Parent</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CompareParaType.SortAsNumber">SortAsNumber</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CompareParaType.SortIndex">SortIndex</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CompareParaType.SortOrder">SortOrder</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CompareParaType.SortOrderLast">SortOrderLast</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

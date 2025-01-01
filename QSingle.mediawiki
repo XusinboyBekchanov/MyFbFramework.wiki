@@ -3,7 +3,7 @@
 <h2>Syntax</h2>
 
 ```fb
-#define QSingle(__Ptr__) (*Cast(Single Ptr,__Ptr__))
+#define QSingle(__Ptr__) (*Cast(Single Ptr, __Ptr__))
 ```
 
 <h2>Parameters</h2>

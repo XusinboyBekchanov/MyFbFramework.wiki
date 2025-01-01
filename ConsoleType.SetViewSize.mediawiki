@@ -1,0 +1,18 @@
+<h2>ConsoleType.SetViewSize Method</h2>
+ Sets the console window size
+
+<h2>Syntax</h2>
+```fb
+Declare Sub SetViewSize(ByVal pWidth As Integer, ByVal pHeight As Integer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[ConsoleType]]

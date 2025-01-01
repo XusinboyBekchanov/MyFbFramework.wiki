@@ -1,0 +1,323 @@
+== Definition ==
+Namespace: [[]]
+
+'''ConsoleType''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="ConsoleType.BackColor">BackColor</a></td>
+<td> Background color value range: 0 - 15
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.BufferHeight">BufferHeight</a></td>
+<td> Buffer height
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.BufferWidth">BufferWidth</a></td>
+<td> Buffer width
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.ConsoleWindow">ConsoleWindow</a></td>
+<td>Window handles related to the console
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.CursorCol">CursorCol</a></td>
+<td> The column where the cursor is located
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.CursorRow">CursorRow</a></td>
+<td> The line where the cursor is located
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.CursorSize">CursorSize</a></td>
+<td>  Cursor size Value range: 1 - 100
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.CursorVisable">CursorVisable</a></td>
+<td> Whether the cursor is visible
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.Font">Font</a></td>
+<td>Font Change the font name and size
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.ForeColor">ForeColor</a></td>
+<td> Foreground color value range: 0 - 15
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.FullScreen">FullScreen</a></td>
+<td> Whether or not it is full-screen
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.InputCodePage">InputCodePage</a></td>
+<td> Enter the code page
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.InputModeEcho">InputModeEcho</a></td>
+<td> Input mode: ENABLE_ECHO_INPUT
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.InputModeInsert">InputModeInsert</a></td>
+<td> Input mode:ENABLE_INSERT_MODE
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.InputModeLine">InputModeLine</a></td>
+<td> Input mode:ENABLE_LINE_INPUT
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.InputModeMouse">InputModeMouse</a></td>
+<td> Input mode:ENABLE_MOUSE_INPUT
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.InputModeProcessed">InputModeProcessed</a></td>
+<td> Input mode:ENABLE_PROCESSED_INPUT
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.InputModeQuickEdit">InputModeQuickEdit</a></td>
+<td> Input mode:ENABLE_QUICK_EDIT_MODE
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.InputModeWindow">InputModeWindow</a></td>
+<td> Input mode:ENABLE_WINDOW_INPUT
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.OutputCodePage">OutputCodePage</a></td>
+<td> Output code page
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.OutputModeProcessed">OutputModeProcessed</a></td>
+<td>Output mode: ENABLE_PROCESSED_OUTPUT
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.OutputModeWrapAtEol">OutputModeWrapAtEol</a></td>
+<td> Output mode: ENABLE_WRAP_AT_EOL_OUTPUT
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.StdErr">StdErr</a></td>
+<td> Standard error handles
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.StdIn">StdIn</a></td>
+<td>Standard input handles
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.StdOut">StdOut</a></td>
+<td> Standard output handle
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.Title">Title</a></td>
+<td> Console title
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.ViewHeight">ViewHeight</a></td>
+<td> The height of the console window
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.ViewHeightMax">ViewHeightMax</a></td>
+<td> Maximum console window height
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.ViewWidth">ViewWidth</a></td>
+<td> The width of the console window
+</td>
+</tr>
+<tr class="property">
+<td><a href="ConsoleType.ViewWidthMax">ViewWidthMax</a></td>
+<td> Maximum console window width
+</td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="method">
+<td><a href="ConsoleType.Clear">Clear</a></td>
+<td> Clear screen (whether to restore attributes)
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ClipRect">ClipRect</a></td>
+<td> Clip rectangle
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ConsoleSize">ConsoleSize</a></td>
+<td> Set console size (total number of columns, total number of rows)
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.FillRectAttribute">FillRectAttribute</a></td>
+<td> The Fill Rectangle property returns the actual fill quantity
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.FillRectEx">FillRectEx</a></td>
+<td>Fill rectangular text, expand
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.FillRectText">FillRectText</a></td>
+<td> Fill rectangular text (rows, columns, width, height, characters) returns the actual number of fills
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.FillText">FillText</a></td>
+<td> Filled text. returns the actual number of fills
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.FillTextAttribute">FillTextAttribute</a></td>
+<td> Fill Properties, QB Color Series, Returns the actual number of fills
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.FillTextEx">FillTextEx</a></td>
+<td> Fill text, expansion, returns the actual amount of fill
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.FontSize">FontSize</a></td>
+<td> Font Change the font name and size
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.LenB">LenB</a></td>
+<td>  The length of the text, single byte counts as 1, double byte counts as 2
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.MakeAttribute">MakeAttribute</a></td>
+<td> Composite character properties, return the properties of the composition
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.MoveCursor">MoveCursor</a></td>
+<td>Move the cursor (rows, columns)
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ReadBufferAttribute">ReadBufferAttribute</a></td>
+<td> Read buffer attributes, QB color series
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ReadBufferText">ReadBufferText</a></td>
+<td> Read buffer text, returns the text that was read
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ReadKey">ReadKey</a></td>
+<td> Read the virtual keycode of the key, refer to the KeyCodeConstants
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ReadLine">ReadLine</a></td>
+<td>Read the entire line input, returns the input text, excluding carriage returns, and does not include carriage returns
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ReadPassword">ReadPassword</a></td>
+<td> To read the password, return to enter the text, excluding the carriage return wrap
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ReverseRectColor">ReverseRectColor</a></td>
+<td> Reverses the rectangular foreground and background color to return the actual number of inverts
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.ReverseTextColor">ReverseTextColor</a></td>
+<td> Invert foreground and background colors Return the actual number of inverts
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.SetViewSize">SetViewSize</a></td>
+<td> Sets the console window size
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.SplitAttribute">SplitAttribute</a></td>
+<td>Explode character properties
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.WriteBufferAttribute">WriteBufferAttribute</a></td>
+<td>  Write buffer properties, QB color series returns how many characters were actually written
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.WriteLine">WriteLine</a></td>
+<td> Write an entire line of text, returns the number of characters actually
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.WriteLineEx">WriteLineEx</a></td>
+<td> Write the entire line of text, and the extension returns the number of characters actually written
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.WriteText">WriteText</a></td>
+<td> Write Text, returns the actual number of characters written
+</td>
+</tr>
+<tr class="method">
+<td><a href="ConsoleType.WriteTextEx">WriteTextEx</a></td>
+<td>Write text extension function, returns the actual number of characters written
+</td>
+</tr>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>

@@ -1,5 +1,5 @@
 <h2>Control.OnKeyPress Event</h2>
-Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux).
+Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

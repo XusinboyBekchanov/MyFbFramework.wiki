@@ -1,4 +1,5 @@
 <h2>CommandButton.ReadProperty Method</h2>
+Reads value from the name of property (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

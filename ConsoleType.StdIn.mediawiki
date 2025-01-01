@@ -1,0 +1,11 @@
+<h2>ConsoleType.StdIn Property</h2>
+Standard input handles
+
+<h2>Syntax</h2>
+```fb
+StdIn As HANDLE
+```
+<h2>Property Value</h2>
+[[HANDLE]]
+<h2>See also</h2>
+* [[ConsoleType]]

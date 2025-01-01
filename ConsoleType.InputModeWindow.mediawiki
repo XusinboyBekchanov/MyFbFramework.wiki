@@ -1,0 +1,11 @@
+<h2>ConsoleType.InputModeWindow Property</h2>
+ Input mode:ENABLE_WINDOW_INPUT
+
+<h2>Syntax</h2>
+```fb
+InputModeWindow() As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[ConsoleType]]

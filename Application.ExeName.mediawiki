@@ -1,12 +1,14 @@
-<h2>Application.ExeName Property</h2>
+<h2>Application.ExeName Method</h2>
 
 <h2>Definition</h2>
 Namespace: [[My]]
 <h2>Syntax</h2>
 ```fb
-ExeName ByRef As WString
+Declare Function ExeName ByRef As WString
 ```
-<h2>Property Value</h2>
+
+
+<h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[Application]]

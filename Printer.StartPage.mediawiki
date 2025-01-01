@@ -1,0 +1,11 @@
+<h2>Printer.StartPage Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Declare Sub StartPage
+```
+
+<h2>See also</h2>
+* [[Printer]]

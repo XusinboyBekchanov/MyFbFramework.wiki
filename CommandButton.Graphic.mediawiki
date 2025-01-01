@@ -1,4 +1,5 @@
 <h2>CommandButton.Graphic Property</h2>
+Returns/sets a graphic to be displayed in a control (Windows only).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

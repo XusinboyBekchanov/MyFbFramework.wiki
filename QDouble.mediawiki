@@ -3,7 +3,7 @@
 <h2>Syntax</h2>
 
 ```fb
-#define QDouble(__Ptr__) (*Cast(Double Ptr,__Ptr__))
+#define QDouble(__Ptr__) (*Cast(Double Ptr, __Ptr__))
 ```
 
 <h2>Parameters</h2>

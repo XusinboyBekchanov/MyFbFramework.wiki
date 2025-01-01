@@ -1,0 +1,20 @@
+<h2>My.Sys.Forms.on_popup_menu Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+
+```fb
+Sub on_popup_menu(button As GtkWidget Ptr, Menu_ As GtkMenu Ptr)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>button</code>||[[GtkWidget]]||Required. 
+|-
+|<code>Menu_</code>||[[GtkMenu]]||Required. 
+|}
+<h2>See also</h2>
+* [[My.Sys]]

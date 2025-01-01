@@ -1,5 +1,5 @@
 <h2>Control.OnScroll Event</h2>
-Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows only).
+Occurs when the scroll box has been moved by either a mouse or keyboard action (Windows, Linux).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

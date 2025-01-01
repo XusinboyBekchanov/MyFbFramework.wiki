@@ -1,5 +1,5 @@
 <h2>Control.Font Property</h2>
-Returns a Font object (Windows, Linux).
+Returns a Font object (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

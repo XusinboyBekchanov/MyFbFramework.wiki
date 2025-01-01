@@ -1,5 +1,5 @@
 <h2>Control.Align Property</h2>
-Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux).
+Returns/sets which control borders are docked to its parent control and determines how a control is resized with its parent (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

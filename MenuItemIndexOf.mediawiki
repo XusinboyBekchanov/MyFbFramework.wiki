@@ -1,0 +1,20 @@
+<h2>MenuItemIndexOf Function</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Function MenuItemIndexOf Alias "MenuItemIndexOf" (PParentMenuItem As My.Sys.Forms.MenuItem Ptr, PMenuItem As My.Sys.Forms.MenuItem Ptr) As Integer Export
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>PParentMenuItem</code>||[[MenuItem]]||Required. 
+|-
+|<code>PMenuItem</code>||[[MenuItem]]||Required. 
+|}
+
+<h2>Return Value</h2>
+[[Integer Export]]
+

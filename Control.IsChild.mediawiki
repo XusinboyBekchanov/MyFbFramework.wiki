@@ -1,5 +1,5 @@
 <h2>Control.IsChild Property</h2>
-Determines whether a window is a child window or descendant window of a specified parent window (Windows only).
+Determines whether a window is a child window or descendant window of a specified parent window (Windows, Linux).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

@@ -1,0 +1,16 @@
+<h2>_CAllocateWithSize Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define _CAllocateWithSize(num_elements, size) fbmld_callocatewithsize(num_elements, size, __FILE__, __FUNCTION__, __LINE__)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>num_elements</code>||[[]]||Required. 
+|-
+|<code>size</code>||[[]]||Required. 
+|}

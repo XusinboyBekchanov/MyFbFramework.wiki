@@ -1,0 +1,14 @@
+<h2>ZDeAllocate Method</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Sub ZDeAllocate(ByRef subject As ZString Ptr)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
+|}

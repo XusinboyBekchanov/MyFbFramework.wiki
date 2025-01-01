@@ -1,5 +1,5 @@
 <h2>Control.BackColor Property</h2>
-Returns/sets the background color used to display text and graphics in an object (Windows, Linux).
+Returns/sets the background color used to display text and graphics in an object (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

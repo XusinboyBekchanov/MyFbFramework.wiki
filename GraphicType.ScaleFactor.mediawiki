@@ -1,0 +1,12 @@
+<h2>GraphicType.ScaleFactor Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+ScaleFactor As Double
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+<h2>See also</h2>
+* [[GraphicType]]

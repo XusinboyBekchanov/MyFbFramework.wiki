@@ -12,6 +12,26 @@
 <td></td>
 </tr>
 <tr class="type">
+<td><a href="PrintDocumentPage">PrintDocumentPage</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="PrintDocumentPages">PrintDocumentPages</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="PrintDocument">PrintDocument</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="PaperSize">PaperSize</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="PaperSizeCollection">PaperSizeCollection</a></td>
+<td></td>
+</tr>
+<tr class="type">
 <td><a href="Printer">Printer</a></td>
 <td>Enables you to communicate with a system printer (initially the default printer).
 </td>

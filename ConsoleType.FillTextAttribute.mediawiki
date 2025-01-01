@@ -1,0 +1,29 @@
+<h2>ConsoleType.FillTextAttribute Method</h2>
+ Fill Properties, QB Color Series, Returns the actual number of fills
+
+<h2>Syntax</h2>
+```fb
+Declare Function FillTextAttribute(ByVal pRow As Integer, ByVal pCol As Integer, ByVal pCount As Integer, ByVal pForeColor As Integer, ByVal pBackColor As Integer, ByVal pReverseColor As Integer) As Long
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pRow</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pCol</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pCount</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pForeColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pBackColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pReverseColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[ConsoleType]]

@@ -1,5 +1,5 @@
 <h2>Component.Top Property</h2>
-Returns/sets the distance between the internal top edge of an object and the top edge of its container.
+Returns/sets the distance between the internal top edge of an object and the top edge of its container (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

@@ -1,5 +1,5 @@
 <h2>Form.WriteProperty Method</h2>
-Writes value to the name of property (Windows, Linux).
+Writes value to the name of property (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

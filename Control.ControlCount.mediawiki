@@ -1,5 +1,5 @@
 <h2>Control.ControlCount Method</h2>
-Gets the number of controls in the Control collection (Windows, Linux).
+Gets the number of controls in the Control collection (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

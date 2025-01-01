@@ -1,0 +1,25 @@
+<h2>ConsoleType.WriteBufferAttribute Method</h2>
+  Write buffer properties, QB color series returns how many characters were actually written
+
+<h2>Syntax</h2>
+```fb
+Declare Function WriteBufferAttribute(ByVal pRow As Integer, ByVal pCol As Integer, pAttributes() As Long, ByVal pCount As Integer) As Long
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pRow</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pCol</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pAttributes</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|-
+|<code>pCount</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+[[Long, ByVal pCount As Integer) As Long]]
+<h2>See also</h2>
+* [[ConsoleType]]

@@ -1,0 +1,16 @@
+<h2>ConsoleType.Clear Method</h2>
+ Clear screen (whether to restore attributes)
+
+<h2>Syntax</h2>
+```fb
+Declare Sub Clear(ByVal pToDefault As Boolean = False)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pToDefault</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+<h2>See also</h2>
+* [[ConsoleType]]

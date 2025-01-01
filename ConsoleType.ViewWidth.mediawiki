@@ -1,0 +1,11 @@
+<h2>ConsoleType.ViewWidth Property</h2>
+ The width of the console window
+
+<h2>Syntax</h2>
+```fb
+ViewWidth() As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[ConsoleType]]

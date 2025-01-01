@@ -1,0 +1,11 @@
+<h2>ConsoleType.ViewWidthMax Property</h2>
+ Maximum console window width
+
+<h2>Syntax</h2>
+```fb
+ViewWidthMax() As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[ConsoleType]]

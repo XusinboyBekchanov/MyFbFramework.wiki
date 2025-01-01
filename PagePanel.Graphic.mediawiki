@@ -1,0 +1,13 @@
+<h2>PagePanel.Graphic Property</h2>
+Returns/sets a graphic to be displayed in a control (Windows, Linux).
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Graphic As GraphicType
+```
+<h2>Property Value</h2>
+[[GraphicType]]
+<h2>See also</h2>
+* [[PagePanel]]

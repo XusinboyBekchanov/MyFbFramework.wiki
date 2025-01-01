@@ -1,5 +1,5 @@
 <h2>Form.Show Method</h2>
-Displays the control to the user (Windows, Linux).
+Displays the control to the user (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

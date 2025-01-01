@@ -1,0 +1,23 @@
+<h2>ImageList.SetImageSize Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Declare Sub SetImageSize(imgWidth As Integer, imgHeight As Integer, imgxdpi As Single = 1, imgydpi As Single = 1)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>imgWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>imgHeight</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>imgxdpi</code>||<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>||
+|-
+|<code>imgydpi</code>||<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>||
+|}
+<h2>See also</h2>
+* [[ImageList]]

@@ -1,0 +1,10 @@
+<h2>PrintPreviewDialog.Document Property</h2>
+
+<h2>Syntax</h2>
+```fb
+Document As PrintDocument Ptr
+```
+<h2>Property Value</h2>
+[[PrintDocument]]
+<h2>See also</h2>
+* [[PrintPreviewDialog]]

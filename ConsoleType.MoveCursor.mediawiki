@@ -1,0 +1,18 @@
+<h2>ConsoleType.MoveCursor Method</h2>
+Move the cursor (rows, columns)
+
+<h2>Syntax</h2>
+```fb
+Declare Sub MoveCursor(ByVal pRow As Integer, ByVal pCol As Integer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pRow</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pCol</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[ConsoleType]]

@@ -1,5 +1,5 @@
 <h2>Control.OnDestroy Event</h2>
-Occurs when the control's handle is in the process of being destroyed (Windows, Linux).
+Occurs when the control's handle is in the process of being destroyed (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

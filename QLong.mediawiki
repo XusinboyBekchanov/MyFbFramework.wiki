@@ -3,7 +3,7 @@
 <h2>Syntax</h2>
 
 ```fb
-#define QLong(__Ptr__) (*Cast(Long Ptr,__Ptr__))
+#define QLong(__Ptr__) (*Cast(Long Ptr, __Ptr__))
 ```
 
 <h2>Parameters</h2>

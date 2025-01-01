@@ -1,5 +1,5 @@
 <h2>Control.Constraints Property</h2>
-Specifies the size constraints for the control (Windows, Linux).
+Specifies the size constraints for the control (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

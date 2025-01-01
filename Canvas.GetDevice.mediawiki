@@ -4,8 +4,11 @@
 Namespace: [[My.Sys.Drawing]]
 <h2>Syntax</h2>
 ```fb
-Declare Sub GetDevice
+Declare Function GetDevice As Any Ptr
 ```
 
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[Canvas]]

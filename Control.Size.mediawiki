@@ -1,5 +1,5 @@
 <h2>Control.Size Property</h2>
-Returns/sets the height and width of the control.
+Returns/sets the height and width of the control (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

@@ -1,0 +1,17 @@
+<h2>ConsoleType.ReadKey Method</h2>
+ Read the virtual keycode of the key, refer to the KeyCodeConstants
+
+<h2>Syntax</h2>
+```fb
+Declare Function ReadKey() As Integer
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[ConsoleType]]

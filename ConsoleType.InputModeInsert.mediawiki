@@ -1,0 +1,11 @@
+<h2>ConsoleType.InputModeInsert Property</h2>
+ Input mode:ENABLE_INSERT_MODE
+
+<h2>Syntax</h2>
+```fb
+InputModeInsert() As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[ConsoleType]]

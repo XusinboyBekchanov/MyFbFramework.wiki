@@ -1,0 +1,12 @@
+<h2>UpDown.Alignment Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Alignment As UpDownAlignment
+```
+<h2>Property Value</h2>
+[[UpDownAlignment]]
+<h2>See also</h2>
+* [[UpDown]]

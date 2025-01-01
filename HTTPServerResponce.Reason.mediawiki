@@ -1,0 +1,12 @@
+<h2>HTTPServerResponce.Reason Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Reason As String
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[HTTPServerResponce]]

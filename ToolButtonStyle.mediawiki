@@ -55,6 +55,11 @@ Namespace: [[My.Sys.Forms]]
 <td>128</td>
 <td></td>
 </tr>
+<tr class="property">
+<td>tbsCustom</td>
+<td>3</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 <h2>See also</h2>

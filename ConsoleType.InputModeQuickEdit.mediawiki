@@ -1,0 +1,11 @@
+<h2>ConsoleType.InputModeQuickEdit Property</h2>
+ Input mode:ENABLE_QUICK_EDIT_MODE
+
+<h2>Syntax</h2>
+```fb
+InputModeQuickEdit() As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[ConsoleType]]

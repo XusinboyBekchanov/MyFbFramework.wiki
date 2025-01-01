@@ -1,5 +1,5 @@
 <h2>Component.GetTopLevel Method</h2>
-Determines if the control is a top-level control.
+Determines if the control is a top-level control (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

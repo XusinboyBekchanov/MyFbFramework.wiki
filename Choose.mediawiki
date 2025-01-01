@@ -1,0 +1,20 @@
+<h2>Choose Function</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Function Choose cdecl(Index As Integer, ...) As UString
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
+|-
+|<code>...</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
+|}
+
+<h2>Return Value</h2>
+[[UString]]
+

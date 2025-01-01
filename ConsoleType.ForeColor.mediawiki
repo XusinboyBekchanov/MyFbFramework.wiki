@@ -1,0 +1,11 @@
+<h2>ConsoleType.ForeColor Property</h2>
+ Foreground color value range: 0 - 15
+
+<h2>Syntax</h2>
+```fb
+ForeColor() As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[ConsoleType]]

@@ -1,0 +1,12 @@
+<h2>PrintDocument.Pages Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Pages As PrintDocumentPages
+```
+<h2>Property Value</h2>
+[[PrintDocumentPages]]
+<h2>See also</h2>
+* [[PrintDocument]]

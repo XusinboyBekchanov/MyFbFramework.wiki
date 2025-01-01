@@ -1,4 +1,5 @@
 <h2>My.Sys.Object.Designer Property</h2>
+Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

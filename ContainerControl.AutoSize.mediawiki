@@ -1,4 +1,5 @@
 <h2>ContainerControl.AutoSize Property</h2>
+Determines whether a control is automatically resized to display its entire contents (Windows, Linux).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

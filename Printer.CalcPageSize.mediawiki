@@ -1,0 +1,19 @@
+<h2>Printer.CalcPageSize Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Declare Sub CalcPageSize(ByRef Rows As Long, ByRef Columns As Long)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Rows</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|-
+|<code>Columns</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
+|}
+<h2>See also</h2>
+* [[Printer]]

@@ -102,6 +102,10 @@
 <td></td>
 </tr>
 <tr class="enum">
+<td><a href="StretchMode">StretchMode</a></td>
+<td></td>
+</tr>
+<tr class="enum">
 <td><a href="PenStyle">PenStyle</a></td>
 <td></td>
 </tr>

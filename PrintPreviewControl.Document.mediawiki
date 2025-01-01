@@ -1,0 +1,12 @@
+<h2>PrintPreviewControl.Document Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Document As PrintDocument Ptr
+```
+<h2>Property Value</h2>
+[[PrintDocument]]
+<h2>See also</h2>
+* [[PrintPreviewControl]]

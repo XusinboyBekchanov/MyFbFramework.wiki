@@ -1,5 +1,5 @@
 <h2>Component.SetBounds Method</h2>
-Sets the bounds of the control to the specified location and size.
+Sets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

@@ -1,4 +1,5 @@
 <h2>CommandButton.Style Property</h2>
+Returns/sets the appearance of the control, whether standard or graphical (with a custom picture) (Windows only).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

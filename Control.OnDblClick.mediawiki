@@ -1,5 +1,5 @@
 <h2>Control.OnDblClick Event</h2>
-Occurs when the control is double-clicked (Windows, Linux).
+Occurs when the control is double-clicked (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

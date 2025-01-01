@@ -1,5 +1,5 @@
 <h2>Control.OnMouseUp Event</h2>
-Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux).
+Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

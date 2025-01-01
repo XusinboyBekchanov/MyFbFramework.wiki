@@ -4,7 +4,7 @@
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ImageBox, ByRef R As My.Sys.Drawing.Rect, DC As HDC ` 0)
+OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ImageBox, ByRef R As My.Sys.Drawing.Rect, DC As HDC = 0)
 ```
 
 <h2>Parameters</h2>
@@ -17,7 +17,7 @@ OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ImageBox, ByRef R
 |-
 |<code>R</code>||[[Rect]]||
 |-
-|<code>DC</code>||[[HDC = 0]]||
+|<code>DC</code>||[[HDC]]||
 |}
 
 <h2>See also</h2>

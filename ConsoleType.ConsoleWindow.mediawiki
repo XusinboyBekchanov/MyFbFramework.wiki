@@ -1,0 +1,11 @@
+<h2>ConsoleType.ConsoleWindow Property</h2>
+Window handles related to the console
+
+<h2>Syntax</h2>
+```fb
+ConsoleWindow() As HWND
+```
+<h2>Property Value</h2>
+[[HWND]]
+<h2>See also</h2>
+* [[ConsoleType]]

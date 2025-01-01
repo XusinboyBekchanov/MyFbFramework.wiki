@@ -1,5 +1,5 @@
 <h2>Control.Location Property</h2>
-Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container.
+Returns/sets the coordinates of the upper-left corner of the control relative to the upper-left corner of its container (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

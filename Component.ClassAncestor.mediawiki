@@ -1,5 +1,5 @@
 <h2>Component.ClassAncestor Method</h2>
-Returns ancestor class of control.
+Returns ancestor class of control (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

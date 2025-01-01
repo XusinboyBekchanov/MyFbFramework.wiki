@@ -1,0 +1,12 @@
+<h2>Printer.PaperSizes Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+PaperSizes As PaperSizeCollection
+```
+<h2>Property Value</h2>
+[[PaperSizeCollection]]
+<h2>See also</h2>
+* [[Printer]]

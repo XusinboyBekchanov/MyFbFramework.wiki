@@ -1,0 +1,8 @@
+<h2>G_PI Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define G_PI 3.141593
+```
+

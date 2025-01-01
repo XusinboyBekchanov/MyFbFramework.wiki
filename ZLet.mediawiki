@@ -1,0 +1,16 @@
+<h2>ZLet Method</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Sub ZLet(ByRef subject As ZString Ptr, ByRef txt As ZString)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
+|-
+|<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
+|}

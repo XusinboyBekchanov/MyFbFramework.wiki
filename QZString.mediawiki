@@ -3,7 +3,7 @@
 <h2>Syntax</h2>
 
 ```fb
-#define QZString(__Ptr__) (*Cast(ZString Ptr,__Ptr__))
+#define QZString(__Ptr__) (*Cast(ZString Ptr, __Ptr__))
 ```
 
 <h2>Parameters</h2>

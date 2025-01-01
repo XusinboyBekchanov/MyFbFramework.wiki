@@ -1,0 +1,10 @@
+<h2>PageSetupDialog.Orientation Property</h2>
+
+<h2>Syntax</h2>
+```fb
+Orientation As PrinterOrientation
+```
+<h2>Property Value</h2>
+[[PrinterOrientation]]
+<h2>See also</h2>
+* [[PageSetupDialog]]

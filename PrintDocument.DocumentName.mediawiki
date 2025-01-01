@@ -1,0 +1,12 @@
+<h2>PrintDocument.DocumentName Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+DocumentName As UString
+```
+<h2>Property Value</h2>
+[[UString]]
+<h2>See also</h2>
+* [[PrintDocument]]

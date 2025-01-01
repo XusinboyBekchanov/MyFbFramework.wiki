@@ -1,0 +1,11 @@
+<h2>ConsoleType.OutputModeProcessed Property</h2>
+Output mode: ENABLE_PROCESSED_OUTPUT
+
+<h2>Syntax</h2>
+```fb
+OutputModeProcessed() As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[ConsoleType]]

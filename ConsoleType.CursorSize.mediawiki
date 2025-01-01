@@ -1,0 +1,11 @@
+<h2>ConsoleType.CursorSize Property</h2>
+  Cursor size Value range: 1 - 100
+
+<h2>Syntax</h2>
+```fb
+CursorSize() As Long
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[ConsoleType]]

@@ -4,9 +4,9 @@
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-BevelOuter As Integer
+BevelOuter As Bevel
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[Bevel]]
 <h2>See also</h2>
 * [[Panel]]

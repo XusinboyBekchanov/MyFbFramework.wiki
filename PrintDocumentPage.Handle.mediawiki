@@ -1,0 +1,12 @@
+<h2>PrintDocumentPage.Handle Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Handle As HENHMETAFILE
+```
+<h2>Property Value</h2>
+[[HENHMETAFILE]]
+<h2>See also</h2>
+* [[PrintDocumentPage]]

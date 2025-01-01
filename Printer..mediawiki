@@ -1,17 +1,12 @@
-<h2>Printer. Method</h2>
+<h2>Printer. Property</h2>
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
 <h2>Syntax</h2>
 ```fb
-Declare Sub reportError( ByVal n As Long)
+HANDLE() As HDC
 ```
-
-<h2>Parameters</h2>
-{|
-|'''Part'''||'''Type'''||'''Description'''
-|-
-|<code>n</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||
-|}
+<h2>Property Value</h2>
+[[HDC]]
 <h2>See also</h2>
 * [[Printer]]

@@ -1,0 +1,11 @@
+<h2>ConsoleType.StdOut Property</h2>
+ Standard output handle
+
+<h2>Syntax</h2>
+```fb
+StdOut As HANDLE
+```
+<h2>Property Value</h2>
+[[HANDLE]]
+<h2>See also</h2>
+* [[ConsoleType]]

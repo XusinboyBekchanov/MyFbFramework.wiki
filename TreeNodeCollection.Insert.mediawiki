@@ -4,7 +4,7 @@
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-Declare Function Insert(Index As Integer, ByRef FText As WString = "", ByRef FKey As WString = "", ByRef FHint As WString = "", FImageIndex As Integer = -1, FSelectedImageIndex As Integer = -1) As PTreeNode
+Declare Function Insert(Index As Integer, ByRef iText As WString = "", ByRef iKey As WString = "", ByRef iHint As WString = "", iImageIndex As Integer = -1, iSelectedImageIndex As Integer = -1) As PTreeNode
 ```
 
 <h2>Parameters</h2>
@@ -13,15 +13,15 @@ Declare Function Insert(Index As Integer, ByRef FText As WString = "", ByRef FKe
 |-
 |<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |-
-|<code>FText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>iText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
-|<code>FKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>iKey</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
-|<code>FHint</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|<code>iHint</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
-|<code>FImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>iImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |-
-|<code>FSelectedImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>iSelectedImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
 <h2>Return Value</h2>

@@ -1,0 +1,12 @@
+<h2>Printer.MaxPaperHeight Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+MaxPaperHeight() As Long
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[Printer]]

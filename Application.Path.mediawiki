@@ -1,0 +1,14 @@
+<h2>Application.Path Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
+Declare Function Path ByRef As WString
+```
+
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[Application]]

@@ -1,0 +1,14 @@
+<h2>QString Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define QString(__Ptr__) (*Cast(String Ptr, __Ptr__))
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>__Ptr__</code>||[[]]||Required. 
+|}

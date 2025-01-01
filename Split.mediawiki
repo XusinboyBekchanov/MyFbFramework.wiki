@@ -1,10 +1,10 @@
-<h2>Split Method</h2>
+<h2>Split Function</h2>
 Returns a zero-based, one-dimensional array containing a specified number of substrings.
 
 <h2>Syntax</h2>
 
 ```fb
-Sub Split Overload(ByRef subject As WString, ByRef Delimiter As Const WString, Result() As WString Ptr, MatchCase As Boolean = True)
+Function Split Overload(ByRef subject As WString, ByRef Delimiter As Const WString, Result() As WString Ptr, MatchCase As Boolean = True) As Long
 ```
 
 <h2>Parameters</h2>
@@ -19,6 +19,10 @@ Sub Split Overload(ByRef subject As WString, ByRef Delimiter As Const WString, R
 |-
 |<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. Boolean value indicating the kind of comparison to use when evaluating substrings.
 |}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
 <h2>Example</h2>
 ```fb
 #include "mff/UString.bi"

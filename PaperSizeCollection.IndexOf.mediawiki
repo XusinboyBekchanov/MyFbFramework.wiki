@@ -1,0 +1,20 @@
+<h2>PaperSizeCollection.IndexOf Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Declare Function IndexOf(PaperSizeItem As PaperSize Ptr) As Integer
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>PaperSizeItem</code>||[[PaperSize]]||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[PaperSizeCollection]]

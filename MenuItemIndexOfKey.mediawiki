@@ -1,0 +1,20 @@
+<h2>MenuItemIndexOfKey Function</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Function MenuItemIndexOfKey Alias "MenuItemIndexOfKey" (PParentMenuItem As My.Sys.Forms.MenuItem Ptr, ByRef Key As WString) As Integer Export
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>PParentMenuItem</code>||[[MenuItem]]||Required. 
+|-
+|<code>Key</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
+|}
+
+<h2>Return Value</h2>
+[[Integer Export]]
+

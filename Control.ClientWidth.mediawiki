@@ -1,5 +1,5 @@
 <h2>Control.ClientWidth Method</h2>
-Returns/sets the width of the client area of the control (Windows, Linux).
+Returns/sets the width of the client area of the control (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

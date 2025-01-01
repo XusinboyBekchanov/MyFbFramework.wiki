@@ -14,26 +14,27 @@ Namespace: [[]]
 <tbody>
 <tr class="property">
 <td><a href="My.Sys.Object.Designer">Designer</a></td>
-<td></td>
+<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
+</td>
 </tr>
 <tr class="property">
 <td><a href="Component.DesignMode">DesignMode</a></td>
-<td>Gets a value that indicates whether the Component is currently in design mode.
+<td>Gets a value that indicates whether the Component is currently in design mode (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.ExtraMargins">ExtraMargins</a></td>
-<td>Returns/sets the extra space between controls.
+<td>Returns/sets the extra space between controls (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.Handle">Handle</a></td>
-<td>Gets the window handle that the control is bound to.
+<td>Gets the window handle that the control is bound to (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.Height">Height</a></td>
-<td>Returns/sets the height of an object.
+<td>Returns/sets the height of an object (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
@@ -42,38 +43,46 @@ Namespace: [[]]
 </tr>
 <tr class="property">
 <td><a href="Component.Left">Left</a></td>
-<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container.
+<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.Margins">Margins</a></td>
-<td>Returns/sets the space between controls.
+<td>Returns/sets the space between controls (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.Name">Name</a></td>
-<td>Returns the name used in code to identify an object.
+<td>Returns the name used in code to identify an object (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.Parent">Parent</a></td>
-<td>Gets or sets the parent container of the control.
+<td>Gets or sets the parent container of the control (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.Tag">Tag</a></td>
-<td>Stores any extra data needed for your program.
+<td>Stores any extra data needed for your program (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.Top">Top</a></td>
-<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container.
+<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="property">
 <td><a href="Component.Width">Width</a></td>
-<td>Returns/sets the width of an object.
+<td>Returns/sets the width of an object (Windows, Linux, Android, Web).
 </td>
+</tr>
+<tr class="property">
+<td><a href="My.Sys.Object.xdpi">xdpi</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="My.Sys.Object.ydpi">ydpi</a></td>
+<td></td>
 </tr>
 </tbody>
 </table>
@@ -88,12 +97,13 @@ Namespace: [[]]
 <tbody>
 <tr class="method">
 <td><a href="Component.ClassAncestor">ClassAncestor</a></td>
-<td>Returns ancestor class of control.
+<td>Returns ancestor class of control (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
-<td></td>
+<td>Used to get correct class name of the object (Windows, Linux, Android, Web).
+</td>
 </tr>
 <tr class="method">
 <td><a href="Dialog.Execute">Execute</a></td>
@@ -111,31 +121,48 @@ Namespace: [[]]
 </tr>
 <tr class="method">
 <td><a href="Component.GetBounds">GetBounds</a></td>
-<td>Gets the bounds of the control to the specified location and size.
+<td>Gets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="method">
 <td><a href="Component.GetTopLevel">GetTopLevel</a></td>
-<td>Determines if the control is a top-level control.
+<td>Determines if the control is a top-level control (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
-<td></td>
+<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).
+</td>
 </tr>
 <tr class="method">
 <td><a href="Dialog.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
+<td><a href="My.Sys.Object.ScaleX">ScaleX</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="My.Sys.Object.ScaleY">ScaleY</a></td>
+<td></td>
+</tr>
+<tr class="method">
 <td><a href="Component.SetBounds">SetBounds</a></td>
-<td>Sets the bounds of the control to the specified location and size.
+<td>Sets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).
 </td>
 </tr>
 <tr class="method">
 <td><a href="Component.ToString">ToString</a></td>
-<td>Returns a string that represents the current object.
+<td>Returns a string that represents the current object (Windows, Linux, Android, Web).
 </td>
+</tr>
+<tr class="method">
+<td><a href="My.Sys.Object.UnScaleX">UnScaleX</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="My.Sys.Object.UnScaleY">UnScaleY</a></td>
+<td></td>
 </tr>
 <tr class="method">
 <td><a href="Dialog.WriteProperty">WriteProperty</a></td>

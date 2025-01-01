@@ -1,0 +1,12 @@
+<h2>generic_gtk_init Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define generic_gtk_init() gtk_init(0, 0)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}

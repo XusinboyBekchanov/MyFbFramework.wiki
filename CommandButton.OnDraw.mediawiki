@@ -1,10 +1,11 @@
 <h2>CommandButton.OnDraw Event</h2>
+Occurs when any part of a CommandButton is moved, enlarged, or exposed.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As CommandButton, ByRef R As Rect, DC As HDC ` 0)
+OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As CommandButton, ByRef R As Rect, DC As HDC = 0)
 ```
 
 <h2>Parameters</h2>
@@ -17,7 +18,7 @@ OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As CommandButton, By
 |-
 |<code>R</code>||[[Rect]]||
 |-
-|<code>DC</code>||[[HDC = 0]]||
+|<code>DC</code>||[[HDC]]||
 |}
 
 <h2>See also</h2>

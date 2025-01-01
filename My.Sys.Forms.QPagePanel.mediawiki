@@ -1,0 +1,18 @@
+<h2>My.Sys.Forms.QPagePanel Define</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+
+```fb
+#define QPagePanel(__Ptr__) (*Cast(PagePanel Ptr, __Ptr__))
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>__Ptr__</code>||[[]]||Required. 
+|}
+<h2>See also</h2>
+* [[My.Sys]]

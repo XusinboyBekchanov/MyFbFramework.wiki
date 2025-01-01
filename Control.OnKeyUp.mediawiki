@@ -1,5 +1,5 @@
 <h2>Control.OnKeyUp Event</h2>
-Occurs when a key is released while the control has focus (Windows, Linux).
+Occurs when a key is released while the control has focus (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

@@ -26,7 +26,8 @@ Namespace: [[My.Sys.Drawing]]
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.Designer">Designer</a></td>
-<td></td>
+<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
+</td>
 </tr>
 <tr class="property">
 <td><a href="Font.Handle">Handle</a></td>
@@ -60,6 +61,14 @@ Namespace: [[My.Sys.Drawing]]
 <td><a href="Font.Underline">Underline</a></td>
 <td></td>
 </tr>
+<tr class="property">
+<td><a href="My.Sys.Object.xdpi">xdpi</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="My.Sys.Object.ydpi">ydpi</a></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 == Methods ==
@@ -73,7 +82,8 @@ Namespace: [[My.Sys.Drawing]]
 <tbody>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
-<td></td>
+<td>Used to get correct class name of the object (Windows, Linux, Android, Web).
+</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
@@ -87,14 +97,31 @@ Namespace: [[My.Sys.Drawing]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
-<td></td>
+<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).
+</td>
 </tr>
 <tr class="method">
 <td><a href="Font.ReadProperty">ReadProperty</a></td>
 <td></td>
 </tr>
 <tr class="method">
+<td><a href="My.Sys.Object.ScaleX">ScaleX</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="My.Sys.Object.ScaleY">ScaleY</a></td>
+<td></td>
+</tr>
+<tr class="method">
 <td><a href="Font.ToString">ToString</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="My.Sys.Object.UnScaleX">UnScaleX</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="My.Sys.Object.UnScaleY">UnScaleY</a></td>
 <td></td>
 </tr>
 <tr class="method">

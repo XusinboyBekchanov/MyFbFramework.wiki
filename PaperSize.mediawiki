@@ -1,0 +1,60 @@
+== Definition ==
+Namespace: [[My.Sys.ComponentModel]]
+
+'''PaperSize''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="PaperSize.Height">Height</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PaperSize.Kind">Kind</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PaperSize.PaperName">PaperName</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PaperSize.RawKind">RawKind</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PaperSize.Width">Width</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.ComponentModel]]

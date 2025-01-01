@@ -1,0 +1,12 @@
+<h2>PrintDocumentPage.Canvas Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+Canvas As Canvas
+```
+<h2>Property Value</h2>
+[[Canvas]]
+<h2>See also</h2>
+* [[PrintDocumentPage]]

@@ -1,5 +1,5 @@
 <h2>Component.Tag Property</h2>
-Stores any extra data needed for your program.
+Stores any extra data needed for your program (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

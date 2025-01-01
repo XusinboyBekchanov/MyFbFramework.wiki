@@ -1,0 +1,68 @@
+== Definition ==
+Namespace: [[My.Sys.Forms]]
+
+'''CLIENT''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="CLIENT._socket">_socket</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CLIENT.ip">ip</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CLIENT.next_">next_</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CLIENT.port">port</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CLIENT.prev">prev</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CLIENT.recvthread">recvthread</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="CLIENT.server">server</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

@@ -1,4 +1,5 @@
 <h2>CommandButton.Text Property</h2>
+Returns/sets the text contained in the control (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

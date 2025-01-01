@@ -4,9 +4,9 @@
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-TextRTF As String
+TextRTF As UString
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+[[UString]]
 <h2>See also</h2>
 * [[RichTextBox]]

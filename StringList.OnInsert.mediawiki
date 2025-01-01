@@ -2,7 +2,7 @@
 
 <h2>Syntax</h2>
 ```fb
-OnInsert As Sub(ByRef Sender As StringList, FIndex As Integer, ByRef FItem As WString, FObj As Any Ptr ` 0)
+OnInsert As Sub(ByRef Sender As StringList, FIndex As Integer, ByRef FItem As WString, FObj As Any Ptr = 0)
 ```
 
 <h2>Parameters</h2>
@@ -15,7 +15,7 @@ OnInsert As Sub(ByRef Sender As StringList, FIndex As Integer, ByRef FItem As WS
 |-
 |<code>FItem</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
 |-
-|<code>FObj</code>||[[Any Ptr = 0]]||
+|<code>FObj</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
 |}
 
 <h2>See also</h2>

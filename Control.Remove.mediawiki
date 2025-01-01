@@ -1,5 +1,5 @@
 <h2>Control.Remove Method</h2>
-Removes the specified control from the control collection (Windows, Linux).
+Removes the specified control from the control collection (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

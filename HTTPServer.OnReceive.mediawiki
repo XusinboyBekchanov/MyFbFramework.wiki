@@ -1,0 +1,24 @@
+<h2>HTTPServer.OnReceive Event</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+OnReceive As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As HTTPServer, ByRef Request As HTTPServerRequest, ByRef Responce As HTTPServerResponce)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[HTTPServer]]||The object which received the signal
+|-
+|<code>Request</code>||[[HTTPServerRequest]]||
+|-
+|<code>Responce</code>||[[HTTPServerResponce]]||
+|}
+
+<h2>See also</h2>
+* [[HTTPServer]]

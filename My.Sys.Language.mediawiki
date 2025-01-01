@@ -1,0 +1,16 @@
+<h2>My.Sys.Language Function</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys]]
+<h2>Syntax</h2>
+
+```fb
+Function Language As String
+```
+
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+
+<h2>See also</h2>
+* [[My.Sys]]

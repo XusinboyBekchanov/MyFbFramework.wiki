@@ -1,0 +1,11 @@
+<h2>ConsoleType.InputModeLine Property</h2>
+ Input mode:ENABLE_LINE_INPUT
+
+<h2>Syntax</h2>
+```fb
+InputModeLine() As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[ConsoleType]]

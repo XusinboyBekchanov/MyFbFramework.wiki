@@ -2,9 +2,9 @@
 
 <h2>Syntax</h2>
 ```fb
-Caption As String
+Caption ByRef As WString
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[PrintPreviewDialog]]

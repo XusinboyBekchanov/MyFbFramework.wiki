@@ -1,0 +1,11 @@
+<h2>ConsoleType.InputCodePage Property</h2>
+ Enter the code page
+
+<h2>Syntax</h2>
+```fb
+InputCodePage() As Long
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[ConsoleType]]

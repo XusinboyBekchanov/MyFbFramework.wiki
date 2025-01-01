@@ -1,0 +1,25 @@
+<h2>ConsoleType.ReverseTextColor Method</h2>
+ Invert foreground and background colors Return the actual number of inverts
+
+<h2>Syntax</h2>
+```fb
+Declare Function ReverseTextColor(ByVal pRow As Integer, ByVal pCol As Integer, ByVal pCount As Integer, ByVal pReverse As Boolean) As Long
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pRow</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pCol</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pCount</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pReverse</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[ConsoleType]]

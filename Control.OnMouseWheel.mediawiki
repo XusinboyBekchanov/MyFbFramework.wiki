@@ -1,5 +1,5 @@
 <h2>Control.OnMouseWheel Event</h2>
-Occurs when the mouse wheel moves while the control has focus (Windows, Linux).
+Occurs when the mouse wheel moves while the control has focus (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

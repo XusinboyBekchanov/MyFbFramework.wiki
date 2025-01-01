@@ -1,0 +1,12 @@
+<h2>Application.CurLanguagePath Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
+CurLanguagePath ByRef As WString
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[Application]]

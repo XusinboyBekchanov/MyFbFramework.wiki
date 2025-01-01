@@ -1,0 +1,11 @@
+<h2>ConsoleType.OutputCodePage Property</h2>
+ Output code page
+
+<h2>Syntax</h2>
+```fb
+OutputCodePage() As Long
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[ConsoleType]]

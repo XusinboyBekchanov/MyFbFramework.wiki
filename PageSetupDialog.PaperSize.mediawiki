@@ -1,0 +1,10 @@
+<h2>PageSetupDialog.PaperSize Property</h2>
+
+<h2>Syntax</h2>
+```fb
+PaperSize As PrinterPaperSize
+```
+<h2>Property Value</h2>
+[[PrinterPaperSize]]
+<h2>See also</h2>
+* [[PageSetupDialog]]

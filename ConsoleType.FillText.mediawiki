@@ -1,0 +1,25 @@
+<h2>ConsoleType.FillText Method</h2>
+ Filled text. returns the actual number of fills
+
+<h2>Syntax</h2>
+```fb
+Declare Function FillText(ByVal pRow As Integer, ByVal pCol As Integer, ByVal pCount As Integer, ByVal pChar As Byte) As Long
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pRow</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pCol</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pCount</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pChar</code>||<a href="https://www.freebasic.net/wiki/KeyPgByte">Byte</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[ConsoleType]]

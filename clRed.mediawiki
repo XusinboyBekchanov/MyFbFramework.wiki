@@ -1,0 +1,8 @@
+<h2>clRed Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define clRed                   4
+```
+

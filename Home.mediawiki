@@ -24,18 +24,21 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[LinkLabel]] - Represents a label control that can display hyperlinks.
 : [[ListControl]] - Displays a list of items from which the user can select one or more.
 : [[ListView]] - Represents a control that displays a list of data items.
-: [[MonthCalendar]] - Represents a Windows control that enables the user to select a date using a visual monthly calendar display.
-: [[PageScroller]] - The PageScroller control is used to scroll a panel along with the components placed on it.
+: [[MonthCalendar]] - Represents a control that enables the user to select a date using a visual monthly calendar display.
+: [[NumericUpDown]] - Represents a spin box (also known as an up-down control) that displays numeric values.
+: [[OpenFileControl]] - Represents a box for choosing files.
+: [[PrintPreviewControl]] - Represents the raw preview part of print previewing, without any dialog boxes or buttons.
 : [[ProgressBar]] - A progress bar is a window that an application can use to indicate the progress of a lengthy operation.
 : [[RadioButton]] - Displays an option that can be turned on or off.
-: [[ReBar]] - A Rebar control acts as a container for child windows. It can contain one or more bands, and each band can have any combination of a gripper bar, a bitmap, a text label, and one child window.
 : [[RichTextBox]] - The RichTextBox control enables you to display or edit flow content including paragraphs, images, tables, and more.
 : [[ScrollBarControl]] - Provides a horizontal and a vertical scroll bar for easy navigation through long lists of items.
+: [[SearchBox]] -  A subclass of [[TextBox]] that has been tailored for use as a search textbox.
 : [[Splitter]] - Represents a splitter control that enables the user to resize docked controls.
 : [[StatusBar]] - A status bar is a horizontal window at the bottom of a parent window in which an application can display various kinds of status information.
 : [[TextBox]] - Displays information entered at design time by the user, or in code at run time.
 : [[ToolBar]] - A toolbar is a control that contains one or more buttons.
 : [[ToolPalette]] - A tool palette with categories.
+: [[ToolTips]] - An element in which, when hovering over a marker or region element or component, a text box displays information about that element.
 : [[TrackBar]] - A trackbar is a window that contains a slider (sometimes called a thumb) in a channel, and optional tick marks.
 : [[TreeListView]] - Combines the features of a [[TreeView]] and a [[ListView]].
 : [[TreeView]] - Represents a control that displays hierarchical data in a tree structure that has items that can expand and collapse.
@@ -43,19 +46,31 @@ MyFbFramework is a forms building, drawing and etc. library for the FreeBASIC pr
 : [[VScrollBar]] - Provides a vertical scroll bar.
 : [[WebBrowser]] - Enables the user to navigate Web pages inside your form.
 === Containers ===
-: [[Form]] -  A window or dialog box that makes up part of an application's user interface.
+: [[Form]] - A window or dialog box that makes up part of an application's user interface.
 : [[GroupBox]] - Provides an identifiable grouping for controls.
+: [[HorizontalBox]] - Arranges items in a horizontal row.
+: [[PagePanel]] - Used to organize controls on hidden panels.
+: [[PageScroller]] - The PageScroller control is used to scroll a panel along with the components placed on it.
 : [[Panel]] - Used to group collections of controls.
 : [[Picture]] - Displays a graphic from a bitmap, icon or metafile.
+: [[ReBar]] - A Rebar control acts as a container for child windows. It can contain one or more bands, and each band can have any combination of a gripper bar, a bitmap, a text label, and one child window.
+: [[ScrollControl]] - A container that makes its child scrollable.
 : [[TabControl]] - Represents a control that contains multiple items that share the same space on the screen.
 : [[TabPage]] - Represents a single tab page in a TabControl.
 : [[UserControl]] - Provides an empty control that can be used to create other controls. A Control authored in VisualFBEditor
+: [[VerticalBox]] - Arranges items in a vertical column.
 === Components ===
+: [[HTTPConnection]] - Constructs a connection to the host (port) as given in the uri.
+: [[HTTPServer]] - Implements a simple HTTP server.
 : [[ImageList]] - An image list is a collection of images of the same size, each of which can be referred to by its index.
 : [[MainMenu]] - Represents the menu structure of a form.
+: [[MariaDBBox]] - A container that provides a pre-installed and configured environment for working with the MariaDB database.
 : [[PopUpMenu]] - Represents a context menu.
+: [[PrintDocument]] - Defines a reusable object that sends output to a printer, when printing.
 : [[Printer]] - Enables you to communicate with a system printer (initially the default printer).
+: [[SQLite3Component]] - A component that facilitates integration with the SQLite3 database.
 : [[TimerComponent]] - A control which can execute code at regular intervals by causing a Timer event.
+Dialogs
 === Dialogs ===
 : [[ColorDialog]] - Represents a common dialog box that displays available colors along with controls that enable the user to define custom colors.
 : [[FolderBrowserDialog]] - Prompts the user to select a folder.

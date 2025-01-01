@@ -1,5 +1,5 @@
 <h2>Component.Handle Property</h2>
-Gets the window handle that the control is bound to.
+Gets the window handle that the control is bound to (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

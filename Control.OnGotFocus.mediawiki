@@ -1,5 +1,5 @@
 <h2>Control.OnGotFocus Event</h2>
-Occurs when the control receives focus (Windows, Linux).
+Occurs when the control receives focus (Windows, Linux, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

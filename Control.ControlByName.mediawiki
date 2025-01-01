@@ -1,5 +1,5 @@
 <h2>Control.ControlByName Method</h2>
-Retrieves the Control object from Control name in the collection (Windows, Linux).
+Retrieves the Control object from Control name in the collection (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

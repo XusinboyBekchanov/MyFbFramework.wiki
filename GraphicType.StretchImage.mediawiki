@@ -1,0 +1,12 @@
+<h2>GraphicType.StretchImage Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+<h2>Syntax</h2>
+```fb
+StretchImage As StretchMode
+```
+<h2>Property Value</h2>
+[[StretchMode]]
+<h2>See also</h2>
+* [[GraphicType]]

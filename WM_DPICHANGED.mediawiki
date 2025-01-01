@@ -3,6 +3,6 @@
 <h2>Syntax</h2>
 
 ```fb
-#define WM_DPICHANGED       &h02E0
+#define WM_DPICHANGED               &h02E0
 ```
 

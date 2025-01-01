@@ -1,0 +1,14 @@
+<h2>Application.PrevInstance Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My]]
+<h2>Syntax</h2>
+```fb
+Declare Function PrevInstance As Boolean
+```
+
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Application]]

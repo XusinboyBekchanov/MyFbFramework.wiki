@@ -1,0 +1,13 @@
+<h2>Control.Current Property</h2>
+Returns/sets the coordinates of the upper-left corner of the text layout relative to the upper-left corner of its container (Windows only).
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+Current As My.Sys.Drawing.Point
+```
+<h2>Property Value</h2>
+[[Point]]
+<h2>See also</h2>
+* [[Control]]

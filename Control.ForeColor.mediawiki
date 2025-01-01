@@ -1,5 +1,5 @@
 <h2>Control.ForeColor Property</h2>
-Returns/sets the foreground color used to display text and graphics in an object (Windows, Linux).
+Returns/sets the foreground color used to display text and graphics in an object (Windows, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

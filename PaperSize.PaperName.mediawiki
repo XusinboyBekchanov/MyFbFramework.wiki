@@ -1,0 +1,12 @@
+<h2>PaperSize.PaperName Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+PaperName As UString
+```
+<h2>Property Value</h2>
+[[UString]]
+<h2>See also</h2>
+* [[PaperSize]]

@@ -1,0 +1,11 @@
+<h2>ConsoleType.StdErr Property</h2>
+ Standard error handles
+
+<h2>Syntax</h2>
+```fb
+StdErr() As HANDLE
+```
+<h2>Property Value</h2>
+[[HANDLE]]
+<h2>See also</h2>
+* [[ConsoleType]]

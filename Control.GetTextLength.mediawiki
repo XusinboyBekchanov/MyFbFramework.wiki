@@ -1,5 +1,5 @@
 <h2>Control.GetTextLength Method</h2>
-Determines the length, in characters, of the text associated with a window (Windows, Linux).
+Determines the length, in characters, of the text associated with a window (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

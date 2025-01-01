@@ -1,0 +1,23 @@
+<h2>ConsoleType.WriteLineEx Method</h2>
+ Write the entire line of text, and the extension returns the number of characters actually written
+
+<h2>Syntax</h2>
+```fb
+Declare Function WriteLineEx(ByRef pBuf As WString, ByVal pForeColor As Integer = -1, ByVal pBackColor As Integer = -1) As Long
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pBuf</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>pForeColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pBackColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[ConsoleType]]

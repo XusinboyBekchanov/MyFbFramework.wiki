@@ -1,0 +1,12 @@
+<h2>CLIENT.prev Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Syntax</h2>
+```fb
+prev As CLIENT Ptr
+```
+<h2>Property Value</h2>
+[[CLIENT]]
+<h2>See also</h2>
+* [[CLIENT]]

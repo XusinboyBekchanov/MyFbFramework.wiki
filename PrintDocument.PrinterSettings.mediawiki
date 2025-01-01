@@ -1,0 +1,12 @@
+<h2>PrintDocument.PrinterSettings Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.ComponentModel]]
+<h2>Syntax</h2>
+```fb
+PrinterSettings As Printer
+```
+<h2>Property Value</h2>
+[[Printer]]
+<h2>See also</h2>
+* [[PrintDocument]]

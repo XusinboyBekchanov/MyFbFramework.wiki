@@ -1,10 +1,12 @@
 <h2>Label.OnDraw Event</h2>
+OnClick    As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label)
+OnDblClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label)
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
 <h2>Syntax</h2>
 ```fb
-OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label, ByRef R As Rect, DC As HDC ` 0)
+OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label, ByRef R As Rect, DC As HDC = 0)
 ```
 
 <h2>Parameters</h2>
@@ -17,7 +19,7 @@ OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label, ByRef R As
 |-
 |<code>R</code>||[[Rect]]||
 |-
-|<code>DC</code>||[[HDC = 0]]||
+|<code>DC</code>||[[HDC]]||
 |}
 
 <h2>See also</h2>

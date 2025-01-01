@@ -1,0 +1,14 @@
+<h2>OnClose Method</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Sub OnClose(Id As Integer) Export
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Id</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Required. 
+|}

@@ -1,5 +1,5 @@
 <h2>Control.OnCreate Event</h2>
-Occurs when the control is created (Windows, Linux).
+Occurs when the control is created (Windows, Linux, Android, Web).
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

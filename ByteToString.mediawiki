@@ -1,0 +1,20 @@
+<h2>ByteToString Function</h2>
+
+<h2>Syntax</h2>
+
+```fb
+Function ByteToString(ByVal Src As UByte Ptr, ByVal Size As Long) As String
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Src</code>||<a href="https://www.freebasic.net/wiki/KeyPgUByte">UByte</a>||Required. 
+|-
+|<code>Size</code>||<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>||Required. 
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+

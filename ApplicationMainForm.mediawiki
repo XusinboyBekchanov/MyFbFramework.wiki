@@ -1,4 +1,10 @@
 <h2>ApplicationMainForm Function</h2>
+Function ByteToString Overload(Src() As UByte) As String
+Dim As Long Size= UBound(Src) - LBound(Src) + 1
+Dim As String Dest = String(Size, 0)
+Fb_MemCopy(Dest[0], @Src(0), Size)
+Return Dest
+End Function
 
 <h2>Syntax</h2>
 

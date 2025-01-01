@@ -1,0 +1,8 @@
+<h2>__USE_CAIRO__ Define</h2>
+
+<h2>Syntax</h2>
+
+```fb
+#define __USE_CAIRO__
+```
+
