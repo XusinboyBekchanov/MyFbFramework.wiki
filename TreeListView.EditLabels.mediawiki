@@ -1,7 +1,8 @@
 <h2>TreeListView.EditLabels Property</h2>
-
+Enables in-place item text editing.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```EditLabels``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 EditLabels As Boolean
@@ -10,3 +11,4 @@ EditLabels As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

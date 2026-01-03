@@ -1,8 +1,8 @@
 <h2>Control.CreateWnd Method</h2>
 Creates the window (Windows, Android, Web)
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```CreateWnd``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub CreateWnd
@@ -10,3 +10,4 @@ Declare Sub CreateWnd
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

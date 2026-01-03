@@ -1,5 +1,6 @@
 <h2>clBrown Define</h2>
-
+&H2A2AA5   '   RGB(165, 42, 42)   '??
+`clBrown` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

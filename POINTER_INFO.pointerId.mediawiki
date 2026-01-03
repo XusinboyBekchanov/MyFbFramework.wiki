@@ -1,0 +1,12 @@
+<h2>POINTER_INFO.pointerId Property</h2>
+
+```pointerId``` is property of the POINTER_INFO control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+pointerId As UINT32
+```
+<h2>Property Value</h2>
+[[UINT32]]
+<h2>See also</h2>
+* [[POINTER_INFO]]
+`POINTER_INFO`[[POINTER_INFO.mediawiki]]

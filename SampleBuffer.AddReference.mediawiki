@@ -1,0 +1,10 @@
+<h2>SampleBuffer.AddReference Method</h2>
+
+```AddReference``` is method of the SampleBuffer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub AddReference
+```
+
+<h2>See also</h2>
+* [[SampleBuffer]]

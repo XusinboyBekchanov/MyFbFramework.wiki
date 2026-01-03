@@ -1,4 +1,5 @@
 <h2>PenMode Enum</h2>
+`PenMode` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]

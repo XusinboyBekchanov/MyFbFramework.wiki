@@ -1,5 +1,6 @@
 <h2>OnStart Method</h2>
 
+`OnStart` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

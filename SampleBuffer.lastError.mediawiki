@@ -1,0 +1,12 @@
+<h2>SampleBuffer.lastError Property</h2>
+
+```lastError``` is property of the SampleBuffer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+lastError As String
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[SampleBuffer]]
+`SampleBuffer`[[SampleBuffer.mediawiki]]

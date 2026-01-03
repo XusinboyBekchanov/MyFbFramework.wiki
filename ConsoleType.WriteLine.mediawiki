@@ -1,6 +1,6 @@
 <h2>ConsoleType.WriteLine Method</h2>
  Write an entire line of text, returns the number of characters actually
-
+```WriteLine``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteLine(ByRef pBuf As WString = "") As Long

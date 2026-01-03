@@ -1,7 +1,8 @@
 <h2>TreeListViewItems.Add Method</h2>
-
+Creates and appends new item
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Add``` is method of the TreeListViewItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Add(ByRef FCaption As WString = "", FImageIndex As Integer = -1, State As Integer = 0, Indent As Integer = 0) As PTreeListViewItem

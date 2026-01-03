@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Host``` is property of the HTTPConnection control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Host As String
@@ -10,3 +11,4 @@ Host As String
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
 <h2>See also</h2>
 * [[HTTPConnection]]
+`HTTPConnection`[[HTTPConnection.mediawiki]]

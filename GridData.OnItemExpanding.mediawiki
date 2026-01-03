@@ -1,7 +1,8 @@
 <h2>GridData.OnItemExpanding Event</h2>
-
+Triggered before hierarchical node expansion.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnItemExpanding``` is event of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnItemExpanding As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As GridData, ByRef Item As GridDataItem Ptr)

@@ -1,7 +1,8 @@
 <h2>ListView.OnItemKeyDown Event</h2>
-
+Keyboard input on focused item.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnItemKeyDown``` is event of the ListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnItemKeyDown As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ListView, ByVal ItemIndex As Integer, Key As Integer, Shift As Integer)

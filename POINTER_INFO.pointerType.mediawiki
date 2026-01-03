@@ -1,0 +1,12 @@
+<h2>POINTER_INFO.pointerType Property</h2>
+
+```pointerType``` is property of the POINTER_INFO control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+pointerType As POINTER_INPUT_TYPE
+```
+<h2>Property Value</h2>
+[[POINTER_INPUT_TYPE]]
+<h2>See also</h2>
+* [[POINTER_INFO]]
+`POINTER_INFO`[[POINTER_INFO.mediawiki]]

@@ -1,8 +1,8 @@
 <h2>Form.OnShow Event</h2>
 Occurs when the Visible property value changes to true (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnShow``` is event of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnShow As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Form)

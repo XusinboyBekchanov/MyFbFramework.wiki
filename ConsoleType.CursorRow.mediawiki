@@ -1,6 +1,6 @@
 <h2>ConsoleType.CursorRow Property</h2>
  The line where the cursor is located
-
+```CursorRow``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 CursorRow() As Integer
@@ -9,3 +9,4 @@ CursorRow() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

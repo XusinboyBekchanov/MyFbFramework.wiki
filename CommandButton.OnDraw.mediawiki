@@ -1,8 +1,8 @@
 <h2>CommandButton.OnDraw Event</h2>
 Occurs when any part of a CommandButton is moved, enlarged, or exposed.
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnDraw``` is event of the CommandButton control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As CommandButton, ByRef R As Rect, DC As HDC = 0)

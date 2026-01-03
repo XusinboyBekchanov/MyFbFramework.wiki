@@ -1,5 +1,6 @@
 <h2>List.Exchange Method</h2>
 
+```Exchange``` is method of the List control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Exchange(Index1 As Integer, Index2 As Integer)

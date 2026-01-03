@@ -1,5 +1,6 @@
 <h2>StringList.ContainsObject Method</h2>
 
+```ContainsObject``` is method of the StringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ContainsObject(FObj As Any Ptr) As Boolean

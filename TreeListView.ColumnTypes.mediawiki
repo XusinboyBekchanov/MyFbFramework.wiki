@@ -1,7 +1,8 @@
 <h2>TreeListView.ColumnTypes Property</h2>
-
+Specifies column data types (Text/Image/Checkbox).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ColumnTypes``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ColumnTypes As GType Ptr
@@ -10,3 +11,4 @@ ColumnTypes As GType Ptr
 [[GType]]
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

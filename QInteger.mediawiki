@@ -1,5 +1,6 @@
 <h2>QInteger Define</h2>
 
+`QInteger` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

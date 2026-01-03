@@ -1,7 +1,8 @@
 <h2>GridDataItem.Index Method</h2>
-
+Alias for GetItemIndex method
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Index``` is method of the GridDataItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Index As Integer

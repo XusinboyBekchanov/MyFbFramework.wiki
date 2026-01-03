@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```DataType``` is property of the GridDataColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 DataType As Integer
@@ -10,3 +11,4 @@ DataType As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[GridDataColumn]]
+`GridDataColumn`[[GridDataColumn.mediawiki]]

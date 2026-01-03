@@ -1,7 +1,8 @@
 <h2>MonthCalendar.WeekNumbers Property</h2>
-
+Shows week numbers in left margin
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```WeekNumbers``` is property of the MonthCalendar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 WeekNumbers() As Boolean
@@ -10,3 +11,4 @@ WeekNumbers() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[MonthCalendar]]
+`MonthCalendar`[[MonthCalendar.mediawiki]]

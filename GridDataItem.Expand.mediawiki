@@ -1,7 +1,8 @@
 <h2>GridDataItem.Expand Method</h2>
-
+Reveals child items in hierarchical view
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Expand``` is method of the GridDataItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Expand

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Insert``` is method of the TreeNodeCollection control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Insert(Index As Integer, ByRef iText As WString = "", ByRef iKey As WString = "", ByRef iHint As WString = "", iImageIndex As Integer = -1, iSelectedImageIndex As Integer = -1) As PTreeNode

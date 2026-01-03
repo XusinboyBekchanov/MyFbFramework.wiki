@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```LoadFromFile``` is method of the BitmapType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function LoadFromFile(ByRef File As WString, cxDesired As Integer = 0, cyDesired As Integer = 0, iMaskColor As Integer = 0) As Boolean

@@ -1,0 +1,84 @@
+== Definition ==
+Namespace: [[My.Sys.Forms]]
+
+'''ListViewExItems''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="ListViewExItems.Count">Count</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="ListViewExItems.Item">Item</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="ListViewExItems.Parent">Parent</a></td>
+<td>Reference to parent ListViewEx control</td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="method">
+<td><a href="ListViewExItems.Add">Add</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="ListViewExItems.Clear">Clear</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="ListViewExItems.Contains">Contains</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="ListViewExItems.FindByIterUser_Data">FindByIterUser_Data</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="ListViewExItems.IndexOf">IndexOf</a></td>
+<td>Zero-based position in column collection</td>
+</tr>
+<tr class="method">
+<td><a href="ListViewExItems.Insert">Insert</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="ListViewExItems.Remove">Remove</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="ListViewExItems.Sort">Sort</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

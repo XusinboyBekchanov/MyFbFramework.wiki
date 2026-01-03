@@ -1,8 +1,8 @@
 <h2>Component.WriteProperty Method</h2>
 Writes value to the name of property (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```WriteProperty``` is method of the Component control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteProperty(ByRef PropertyName As String, Value As Any Ptr) As Boolean

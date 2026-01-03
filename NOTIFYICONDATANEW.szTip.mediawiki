@@ -1,0 +1,14 @@
+<h2>NOTIFYICONDATANEW.szTip Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```szTip``` is property of the NOTIFYICONDATANEW control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+szTip As WString * 128
+```
+<h2>Property Value</h2>
+[[WString * 128]]
+<h2>See also</h2>
+* [[NOTIFYICONDATANEW]]
+`NOTIFYICONDATANEW`[[NOTIFYICONDATANEW.mediawiki]]

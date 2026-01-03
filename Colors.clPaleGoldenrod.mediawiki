@@ -1,7 +1,8 @@
 <h2>Colors.clPaleGoldenrod Define</h2>
-
+RGB(238, 232, 170)   '???(????)
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clPaleGoldenrod` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

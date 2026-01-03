@@ -22,7 +22,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="GridDataColumns.Parent">Parent</a></td>
-<td></td>
+<td>Reference to parent grid control</td>
 </tr>
 </tbody>
 </table>
@@ -45,7 +45,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="GridDataColumns.IndexOf">IndexOf</a></td>
-<td></td>
+<td>Ordinal position in grid columns</td>
 </tr>
 <tr class="method">
 <td><a href="GridDataColumns.Insert">Insert</a></td>

@@ -1,7 +1,8 @@
 <h2>Colors.clGhostWhite Define</h2>
-
+RGB(248, 248, 255)   '???
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clGhostWhite` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

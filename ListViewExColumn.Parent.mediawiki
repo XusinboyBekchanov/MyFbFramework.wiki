@@ -1,0 +1,14 @@
+<h2>ListViewExColumn.Parent Property</h2>
+Reference to parent ListViewEx control
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Parent``` is property of the ListViewExColumn control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Parent As Control Ptr
+```
+<h2>Property Value</h2>
+[[Control]]
+<h2>See also</h2>
+* [[ListViewExColumn]]
+`ListViewExColumn`[[ListViewExColumn.mediawiki]]

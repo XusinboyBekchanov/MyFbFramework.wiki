@@ -1,4 +1,5 @@
 <h2>BevelStyle Enum</h2>
+`BevelStyle` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

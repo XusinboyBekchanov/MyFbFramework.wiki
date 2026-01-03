@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Label``` is property of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Label As GtkWidget Ptr
@@ -10,3 +11,4 @@ Label As GtkWidget Ptr
 [[GtkWidget]]
 <h2>See also</h2>
 * [[MenuItem]]
+`MenuItem`[[MenuItem.mediawiki]]

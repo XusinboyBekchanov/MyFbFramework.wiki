@@ -2,11 +2,13 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```CharSet``` is property of the Font control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-CharSet As Integer
+CharSet As FontCharset
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[FontCharset]]
 <h2>See also</h2>
 * [[Font]]
+`Font`[[Font.mediawiki]]

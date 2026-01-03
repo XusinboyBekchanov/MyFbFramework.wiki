@@ -1,0 +1,12 @@
+<h2>field = 1.dwInfoFlags Property</h2>
+Balloon icon type flags (NIIF_*)
+```dwInfoFlags``` is property of the field = 1 control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+dwInfoFlags As DWORD
+```
+<h2>Property Value</h2>
+[[DWORD]]
+<h2>See also</h2>
+* [[field = 1]]
+`field = 1`[[field = 1.mediawiki]]

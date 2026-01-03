@@ -1,5 +1,6 @@
 <h2>TInputBox.msg Property</h2>
 
+```msg``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 msg As MSG
@@ -8,3 +9,4 @@ msg As MSG
 [[MSG]]
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

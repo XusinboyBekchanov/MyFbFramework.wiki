@@ -1,4 +1,5 @@
 <h2>WindowStates Enum</h2>
+`WindowStates` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

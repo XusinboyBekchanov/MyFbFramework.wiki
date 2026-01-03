@@ -1,7 +1,8 @@
 <h2>TextBox.CutToClipboard Method</h2>
-
+Cuts selected text to clipboard.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```CutToClipboard``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub CutToClipboard
@@ -9,3 +10,4 @@ Declare Sub CutToClipboard
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

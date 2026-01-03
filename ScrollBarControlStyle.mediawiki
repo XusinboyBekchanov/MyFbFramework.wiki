@@ -1,4 +1,5 @@
 <h2>ScrollBarControlStyle Enum</h2>
+`ScrollBarControlStyle` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

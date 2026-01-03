@@ -1,8 +1,8 @@
 <h2>ToolBar.ChangeButtonIndex Method</h2>
-Declare Function Buttons(Index As Integer) As ToolButton
-
+Collection of ToolButton objects in the toolbar <br> Declare Function Buttons(Index As Integer) As ToolButton
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ChangeButtonIndex``` is method of the ToolBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ChangeButtonIndex(Btn As ToolButton Ptr, Index As Integer)

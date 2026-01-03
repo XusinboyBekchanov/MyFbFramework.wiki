@@ -1,6 +1,6 @@
 <h2>ConsoleType.InputCodePage Property</h2>
  Enter the code page
-
+```InputCodePage``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 InputCodePage() As Long
@@ -9,3 +9,4 @@ InputCodePage() As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

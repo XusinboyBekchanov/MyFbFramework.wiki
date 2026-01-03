@@ -1,7 +1,8 @@
 <h2>UpDown.OnChanging Event</h2>
-
+Raised before value changes occur
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnChanging``` is event of the UpDown control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnChanging As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As UpDown,Value As Integer,Direction As Integer)

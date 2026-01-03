@@ -1,7 +1,8 @@
 <h2>CheckedListBox.AddItem Method</h2>
-
+Adds new item with check state
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```AddItem``` is method of the CheckedListBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub AddItem(ByRef FItem As WString, Obj As Any Ptr = 0)

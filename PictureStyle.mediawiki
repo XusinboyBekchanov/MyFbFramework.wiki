@@ -1,4 +1,5 @@
 <h2>PictureStyle Enum</h2>
+`PictureStyle` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

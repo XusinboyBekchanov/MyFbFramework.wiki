@@ -1,6 +1,6 @@
 <h2>ConsoleType.LenB Method</h2>
   The length of the text, single byte counts as 1, double byte counts as 2
-
+```LenB``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function LenB(ByRef pStr As WString) As Long

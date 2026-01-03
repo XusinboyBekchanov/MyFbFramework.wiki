@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```BackColorOpacity``` is property of the Canvas control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BackColorOpacity As Long
@@ -10,3 +11,4 @@ BackColorOpacity As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[Canvas]]
+`Canvas`[[Canvas.mediawiki]]

@@ -1,0 +1,19 @@
+<h2>FromHexStrUTF8 Function</h2>
+
+`FromHexStrUTF8` Is a global function within the MyFbFramework, part of the freeBasic framework.
+<h2>Syntax</h2>
+
+```fb
+Function FromHexStrUTF8(ByRef HexString As WString) As String
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>HexString</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+

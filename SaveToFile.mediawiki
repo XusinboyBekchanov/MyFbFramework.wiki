@@ -1,9 +1,10 @@
 <h2>SaveToFile Function</h2>
 
+`SaveToFile` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
-Function SaveToFile(ByRef FileName As WString, ByRef wData As WString, ByRef FileEncoding As FileEncodings = FileEncodings.Utf8BOM, ByRef NewLineType As NewLineTypes = NewLineTypes.WindowsCRLF) As Boolean
+Function SaveToFile(ByRef FileName As WString, ByRef wData As WString, ByRef FileEncoding As FileEncodings = FileEncodings.Utf8BOM, ByRef NewLineType As NewLineTypes = NewLineTypes.WindowsCRLF, ByVal nCodePage As Integer = -1) As Boolean
 ```
 
 <h2>Parameters</h2>
@@ -17,6 +18,8 @@ Function SaveToFile(ByRef FileName As WString, ByRef wData As WString, ByRef Fil
 |<code>FileEncoding</code>||[[FileEncodings]]||Optional. 
 |-
 |<code>NewLineType</code>||[[NewLineTypes]]||Optional. 
+|-
+|<code>nCodePage</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
 <h2>Return Value</h2>

@@ -1,5 +1,6 @@
 <h2>Dictionary.Item Property</h2>
 
+```Item``` is property of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Item(Index As Integer) As DictionaryItem Ptr
@@ -8,3 +9,4 @@ Item(Index As Integer) As DictionaryItem Ptr
 [[DictionaryItem]]
 <h2>See also</h2>
 * [[Dictionary]]
+`Dictionary`[[Dictionary.mediawiki]]

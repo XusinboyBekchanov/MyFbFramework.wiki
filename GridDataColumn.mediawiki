@@ -1,7 +1,7 @@
 == Definition ==
 Namespace: [[My.Sys.Forms]]
 
-'''GridDataColumn''' - 
+'''GridDataColumn''' - `GridDataColumn` - Defines data display and editing rules for a column within a GridData control.
 
 == Properties ==
 <table>
@@ -30,8 +30,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.Designer">Designer</a></td>
-<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="GridDataColumn.Editable">Editable</a></td>
@@ -59,19 +58,19 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="GridDataColumn.Index">Index</a></td>
-<td></td>
+<td>Ordinal position in grid columns</td>
 </tr>
 <tr class="property">
 <td><a href="GridDataColumn.Locked">Locked</a></td>
 <td></td>
 </tr>
 <tr class="property">
-<td><a href="GridDataColumn.MuiltLine">MuiltLine</a></td>
+<td><a href="GridDataColumn.MultiLine">MultiLine</a></td>
 <td></td>
 </tr>
 <tr class="property">
 <td><a href="GridDataColumn.Parent">Parent</a></td>
-<td></td>
+<td>Reference to parent grid control</td>
 </tr>
 <tr class="property">
 <td><a href="GridDataColumn.SortOrder">SortOrder</a></td>
@@ -106,28 +105,19 @@ Namespace: [[My.Sys.Forms]]
 <tbody>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
-<td>Used to get correct class name of the object (Windows, Linux, Android, Web).
-</td>
+<td>Used to get correct class name of the object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
-<td> Function to get any typename in the inheritance up hierarchy
- of the type of an instance (address: 'po') compatible with the built-in 'Object'
-
- ('baseIndex =  0' to get the typename of the instance)
- ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
- ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
-</td>
+<td> Function to get any typename in the inheritance up hierarchy <br>  of the type of an instance (address: 'po') compatible with the built-in 'Object' <br>  <br>  ('baseIndex =  0' to get the typename of the instance) <br>  ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing) <br>  ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
-<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).
-</td>
+<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ReadProperty">ReadProperty</a></td>
-<td>Reads value from the name of property (Windows, Linux, Android, Web).
-</td>
+<td>Reads value from the name of property (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ScaleX">ScaleX</a></td>
@@ -139,12 +129,11 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="GridDataColumn.SelectItem">SelectItem</a></td>
-<td></td>
+<td>Selects all cells in column</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ToString">ToString</a></td>
-<td>Returns a string that represents the current object (Windows, Linux, Android, Web).
-</td>
+<td>Returns a string that represents the current object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.UnScaleX">UnScaleX</a></td>
@@ -156,8 +145,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.WriteProperty">WriteProperty</a></td>
-<td>Writes value to the name of property (Windows, Linux, Android, Web).
-</td>
+<td>Writes value to the name of property (Windows, Linux, Android, Web).</td>
 </tr>
 </tbody>
 </table>

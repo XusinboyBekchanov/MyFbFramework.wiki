@@ -1,7 +1,8 @@
 <h2>Colors.clDarkTurquoise Define</h2>
-
+RGB(0, 206, 209)   '????
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clDarkTurquoise` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

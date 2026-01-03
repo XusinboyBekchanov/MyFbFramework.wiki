@@ -1,6 +1,6 @@
 <h2>ConsoleType.InputModeEcho Property</h2>
  Input mode: ENABLE_ECHO_INPUT
-
+```InputModeEcho``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 InputModeEcho() As Boolean
@@ -9,3 +9,4 @@ InputModeEcho() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

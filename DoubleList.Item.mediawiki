@@ -1,5 +1,6 @@
 <h2>DoubleList.Item Property</h2>
 
+```Item``` is property of the DoubleList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Item(Index As Integer) As Double
@@ -8,3 +9,4 @@ Item(Index As Integer) As Double
 <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
 <h2>See also</h2>
 * [[DoubleList]]
+`DoubleList`[[DoubleList.mediawiki]]

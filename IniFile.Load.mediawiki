@@ -1,5 +1,6 @@
 <h2>IniFile.Load Method</h2>
 
+```Load``` is method of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Load(ByRef FileName As WString = "")

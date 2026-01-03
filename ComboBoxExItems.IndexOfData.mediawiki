@@ -1,7 +1,8 @@
 <h2>ComboBoxExItems.IndexOfData Method</h2>
-
+Returns item's position in parent collection
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```IndexOfData``` is method of the ComboBoxExItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IndexOfData(pData As Any Ptr) As Integer

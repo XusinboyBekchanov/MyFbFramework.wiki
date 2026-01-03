@@ -1,5 +1,6 @@
 <h2>TInputBox.dm Property</h2>
 
+```dm``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 dm As DEVMODE
@@ -8,3 +9,4 @@ dm As DEVMODE
 [[DEVMODE]]
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

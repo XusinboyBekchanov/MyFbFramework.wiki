@@ -1,7 +1,8 @@
 <h2>TreeView.ExpandAll Method</h2>
-
+Expands all collapsible nodes
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ExpandAll``` is method of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ExpandAll

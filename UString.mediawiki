@@ -1,7 +1,6 @@
 == Definition ==
-Namespace: [[]]
 
-'''UString''' - 
+'''UString''' - Represents unicode text (Windows, Linux, Android, Web).
 
 == Properties ==
 <table>

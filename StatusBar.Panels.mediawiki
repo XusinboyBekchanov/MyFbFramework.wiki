@@ -1,8 +1,8 @@
 <h2>StatusBar.Panels Property</h2>
 Font          As My.Sys.Drawing.Font
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Panels``` is property of the StatusBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Panels As StatusPanel Ptr Ptr
@@ -11,3 +11,4 @@ Panels As StatusPanel Ptr Ptr
 [[StatusPanel]]
 <h2>See also</h2>
 * [[StatusBar]]
+`StatusBar`[[StatusBar.mediawiki]]

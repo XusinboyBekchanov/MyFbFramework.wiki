@@ -1,7 +1,8 @@
 <h2>GridData.StateImages Property</h2>
-
+Image list for row state indicators.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```StateImages``` is property of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 StateImages As ImageList Ptr
@@ -10,3 +11,4 @@ StateImages As ImageList Ptr
 [[ImageList]]
 <h2>See also</h2>
 * [[GridData]]
+`GridData`[[GridData.mediawiki]]

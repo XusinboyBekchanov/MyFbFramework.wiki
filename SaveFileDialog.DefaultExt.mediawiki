@@ -1,5 +1,6 @@
 <h2>SaveFileDialog.DefaultExt Property</h2>
 
+```DefaultExt``` is property of the SaveFileDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 DefaultExt ByRef As WString
@@ -8,3 +9,4 @@ DefaultExt ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[SaveFileDialog]]
+`SaveFileDialog`[[SaveFileDialog.mediawiki]]

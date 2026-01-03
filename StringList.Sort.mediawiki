@@ -1,5 +1,6 @@
 <h2>StringList.Sort Method</h2>
 
+```Sort``` is method of the StringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Sort(iLeft As Integer = 0, iRight As Integer = 0)

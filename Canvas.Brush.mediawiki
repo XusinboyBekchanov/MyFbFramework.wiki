@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```Brush``` is property of the Canvas control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Brush As Brush
@@ -10,3 +11,4 @@ Brush As Brush
 [[Brush]]
 <h2>See also</h2>
 * [[Canvas]]
+`Canvas`[[Canvas.mediawiki]]

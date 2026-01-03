@@ -1,8 +1,8 @@
 <h2>TabPage.Visible Property</h2>
 Returns/sets a value that determines whether an object is visible or hidden (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Visible``` is property of the TabPage control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Visible As Boolean
@@ -11,3 +11,4 @@ Visible As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TabPage]]
+`TabPage`[[TabPage.mediawiki]]

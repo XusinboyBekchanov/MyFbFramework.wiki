@@ -1,7 +1,8 @@
 <h2>ComboBoxEdit.LoadFromFile Method</h2>
-
+Loads items from text file.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LoadFromFile``` is method of the ComboBoxEdit control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub LoadFromFile(ByRef FileName As WString)

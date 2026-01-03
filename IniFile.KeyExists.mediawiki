@@ -1,5 +1,6 @@
 <h2>IniFile.KeyExists Method</h2>
 
+```KeyExists``` is method of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function KeyExists(ByRef Section As WString, ByRef Key As WString) As Integer

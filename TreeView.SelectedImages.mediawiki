@@ -1,7 +1,8 @@
 <h2>TreeView.SelectedImages Property</h2>
-
+Image list for selected node icons
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectedImages``` is property of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelectedImages As ImageList Ptr
@@ -10,3 +11,4 @@ SelectedImages As ImageList Ptr
 [[ImageList]]
 <h2>See also</h2>
 * [[TreeView]]
+`TreeView`[[TreeView.mediawiki]]

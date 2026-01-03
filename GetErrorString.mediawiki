@@ -1,5 +1,6 @@
 <h2>GetErrorString Function</h2>
 
+`GetErrorString` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

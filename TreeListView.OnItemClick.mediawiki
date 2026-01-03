@@ -1,7 +1,8 @@
 <h2>TreeListView.OnItemClick Event</h2>
-
+Raised on node click.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnItemClick``` is event of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnItemClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeListView, ByRef Item As TreeListViewItem Ptr)

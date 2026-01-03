@@ -1,7 +1,8 @@
 <h2>Colors.clMediumOrchid Define</h2>
-
+RGB(186, 85, 211)   '????
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clMediumOrchid` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

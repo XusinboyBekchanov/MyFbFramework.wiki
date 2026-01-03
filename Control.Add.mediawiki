@@ -1,8 +1,8 @@
 <h2>Control.Add Method</h2>
 Adds the specified control to the control collection (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Add``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Add(Ctrl As Control Ptr, Index As Integer = -1)
@@ -18,3 +18,4 @@ Declare Sub Add(Ctrl As Control Ptr, Index As Integer = -1)
 |}
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

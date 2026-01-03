@@ -1,5 +1,6 @@
 <h2>TInputBox.iFlag Property</h2>
 
+```iFlag``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 iFlag As Long
@@ -8,3 +9,4 @@ iFlag As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

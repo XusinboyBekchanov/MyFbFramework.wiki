@@ -1,5 +1,6 @@
 <h2>ErrDescription Function</h2>
 
+`ErrDescription` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

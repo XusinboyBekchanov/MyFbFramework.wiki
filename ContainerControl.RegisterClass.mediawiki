@@ -1,8 +1,8 @@
 <h2>ContainerControl.RegisterClass Method</h2>
 Function registers a window class for subsequent use in calls to the create window (Windows, Linux)
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```RegisterClass``` is method of the ContainerControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function RegisterClass(ByRef wClassName As WString, Obj As Any Ptr, WndProcAddr As Any Ptr = 0) As Boolean

@@ -1,0 +1,14 @@
+<h2>SoundPlayer. Method</h2>
+
+`````` is method of the SoundPlayer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub Destroy()
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}
+<h2>See also</h2>
+* [[SoundPlayer]]

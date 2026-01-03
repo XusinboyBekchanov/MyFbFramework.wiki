@@ -1,6 +1,6 @@
 <h2>ConsoleType.WriteText Method</h2>
  Write Text, returns the actual number of characters written
-
+```WriteText``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteText(ByRef pBuf As WString) As Long

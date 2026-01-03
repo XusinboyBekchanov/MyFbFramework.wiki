@@ -1,0 +1,14 @@
+<h2>ListViewExItem.TreeIter Property</h2>
+GTK+ tree model iterator reference
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```TreeIter``` is property of the ListViewExItem control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+TreeIter As GtkTreeIter
+```
+<h2>Property Value</h2>
+[[GtkTreeIter]]
+<h2>See also</h2>
+* [[ListViewExItem]]
+`ListViewExItem`[[ListViewExItem.mediawiki]]

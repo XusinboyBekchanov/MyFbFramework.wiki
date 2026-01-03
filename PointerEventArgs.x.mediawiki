@@ -1,0 +1,14 @@
+<h2>PointerEventArgs.x Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```x``` is property of the PointerEventArgs control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+x As Double
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+<h2>See also</h2>
+* [[PointerEventArgs]]
+`PointerEventArgs`[[PointerEventArgs.mediawiki]]

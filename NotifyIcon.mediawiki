@@ -1,0 +1,117 @@
+== Definition ==
+Namespace: [[My.Sys.Forms]]
+```NotifyIcon``` is a component within the MyFbFramework.
+
+'''NotifyIcon''' - Specifies a component that creates an icon in the notification area (Windows only).
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="NotifyIcon.BalloonTipIcon">BalloonTipIcon</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NotifyIcon.BalloonTipIconType">BalloonTipIconType</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NotifyIcon.BalloonTipText">BalloonTipText</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NotifyIcon.BalloonTipTitle">BalloonTipTitle</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NotifyIcon.ContextMenu">ContextMenu</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NotifyIcon.Icon">Icon</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NotifyIcon.Text">Text</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NotifyIcon.Visible">Visible</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="method">
+<td><a href="NotifyIcon.ReadProperty">ReadProperty</a></td>
+<td>Reads value from the name of property (Windows, Linux, Android, Web).</td>
+</tr>
+<tr class="method">
+<td><a href="NotifyIcon.ShowBalloonTip">ShowBalloonTip</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="NotifyIcon.WriteProperty">WriteProperty</a></td>
+<td>Writes value to the name of property (Windows, Linux, Android, Web).</td>
+</tr>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="event">
+<td><a href="NotifyIcon.OnBalloonTipClicked">OnBalloonTipClicked</a></td>
+<td></td>
+</tr>
+<tr class="event">
+<td><a href="NotifyIcon.OnBalloonTipClosed">OnBalloonTipClosed</a></td>
+<td></td>
+</tr>
+<tr class="event">
+<td><a href="NotifyIcon.OnBalloonTipShown">OnBalloonTipShown</a></td>
+<td></td>
+</tr>
+<tr class="event">
+<td><a href="NotifyIcon.OnClick">OnClick</a></td>
+<td>Occurs when the notify icon is clicked (Windows only).</td>
+</tr>
+<tr class="event">
+<td><a href="NotifyIcon.OnDblClick">OnDblClick</a></td>
+<td>Occurs when the notify icon is double-clicked (Windows, Linux, Web).</td>
+</tr>
+<tr class="event">
+<td><a href="NotifyIcon.OnMouseDown">OnMouseDown</a></td>
+<td>Occurs when the mouse pointer is over the notify icon and a mouse button is pressed (Windows only).</td>
+</tr>
+<tr class="event">
+<td><a href="NotifyIcon.OnMouseMove">OnMouseMove</a></td>
+<td>Occurs when the mouse pointer is moved over the notify icon (Windows only).</td>
+</tr>
+<tr class="event">
+<td><a href="NotifyIcon.OnMouseUp">OnMouseUp</a></td>
+<td>Occurs when the mouse pointer is over the notify icon and a mouse button is released (Windows only).</td>
+</tr>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

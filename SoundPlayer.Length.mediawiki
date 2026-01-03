@@ -1,0 +1,17 @@
+<h2>SoundPlayer.Length Method</h2>
+
+```Length``` is method of the SoundPlayer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Length() As Double
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
+<h2>See also</h2>
+* [[SoundPlayer]]

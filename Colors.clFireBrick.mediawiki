@@ -1,7 +1,8 @@
 <h2>Colors.clFireBrick Define</h2>
-
+RGB(178, 34, 34)   '???(???)
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clFireBrick` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

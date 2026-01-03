@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```BevelWidth``` is property of the Panel within the TabPage control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BevelWidth As Integer
@@ -10,3 +11,5 @@ BevelWidth As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Panel]]
+`Panel`[[Panel.mediawiki]]
+[`TabPage`](TabPage.mediawiki)

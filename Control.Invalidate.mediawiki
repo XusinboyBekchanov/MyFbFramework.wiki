@@ -1,12 +1,21 @@
 <h2>Control.Invalidate Method</h2>
-Invalidates the entire surface of the control and causes the control to be redrawn (Windows only).
-
+Invalidates the rect surface of the control and causes the control to be redrawn (Windows only).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Invalidate``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Declare Sub Invalidate
+Declare Sub Invalidate(ByVal iRect As Any Ptr = 0, ByVal bErase As Boolean = True)
 ```
 
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>iRect</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|-
+|<code>bErase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

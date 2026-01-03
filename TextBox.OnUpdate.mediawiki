@@ -1,8 +1,8 @@
 <h2>TextBox.OnUpdate Event</h2>
 Raises the Update event.
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnUpdate``` is event of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnUpdate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox, ByRef NewText As WString)
@@ -21,3 +21,4 @@ OnUpdate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox, ByRef 
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.md)

@@ -1,7 +1,8 @@
 <h2>UpDown.WriteProperty Method</h2>
-
+Saves property to serialization stream
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```WriteProperty``` is method of the UpDown control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteProperty(ByRef PropertyName As String, Value As Any Ptr) As Boolean

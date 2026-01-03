@@ -1,5 +1,6 @@
 <h2>_Abs Function</h2>
 
+`_Abs` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

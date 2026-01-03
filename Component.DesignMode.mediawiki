@@ -1,8 +1,8 @@
 <h2>Component.DesignMode Property</h2>
 Gets a value that indicates whether the Component is currently in design mode (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```DesignMode``` is property of the Component within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 DesignMode As Boolean
@@ -11,3 +11,5 @@ DesignMode As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Component]]
+`Component`[[Component.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

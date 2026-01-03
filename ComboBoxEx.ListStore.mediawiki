@@ -1,7 +1,8 @@
 <h2>ComboBoxEx.ListStore Property</h2>
-
+Pointer to native list storage structure.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ListStore``` is property of the ComboBoxEx control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ListStore As GtkListStore Ptr
@@ -10,3 +11,4 @@ ListStore As GtkListStore Ptr
 [[GtkListStore]]
 <h2>See also</h2>
 * [[ComboBoxEx]]
+`ComboBoxEx`[[ComboBoxEx.mediawiki]]

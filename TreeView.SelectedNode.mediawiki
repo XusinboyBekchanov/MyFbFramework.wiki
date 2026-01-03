@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectedNode``` is property of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelectedNode As TreeNode Ptr
@@ -10,3 +11,4 @@ SelectedNode As TreeNode Ptr
 [[TreeNode]]
 <h2>See also</h2>
 * [[TreeView]]
+`TreeView`[[TreeView.mediawiki]]

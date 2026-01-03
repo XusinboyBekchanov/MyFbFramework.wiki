@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Text``` is property of the LinkLabel control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Text ByRef As WString
@@ -10,3 +11,4 @@ Text ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[LinkLabel]]
+`LinkLabel`[[LinkLabel.mediawiki]]

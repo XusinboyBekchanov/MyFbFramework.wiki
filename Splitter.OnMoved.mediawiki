@@ -1,7 +1,8 @@
 <h2>Splitter.OnMoved Event</h2>
-
+Triggered after splitter completes resizing
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnMoved``` is event of the Splitter control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnMoved As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Splitter)

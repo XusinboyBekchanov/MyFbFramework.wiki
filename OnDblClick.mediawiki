@@ -1,5 +1,6 @@
 <h2>OnDblClick Method</h2>
 
+`OnDblClick` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

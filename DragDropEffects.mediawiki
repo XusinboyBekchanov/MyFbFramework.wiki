@@ -1,0 +1,42 @@
+<h2>DragDropEffects Enum</h2>
+`DragDropEffects` is a global enum within the MyFbFramework.
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Fields</h2>
+<table>
+<tbody>
+<tr class="property">
+<td>deScroll</td>
+<td>-2147483648</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>deAll</td>
+<td>-2147483648</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>deNone</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>deCopy</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>deMove</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr class="property">
+<td>deLink</td>
+<td>4</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

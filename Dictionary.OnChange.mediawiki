@@ -1,5 +1,6 @@
 <h2>Dictionary.OnChange Event</h2>
 
+```OnChange``` is event of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnChange As Sub(ByRef Sender As Dictionary)

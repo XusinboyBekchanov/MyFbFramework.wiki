@@ -18,8 +18,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.Designer">Designer</a></td>
-<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="ToolButtons.Item">Item</a></td>
@@ -27,7 +26,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="ToolButtons.Parent">Parent</a></td>
-<td></td>
+<td>Containing toolbar reference</td>
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.xdpi">xdpi</a></td>
@@ -58,8 +57,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
-<td>Used to get correct class name of the object (Windows, Linux, Android, Web).
-</td>
+<td>Used to get correct class name of the object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="ToolButtons.Clear">Clear</a></td>
@@ -67,13 +65,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
-<td> Function to get any typename in the inheritance up hierarchy
- of the type of an instance (address: 'po') compatible with the built-in 'Object'
-
- ('baseIndex =  0' to get the typename of the instance)
- ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
- ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
-</td>
+<td> Function to get any typename in the inheritance up hierarchy <br>  of the type of an instance (address: 'po') compatible with the built-in 'Object' <br>  <br>  ('baseIndex =  0' to get the typename of the instance) <br>  ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing) <br>  ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)</td>
 </tr>
 <tr class="method">
 <td><a href="ToolButtons.IndexOf">IndexOf</a></td>
@@ -81,13 +73,11 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
-<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).
-</td>
+<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ReadProperty">ReadProperty</a></td>
-<td>Reads value from the name of property (Windows, Linux, Android, Web).
-</td>
+<td>Reads value from the name of property (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="ToolButtons.Remove">Remove</a></td>
@@ -103,8 +93,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ToString">ToString</a></td>
-<td>Returns a string that represents the current object (Windows, Linux, Android, Web).
-</td>
+<td>Returns a string that represents the current object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.UnScaleX">UnScaleX</a></td>
@@ -116,8 +105,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.WriteProperty">WriteProperty</a></td>
-<td>Writes value to the name of property (Windows, Linux, Android, Web).
-</td>
+<td>Writes value to the name of property (Windows, Linux, Android, Web).</td>
 </tr>
 </tbody>
 </table>

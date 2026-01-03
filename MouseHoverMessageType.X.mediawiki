@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```X``` is property of the MouseHoverMessageType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 X As Double
@@ -10,3 +11,4 @@ X As Double
 <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
 <h2>See also</h2>
 * [[MouseHoverMessageType]]
+`MouseHoverMessageType`[[MouseHoverMessageType.mediawiki]]

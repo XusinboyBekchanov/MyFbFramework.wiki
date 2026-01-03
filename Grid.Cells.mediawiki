@@ -1,7 +1,8 @@
 <h2>Grid.Cells Method</h2>
-
+Access cell content by row/column.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Cells``` is method of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Cells(RowIndex As Integer, ColumnIndex As Integer) As GridCell Ptr

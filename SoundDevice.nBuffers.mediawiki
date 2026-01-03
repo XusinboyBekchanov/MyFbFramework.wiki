@@ -1,0 +1,12 @@
+<h2>SoundDevice.nBuffers Property</h2>
+
+```nBuffers``` is property of the SoundDevice control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+nBuffers As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[SoundDevice]]
+`SoundDevice`[[SoundDevice.mediawiki]]

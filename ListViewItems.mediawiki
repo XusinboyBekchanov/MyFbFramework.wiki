@@ -22,7 +22,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="ListViewItems.Parent">Parent</a></td>
-<td></td>
+<td>Reference to parent ListView control</td>
 </tr>
 </tbody>
 </table>
@@ -53,7 +53,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="ListViewItems.IndexOf">IndexOf</a></td>
-<td></td>
+<td>Zero-based position in column collection</td>
 </tr>
 <tr class="method">
 <td><a href="ListViewItems.Insert">Insert</a></td>

@@ -1,0 +1,73 @@
+== Definition ==
+
+'''FileListBox''' - Display a list of files from a specified directory, optionally filtered by file type (extension).
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="FileListBox.FileList">FileList</a></td>
+<td> Gets the Filename List.</td>
+</tr>
+<tr class="property">
+<td><a href="FileListBox.IncludeSub">IncludeSub</a></td>
+<td> Sets/gets whether to search in subdirectories</td>
+</tr>
+<tr class="property">
+<td><a href="FileListBox.IsLoading">IsLoading</a></td>
+<td> Gets whether the list is currently loading</td>
+</tr>
+<tr class="property">
+<td><a href="FileListBox.ListCount">ListCount</a></td>
+<td> Gets the total number of files.</td>
+</tr>
+<tr class="property">
+<td><a href="FileListBox.ListIndex">ListIndex</a></td>
+<td> Gets/sets the index of the currently selected file.</td>
+</tr>
+<tr class="property">
+<td><a href="FileListBox.Path">Path</a></td>
+<td> Sets/Gets the current directory path.</td>
+</tr>
+<tr class="property">
+<td><a href="FileListBox.Pattern">Pattern</a></td>
+<td> Sets/gets the File filter Pattern.</td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="method">
+<td><a href="FileListBox.FileName">FileName</a></td>
+<td> Gets the full filename of the selected file.</td>
+</tr>
+<tr class="method">
+<td><a href="FileListBox.Refresh">Refresh</a></td>
+<td> Refreshes the File List.</td>
+</tr>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>

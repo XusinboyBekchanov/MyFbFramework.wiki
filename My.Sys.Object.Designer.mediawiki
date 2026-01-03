@@ -1,8 +1,8 @@
 <h2>My.Sys.Object.Designer Property</h2>
 Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Sys.Object.Designer``` is property of the My within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Designer As Object Ptr
@@ -11,3 +11,5 @@ Designer As Object Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>
 <h2>See also</h2>
 * [[My]]
+`My`[[My.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

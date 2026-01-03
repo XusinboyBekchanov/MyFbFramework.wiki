@@ -1,8 +1,8 @@
 <h2>Form.Menu Property</h2>
 Gets or sets the MainMenu that is displayed in the form (Windows, Linux)
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Menu``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Menu As MainMenu Ptr
@@ -11,3 +11,4 @@ Menu As MainMenu Ptr
 [[MainMenu]]
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

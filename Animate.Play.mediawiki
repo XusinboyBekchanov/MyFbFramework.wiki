@@ -1,7 +1,8 @@
 <h2>Animate.Play Method</h2>
-
+Starts video playback
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Play``` is method of the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Play

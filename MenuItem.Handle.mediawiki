@@ -1,9 +1,8 @@
 <h2>MenuItem.Handle Property</h2>
-declare property Menu as HMENU
-declare property Menu(value as HMENU)
-
+declare property Menu as HMENU <br> declare property Menu(value as HMENU)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Handle``` is property of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Handle As HMENU
@@ -12,3 +11,4 @@ Handle As HMENU
 [[HMENU]]
 <h2>See also</h2>
 * [[MenuItem]]
+`MenuItem`[[MenuItem.mediawiki]]

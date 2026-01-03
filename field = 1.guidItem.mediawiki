@@ -1,0 +1,12 @@
+<h2>field = 1.guidItem Property</h2>
+Globally unique icon identifier
+```guidItem``` is property of the field = 1 control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+guidItem As GUID
+```
+<h2>Property Value</h2>
+[[GUID]]
+<h2>See also</h2>
+* [[field = 1]]
+`field = 1`[[field = 1.mediawiki]]

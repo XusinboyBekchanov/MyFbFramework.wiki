@@ -1,4 +1,5 @@
 <h2>StretchMode Enum</h2>
+`StretchMode` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]

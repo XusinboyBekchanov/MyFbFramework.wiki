@@ -1,7 +1,8 @@
 <h2>Menu.Insert Method</h2>
-
+Inserts item at specific index
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Insert``` is method of the Menu within the MainMenu control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Insert(index As Integer, value As PMenuItem)
@@ -17,3 +18,4 @@ Declare Sub Insert(index As Integer, value As PMenuItem)
 |}
 <h2>See also</h2>
 * [[Menu]]
+[`MainMenu`](MainMenu.mediawiki)

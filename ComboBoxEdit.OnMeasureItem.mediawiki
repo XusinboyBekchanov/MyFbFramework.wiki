@@ -1,7 +1,8 @@
 <h2>ComboBoxEdit.OnMeasureItem Event</h2>
-
+Custom item sizing event.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnMeasureItem``` is event of the ComboBoxEdit control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnMeasureItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ComboBoxEdit, ItemIndex As Integer, ByRef Height As UINT)

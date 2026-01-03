@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys]]
+```SetAsHandle``` is method of the ClipboardType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetAsHandle(FFormat As WORD, Value As HANDLE)

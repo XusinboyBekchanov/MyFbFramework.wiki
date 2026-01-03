@@ -22,7 +22,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="ComboBoxExItems.Parent">Parent</a></td>
-<td></td>
+<td>Reference to parent ComboBox</td>
 </tr>
 </tbody>
 </table>
@@ -49,11 +49,11 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="ComboBoxExItems.IndexOf">IndexOf</a></td>
-<td></td>
+<td>Returns item's position in parent collection</td>
 </tr>
 <tr class="method">
 <td><a href="ComboBoxExItems.IndexOfData">IndexOfData</a></td>
-<td></td>
+<td>Returns item's position in parent collection</td>
 </tr>
 <tr class="method">
 <td><a href="ComboBoxExItems.Remove">Remove</a></td>

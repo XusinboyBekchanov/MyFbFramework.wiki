@@ -1,0 +1,19 @@
+<h2>SampleBuffer.Load Method</h2>
+
+```Load``` is method of the SampleBuffer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Load(ByRef FileName As WString) As Boolean
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[SampleBuffer]]

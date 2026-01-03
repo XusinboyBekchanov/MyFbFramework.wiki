@@ -1,5 +1,6 @@
 <h2>IntegerList.Add Method</h2>
 
+```Add``` is method of the IntegerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Add(iItem As Integer, Obj As Any Ptr = 0)

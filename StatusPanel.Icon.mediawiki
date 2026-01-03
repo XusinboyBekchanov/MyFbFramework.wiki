@@ -1,7 +1,8 @@
 <h2>StatusPanel.Icon Property</h2>
-
+Gets/sets icon displayed alongside text
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Icon``` is property of the StatusPanel control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Icon As Icon
@@ -10,3 +11,4 @@ Icon As Icon
 [[Icon]]
 <h2>See also</h2>
 * [[StatusPanel]]
+`StatusPanel`[[StatusPanel.mediawiki]]

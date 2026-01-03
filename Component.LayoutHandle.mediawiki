@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LayoutHandle``` is property of the Component within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 LayoutHandle As GtkWidget Ptr
@@ -10,3 +11,5 @@ LayoutHandle As GtkWidget Ptr
 [[GtkWidget]]
 <h2>See also</h2>
 * [[Component]]
+`Component`[[Component.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

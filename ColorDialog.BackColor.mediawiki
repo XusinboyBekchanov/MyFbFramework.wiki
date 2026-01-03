@@ -1,5 +1,6 @@
 <h2>ColorDialog.BackColor Property</h2>
 
+```BackColor``` is property of the ColorDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BackColor As Integer
@@ -8,3 +9,4 @@ BackColor As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ColorDialog]]
+`ColorDialog`[[ColorDialog.mediawiki]]

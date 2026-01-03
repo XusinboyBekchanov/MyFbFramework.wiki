@@ -1,0 +1,22 @@
+<h2>DataObject.SetData Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```SetData``` is method of the DataObject control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub SetData(DataType As DataFormats, pData As Any Ptr, Bytes As Integer = 0)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>DataType</code>||[[DataFormats]]||
+|-
+|<code>pData</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|-
+|<code>Bytes</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[DataObject]]

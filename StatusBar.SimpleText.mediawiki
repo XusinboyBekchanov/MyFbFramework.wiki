@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SimpleText``` is property of the StatusBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SimpleText ByRef As WString
@@ -10,3 +11,4 @@ SimpleText ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[StatusBar]]
+`StatusBar`[[StatusBar.mediawiki]]

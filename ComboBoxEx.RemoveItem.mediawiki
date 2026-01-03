@@ -1,7 +1,8 @@
 <h2>ComboBoxEx.RemoveItem Method</h2>
-
+Deletes item by index with image.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```RemoveItem``` is method of the ComboBoxEx control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub RemoveItem(FIndex As Integer)

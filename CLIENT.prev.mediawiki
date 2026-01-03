@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```prev``` is property of the CLIENT control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 prev As CLIENT Ptr
@@ -10,3 +11,4 @@ prev As CLIENT Ptr
 [[CLIENT]]
 <h2>See also</h2>
 * [[CLIENT]]
+`CLIENT`[[CLIENT.mediawiki]]

@@ -1,7 +1,8 @@
 <h2>Header.ReadProperty Method</h2>
-
+Loads persisted section configuration
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ReadProperty``` is method of the Header control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ReadProperty(PropertyName As String) As Any Ptr

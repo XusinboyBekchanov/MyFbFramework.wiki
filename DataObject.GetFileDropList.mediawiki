@@ -1,0 +1,18 @@
+<h2>DataObject.GetFileDropList Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```GetFileDropList``` is method of the DataObject control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub GetFileDropList(filePaths() As UString)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>filePaths</code>||[[UString]]||
+|}
+<h2>See also</h2>
+* [[DataObject]]

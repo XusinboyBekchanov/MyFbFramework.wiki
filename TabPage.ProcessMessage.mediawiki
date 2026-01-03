@@ -1,7 +1,8 @@
 <h2>TabPage.ProcessMessage Method</h2>
-
+Processes Windows messages for the control
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ProcessMessage``` is method of the TabPage control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ProcessMessage(ByRef msg As Message)

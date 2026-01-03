@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```HideSelection``` is property of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 HideSelection As Boolean
@@ -10,3 +11,4 @@ HideSelection As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TreeView]]
+`TreeView`[[TreeView.mediawiki]]

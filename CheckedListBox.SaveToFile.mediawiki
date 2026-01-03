@@ -1,7 +1,8 @@
 <h2>CheckedListBox.SaveToFile Method</h2>
-
+Saves items with check states to file
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SaveToFile``` is method of the CheckedListBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SaveToFile(ByRef FileName As WString)

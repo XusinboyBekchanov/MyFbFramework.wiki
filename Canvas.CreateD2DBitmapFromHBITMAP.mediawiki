@@ -1,0 +1,25 @@
+<h2>Canvas.CreateD2DBitmapFromHBITMAP Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+```CreateD2DBitmapFromHBITMAP``` is method of the Canvas control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function CreateD2DBitmapFromHBITMAP(ByVal pRT As ID2D1DeviceContext Ptr, ByVal hBmp As HBITMAP, ByRef pOut As ID2D1Bitmap Ptr) As HRESULT
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>pRT</code>||[[ID2D1DeviceContext]]||
+|-
+|<code>hBmp</code>||[[HBITMAP]]||
+|-
+|<code>pOut</code>||[[ID2D1Bitmap]]||
+|}
+
+<h2>Return Value</h2>
+[[HRESULT]]
+<h2>See also</h2>
+* [[Canvas]]

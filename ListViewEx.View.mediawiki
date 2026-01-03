@@ -1,0 +1,14 @@
+<h2>ListViewEx.View Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```View``` is property of the ListViewEx control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+View As ViewStyle
+```
+<h2>Property Value</h2>
+[[ViewStyle]]
+<h2>See also</h2>
+* [[ListViewEx]]
+`ListViewEx`[[ListViewEx.mediawiki]]

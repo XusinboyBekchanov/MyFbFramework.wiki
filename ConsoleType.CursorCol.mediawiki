@@ -1,6 +1,6 @@
 <h2>ConsoleType.CursorCol Property</h2>
  The column where the cursor is located
-
+```CursorCol``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 CursorCol() As Integer
@@ -9,3 +9,4 @@ CursorCol() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

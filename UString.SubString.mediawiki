@@ -1,5 +1,6 @@
 <h2>UString.SubString Method</h2>
 
+```SubString``` is method of the UString control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function SubString(ByVal start As Integer, ByVal n As Integer, ByRef expression As Const String = "") As UString

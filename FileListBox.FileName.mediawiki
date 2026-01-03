@@ -1,0 +1,19 @@
+<h2>FileListBox.FileName Method</h2>
+ Gets the full filename of the selected file.
+```FileName``` is method of the FileListBox control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function FileName(ByVal Index As Integer = -1) As String
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<h2>See also</h2>
+* [[FileListBox]]

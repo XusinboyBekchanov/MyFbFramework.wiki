@@ -1,5 +1,6 @@
 <h2>Dictionary.SortKeysed Property</h2>
 
+```SortKeysed``` is property of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SortKeysed As Boolean
@@ -8,3 +9,4 @@ SortKeysed As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Dictionary]]
+`Dictionary`[[Dictionary.mediawiki]]

@@ -1,7 +1,8 @@
 <h2>TabPage.Update Method</h2>
-
+Forces the control to redraw invalid regions
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Update``` is method of the TabPage control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Update()

@@ -1,6 +1,6 @@
 <h2>ConsoleType.CursorVisable Property</h2>
  Whether the cursor is visible
-
+```CursorVisable``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 CursorVisable() As Boolean
@@ -9,3 +9,4 @@ CursorVisable() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

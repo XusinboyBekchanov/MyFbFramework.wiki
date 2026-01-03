@@ -1,7 +1,8 @@
 <h2>ToolBar.OnButtonClick Event</h2>
-
+Raised when any toolbar button is clicked
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnButtonClick``` is event of the ToolBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnButtonClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ToolBar, ByRef Button As ToolButton)

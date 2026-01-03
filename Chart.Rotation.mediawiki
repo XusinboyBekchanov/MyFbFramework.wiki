@@ -1,7 +1,8 @@
 <h2>Chart.Rotation Property</h2>
-
+3D rotation angle for pie charts.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Rotation``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Rotation() As Long
@@ -10,3 +11,4 @@ Rotation() As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

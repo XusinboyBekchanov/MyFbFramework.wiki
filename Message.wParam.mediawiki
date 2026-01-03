@@ -1,5 +1,6 @@
 <h2>Message.wParam Property</h2>
 
+```wParam``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 wParam As WPARAM
@@ -8,3 +9,4 @@ wParam As WPARAM
 [[WPARAM]]
 <h2>See also</h2>
 * [[Message]]
+`Message`[[Message.mediawiki]]

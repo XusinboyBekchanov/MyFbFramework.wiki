@@ -1,7 +1,8 @@
 <h2>Splitter.OnPaint Event</h2>
-
+Allows custom splitter appearance rendering
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnPaint``` is event of the Splitter control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnPaint As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Splitter)

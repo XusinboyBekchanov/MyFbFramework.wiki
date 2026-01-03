@@ -1,0 +1,12 @@
+<h2>POINTER_INFO.hwndTarget Property</h2>
+
+```hwndTarget``` is property of the POINTER_INFO control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+hwndTarget As HWND
+```
+<h2>Property Value</h2>
+[[HWND]]
+<h2>See also</h2>
+* [[POINTER_INFO]]
+`POINTER_INFO`[[POINTER_INFO.mediawiki]]

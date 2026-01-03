@@ -1,7 +1,8 @@
 <h2>Chart.TitleForeColor Property</h2>
-
+Color of title text.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```TitleForeColor``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 TitleForeColor() As ULong
@@ -10,3 +11,4 @@ TitleForeColor() As ULong
 <a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

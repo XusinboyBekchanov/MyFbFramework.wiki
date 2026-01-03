@@ -1,5 +1,6 @@
 <h2>StatusBarPanelByIndex Function</h2>
 
+`StatusBarPanelByIndex` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

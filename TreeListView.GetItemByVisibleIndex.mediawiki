@@ -1,0 +1,21 @@
+<h2>TreeListView.GetItemByVisibleIndex Method</h2>
+Retrieves node by visual position.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```GetItemByVisibleIndex``` is method of the TreeListView control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function GetItemByVisibleIndex(Item As Integer) As TreeListViewItem Ptr
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Item</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+[[TreeListViewItem]]
+<h2>See also</h2>
+* [[TreeListView]]

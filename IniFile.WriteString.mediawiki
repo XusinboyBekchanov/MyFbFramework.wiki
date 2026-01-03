@@ -1,5 +1,6 @@
 <h2>IniFile.WriteString Method</h2>
 
+```WriteString``` is method of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub WriteString(ByRef Section As WString, ByRef Key As WString, ByRef Value As WString)

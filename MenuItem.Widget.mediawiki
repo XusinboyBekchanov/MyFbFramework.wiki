@@ -1,7 +1,8 @@
 <h2>MenuItem.Widget Property</h2>
-
+GTK+ menu item widget reference
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Widget``` is property of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Widget As GtkWidget Ptr
@@ -10,3 +11,4 @@ Widget As GtkWidget Ptr
 [[GtkWidget]]
 <h2>See also</h2>
 * [[MenuItem]]
+`MenuItem`[[MenuItem.mediawiki]]

@@ -1,5 +1,6 @@
 <h2>IniFile.WriteInteger Method</h2>
 
+```WriteInteger``` is method of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub WriteInteger(ByRef Section As WString, ByRef Key As WString, Value As Integer)

@@ -1,8 +1,8 @@
 <h2>Control.OnDropFile Event</h2>
 Occurs when the user drops a file on the window of an application that has registered itself as a recipient of dropped files (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnDropFile``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDropFile As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef Filename As WString)
@@ -21,3 +21,4 @@ OnDropFile As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRe
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.md)

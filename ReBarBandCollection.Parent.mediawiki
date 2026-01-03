@@ -1,7 +1,8 @@
 <h2>ReBarBandCollection.Parent Property</h2>
-
+Parent ReBar control reference
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Parent``` is property of the ReBarBandCollection control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Parent As PReBar
@@ -10,3 +11,4 @@ Parent As PReBar
 [[PReBar]]
 <h2>See also</h2>
 * [[ReBarBandCollection]]
+`ReBarBandCollection`[[ReBarBandCollection.mediawiki]]

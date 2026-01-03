@@ -2,9 +2,10 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ReorderTab``` is method of the TabControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Declare Sub ReorderTab(ByVal tp As TabPage Ptr, Index As Integer)
+Declare Sub ReorderTab(ByVal tp As TabPage Ptr, Index As Integer, bNoActivate As Boolean = False)
 ```
 
 <h2>Parameters</h2>
@@ -14,6 +15,8 @@ Declare Sub ReorderTab(ByVal tp As TabPage Ptr, Index As Integer)
 |<code>tp</code>||[[TabPage]]||
 |-
 |<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>bNoActivate</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |}
 <h2>See also</h2>
 * [[TabControl]]

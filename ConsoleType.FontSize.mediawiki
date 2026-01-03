@@ -1,6 +1,6 @@
 <h2>ConsoleType.FontSize Method</h2>
  Font Change the font name and size
-
+```FontSize``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub FontSize(w As Long, h As Long, fName As String = "consolas")

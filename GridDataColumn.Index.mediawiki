@@ -1,7 +1,8 @@
 <h2>GridDataColumn.Index Property</h2>
-
+Ordinal position in grid columns
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Index``` is property of the GridDataColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Index As Integer
@@ -10,3 +11,4 @@ Index As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[GridDataColumn]]
+`GridDataColumn`[[GridDataColumn.mediawiki]]

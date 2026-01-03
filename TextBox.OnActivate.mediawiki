@@ -1,7 +1,8 @@
 <h2>TextBox.OnActivate Event</h2>
-
+Raised when control becomes active.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnActivate``` is event of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
@@ -18,3 +19,4 @@ OnActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.md)

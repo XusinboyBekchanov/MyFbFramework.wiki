@@ -1,8 +1,8 @@
 <h2>Panel.Graphic Property</h2>
 Returns/sets a graphic to be displayed in a control (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Graphic``` is property of the Panel within the TabPage control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Graphic As GraphicType
@@ -11,3 +11,5 @@ Graphic As GraphicType
 [[GraphicType]]
 <h2>See also</h2>
 * [[Panel]]
+`Panel`[[Panel.mediawiki]]
+[`TabPage`](TabPage.mediawiki)

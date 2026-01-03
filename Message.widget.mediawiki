@@ -1,5 +1,6 @@
 <h2>Message.widget Property</h2>
 
+```widget``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 widget As GtkWidget Ptr
@@ -8,3 +9,4 @@ widget As GtkWidget Ptr
 [[GtkWidget]]
 <h2>See also</h2>
 * [[Message]]
+`Message`[[Message.mediawiki]]

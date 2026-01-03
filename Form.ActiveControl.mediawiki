@@ -1,8 +1,8 @@
 <h2>Form.ActiveControl Property</h2>
 Returns/sets the active control on the container control (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ActiveControl``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ActiveControl As Control Ptr
@@ -11,3 +11,4 @@ ActiveControl As Control Ptr
 [[Control]]
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

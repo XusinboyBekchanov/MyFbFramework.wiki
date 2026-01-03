@@ -1,5 +1,6 @@
 <h2>ListItems.Remove Method</h2>
 
+```Remove``` is method of the ListItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Remove(FIndex As Integer)

@@ -1,5 +1,6 @@
 <h2>IntegerList.Get Method</h2>
 
+```Get``` is method of the IntegerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Get(iItem As Integer, Obj As Any Ptr = 0) As Any Ptr

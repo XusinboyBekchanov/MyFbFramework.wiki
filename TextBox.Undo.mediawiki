@@ -1,7 +1,8 @@
 <h2>TextBox.Undo Method</h2>
-
+Reverses last edit operation.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Undo``` is method of the TextBox within the SearchBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Undo
@@ -9,3 +10,4 @@ Declare Sub Undo
 
 <h2>See also</h2>
 * [[TextBox]]
+[`SearchBar`](SearchBar.mediawiki)

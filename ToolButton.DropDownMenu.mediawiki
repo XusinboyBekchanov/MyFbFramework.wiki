@@ -1,7 +1,8 @@
 <h2>ToolButton.DropDownMenu Property</h2>
-
+Context menu for dropdown-style buttons
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```DropDownMenu``` is property of the ToolButton control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 DropDownMenu As PopupMenu
@@ -10,3 +11,4 @@ DropDownMenu As PopupMenu
 [[PopupMenu]]
 <h2>See also</h2>
 * [[ToolButton]]
+`ToolButton`[[ToolButton.mediawiki]]

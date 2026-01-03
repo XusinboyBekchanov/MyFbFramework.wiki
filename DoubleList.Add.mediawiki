@@ -1,5 +1,6 @@
 <h2>DoubleList.Add Method</h2>
 
+```Add``` is method of the DoubleList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Add(Item As Double, FObj As Any Ptr = 0)

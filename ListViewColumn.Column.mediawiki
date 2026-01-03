@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Column``` is property of the ListViewColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Column As GtkTreeViewColumn Ptr
@@ -10,3 +11,4 @@ Column As GtkTreeViewColumn Ptr
 [[GtkTreeViewColumn]]
 <h2>See also</h2>
 * [[ListViewColumn]]
+`ListViewColumn`[[ListViewColumn.mediawiki]]

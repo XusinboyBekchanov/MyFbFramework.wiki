@@ -1,7 +1,8 @@
 <h2>TreeView.DraggedNode Method</h2>
-
+Returns node being dragged during OLE operations
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```DraggedNode``` is method of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function DraggedNode As TreeNode Ptr

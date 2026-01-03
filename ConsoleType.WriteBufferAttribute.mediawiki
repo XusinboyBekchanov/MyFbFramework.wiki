@@ -1,6 +1,6 @@
 <h2>ConsoleType.WriteBufferAttribute Method</h2>
   Write buffer properties, QB color series returns how many characters were actually written
-
+```WriteBufferAttribute``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteBufferAttribute(ByVal pRow As Integer, ByVal pCol As Integer, pAttributes() As Long, ByVal pCount As Integer) As Long
@@ -20,6 +20,6 @@ Declare Function WriteBufferAttribute(ByVal pRow As Integer, ByVal pCol As Integ
 |}
 
 <h2>Return Value</h2>
-[[Long, ByVal pCount As Integer) As Long]]
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[ConsoleType]]

@@ -1,5 +1,6 @@
 <h2>ComponentGetBounds Method</h2>
 
+`ComponentGetBounds` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

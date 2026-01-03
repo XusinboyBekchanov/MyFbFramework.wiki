@@ -1,7 +1,8 @@
 <h2>ReBarBand.GetRect Method</h2>
-
+Returns band's display rectangle
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```GetRect``` is method of the ReBarBand control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function GetRect As My.Sys.Drawing.Rect

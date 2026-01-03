@@ -1,7 +1,8 @@
 <h2>TextBox.Multiline Property</h2>
-
+Determines if multiple lines of text are allowed.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Multiline``` is property of the TextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Multiline() As Boolean
@@ -10,3 +11,4 @@ Multiline() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TextBox]]
+`TextBox`[[TextBox.mediawiki]]

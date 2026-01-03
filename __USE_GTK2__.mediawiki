@@ -1,5 +1,6 @@
 <h2>__USE_GTK2__ Define</h2>
 
+`__USE_GTK2__` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

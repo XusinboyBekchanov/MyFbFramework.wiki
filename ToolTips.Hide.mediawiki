@@ -1,8 +1,8 @@
 <h2>ToolTips.Hide Method</h2>
 Conceals the ToolTip from the user (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Hide``` is method of the ToolTips control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Hide

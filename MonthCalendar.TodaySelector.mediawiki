@@ -1,7 +1,8 @@
 <h2>MonthCalendar.TodaySelector Property</h2>
-
+Visually indicates today's date
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```TodaySelector``` is property of the MonthCalendar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 TodaySelector() As Boolean
@@ -10,3 +11,4 @@ TodaySelector() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[MonthCalendar]]
+`MonthCalendar`[[MonthCalendar.mediawiki]]

@@ -1,8 +1,8 @@
 <h2>ToolTips.Show Method</h2>
 Displays the ToolTip to the user (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Show``` is method of the ToolTips control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Show

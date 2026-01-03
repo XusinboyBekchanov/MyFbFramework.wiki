@@ -1,0 +1,14 @@
+<h2>TreeListView.OwnerData Property</h2>
+Enables virtual mode data population.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```OwnerData``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OwnerData As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

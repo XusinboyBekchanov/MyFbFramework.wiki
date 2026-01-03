@@ -1,5 +1,6 @@
 <h2>Message.Captured Property</h2>
 
+```Captured``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Captured As Any Ptr
@@ -8,3 +9,4 @@ Captured As Any Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[Message]]
+`Message`[[Message.mediawiki]]

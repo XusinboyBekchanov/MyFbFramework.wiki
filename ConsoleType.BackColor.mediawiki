@@ -1,6 +1,6 @@
 <h2>ConsoleType.BackColor Property</h2>
  Background color value range: 0 - 15
-
+```BackColor``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BackColor() As Integer
@@ -9,3 +9,4 @@ BackColor() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

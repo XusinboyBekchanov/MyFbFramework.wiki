@@ -1,5 +1,6 @@
 <h2>PointerList.Set Method</h2>
 
+```Set``` is method of the PointerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Set(_Item As Any Ptr, Obj As Any Ptr)

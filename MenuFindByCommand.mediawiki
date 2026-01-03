@@ -1,5 +1,6 @@
 <h2>MenuFindByCommand Function</h2>
 
+`MenuFindByCommand` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

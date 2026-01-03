@@ -1,7 +1,8 @@
 <h2>Chart.LabelsPosition Property</h2>
-
+Placement of data labels (Inside/Outside).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LabelsPosition``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 LabelsPosition() As LabelsPositions
@@ -10,3 +11,4 @@ LabelsPosition() As LabelsPositions
 [[LabelsPositions]]
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

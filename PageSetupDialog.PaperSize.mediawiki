@@ -1,5 +1,6 @@
 <h2>PageSetupDialog.PaperSize Property</h2>
 
+```PaperSize``` is property of the PageSetupDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 PaperSize As PrinterPaperSize
@@ -8,3 +9,4 @@ PaperSize As PrinterPaperSize
 [[PrinterPaperSize]]
 <h2>See also</h2>
 * [[PageSetupDialog]]
+`PageSetupDialog`[[PageSetupDialog.mediawiki]]

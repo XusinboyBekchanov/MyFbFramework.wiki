@@ -1,8 +1,8 @@
 <h2>Form.CloseForm Method</h2>
 Closes the form (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```CloseForm``` is method of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub CloseForm

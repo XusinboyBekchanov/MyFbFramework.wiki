@@ -1,8 +1,8 @@
 <h2>Component.Tag Property</h2>
 Stores any extra data needed for your program (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Tag``` is property of the Component within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Tag As Any Ptr
@@ -11,3 +11,5 @@ Tag As Any Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[Component]]
+`Component`[[Component.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

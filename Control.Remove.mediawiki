@@ -1,8 +1,8 @@
 <h2>Control.Remove Method</h2>
 Removes the specified control from the control collection (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Remove``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Remove(Ctrl As Control Ptr)
@@ -16,3 +16,4 @@ Declare Sub Remove(Ctrl As Control Ptr)
 |}
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

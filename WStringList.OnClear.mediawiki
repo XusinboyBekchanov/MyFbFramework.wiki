@@ -1,5 +1,6 @@
 <h2>WStringList.OnClear Event</h2>
 
+```OnClear``` is event of the WStringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnClear As Sub(ByRef Sender As WStringList)

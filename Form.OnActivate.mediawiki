@@ -1,8 +1,8 @@
 <h2>Form.OnActivate Event</h2>
 Occurs when the form is activated in code or by the user (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnActivate``` is event of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Form)

@@ -1,7 +1,8 @@
 <h2>OpenFileControl.CreateWnd Method</h2>
-
+Initializes native window handle
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```CreateWnd``` is method of the OpenFileControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub CreateWnd(Param As Any Ptr)

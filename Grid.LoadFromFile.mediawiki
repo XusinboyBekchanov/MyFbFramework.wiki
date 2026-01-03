@@ -1,10 +1,11 @@
 <h2>Grid.LoadFromFile Method</h2>
-
+Loads grid data from file.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LoadFromFile``` is method of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Declare Sub LoadFromFile(ByRef FileName As WString)
+Declare Function LoadFromFile(ByRef FileName As WString, ByRef DelimiterChr As String = "", ByVal HasTitle As Boolean = True, ByVal ReadToArrary As Boolean = True) As Integer
 ```
 
 <h2>Parameters</h2>
@@ -12,6 +13,15 @@ Declare Sub LoadFromFile(ByRef FileName As WString)
 |'''Part'''||'''Type'''||'''Description'''
 |-
 |<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>DelimiterChr</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|-
+|<code>HasTitle</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>ReadToArrary</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Grid]]

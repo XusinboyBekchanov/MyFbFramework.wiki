@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```Image``` is property of the GraphicType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Image As Any Ptr
@@ -10,3 +11,4 @@ Image As Any Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[GraphicType]]
+`GraphicType`[[GraphicType.mediawiki]]

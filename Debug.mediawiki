@@ -1,3 +1,4 @@
+`Debug` is a global namespaces within the MyFbFramework.
 
 
 == Defines ==

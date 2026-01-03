@@ -1,9 +1,8 @@
 <h2>Label.OnDraw Event</h2>
-OnClick    As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label)
-OnDblClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label)
-
+OnClick    As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label) <br> OnDblClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnDraw``` is event of the Label control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Label, ByRef R As Rect, DC As HDC = 0)

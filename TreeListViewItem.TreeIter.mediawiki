@@ -1,7 +1,8 @@
 <h2>TreeListViewItem.TreeIter Property</h2>
-
+GTK+ tree model iterator reference
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```TreeIter``` is property of the TreeListViewItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 TreeIter As GtkTreeIter
@@ -10,3 +11,4 @@ TreeIter As GtkTreeIter
 [[GtkTreeIter]]
 <h2>See also</h2>
 * [[TreeListViewItem]]
+`TreeListViewItem`[[TreeListViewItem.mediawiki]]

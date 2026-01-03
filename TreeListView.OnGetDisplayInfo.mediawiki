@@ -1,0 +1,29 @@
+<h2>TreeListView.OnGetDisplayInfo Event</h2>
+Virtual mode data request event.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```OnGetDisplayInfo``` is event of the TreeListView control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnGetDisplayInfo As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeListView, ByRef NewText As WString, ByVal RowIndex As Integer, ByVal ColumnIndex As Integer, iMask As ULong)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[TreeListView]]||The object which received the signal
+|-
+|<code>NewText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>RowIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>ColumnIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>iMask</code>||<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>||
+|}
+
+<h2>See also</h2>
+* [[TreeListView]]

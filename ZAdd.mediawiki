@@ -1,0 +1,19 @@
+<h2>ZAdd Method</h2>
+
+`ZAdd` Is a global sub within the MyFbFramework, part of the freeBasic framework.
+<h2>Syntax</h2>
+
+```fb
+Sub ZAdd(ByRef subject As ZString Ptr, ByRef txt As ZString, AddBefore As Boolean = False)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
+|-
+|<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
+|-
+|<code>AddBefore</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
+|}

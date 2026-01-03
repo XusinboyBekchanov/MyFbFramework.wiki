@@ -1,7 +1,8 @@
 <h2>TreeListViewColumn.SelectItem Method</h2>
-
+Highlights all cells in the column
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectItem``` is method of the TreeListViewColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SelectItem

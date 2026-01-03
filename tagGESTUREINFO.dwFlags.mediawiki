@@ -1,0 +1,12 @@
+<h2>tagGESTUREINFO.dwFlags Property</h2>
+
+```dwFlags``` is property of the tagGESTUREINFO control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+dwFlags As DWORD
+```
+<h2>Property Value</h2>
+[[DWORD]]
+<h2>See also</h2>
+* [[tagGESTUREINFO]]
+`tagGESTUREINFO`[[tagGESTUREINFO.mediawiki]]

@@ -1,13 +1,14 @@
 <h2>Form.WindowState Property</h2>
 Returns/sets a value that indicates whether form is minimized, maximized, or normal (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```WindowState``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-WindowState As Integer
+WindowState As WindowStates
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[WindowStates]]
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

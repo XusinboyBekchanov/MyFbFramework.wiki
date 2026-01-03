@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Document``` is property of the PrintPreviewControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Document As PrintDocument Ptr
@@ -10,3 +11,4 @@ Document As PrintDocument Ptr
 [[PrintDocument]]
 <h2>See also</h2>
 * [[PrintPreviewControl]]
+`PrintPreviewControl`[[PrintPreviewControl.mediawiki]]

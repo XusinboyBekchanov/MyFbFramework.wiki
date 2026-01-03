@@ -1,7 +1,8 @@
 <h2>TreeListView.EnsureVisible Method</h2>
-
+Scrolls to make node visible.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```EnsureVisible``` is method of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub EnsureVisible(Index As Integer)

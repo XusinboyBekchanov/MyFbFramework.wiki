@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ProcessMessage``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ProcessMessage(ByRef message As Message)
@@ -15,3 +16,4 @@ Declare Sub ProcessMessage(ByRef message As Message)
 |}
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

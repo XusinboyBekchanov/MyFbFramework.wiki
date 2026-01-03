@@ -1,7 +1,8 @@
 <h2>TextBox.InsertLine Method</h2>
-
+Inserts text line at specified position.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```InsertLine``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub InsertLine(Index As Integer, ByRef wsLine As WString)
@@ -17,3 +18,4 @@ Declare Sub InsertLine(Index As Integer, ByRef wsLine As WString)
 |}
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

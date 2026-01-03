@@ -1,7 +1,8 @@
 <h2>Colors.clCrimson Define</h2>
-
+RGB(220, 20, 60)   '??(??)
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clCrimson` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

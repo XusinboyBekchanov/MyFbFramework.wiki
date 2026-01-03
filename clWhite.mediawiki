@@ -1,5 +1,6 @@
 <h2>clWhite Define</h2>
-
+&HFFFFFF   '   RGB(255, 255, 255)   '??
+`clWhite` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

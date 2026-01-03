@@ -1,9 +1,8 @@
 <h2>TextBox.OnCut Event</h2>
-OnHScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
-OnVScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
-
+OnHScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox) <br> OnVScroll  As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnCut``` is event of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnCut As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
@@ -20,3 +19,4 @@ OnCut As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.md)

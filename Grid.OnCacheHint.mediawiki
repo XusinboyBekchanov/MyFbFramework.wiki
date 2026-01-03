@@ -1,7 +1,8 @@
 <h2>Grid.OnCacheHint Event</h2>
-
+Virtual mode data prefetch notification.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnCacheHint``` is event of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnCacheHint As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Grid, ByVal iFrom As Integer, ByVal iTo As Integer)

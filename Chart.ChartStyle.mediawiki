@@ -1,7 +1,8 @@
 <h2>Chart.ChartStyle Property</h2>
-
+Chart type (Bar/Line/Pie/Area/etc).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ChartStyle``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ChartStyle() As ChartStyles
@@ -10,3 +11,4 @@ ChartStyle() As ChartStyles
 [[ChartStyles]]
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

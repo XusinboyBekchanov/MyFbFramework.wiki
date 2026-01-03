@@ -1,0 +1,12 @@
+<h2>FileListBox.FileList Property</h2>
+ Gets the Filename List.
+```FileList``` is property of the FileListBox control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+FileList As WStringList
+```
+<h2>Property Value</h2>
+[[WStringList]]
+<h2>See also</h2>
+* [[FileListBox]]
+`FileListBox`[[FileListBox.mediawiki]]

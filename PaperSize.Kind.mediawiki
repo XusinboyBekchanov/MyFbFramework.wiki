@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```Kind``` is property of the PaperSize control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Kind As PrinterPaperSize
@@ -10,3 +11,4 @@ Kind As PrinterPaperSize
 [[PrinterPaperSize]]
 <h2>See also</h2>
 * [[PaperSize]]
+`PaperSize`[[PaperSize.mediawiki]]

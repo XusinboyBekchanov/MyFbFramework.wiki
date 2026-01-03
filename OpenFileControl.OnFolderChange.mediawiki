@@ -1,7 +1,8 @@
 <h2>OpenFileControl.OnFolderChange Event</h2>
-
+Raised during directory navigation
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnFolderChange``` is event of the OpenFileControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnFolderChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As OpenFileControl)

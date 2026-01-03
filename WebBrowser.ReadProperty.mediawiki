@@ -1,7 +1,8 @@
 <h2>WebBrowser.ReadProperty Method</h2>
-
+Reads a property value from a stream
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ReadProperty``` is method of the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ReadProperty(ByRef PropertyName As String) As Any Ptr

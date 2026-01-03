@@ -1,7 +1,8 @@
 <h2>ImageBox.OnDraw Event</h2>
-
+Triggered during image rendering
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnDraw``` is event of the ImageBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDraw As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ImageBox, ByRef R As My.Sys.Drawing.Rect, DC As HDC = 0)

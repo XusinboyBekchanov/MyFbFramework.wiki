@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```Pen``` is property of the Canvas control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Pen As Pen
@@ -10,3 +11,4 @@ Pen As Pen
 [[Pen]]
 <h2>See also</h2>
 * [[Canvas]]
+`Canvas`[[Canvas.mediawiki]]

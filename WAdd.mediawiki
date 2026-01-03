@@ -1,5 +1,6 @@
 <h2>WAdd Method</h2>
 
+`WAdd` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

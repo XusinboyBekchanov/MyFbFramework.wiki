@@ -1,0 +1,24 @@
+<h2>Control.DoDragDrop Method</h2>
+Begins a drag operation (Windows only)
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```DoDragDrop``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function DoDragDrop(ByRef DataObject As DataObject, AllowedEffects As DragDropEffects) As DragDropEffects
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>DataObject</code>||[[DataObject]]||
+|-
+|<code>AllowedEffects</code>||[[DragDropEffects]]||
+|}
+
+<h2>Return Value</h2>
+[[DragDropEffects]]
+<h2>See also</h2>
+* [[Control]]
+[`Animate`](Animate.mediawiki)

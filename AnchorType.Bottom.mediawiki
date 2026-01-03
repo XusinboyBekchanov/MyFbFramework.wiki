@@ -2,11 +2,13 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Bottom``` is property of the AnchorType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Bottom As Integer
+Bottom As AnchorStyle
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[AnchorStyle]]
 <h2>See also</h2>
 * [[AnchorType]]
+`AnchorType`[[AnchorType.mediawiki]]

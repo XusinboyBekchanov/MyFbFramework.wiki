@@ -1,5 +1,6 @@
 <h2>IntegerList.Sort Method</h2>
 
+```Sort``` is method of the IntegerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Sort

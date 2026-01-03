@@ -1,7 +1,8 @@
 <h2>CheckedListBox.Checked Property</h2>
-
+Gets/Sets checked state of specific item
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Checked``` is property of the CheckedListBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Checked(Index As Integer) As Boolean
@@ -10,3 +11,4 @@ Checked(Index As Integer) As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[CheckedListBox]]
+`CheckedListBox`[[CheckedListBox.mediawiki]]

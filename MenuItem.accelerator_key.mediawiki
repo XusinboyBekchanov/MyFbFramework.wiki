@@ -1,7 +1,8 @@
 <h2>MenuItem.accelerator_key Property</h2>
-
+Keyboard key for shortcut (e.g., 'F5')
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```accelerator_key``` is property of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 accelerator_key As guint
@@ -10,3 +11,4 @@ accelerator_key As guint
 [[guint]]
 <h2>See also</h2>
 * [[MenuItem]]
+`MenuItem`[[MenuItem.mediawiki]]

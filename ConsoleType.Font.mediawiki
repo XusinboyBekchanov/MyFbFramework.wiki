@@ -1,6 +1,6 @@
 <h2>ConsoleType.Font Property</h2>
 Font Change the font name and size
-
+```Font``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Font(v As _CONSOLE_FONT_INFOEX)
@@ -9,3 +9,4 @@ Font(v As _CONSOLE_FONT_INFOEX)
 [[]]
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

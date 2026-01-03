@@ -1,7 +1,8 @@
 <h2>ListView.OnSelectedItemChanging Event</h2>
-
+Raised before selection changes.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnSelectedItemChanging``` is event of the ListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnSelectedItemChanging As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ListView, ByVal ItemIndex As Integer, ByRef Cancel As Boolean)

@@ -1,7 +1,8 @@
 <h2>ComboBoxEx.ItemData Property</h2>
-
+Extended data associated with list items.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ItemData``` is property of the ComboBoxEx control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ItemData(FIndex As Integer) As Any Ptr
@@ -10,3 +11,4 @@ ItemData(FIndex As Integer) As Any Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[ComboBoxEx]]
+`ComboBoxEx`[[ComboBoxEx.mediawiki]]

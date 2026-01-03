@@ -1,3 +1,4 @@
+`My.Sys.Registry` is a global namespaces within the MyFbFramework.
 
 
 == Enums ==

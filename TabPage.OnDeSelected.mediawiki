@@ -1,7 +1,8 @@
 <h2>TabPage.OnDeSelected Event</h2>
-
+Triggered when the tab page loses selection
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnDeSelected``` is event of the TabPage control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDeSelected As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TabPage)

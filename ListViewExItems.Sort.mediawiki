@@ -1,0 +1,24 @@
+<h2>ListViewExItems.Sort Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Sort``` is method of the ListViewExItems control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub Sort Overload(ByVal ColIndex As Integer, ByVal SortOrder As SortStyle = SortStyle.ssSortAscending, ByVal SortAsNumber As Boolean = False, ByVal MatchCase As Boolean = False)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>ColIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>SortOrder</code>||[[SortStyle]]||
+|-
+|<code>SortAsNumber</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+<h2>See also</h2>
+* [[ListViewExItems]]

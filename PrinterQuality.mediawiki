@@ -1,4 +1,5 @@
 <h2>PrinterQuality Enum</h2>
+`PrinterQuality` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]

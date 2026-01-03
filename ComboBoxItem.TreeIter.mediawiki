@@ -1,7 +1,8 @@
 <h2>ComboBoxItem.TreeIter Property</h2>
-
+Native tree iterator handle (GTK+)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```TreeIter``` is property of the ComboBoxItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 TreeIter As GtkTreeIter
@@ -10,3 +11,4 @@ TreeIter As GtkTreeIter
 [[GtkTreeIter]]
 <h2>See also</h2>
 * [[ComboBoxItem]]
+`ComboBoxItem`[[ComboBoxItem.mediawiki]]

@@ -1,0 +1,18 @@
+<h2>NotifyIcon.ShowBalloonTip Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```ShowBalloonTip``` is method of the NotifyIcon control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub ShowBalloonTip(timeout As Integer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>timeout</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[NotifyIcon]]

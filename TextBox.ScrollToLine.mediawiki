@@ -1,0 +1,19 @@
+<h2>TextBox.ScrollToLine Method</h2>
+Scrolls view to line position.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```ScrollToLine``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub ScrollToLine(LineNumber As Integer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>LineNumber</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+<h2>See also</h2>
+* [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

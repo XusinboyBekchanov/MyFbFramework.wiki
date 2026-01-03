@@ -1,0 +1,21 @@
+<h2>ListViewEx.OnBeginScroll Event</h2>
+Raised when scrolling starts.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```OnBeginScroll``` is event of the ListViewEx control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnBeginScroll As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ListViewEx)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[ListViewEx]]||The object which received the signal
+|}
+
+<h2>See also</h2>
+* [[ListViewEx]]

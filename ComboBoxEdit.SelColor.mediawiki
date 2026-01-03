@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelColor``` is property of the ComboBoxEdit within the ComboBoxEx control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelColor As Integer
@@ -10,3 +11,5 @@ SelColor As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ComboBoxEdit]]
+`ComboBoxEdit`[[ComboBoxEdit.mediawiki]]
+[`ComboBoxEx`](ComboBoxEx.mediawiki)

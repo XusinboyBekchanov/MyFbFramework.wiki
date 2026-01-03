@@ -1,7 +1,8 @@
 <h2>Chart.LinesColor Property</h2>
-
+Color of chart grid/axis lines.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LinesColor``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 LinesColor() As ULong
@@ -10,3 +11,4 @@ LinesColor() As ULong
 <a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

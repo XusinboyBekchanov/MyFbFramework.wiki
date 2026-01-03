@@ -1,7 +1,8 @@
 <h2>TreeListView.SingleClickActivate Property</h2>
-
+Activates nodes with single click.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SingleClickActivate``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SingleClickActivate As Boolean
@@ -10,3 +11,4 @@ SingleClickActivate As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

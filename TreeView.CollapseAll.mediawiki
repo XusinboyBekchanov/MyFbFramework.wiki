@@ -1,7 +1,8 @@
 <h2>TreeView.CollapseAll Method</h2>
-
+Collapses all expanded nodes
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```CollapseAll``` is method of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub CollapseAll

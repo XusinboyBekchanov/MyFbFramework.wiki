@@ -1,3 +1,4 @@
+`My.Sys.Forms` is a global namespaces within the MyFbFramework.
 
 
 == Types ==
@@ -5,8 +6,7 @@
 <tbody>
 <tr class="type">
 <td><a href="Animate">Animate</a></td>
-<td>An animate control is a window that displays an Audio-Video Interleaved (AVI) clip.
-</td>
+<td>`Animate` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `Animate` - An animate control is a window that displays an Audio-Video Interleaved (AVI) clip (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="RectL">RectL</a></td>
@@ -30,27 +30,23 @@
 </tr>
 <tr class="type">
 <td><a href="Chart">Chart</a></td>
-<td>The Chart control is a chart object that exposes events.
-</td>
+<td>`Chart` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `Chart` - The Chart control is a chart object that exposes events (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="CheckBox">CheckBox</a></td>
-<td>Displays an V when selected; the V disappears when the CheckBox is cleared.
-</td>
+<td>`CheckBox` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `CheckBox` - Displays an V when selected; the V disappears when the CheckBox is cleared (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="CheckedListBox">CheckedListBox</a></td>
-<td>Displays a ListBox in which a check box is displayed to the left of each item.
-</td>
+<td>`CheckedListBox` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `CheckedListBox` - Displays a ListBox in which a check box is displayed to the left of each item (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ComboBoxEdit">ComboBoxEdit</a></td>
-<td>Combines the features of a [[TextBox]] and a [[ListControl]].
-</td>
+<td>`ComboBoxEdit` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ComboBoxEdit` - Combines the features of a [[TextBox]] and a [[ListControl]] (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="ComboBoxItem">ComboBoxItem</a></td>
-<td></td>
+<td>`ComboBoxItem` - Represents a single item in a combo box control with support for hierarchical display and multiple icon states (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ComboBoxExItems">ComboBoxExItems</a></td>
@@ -58,20 +54,30 @@
 </tr>
 <tr class="type">
 <td><a href="ComboBoxEx">ComboBoxEx</a></td>
-<td>ComboBoxEx controls are combo box controls that provide native support for item images.
-</td>
+<td>`ComboBoxEx` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ComboBoxEx` - ComboBoxEx controls are combo box controls that provide native support for item images.</td>
 </tr>
 <tr class="type">
 <td><a href="CommandButton">CommandButton</a></td>
-<td>Looks like a push button and is used to begin, interrupt, or end a process.
-</td>
+<td>Looks like a push button and is used to begin, interrupt, or end a process (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="ContainerControl">ContainerControl</a></td>
-<td></td>
+<td>Provides the base class for the containers (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="CompareParaType">CompareParaType</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="PointerEventArgs">PointerEventArgs</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="GestureEventArgs">GestureEventArgs</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="DataObject">DataObject</a></td>
 <td></td>
 </tr>
 <tr class="type">
@@ -100,17 +106,15 @@
 </tr>
 <tr class="type">
 <td><a href="Control">Control</a></td>
-<td></td>
+<td>Defines the base class for controls, which are components with visual representation (Windows, Linux, Android, Web)</td>
 </tr>
 <tr class="type">
 <td><a href="DateTimePicker">DateTimePicker</a></td>
-<td>Represents a Windows control that allows the user to select a date and a time and to display the date and time with a specified format.
-</td>
+<td>`DateTimePicker` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `DateTimePicker` - Represents a Windows control that allows the user to select a date and a time and to display the date and time with a specified format (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="Form">Form</a></td>
-<td>A window or dialog box that makes up part of an application's user interface.
-</td>
+<td>A window or dialog box that makes up part of an application's user interface (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="PGridRow">PGridRow</a></td>
@@ -130,7 +134,7 @@
 </tr>
 <tr class="type">
 <td><a href="GridColumn">GridColumn</a></td>
-<td></td>
+<td>`GridColumn` - Defines the visual and behavioral properties of a column within a grid control.</td>
 </tr>
 <tr class="type">
 <td><a href="GridRows">GridRows</a></td>
@@ -142,8 +146,7 @@
 </tr>
 <tr class="type">
 <td><a href="Grid">Grid</a></td>
-<td>Defines a flexible grid area that consists of columns and rows.
-</td>
+<td>`Grid` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `Grid` - Defines a flexible grid area that consists of columns and rows (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="PGridDataItem">PGridDataItem</a></td>
@@ -155,11 +158,11 @@
 </tr>
 <tr class="type">
 <td><a href="GridDataItem">GridDataItem</a></td>
-<td></td>
+<td>`GridDataItem` - Represents a single item in a hierarchical grid control with tree-like structure and image support (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="GridDataColumn">GridDataColumn</a></td>
-<td></td>
+<td>`GridDataColumn` - Defines data display and editing rules for a column within a GridData control.</td>
 </tr>
 <tr class="type">
 <td><a href="GridDataColumns">GridDataColumns</a></td>
@@ -167,12 +170,11 @@
 </tr>
 <tr class="type">
 <td><a href="GridData">GridData</a></td>
-<td></td>
+<td>`GridData` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `GridData` - Advanced grid control supporting hierarchical data and multiple selection modes.</td>
 </tr>
 <tr class="type">
 <td><a href="GroupBox">GroupBox</a></td>
-<td>Provides an identifiable grouping for controls.
-</td>
+<td>Provides an identifiable grouping for controls (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="PHeaderControl">PHeaderControl</a></td>
@@ -184,22 +186,19 @@
 </tr>
 <tr class="type">
 <td><a href="Header">Header</a></td>
-<td>A header control is a window that is usually positioned above columns of text or numbers.
-</td>
+<td>`Header` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `Header` - A header control is a window that is usually positioned above columns of text or numbers (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="HorizontalBox">HorizontalBox</a></td>
-<td></td>
+<td>The Horizontal Box lays out its child controls horizontally and will not wrap onto a new line in any circumstances (Windows, Linux, Android)</td>
 </tr>
 <tr class="type">
 <td><a href="HotKey">HotKey</a></td>
-<td>A hot key control is a window that enables the user to enter a combination of keystrokes to be used as a hot key.
-</td>
+<td>`HotKey` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `HotKey` - A hot key control is a window that enables the user to enter a combination of keystrokes to be used as a hot key (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="HScrollBar">HScrollBar</a></td>
-<td>Provides a horizontal scroll bar for easy navigation through long lists of items.
-</td>
+<td>`HScrollBar` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `HScrollBar` - Provides a horizontal scroll bar for easy navigation through long lists of items (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="HTTPRequest">HTTPRequest</a></td>
@@ -211,7 +210,7 @@
 </tr>
 <tr class="type">
 <td><a href="HTTPConnection">HTTPConnection</a></td>
-<td></td>
+<td>Provides a class for sending HTTP requests and receiving HTTP responses from a resource identified by a URI (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="HTTPServerRequest">HTTPServerRequest</a></td>
@@ -227,37 +226,31 @@
 </tr>
 <tr class="type">
 <td><a href="HTTPServer">HTTPServer</a></td>
-<td></td>
+<td>This class implements a simple HTTP server (Windows only).</td>
 </tr>
 <tr class="type">
 <td><a href="ImageBox">ImageBox</a></td>
-<td>Displays a graphic.
-</td>
+<td>`ImageBox` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ImageBox` - Displays a graphic (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ImageList">ImageList</a></td>
-<td>An image list is a collection of images of the same size, each of which can be referred to by its index.
-</td>
+<td>An image list is a collection of images of the same size, each of which can be referred to by its index (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="IPAddress">IPAddress</a></td>
-<td>An Internet Protocol (IP) address control allows the user to enter an IP address in an easily understood format.
-</td>
+<td>`IPAddress` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `IPAddress` - An Internet Protocol (IP) address control allows the user to enter an IP address in an easily understood format (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="Label">Label</a></td>
-<td>Displays text that a user can't change directly.
-</td>
+<td>`Label` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `Label` - Displays text that a user can't change directly (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="LinkLabel">LinkLabel</a></td>
-<td>Represents a label control that can display hyperlinks.
-</td>
+<td>`LinkLabel` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `LinkLabel` - Represents a label control that can display hyperlinks (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ListControl">ListControl</a></td>
-<td>Displays a list of items from which the user can select one or more.
-</td>
+<td>`ListControl` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ListControl` - Displays a list of items from which the user can select one or more (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="ListViewItem">ListViewItem</a></td>
@@ -265,7 +258,7 @@
 </tr>
 <tr class="type">
 <td><a href="ListViewColumn">ListViewColumn</a></td>
-<td></td>
+<td>`ListViewColumn` - Defines display properties and interaction rules for a column in a ListView control.</td>
 </tr>
 <tr class="type">
 <td><a href="ListViewColumns">ListViewColumns</a></td>
@@ -277,8 +270,27 @@
 </tr>
 <tr class="type">
 <td><a href="ListView">ListView</a></td>
-<td>Represents a control that displays a list of data items.
-</td>
+<td>`ListView` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ListView` - Represents a control that displays a list of data items (Windows, Linux, Android).</td>
+</tr>
+<tr class="type">
+<td><a href="ListViewExItem">ListViewExItem</a></td>
+<td>`ListViewExItem` - Represents an enhanced item in a ListViewEx control with multi-state visuals and hierarchical support.</td>
+</tr>
+<tr class="type">
+<td><a href="ListViewExColumn">ListViewExColumn</a></td>
+<td>`ListViewExColumn` - Enhanced column definition for advanced ListView controls with dynamic styling and data interaction capabilities.</td>
+</tr>
+<tr class="type">
+<td><a href="ListViewExColumns">ListViewExColumns</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="ListViewExItems">ListViewExItems</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="ListViewEx">ListViewEx</a></td>
+<td>`ListViewEx` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ListViewEx` - Represents a control that displays a list of data items.</td>
 </tr>
 <tr class="type">
 <td><a href="PMenu">PMenu</a></td>
@@ -298,68 +310,71 @@
 </tr>
 <tr class="type">
 <td><a href="MenuItem">MenuItem</a></td>
-<td></td>
+<td>`MenuItem` - Represents an individual element in menu structures with hierarchical submenu support and action binding (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="Menu">Menu</a></td>
-<td></td>
+<td>`Menu` - Base class for menu containers supporting hierarchical item management and visual customization (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="MainMenu">MainMenu</a></td>
-<td>Represents the menu structure of a form.
-</td>
+<td>Represents the menu structure of a form (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="PopupMenu">PopupMenu</a></td>
-<td>Represents a context menu.
-</td>
+<td>Represents a context menu (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="MonthCalendar">MonthCalendar</a></td>
-<td>Represents a Windows control that enables the user to select a date using a visual monthly calendar display.
-</td>
+<td>`MonthCalendar` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `MonthCalendar` - Represents a Windows control that enables the user to select a date using a visual monthly calendar display (Windows, Linux, Android).</td>
+</tr>
+<tr class="type">
+<td><a href="NOTIFYICONDATANEW">NOTIFYICONDATANEW</a></td>
+<td>`NOTIFYICONDATANEW` - Encapsulates extended system tray icon configuration and notification data for Windows Shell integration.</td>
+</tr>
+<tr class="type">
+<td><a href="field = 1">field = 1</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="NotifyIcon">NotifyIcon</a></td>
+<td>Specifies a component that creates an icon in the notification area (Windows only).</td>
 </tr>
 <tr class="type">
 <td><a href="NumericUpDown">NumericUpDown</a></td>
-<td></td>
+<td>`NumericUpDown` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `NumericUpDown` - Allows numeric input via textbox with increment/decrement buttons and value constraints (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="OpenFileControl">OpenFileControl</a></td>
-<td></td>
+<td>`OpenFileControl` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `OpenFileControl` - Embeds a file selection interface directly within forms, supporting multi-select and dynamic filtering (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="PagePanel">PagePanel</a></td>
-<td>Used to group collections of controls.
-</td>
+<td>Used to group collections of controls (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="PageScroller">PageScroller</a></td>
-<td>The PageScroller control is used to scroll a panel along with the components placed on it.
-</td>
+<td>The PageScroller control is used to scroll a panel along with the components placed on it (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="Panel">Panel</a></td>
-<td>Used to group collections of controls.
-</td>
+<td>Used to group collections of controls (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="Picture">Picture</a></td>
-<td>Displays a graphic from a bitmap, icon or metafile.
-</td>
+<td>Displays a graphic from a bitmap, icon or metafile (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="PrintPreviewControl">PrintPreviewControl</a></td>
-<td></td>
+<td>`PrintPreviewControl` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `PrintPreviewControl` - Displays document pages with zoom/scroll capabilities and print layout visualization (Windows only).</td>
 </tr>
 <tr class="type">
 <td><a href="ProgressBar">ProgressBar</a></td>
-<td>A progress bar is a window that an application can use to indicate the progress of a lengthy operation.
-</td>
+<td>`ProgressBar` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ProgressBar` - A progress bar is a window that an application can use to indicate the progress of a lengthy operation (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="RadioButton">RadioButton</a></td>
-<td>Displays an option that can be turned on or off.
-</td>
+<td>`RadioButton` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `RadioButton` - Displays an option that can be turned on or off (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="PReBar">PReBar</a></td>
@@ -367,7 +382,7 @@
 </tr>
 <tr class="type">
 <td><a href="ReBarBand">ReBarBand</a></td>
-<td></td>
+<td>`ReBarBand` - Represents a resizable toolbar band in a ReBar control with dynamic layout capabilities.</td>
 </tr>
 <tr class="type">
 <td><a href="ReBarBandCollection">ReBarBandCollection</a></td>
@@ -375,41 +390,43 @@
 </tr>
 <tr class="type">
 <td><a href="ReBar">ReBar</a></td>
-<td>A Rebar control acts as a container for child windows. It can contain one or more bands, and each band can have any combination of a gripper bar, a bitmap, a text label, and one child window.
-</td>
+<td>A Rebar control acts as a container for child windows. It can contain one or more bands, and each band can have any combination of a gripper bar, a bitmap, a text label, and one child window (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="RichTextBox">RichTextBox</a></td>
-<td>The RichTextBox control enables you to display or edit flow content including paragraphs, images, tables, and more.
-</td>
+<td>`RichTextBox` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `RichTextBox` - The RichTextBox control enables you to display or edit flow content including paragraphs, images, tables, and more (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ScrollBarControl">ScrollBarControl</a></td>
-<td>Provides a horizontal and a vertical scroll bar for easy navigation through long lists of items.
-</td>
+<td>`ScrollBarControl` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ScrollBarControl` - Provides a horizontal and a vertical scroll bar for easy navigation through long lists of items (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ScrollControl">ScrollControl</a></td>
-<td></td>
+<td>Defines a class that support auto-scrolling behavior (Windows, Linux).</td>
+</tr>
+<tr class="type">
+<td><a href="SearchBar">SearchBar</a></td>
+<td>`SearchBar` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `SearchBar` - The SearchBar is a control made to have a search entry.</td>
 </tr>
 <tr class="type">
 <td><a href="SearchBox">SearchBox</a></td>
-<td>The SearchBar is a control made to have a search entry.
-</td>
+<td>`SearchBox` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `SearchBox` - The SearchBar is a control made to have a search entry (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="Splitter">Splitter</a></td>
-<td>Represents a splitter control that enables the user to resize docked controls.
-</td>
+<td>`Splitter` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `Splitter` - Represents a splitter control that enables the user to resize docked controls (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="StatusPanel">StatusPanel</a></td>
-<td></td>
+<td>`StatusPanel` - Represents an individual panel within a StatusBar control for displaying status information (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="StatusBar">StatusBar</a></td>
-<td>A status bar is a horizontal window at the bottom of a parent window in which an application can display various kinds of status information.
-</td>
+<td>`StatusBar` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `StatusBar` - A status bar is a horizontal window at the bottom of a parent window in which an application can display various kinds of status information.</td>
+</tr>
+<tr class="type">
+<td><a href="SystemInformation">SystemInformation</a></td>
+<td></td>
 </tr>
 <tr class="type">
 <td><a href="PTabControl">PTabControl</a></td>
@@ -417,27 +434,23 @@
 </tr>
 <tr class="type">
 <td><a href="TabPage">TabPage</a></td>
-<td>Represents a single tab page in a TabControl.
-</td>
+<td>`TabPage` - Represents a single tab page in a TabControl (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="TabControl">TabControl</a></td>
-<td>Represents a control that contains multiple items that share the same space on the screen.
-</td>
+<td>Represents a control that contains multiple items that share the same space on the screen (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="TextBox">TextBox</a></td>
-<td>Displays information entered at design time by the user, or in code at run time.
-</td>
+<td>`TextBox` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `TextBox` - Displays information entered at design time by the user, or in code at run time (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="TimerComponent">TimerComponent</a></td>
-<td>A control which can execute code at regular intervals by causing a Timer event.
-</td>
+<td>A control which can execute code at regular intervals by causing a Timer event (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ToolButton">ToolButton</a></td>
-<td></td>
+<td>`ToolButton` - Represents a button item in a toolbar, supporting icons, text, dropdown menus, and state management (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ToolButtons">ToolButtons</a></td>
@@ -445,8 +458,7 @@
 </tr>
 <tr class="type">
 <td><a href="ToolBar">ToolBar</a></td>
-<td>A toolbar is a control that contains one or more buttons.
-</td>
+<td>`ToolBar` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ToolBar` - A toolbar is a control that contains one or more buttons (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ToolGroupButtons">ToolGroupButtons</a></td>
@@ -462,17 +474,15 @@
 </tr>
 <tr class="type">
 <td><a href="ToolPalette">ToolPalette</a></td>
-<td>A tool palette with categories.
-</td>
+<td>`ToolPalette` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `ToolPalette` - A tool palette with categories (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="ToolTips">ToolTips</a></td>
-<td></td>
+<td>Represents a small rectangular pop-up window that displays a brief description of a control's purpose when the user rests the pointer on the control (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="TrackBar">TrackBar</a></td>
-<td>A trackbar is a window that contains a slider (sometimes called a thumb) in a channel, and optional tick marks.
-</td>
+<td>`TrackBar` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `TrackBar` - A trackbar is a window that contains a slider (sometimes called a thumb) in a channel, and optional tick marks (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="PTreeListViewItem">PTreeListViewItem</a></td>
@@ -480,15 +490,15 @@
 </tr>
 <tr class="type">
 <td><a href="TreeListViewItems">TreeListViewItems</a></td>
-<td></td>
+<td>`TreeListViewItems` - Manages a collection of hierarchical items in a TreeListView control with native OS integration (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="TreeListViewItem">TreeListViewItem</a></td>
-<td></td>
+<td>`TreeListViewItem` - Represents a hierarchical item in a TreeListView control with multi-state icons and native tree model integration (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="TreeListViewColumn">TreeListViewColumn</a></td>
-<td></td>
+<td>`TreeListViewColumn` - Defines display and interaction rules for a column in a hierarchical TreeListView control (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="TreeListViewColumns">TreeListViewColumns</a></td>
@@ -496,8 +506,7 @@
 </tr>
 <tr class="type">
 <td><a href="TreeListView">TreeListView</a></td>
-<td>Combines the features of a [[TreeView]] and a [[ListView]].
-</td>
+<td>`TreeListView` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `TreeListView` - Combines the features of a `TreeView` and a `ListView` (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="PTreeNode">PTreeNode</a></td>
@@ -513,27 +522,23 @@
 </tr>
 <tr class="type">
 <td><a href="TreeView">TreeView</a></td>
-<td>Represents a control that displays hierarchical data in a tree structure that has items that can expand and collapse.
-</td>
+<td>`TreeView` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `TreeView` - Represents a control that displays hierarchical data in a tree structure that has items that can expand and collapse (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="UpDown">UpDown</a></td>
-<td>An up-down control is a pair of arrow buttons that the user can click to increment or decrement a value, such as a scroll position or a number displayed in a companion control (called a buddy window).
-</td>
+<td>`UpDown` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `UpDown` - An up-down control is a pair of arrow buttons that the user can click to increment or decrement a value, such as a scroll position or a number displayed in a companion control (called a buddy window) (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="UserControl">UserControl</a></td>
-<td>Provides an empty control that can be used to create other controls. A Control authored in VisualFBEditor
-</td>
+<td>Provides an empty control that can be used to create other controls. A Control authored in VisualFBEditor (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="VerticalBox">VerticalBox</a></td>
-<td></td>
+<td>The Vertical Box lays out its child controls verically and will not wrap onto a new line in any circumstances (Windows, Linux, Android)</td>
 </tr>
 <tr class="type">
 <td><a href="VScrollBar">VScrollBar</a></td>
-<td>Provides a vertical scroll bar.
-</td>
+<td>`VScrollBar` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `VScrollBar` - Provides a vertical scroll bar (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="NewWindowRequestedEventArgs">NewWindowRequestedEventArgs</a></td>
@@ -541,8 +546,7 @@
 </tr>
 <tr class="type">
 <td><a href="WebBrowser">WebBrowser</a></td>
-<td>Enables the user to navigate Web pages inside your form.
-</td>
+<td>`WebBrowser` is a Control within the MyFbFramework, part of the freeBasic framework. <br> `WebBrowser` - Enables the user to navigate Web pages inside your form (Windows, Linux).</td>
 </tr>
 </tbody>
 </table>
@@ -608,6 +612,38 @@
 </tr>
 <tr class="enum">
 <td><a href="SortStyle">SortStyle</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="DataFormats">DataFormats</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="DragDropEffects">DragDropEffects</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="DragAction">DragAction</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="PointerType">PointerType</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="PointerPhase">PointerPhase</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="GestureType">GestureType</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="GesturePhase">GesturePhase</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="Orientation">Orientation</a></td>
 <td></td>
 </tr>
 <tr class="enum">
@@ -696,6 +732,10 @@
 </tr>
 <tr class="enum">
 <td><a href="SelectionModes">SelectionModes</a></td>
+<td></td>
+</tr>
+<tr class="enum">
+<td><a href="ToolTipIconType">ToolTipIconType</a></td>
 <td></td>
 </tr>
 <tr class="enum">
@@ -917,6 +957,18 @@
 <td></td>
 </tr>
 <tr class="define">
+<td><a href="My.Sys.Forms.QListViewEx">QListViewEx</a></td>
+<td></td>
+</tr>
+<tr class="define">
+<td><a href="My.Sys.Forms.QListViewExItem">QListViewExItem</a></td>
+<td></td>
+</tr>
+<tr class="define">
+<td><a href="My.Sys.Forms.QListViewExColumn">QListViewExColumn</a></td>
+<td></td>
+</tr>
+<tr class="define">
 <td><a href="My.Sys.Forms.QMenuItem">QMenuItem</a></td>
 <td></td>
 </tr>
@@ -934,6 +986,10 @@
 </tr>
 <tr class="define">
 <td><a href="My.Sys.Forms.QMonthCalendar">QMonthCalendar</a></td>
+<td></td>
+</tr>
+<tr class="define">
+<td><a href="My.Sys.Forms.QNotifyIcon">QNotifyIcon</a></td>
 <td></td>
 </tr>
 <tr class="define">
@@ -982,6 +1038,10 @@
 </tr>
 <tr class="define">
 <td><a href="My.Sys.Forms.QScrollControl">QScrollControl</a></td>
+<td></td>
+</tr>
+<tr class="define">
+<td><a href="My.Sys.Forms.QSearchBar">QSearchBar</a></td>
 <td></td>
 </tr>
 <tr class="define">
@@ -1092,7 +1152,7 @@
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Forms.AllocateCommand">AllocateCommand</a></td>
-<td></td>
+<td>Global '/</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Forms.GetAscKeyCode">GetAscKeyCode</a></td>
@@ -1108,6 +1168,10 @@
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Forms.on_popup_menu">on_popup_menu</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="My.Sys.Forms.CompareFunc">CompareFunc</a></td>
 <td></td>
 </tr>
 </tbody>

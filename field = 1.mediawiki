@@ -1,0 +1,61 @@
+== Definition ==
+
+'''field = 1''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="field = 1.dwInfoFlags">dwInfoFlags</a></td>
+<td>Balloon icon type flags (NIIF_*)</td>
+</tr>
+<tr class="property">
+<td><a href="field = 1.guidItem">guidItem</a></td>
+<td>Globally unique icon identifier</td>
+</tr>
+<tr class="property">
+<td><a href="field = 1.hBalloonIcon">hBalloonIcon</a></td>
+<td>Custom balloon icon handle</td>
+</tr>
+<tr class="property">
+<td><a href="field = 1.szInfoTitle">szInfoTitle</a></td>
+<td>Balloon notification title</td>
+</tr>
+<tr class="property">
+<td><a href="field = 1.uTimeout">uTimeout</a></td>
+<td>Balloon timeout in milliseconds</td>
+</tr>
+<tr class="property">
+<td><a href="field = 1.uVersion">uVersion</a></td>
+<td>Shell notification version (NOTIFYICON_VERSION_*)</td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>

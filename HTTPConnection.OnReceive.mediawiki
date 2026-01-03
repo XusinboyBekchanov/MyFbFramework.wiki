@@ -2,9 +2,10 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnReceive``` is event of the HTTPConnection control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-OnReceive As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As HTTPConnection, ByRef Request As HTTPRequest, ByRef Responce As HTTPResponce)
+OnReceive As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As HTTPConnection, ByRef Request As HTTPRequest, ByRef Buffer As String)
 ```
 
 <h2>Parameters</h2>
@@ -17,7 +18,7 @@ OnReceive As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As HTTPConnection
 |-
 |<code>Request</code>||[[HTTPRequest]]||
 |-
-|<code>Responce</code>||[[HTTPResponce]]||
+|<code>Buffer</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
 |}
 
 <h2>See also</h2>

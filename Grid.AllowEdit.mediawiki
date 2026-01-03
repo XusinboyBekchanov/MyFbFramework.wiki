@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```AllowEdit``` is property of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 AllowEdit As Boolean
@@ -10,3 +11,4 @@ AllowEdit As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Grid]]
+`Grid`[[Grid.mediawiki]]

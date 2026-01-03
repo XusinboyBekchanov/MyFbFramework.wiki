@@ -1,5 +1,6 @@
 <h2>PrintDialog.ShowHelpButton Property</h2>
 
+```ShowHelpButton``` is property of the PrintDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ShowHelpButton As Integer
@@ -8,3 +9,4 @@ ShowHelpButton As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[PrintDialog]]
+`PrintDialog`[[PrintDialog.mediawiki]]

@@ -1,0 +1,14 @@
+<h2>ListViewEx.GroupHeaderImages Property</h2>
+Image list for group header icons.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```GroupHeaderImages``` is property of the ListViewEx control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+GroupHeaderImages As ImageList Ptr
+```
+<h2>Property Value</h2>
+[[ImageList]]
+<h2>See also</h2>
+* [[ListViewEx]]
+`ListViewEx`[[ListViewEx.mediawiki]]

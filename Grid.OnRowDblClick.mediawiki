@@ -1,7 +1,8 @@
 <h2>Grid.OnRowDblClick Event</h2>
-
+Raised on row double-click.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnRowDblClick``` is event of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnRowDblClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Grid, ByVal RowIndex As Integer)

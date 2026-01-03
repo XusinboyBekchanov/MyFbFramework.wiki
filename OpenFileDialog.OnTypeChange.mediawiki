@@ -1,5 +1,6 @@
 <h2>OpenFileDialog.OnTypeChange Event</h2>
 
+```OnTypeChange``` is event of the OpenFileDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnTypeChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As OpenFileDialog, Index As Integer)

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```Parent``` is property of the Pen control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Parent As Object Ptr
@@ -10,3 +11,4 @@ Parent As Object Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgObject">Object</a>
 <h2>See also</h2>
 * [[Pen]]
+`Pen`[[Pen.mediawiki]]

@@ -1,0 +1,12 @@
+<h2>ListViewExItem.SelectItem Method</h2>
+Programmatically selects the item
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```SelectItem``` is method of the ListViewExItem control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub SelectItem
+```
+
+<h2>See also</h2>
+* [[ListViewExItem]]

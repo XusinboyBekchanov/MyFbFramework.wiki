@@ -1,5 +1,6 @@
 <h2>OpenFileDialog.MultiSelect Property</h2>
 
+```MultiSelect``` is property of the OpenFileDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 MultiSelect As Boolean
@@ -8,3 +9,4 @@ MultiSelect As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[OpenFileDialog]]
+`OpenFileDialog`[[OpenFileDialog.mediawiki]]

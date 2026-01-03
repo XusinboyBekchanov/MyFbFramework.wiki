@@ -1,5 +1,6 @@
 <h2>PointerList.Get Method</h2>
 
+```Get``` is method of the PointerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Get(_Item As Any Ptr, Obj As Any Ptr = 0) As Any Ptr

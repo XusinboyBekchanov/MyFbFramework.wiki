@@ -1,8 +1,8 @@
 <h2>Control.ContextMenu Property</h2>
 Returns/sets the PopupMenu associated with this control (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ContextMenu``` is property of the Control within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ContextMenu As PopupMenu Ptr
@@ -11,3 +11,5 @@ ContextMenu As PopupMenu Ptr
 [[PopupMenu]]
 <h2>See also</h2>
 * [[Control]]
+`Control`[[Control.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

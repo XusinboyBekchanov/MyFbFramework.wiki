@@ -1,5 +1,6 @@
 <h2>StringList.MatchCase Property</h2>
 
+```MatchCase``` is property of the StringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 MatchCase As Boolean
@@ -8,3 +9,4 @@ MatchCase As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[StringList]]
+`StringList`[[StringList.mediawiki]]

@@ -1,10 +1,11 @@
 <h2>Grid.SaveToFile Method</h2>
-
+Saves grid data to file.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SaveToFile``` is method of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Declare Sub SaveToFile(ByRef FileName As WString)
+Declare Function SaveToFile(ByRef FileName As WString, ByRef DelimiterChr As String = Chr(9)) As Boolean
 ```
 
 <h2>Parameters</h2>
@@ -12,6 +13,11 @@ Declare Sub SaveToFile(ByRef FileName As WString)
 |'''Part'''||'''Type'''||'''Description'''
 |-
 |<code>FileName</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>DelimiterChr</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
 |}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Grid]]

@@ -1,7 +1,8 @@
 <h2>Menu.Remove Method</h2>
-
+Deletes specified menu item
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Remove``` is method of the Menu within the MainMenu control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Remove(value As PMenuItem)
@@ -15,3 +16,4 @@ Declare Sub Remove(value As PMenuItem)
 |}
 <h2>See also</h2>
 * [[Menu]]
+[`MainMenu`](MainMenu.mediawiki)

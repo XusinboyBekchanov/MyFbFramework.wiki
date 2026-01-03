@@ -1,7 +1,8 @@
 <h2>Font.OnCreate Event</h2>
-
+Triggered after GDI font object creation
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```OnCreate``` is event of the Font control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnCreate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Font)

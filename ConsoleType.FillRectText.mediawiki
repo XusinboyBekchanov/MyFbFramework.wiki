@@ -1,6 +1,6 @@
 <h2>ConsoleType.FillRectText Method</h2>
  Fill rectangular text (rows, columns, width, height, characters) returns the actual number of fills
-
+```FillRectText``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function FillRectText(ByVal pRow As Integer, ByVal pCol As Integer, ByVal pWidth As Integer, ByVal pHeight As Integer, ByVal pChar As Byte) As Long

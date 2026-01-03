@@ -1,0 +1,21 @@
+<h2>SoundDevice.Init Method</h2>
+
+```Init``` is method of the SoundDevice control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Init(ByVal nRate As Integer = 44100, _
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>nRate</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>_</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+[[Integer = 44100, _]]
+<h2>See also</h2>
+* [[SoundDevice]]

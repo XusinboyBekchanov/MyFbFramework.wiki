@@ -1,8 +1,8 @@
 <h2>CommandButton.TabIndex Property</h2>
 Returns/sets the tab order of an object within its parent form (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```TabIndex``` is property of the CommandButton control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 TabIndex As Integer
@@ -11,3 +11,4 @@ TabIndex As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[CommandButton]]
+`CommandButton`[[CommandButton.mediawiki]]

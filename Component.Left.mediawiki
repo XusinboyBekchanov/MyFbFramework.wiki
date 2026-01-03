@@ -1,8 +1,8 @@
 <h2>Component.Left Property</h2>
 Returns/sets the distance between the internal left edge of an object and the left edge of its container (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Left``` is property of the Component within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Left As Integer
@@ -11,3 +11,5 @@ Left As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Component]]
+`Component`[[Component.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

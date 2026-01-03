@@ -1,5 +1,6 @@
 <h2>TInputBox.font1 Property</h2>
 
+```font1``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 font1 As HFONT
@@ -8,3 +9,4 @@ font1 As HFONT
 [[HFONT]]
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

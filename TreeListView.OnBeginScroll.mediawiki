@@ -1,7 +1,8 @@
 <h2>TreeListView.OnBeginScroll Event</h2>
-
+Raised when scrolling starts.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnBeginScroll``` is event of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnBeginScroll As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeListView)

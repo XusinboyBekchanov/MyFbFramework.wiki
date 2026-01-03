@@ -1,7 +1,8 @@
 <h2>TextBox.OnPaste Event</h2>
-
+Raised after text is pasted from clipboard.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnPaste``` is event of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnPaste As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox, ByRef Action As Integer)
@@ -20,3 +21,4 @@ OnPaste As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox, ByRef A
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.md)

@@ -1,6 +1,6 @@
 <h2>ConsoleType.InputModeMouse Property</h2>
  Input mode:ENABLE_MOUSE_INPUT
-
+```InputModeMouse``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 InputModeMouse() As Boolean
@@ -9,3 +9,4 @@ InputModeMouse() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

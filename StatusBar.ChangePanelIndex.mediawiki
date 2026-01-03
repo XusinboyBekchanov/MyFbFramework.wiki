@@ -1,7 +1,8 @@
 <h2>StatusBar.ChangePanelIndex Method</h2>
-
+Moves a panel to a new position in the collection
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ChangePanelIndex``` is method of the StatusBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ChangePanelIndex(ByRef stPanel As StatusPanel Ptr, Index As Integer)

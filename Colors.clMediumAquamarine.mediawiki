@@ -1,7 +1,8 @@
 <h2>Colors.clMediumAquamarine Define</h2>
-
+RGB(102, 205, 170)   '?????
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clMediumAquamarine` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

@@ -1,7 +1,8 @@
 <h2>MenuItem.SetItemInfo Method</h2>
-
+Configures GTK+ menu attributes
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SetItemInfo``` is method of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetItemInfo(ByRef value As MENUITEMINFO)

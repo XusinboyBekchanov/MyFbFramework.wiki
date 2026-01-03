@@ -1,7 +1,8 @@
 <h2>TextBox.SaveToFile Method</h2>
-
+Saves text content to file.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SaveToFile``` is method of the TextBox within the SearchBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SaveToFile(ByRef File As WString)
@@ -15,3 +16,4 @@ Declare Sub SaveToFile(ByRef File As WString)
 |}
 <h2>See also</h2>
 * [[TextBox]]
+[`SearchBar`](SearchBar.mediawiki)

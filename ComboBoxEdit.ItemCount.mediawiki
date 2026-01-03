@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ItemCount``` is property of the ComboBoxEdit control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ItemCount As Integer
@@ -10,3 +11,4 @@ ItemCount As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ComboBoxEdit]]
+`ComboBoxEdit`[[ComboBoxEdit.mediawiki]]

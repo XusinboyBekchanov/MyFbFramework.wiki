@@ -1,0 +1,80 @@
+== Definition ==
+Namespace: [[My.Sys.Forms]]
+
+'''GestureEventArgs''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="GestureEventArgs.dx">dx</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.dy">dy</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.gestureType">gestureType</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.handled">handled</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.orientation">orientation</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.phase">phase</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.rotation">rotation</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.scale">scale</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.x">x</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="GestureEventArgs.y">y</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

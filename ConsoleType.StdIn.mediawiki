@@ -1,6 +1,6 @@
 <h2>ConsoleType.StdIn Property</h2>
 Standard input handles
-
+```StdIn``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 StdIn As HANDLE
@@ -9,3 +9,4 @@ StdIn As HANDLE
 [[HANDLE]]
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

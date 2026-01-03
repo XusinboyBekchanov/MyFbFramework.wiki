@@ -1,8 +1,8 @@
 <h2>Control.Focused Method</h2>
 Returns a value indicating whether the control has input focus (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Focused``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Focused As Boolean
@@ -13,3 +13,4 @@ Declare Function Focused As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

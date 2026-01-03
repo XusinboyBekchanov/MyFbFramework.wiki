@@ -1,0 +1,14 @@
+<h2>TreeListView.SortColumn Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```SortColumn``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+SortColumn As TreeListViewColumn Ptr
+```
+<h2>Property Value</h2>
+[[TreeListViewColumn]]
+<h2>See also</h2>
+* [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

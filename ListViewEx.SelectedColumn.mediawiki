@@ -1,0 +1,14 @@
+<h2>ListViewEx.SelectedColumn Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```SelectedColumn``` is property of the ListViewEx control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+SelectedColumn As ListViewExColumn Ptr
+```
+<h2>Property Value</h2>
+[[ListViewExColumn]]
+<h2>See also</h2>
+* [[ListViewEx]]
+`ListViewEx`[[ListViewEx.mediawiki]]

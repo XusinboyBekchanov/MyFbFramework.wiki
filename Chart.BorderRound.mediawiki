@@ -1,7 +1,8 @@
 <h2>Chart.BorderRound Property</h2>
-
+Border corner rounding radius.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```BorderRound``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BorderRound() As Long
@@ -10,3 +11,4 @@ BorderRound() As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

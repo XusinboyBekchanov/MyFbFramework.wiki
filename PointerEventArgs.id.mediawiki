@@ -1,0 +1,14 @@
+<h2>PointerEventArgs.id Property</h2>
+0 = mouse, >0 = touch
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```id``` is property of the PointerEventArgs control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+id As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[PointerEventArgs]]
+`PointerEventArgs`[[PointerEventArgs.mediawiki]]

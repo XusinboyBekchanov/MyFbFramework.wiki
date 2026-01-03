@@ -1,0 +1,14 @@
+<h2>PointerEventArgs.buttons Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```buttons``` is property of the PointerEventArgs control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+buttons As UInteger
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>
+<h2>See also</h2>
+* [[PointerEventArgs]]
+`PointerEventArgs`[[PointerEventArgs.mediawiki]]

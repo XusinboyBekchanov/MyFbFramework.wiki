@@ -1,5 +1,6 @@
 <h2>gtk_dialog_response_sub Method</h2>
 
+`gtk_dialog_response_sub` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

@@ -1,7 +1,8 @@
 <h2>Header.OnSectionClick Event</h2>
-
+Section header click detection
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnSectionClick``` is event of the Header control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnSectionClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Header, ByRef Section As HeaderSection, Index As Integer, MouseButton As Integer)

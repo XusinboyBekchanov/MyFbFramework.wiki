@@ -1,8 +1,8 @@
 <h2>ContainerControl.WriteProperty Method</h2>
 Writes value to the name of property (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```WriteProperty``` is method of the ContainerControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteProperty(ByRef PropertyName As String, Value As Any Ptr) As Boolean

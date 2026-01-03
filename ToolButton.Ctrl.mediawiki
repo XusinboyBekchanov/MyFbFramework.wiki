@@ -1,7 +1,8 @@
 <h2>ToolButton.Ctrl Property</h2>
-
+Associated control for advanced interactions
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Ctrl``` is property of the ToolButton control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Ctrl As Control Ptr
@@ -10,3 +11,4 @@ Ctrl As Control Ptr
 [[Control]]
 <h2>See also</h2>
 * [[ToolButton]]
+`ToolButton`[[ToolButton.mediawiki]]

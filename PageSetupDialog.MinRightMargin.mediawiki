@@ -1,5 +1,6 @@
 <h2>PageSetupDialog.MinRightMargin Property</h2>
-
+| Converted to mm
+```MinRightMargin``` is property of the PageSetupDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 MinRightMargin As Single
@@ -8,3 +9,4 @@ MinRightMargin As Single
 <a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>
 <h2>See also</h2>
 * [[PageSetupDialog]]
+`PageSetupDialog`[[PageSetupDialog.mediawiki]]

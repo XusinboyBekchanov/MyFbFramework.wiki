@@ -1,7 +1,8 @@
 <h2>Chart.SeparatorLineColor Property</h2>
-
+Color of separator lines.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SeparatorLineColor``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SeparatorLineColor() As ULong
@@ -10,3 +11,4 @@ SeparatorLineColor() As ULong
 <a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

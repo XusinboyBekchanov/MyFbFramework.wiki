@@ -1,4 +1,5 @@
 <h2>HeaderStyle Enum</h2>
+`HeaderStyle` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

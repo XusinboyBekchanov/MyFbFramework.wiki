@@ -1,7 +1,8 @@
 <h2>TreeListViewColumns.Clear Method</h2>
-
+Removes all items from collection
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Clear``` is method of the TreeListViewColumns control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Clear

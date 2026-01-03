@@ -1,5 +1,6 @@
 <h2>IniFile.ReadInteger Method</h2>
 
+```ReadInteger``` is method of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ReadInteger(ByRef Section As WString, ByRef Key As WString, Inplace As Integer = 0) As Integer

@@ -2,9 +2,10 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Insert``` is method of the GridRows control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Declare Function Insert(Index As Integer, ByRef FCaption As WString = "", FImageIndex As Integer = -1, State As Integer = 0, Indent As Integer = 0, InsertBefore As Boolean = True, RowEditable As Boolean = False, ColorBK As Integer = -1, ColorText As Integer = -1, DuplicateIndex As Integer = -1) As GridRow Ptr
+Declare Function Insert(Index As Integer, ByRef FCaption As WString = "", FImageIndex As Integer = -1, State As Integer = 0, Indent As Integer = 0, InsertBefore As Boolean = True, RowEditable As Boolean = False, ColorBK As Integer = -1, ColorText As Integer = -1, DuplicateIndex As Integer = -1, ByRef DelimiterChr As String = "", ByVal IsLastItem As Boolean = True) As GridRow Ptr
 ```
 
 <h2>Parameters</h2>
@@ -30,6 +31,10 @@ Declare Function Insert(Index As Integer, ByRef FCaption As WString = "", FImage
 |<code>ColorText</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |-
 |<code>DuplicateIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>DelimiterChr</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|-
+|<code>IsLastItem</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |}
 
 <h2>Return Value</h2>

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```X``` is property of the Point control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 X As Long
@@ -10,3 +11,4 @@ X As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[Point]]
+`Point`[[Point.mediawiki]]

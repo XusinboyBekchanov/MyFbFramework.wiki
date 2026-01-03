@@ -1,7 +1,8 @@
 <h2>MainMenu.ParentWindow Property</h2>
-
+Reference to owner form
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ParentWindow``` is property of the MainMenu control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ParentWindow(value As Component Ptr)
@@ -10,3 +11,4 @@ ParentWindow(value As Component Ptr)
 [[]]
 <h2>See also</h2>
 * [[MainMenu]]
+`MainMenu`[[MainMenu.mediawiki]]

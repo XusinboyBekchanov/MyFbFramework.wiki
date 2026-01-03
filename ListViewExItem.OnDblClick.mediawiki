@@ -1,0 +1,21 @@
+<h2>ListViewExItem.OnDblClick Event</h2>
+Triggered on double mouse click
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```OnDblClick``` is event of the ListViewExItem control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnDblClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As My.Sys.Object)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[My.Sys.Object]]||The object which received the signal
+|}
+
+<h2>See also</h2>
+* [[ListViewExItem]]

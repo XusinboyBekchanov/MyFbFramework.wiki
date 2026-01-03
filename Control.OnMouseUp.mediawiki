@@ -1,8 +1,8 @@
 <h2>Control.OnMouseUp Event</h2>
 Occurs when the mouse pointer is over the control and a mouse button is released (Windows, Linux, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnMouseUp``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnMouseUp As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, MouseButton As Integer, x As Integer, y As Integer, Shift As Integer)
@@ -27,3 +27,4 @@ OnMouseUp As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, Mouse
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.md)

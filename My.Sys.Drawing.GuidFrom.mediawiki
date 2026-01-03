@@ -1,0 +1,23 @@
+<h2>My.Sys.Drawing.GuidFrom Function</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+`My.Sys.Drawing.GuidFrom` Is a global function within the MyFbFramework, part of the freeBasic framework.
+<h2>Syntax</h2>
+
+```fb
+Function GuidFrom(ByRef s As WString) As GUID
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>s</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
+|}
+
+<h2>Return Value</h2>
+[[GUID]]
+
+<h2>See also</h2>
+* [[My.Sys]]

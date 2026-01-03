@@ -1,6 +1,6 @@
 <h2>ConsoleType.MoveCursor Method</h2>
 Move the cursor (rows, columns)
-
+```MoveCursor``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub MoveCursor(ByVal pRow As Integer, ByVal pCol As Integer)

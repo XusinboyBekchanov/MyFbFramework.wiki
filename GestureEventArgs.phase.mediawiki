@@ -1,0 +1,14 @@
+<h2>GestureEventArgs.phase Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```phase``` is property of the GestureEventArgs control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+phase As GesturePhase
+```
+<h2>Property Value</h2>
+[[GesturePhase]]
+<h2>See also</h2>
+* [[GestureEventArgs]]
+`GestureEventArgs`[[GestureEventArgs.mediawiki]]

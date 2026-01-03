@@ -1,5 +1,6 @@
 <h2>UString.m_Data Property</h2>
 
+```m_Data``` is property of the UString control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 m_Data As WString Ptr
@@ -8,3 +9,4 @@ m_Data As WString Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[UString]]
+`UString`[[UString.mediawiki]]

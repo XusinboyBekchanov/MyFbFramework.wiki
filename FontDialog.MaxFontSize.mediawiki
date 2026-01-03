@@ -1,5 +1,6 @@
 <h2>FontDialog.MaxFontSize Property</h2>
 
+```MaxFontSize``` is property of the FontDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 MaxFontSize As Integer
@@ -8,3 +9,4 @@ MaxFontSize As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[FontDialog]]
+`FontDialog`[[FontDialog.mediawiki]]

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Item``` is property of the ComboBoxExItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Item(Index As Integer) As ComboBoxItem Ptr
@@ -10,3 +11,4 @@ Item(Index As Integer) As ComboBoxItem Ptr
 [[ComboBoxItem]]
 <h2>See also</h2>
 * [[ComboBoxExItems]]
+`ComboBoxExItems`[[ComboBoxExItems.mediawiki]]

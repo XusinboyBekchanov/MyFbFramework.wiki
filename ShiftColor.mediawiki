@@ -1,5 +1,6 @@
 <h2>ShiftColor Function</h2>
 
+`ShiftColor` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

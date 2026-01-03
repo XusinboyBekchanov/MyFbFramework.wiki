@@ -1,5 +1,6 @@
 <h2>StringList.Remove Method</h2>
 
+```Remove``` is method of the StringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Remove(Index As Integer)

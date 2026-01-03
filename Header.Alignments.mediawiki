@@ -1,7 +1,8 @@
 <h2>Header.Alignments Property</h2>
-
+Text alignment for each section (Left/Center/Right)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Alignments``` is property of the Header control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Alignments(Index As Integer) As Integer
@@ -10,3 +11,4 @@ Alignments(Index As Integer) As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Header]]
+`Header`[[Header.mediawiki]]

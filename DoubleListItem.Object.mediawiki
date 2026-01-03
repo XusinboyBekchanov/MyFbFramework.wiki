@@ -1,5 +1,6 @@
 <h2>DoubleListItem.Object Property</h2>
 
+```Object``` is property of the DoubleListItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Object As Any Ptr
@@ -8,3 +9,4 @@ Object As Any Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[DoubleListItem]]
+`DoubleListItem`[[DoubleListItem.mediawiki]]

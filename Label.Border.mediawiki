@@ -2,11 +2,13 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Border``` is property of the Label control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Border As Integer
+Border As LabelBorder
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[LabelBorder]]
 <h2>See also</h2>
 * [[Label]]
+`Label`[[Label.mediawiki]]

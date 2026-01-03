@@ -1,5 +1,6 @@
 <h2>PointerList.IndexOf Method</h2>
 
+```IndexOf``` is method of the PointerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IndexOf(Item As Any Ptr) As Integer

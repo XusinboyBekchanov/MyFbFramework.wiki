@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```Parent``` is property of the Font control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Parent As My.Sys.Object Ptr
@@ -10,3 +11,4 @@ Parent As My.Sys.Object Ptr
 [[My.Sys.Object]]
 <h2>See also</h2>
 * [[Font]]
+`Font`[[Font.mediawiki]]

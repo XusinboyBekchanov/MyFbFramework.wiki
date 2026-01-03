@@ -1,5 +1,6 @@
 <h2>PrintPreviewDialog.Document Property</h2>
 
+```Document``` is property of the PrintPreviewDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Document As PrintDocument Ptr
@@ -8,3 +9,4 @@ Document As PrintDocument Ptr
 [[PrintDocument]]
 <h2>See also</h2>
 * [[PrintPreviewDialog]]
+`PrintPreviewDialog`[[PrintPreviewDialog.mediawiki]]

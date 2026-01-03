@@ -1,9 +1,10 @@
 <h2>ToolBarAddButtonWithImageIndex Function</h2>
 
+`ToolBarAddButtonWithImageIndex` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
-Function ToolBarAddButtonWithImageIndex Alias "ToolBarAddButtonWithImageIndex"(tb As My.Sys.Forms.ToolBar Ptr, FStyle As Integer = My.Sys.Forms.tbsAutosize, FImageIndex As Integer = -1, Index As Integer = -1, FClick As Any Ptr = NULL, ByRef FKey As WString = "", ByRef FCaption As WString = "", ByRef FHint As WString = "", FShowHint As Boolean = False, FState As Integer = My.Sys.Forms.tstEnabled) As My.Sys.Forms.ToolButton Ptr Export
+Function ToolBarAddButtonWithImageIndex Alias "ToolBarAddButtonWithImageIndex" (tb As My.Sys.Forms.ToolBar Ptr, FStyle As ToolButtonStyle = My.Sys.Forms.tbsAutosize, FImageIndex As Integer = -1, Index As Integer = -1, FClick As Any Ptr = NULL, ByRef FKey As WString = "", ByRef FCaption As WString = "", ByRef FHint As WString = "", FShowHint As Boolean = False, FState As ToolButtonState = My.Sys.Forms.tstEnabled) As My.Sys.Forms.ToolButton Ptr Export
 ```
 
 <h2>Parameters</h2>
@@ -12,7 +13,7 @@ Function ToolBarAddButtonWithImageIndex Alias "ToolBarAddButtonWithImageIndex"(t
 |-
 |<code>tb</code>||[[ToolBar]]||Required. 
 |-
-|<code>FStyle</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
+|<code>FStyle</code>||[[ToolButtonStyle]]||Optional. 
 |-
 |<code>FImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |-
@@ -28,7 +29,7 @@ Function ToolBarAddButtonWithImageIndex Alias "ToolBarAddButtonWithImageIndex"(t
 |-
 |<code>FShowHint</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |-
-|<code>FState</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
+|<code>FState</code>||[[ToolButtonState]]||Optional. 
 |}
 
 <h2>Return Value</h2>

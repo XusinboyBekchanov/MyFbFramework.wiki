@@ -1,5 +1,6 @@
 <h2>SaveFileDialog.OnFolderChange Event</h2>
 
+```OnFolderChange``` is event of the SaveFileDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnFolderChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As My.Sys.Forms.Control)

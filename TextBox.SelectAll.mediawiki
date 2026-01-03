@@ -1,8 +1,8 @@
 <h2>TextBox.SelectAll Method</h2>
 Declare Sub Delete
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectAll``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SelectAll
@@ -10,3 +10,4 @@ Declare Sub SelectAll
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

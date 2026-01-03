@@ -1,7 +1,8 @@
 <h2>ComboBoxEdit.OnDropDown Event</h2>
-
+Raised when dropdown opens.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnDropDown``` is event of the ComboBoxEdit control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDropDown As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ComboBoxEdit)

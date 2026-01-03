@@ -1,3 +1,4 @@
+`My.Sys.Drawing` is a global namespaces within the MyFbFramework.
 
 
 == Types ==
@@ -5,11 +6,11 @@
 <tbody>
 <tr class="type">
 <td><a href="BitmapType">BitmapType</a></td>
-<td></td>
+<td>Is an object used to work with images defined by pixel data (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="Brush">Brush</a></td>
-<td></td>
+<td>Defines objects used to fill the interiors of graphical shapes such as rectangles, ellipses, pies, polygons, and paths (Windows only).</td>
 </tr>
 <tr class="type">
 <td><a href="Rect">Rect</a></td>
@@ -17,6 +18,10 @@
 </tr>
 <tr class="type">
 <td><a href="Point">Point</a></td>
+<td></td>
+</tr>
+<tr class="type">
+<td><a href="PointF">PointF</a></td>
 <td></td>
 </tr>
 <tr class="type">
@@ -29,27 +34,27 @@
 </tr>
 <tr class="type">
 <td><a href="Canvas">Canvas</a></td>
-<td></td>
+<td>Canvas is a class that allows you to create and draw graphics (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="Cursor">Cursor</a></td>
-<td></td>
+<td>Represents the image used to paint the mouse pointer (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="Font">Font</a></td>
-<td></td>
+<td>`Font` is a Control within the MyFbFramework, part of the freeBasic framework.MyFbFramework. <br> `Font` - Defines text formatting attributes including typeface, size, and style characteristics (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="GraphicType">GraphicType</a></td>
-<td></td>
+<td>A class that provides functionality for the Bitmap, Icon and Cursor descended classes (Windows, Linux, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="Icon">Icon</a></td>
-<td></td>
+<td>Represents a icon, which is a small bitmap image that is used to represent an object (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="Pen">Pen</a></td>
-<td></td>
+<td>Defines an object used to draw lines and curves (Windows only).</td>
 </tr>
 </tbody>
 </table>
@@ -145,6 +150,16 @@
 </tr>
 <tr class="define">
 <td><a href="My.Sys.Drawing.QGraphic">QGraphic</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+== Methods ==
+<table>
+<tbody>
+<tr class="method">
+<td><a href="My.Sys.Drawing.GuidFrom">GuidFrom</a></td>
 <td></td>
 </tr>
 </tbody>

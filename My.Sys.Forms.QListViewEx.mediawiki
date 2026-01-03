@@ -1,0 +1,19 @@
+<h2>My.Sys.Forms.QListViewEx Define</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+`My.Sys.Forms.QListViewEx` Is a global definition within the MyFbFramework, part of the freeBasic framework.
+<h2>Syntax</h2>
+
+```fb
+#define QListViewEx(__Ptr__) (*Cast(ListViewEx Ptr, __Ptr__))
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>__Ptr__</code>||[[]]||Required. 
+|}
+<h2>See also</h2>
+* [[My.Sys]]

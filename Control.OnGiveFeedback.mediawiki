@@ -1,0 +1,26 @@
+<h2>Control.OnGiveFeedback Event</h2>
+Occurs during a drag operation (Windows only).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+``OnGiveFeedback``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnGiveFeedback As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef Effect As DragDropEffects, UseDefaultCursors As Boolean)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[Control]]||The object which received the signal
+|-
+|<code>Effect</code>||[[DragDropEffects]]||
+|-
+|<code>UseDefaultCursors</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+
+<h2>See also</h2>
+* [[Control]]
+[`Animate`](Animate.md)

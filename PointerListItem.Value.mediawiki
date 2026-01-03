@@ -1,5 +1,6 @@
 <h2>PointerListItem.Value Property</h2>
 
+```Value``` is property of the PointerListItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Value As Any Ptr
@@ -8,3 +9,4 @@ Value As Any Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[PointerListItem]]
+`PointerListItem`[[PointerListItem.mediawiki]]

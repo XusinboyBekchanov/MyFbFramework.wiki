@@ -1,7 +1,8 @@
 <h2>TreeListViewItems.Contains Method</h2>
-
+Verifies item existence in collection
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Contains``` is method of the TreeListViewItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Contains(ByRef FCaption As WString) As Boolean

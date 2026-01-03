@@ -1,7 +1,7 @@
 == Definition ==
 Namespace: [[My.Sys.Forms]]
 
-'''StatusPanel''' - 
+'''StatusPanel''' - `StatusPanel` - Represents an individual panel within a StatusBar control for displaying status information (Windows, Linux).
 
 == Properties ==
 <table>
@@ -26,24 +26,23 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.Designer">Designer</a></td>
-<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="StatusPanel.Icon">Icon</a></td>
-<td></td>
+<td>Gets/sets icon displayed alongside text</td>
 </tr>
 <tr class="property">
 <td><a href="StatusPanel.Index">Index</a></td>
-<td></td>
+<td>Returns panel's position in collection (zero-based)</td>
 </tr>
 <tr class="property">
 <td><a href="StatusPanel.label">label</a></td>
-<td></td>
+<td>Internal identifier for localization support</td>
 </tr>
 <tr class="property">
 <td><a href="StatusPanel.message_id">message_id</a></td>
-<td></td>
+<td>Custom message ID for event handling</td>
 </tr>
 <tr class="property">
 <td><a href="StatusPanel.Name">Name</a></td>
@@ -63,7 +62,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="StatusPanel.StatusBarControl">StatusBarControl</a></td>
-<td></td>
+<td>Owning StatusBar instance</td>
 </tr>
 <tr class="property">
 <td><a href="StatusPanel.Width">Width</a></td>
@@ -90,27 +89,19 @@ Namespace: [[My.Sys.Forms]]
 <tbody>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
-<td>Used to get correct class name of the object (Windows, Linux, Android, Web).
-</td>
+<td>Used to get correct class name of the object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
-<td> Function to get any typename in the inheritance up hierarchy
- of the type of an instance (address: 'po') compatible with the built-in 'Object'
-
- ('baseIndex =  0' to get the typename of the instance)
- ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
- ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
-</td>
+<td> Function to get any typename in the inheritance up hierarchy <br>  of the type of an instance (address: 'po') compatible with the built-in 'Object' <br>  <br>  ('baseIndex =  0' to get the typename of the instance) <br>  ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing) <br>  ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
-<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).
-</td>
+<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="StatusPanel.ReadProperty">ReadProperty</a></td>
-<td></td>
+<td>Deserializes from persistence stream</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ScaleX">ScaleX</a></td>
@@ -122,8 +113,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ToString">ToString</a></td>
-<td>Returns a string that represents the current object (Windows, Linux, Android, Web).
-</td>
+<td>Returns a string that represents the current object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.UnScaleX">UnScaleX</a></td>
@@ -135,7 +125,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="method">
 <td><a href="StatusPanel.WriteProperty">WriteProperty</a></td>
-<td></td>
+<td>Serializes to persistence stream</td>
 </tr>
 </tbody>
 </table>

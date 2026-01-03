@@ -1,7 +1,8 @@
 <h2>ListControl.OnMeasureItem Event</h2>
-
+Custom item size measurement event
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnMeasureItem``` is event of the ListControl within the CheckedListBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnMeasureItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ListControl, ItemIndex As Integer, ByRef Height As UINT)
@@ -22,3 +23,4 @@ OnMeasureItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ListContro
 
 <h2>See also</h2>
 * [[ListControl]]
+[`CheckedListBox`](CheckedListBox.md)

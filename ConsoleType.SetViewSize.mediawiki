@@ -1,6 +1,6 @@
 <h2>ConsoleType.SetViewSize Method</h2>
  Sets the console window size
-
+```SetViewSize``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetViewSize(ByVal pWidth As Integer, ByVal pHeight As Integer)

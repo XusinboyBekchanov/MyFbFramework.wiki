@@ -1,7 +1,8 @@
 <h2>ToolPalette.Groups Property</h2>
-
+Collection of tool category groups
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Groups``` is property of the ToolPalette control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Groups As ToolGroups
@@ -10,3 +11,4 @@ Groups As ToolGroups
 [[ToolGroups]]
 <h2>See also</h2>
 * [[ToolPalette]]
+`ToolPalette`[[ToolPalette.mediawiki]]

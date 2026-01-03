@@ -1,6 +1,6 @@
 <h2>ConsoleType.FillTextEx Method</h2>
  Fill text, expansion, returns the actual amount of fill
-
+```FillTextEx``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function FillTextEx(ByVal pRow As Integer, ByVal pCol As Integer, ByVal pCount As Integer, ByVal pChar As Byte, ByVal pForeColor As Integer, ByVal pBackColor As Integer, ByVal pReverseColor As Integer) As Long

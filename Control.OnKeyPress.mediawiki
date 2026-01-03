@@ -1,8 +1,8 @@
 <h2>Control.OnKeyPress Event</h2>
 Occurs when a character. space or backspace key is pressed while the control has focus (Windows, Linux, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnKeyPress``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnKeyPress As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, Key As Integer)
@@ -21,3 +21,4 @@ OnKeyPress As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, Key 
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.md)

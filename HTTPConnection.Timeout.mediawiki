@@ -1,0 +1,14 @@
+<h2>HTTPConnection.Timeout Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Timeout``` is property of the HTTPConnection control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Timeout As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[HTTPConnection]]
+`HTTPConnection`[[HTTPConnection.mediawiki]]

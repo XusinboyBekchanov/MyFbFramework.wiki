@@ -1,5 +1,6 @@
 <h2>PageSetupDialog.TopMargin Property</h2>
-
+| rtMargin AS RECT
+```TopMargin``` is property of the PageSetupDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 TopMargin As Single
@@ -8,3 +9,4 @@ TopMargin As Single
 <a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>
 <h2>See also</h2>
 * [[PageSetupDialog]]
+`PageSetupDialog`[[PageSetupDialog.mediawiki]]

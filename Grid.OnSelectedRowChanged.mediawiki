@@ -1,7 +1,8 @@
 <h2>Grid.OnSelectedRowChanged Event</h2>
-
+Raised after selection changes.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnSelectedRowChanged``` is event of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnSelectedRowChanged As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Grid, ByVal RowIndex As Integer)

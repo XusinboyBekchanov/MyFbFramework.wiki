@@ -1,13 +1,8 @@
 <h2>My.Sys.Object.FullTypeName Method</h2>
- Function to get any typename in the inheritance up hierarchy
- of the type of an instance (address: 'po') compatible with the built-in 'Object'
-
- ('baseIndex =  0' to get the typename of the instance)
- ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
- ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
-
+ Function to get any typename in the inheritance up hierarchy <br>  of the type of an instance (address: 'po') compatible with the built-in 'Object' <br>  <br>  ('baseIndex =  0' to get the typename of the instance) <br>  ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing) <br>  ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Sys.Object.FullTypeName``` is method of the My control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function FullTypeName(ByVal baseIndex As Integer = 0) As UString

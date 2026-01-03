@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```Item``` is property of the PaperSizeCollection control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Item(Index As Integer) As PaperSize Ptr
@@ -10,3 +11,4 @@ Item(Index As Integer) As PaperSize Ptr
 [[PaperSize]]
 <h2>See also</h2>
 * [[PaperSizeCollection]]
+`PaperSizeCollection`[[PaperSizeCollection.mediawiki]]

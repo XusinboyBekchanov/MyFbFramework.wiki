@@ -1,7 +1,8 @@
 <h2>Menu.Item Property</h2>
-
+Indexer accessing menu items by position
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Item``` is property of the Menu control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Item(index As Integer) As PMenuItem
@@ -10,3 +11,4 @@ Item(index As Integer) As PMenuItem
 [[PMenuItem]]
 <h2>See also</h2>
 * [[Menu]]
+`Menu`[[Menu.mediawiki]]

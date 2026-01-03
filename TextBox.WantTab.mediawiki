@@ -1,7 +1,8 @@
 <h2>TextBox.WantTab Property</h2>
-
+Controls Tab key behavior in multiline mode.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```WantTab``` is property of the TextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 WantTab() As Boolean
@@ -10,3 +11,4 @@ WantTab() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TextBox]]
+`TextBox`[[TextBox.mediawiki]]

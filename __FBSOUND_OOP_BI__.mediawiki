@@ -1,0 +1,9 @@
+<h2>__FBSOUND_OOP_BI__ Define</h2>
+############################################################################### <br> #  SoundPlayer.bi                                                             # <br> #  This file is part of MyFBFramework                                         # <br> #  Authors: D.J.Peters (Joshy), Xusinboy Bekchanov, Liu XiaLin                # <br> #  Based on:                                                                  # <br> #   FBsound_oop.bi                                                            # <br> #   A free sound library primarily for games                                  # <br> #   Copyright 2005-2020 by D.J.Peters (Joshy)                                 # <br> #   Version 1.2.0                                                             # <br> ############################################################################### <br> #include once "fbsound.bi" <br> #include once "fbsound/fbs-config.bi"
+`__FBSOUND_OOP_BI__` Is a global definition within the MyFbFramework, part of the freeBasic framework.
+<h2>Syntax</h2>
+
+```fb
+#define __FBSOUND_OOP_BI__
+```
+

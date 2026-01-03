@@ -1,7 +1,8 @@
 <h2>ComboBoxEdit.OnActivate Event</h2>
-
+Raised when control gains focus.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnActivate``` is event of the ComboBoxEdit control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ComboBoxEdit)

@@ -1,7 +1,8 @@
 <h2>Grid.SelectedImages Property</h2>
-
+Image list for selected state icons.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectedImages``` is property of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelectedImages As ImageList Ptr
@@ -10,3 +11,4 @@ SelectedImages As ImageList Ptr
 [[ImageList]]
 <h2>See also</h2>
 * [[Grid]]
+`Grid`[[Grid.mediawiki]]

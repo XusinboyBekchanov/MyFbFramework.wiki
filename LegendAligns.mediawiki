@@ -1,4 +1,5 @@
 <h2>LegendAligns Enum</h2>
+`LegendAligns` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

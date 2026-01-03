@@ -1,7 +1,8 @@
 <h2>Colors.clCornsilk Define</h2>
-
+RGB(255, 248, 220)   '????
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clCornsilk` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

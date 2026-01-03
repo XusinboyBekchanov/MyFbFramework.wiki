@@ -1,6 +1,6 @@
 <h2>ConsoleType.BufferHeight Property</h2>
  Buffer height
-
+```BufferHeight``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BufferHeight() As Integer
@@ -9,3 +9,4 @@ BufferHeight() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

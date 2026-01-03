@@ -1,7 +1,8 @@
 <h2>Header.Captions Property</h2>
-
+Text labels collection for header sections
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Captions``` is property of the Header control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Captions(Index As Integer) ByRef As WString
@@ -10,3 +11,4 @@ Captions(Index As Integer) ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[Header]]
+`Header`[[Header.mediawiki]]

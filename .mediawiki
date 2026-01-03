@@ -1,0 +1,63 @@
+<h2> Enum</h2>
+`` is a global enum within the MyFbFramework.
+
+<h2>Fields</h2>
+<table>
+<tbody>
+<tr class="property">
+<td>POINTER_CHANGE_NONE</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_FIRSTBUTTON_DOWN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_FIRSTBUTTON_UP</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_SECONDBUTTON_DOWN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_SECONDBUTTON_UP</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_THIRDBUTTON_DOWN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_THIRDBUTTON_UP</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_FOURTHBUTTON_DOWN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_FOURTHBUTTON_UP</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_FIFTHBUTTON_DOWN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>POINTER_CHANGE_FIFTHBUTTON_UP</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>

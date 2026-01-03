@@ -1,7 +1,8 @@
 <h2>GridData.SetFont Method</h2>
-
+Sets data row font.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SetFont``` is method of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetFont(tName As WString="",tSize As Integer=-1,tCharSet As Integer=FontCharset.Default,tBolds As Boolean=False,tItalic As Boolean=False,tUnderline As Boolean=False,tStrikeout As Boolean=False)

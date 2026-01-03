@@ -1,7 +1,8 @@
 <h2>Menu.Add Method</h2>
-
+Appends new top-level menu item
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Add``` is method of the Menu within the MainMenu control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Add(ByRef sCaption As WString) As MenuItem Ptr
@@ -18,3 +19,4 @@ Declare Function Add(ByRef sCaption As WString) As MenuItem Ptr
 [[MenuItem]]
 <h2>See also</h2>
 * [[Menu]]
+[`MainMenu`](MainMenu.mediawiki)

@@ -1,7 +1,8 @@
 <h2>GridDataItem.Text Property</h2>
-
+Display text of the item
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Text``` is property of the GridDataItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Text(iSubItem As Integer) ByRef As WString
@@ -10,3 +11,4 @@ Text(iSubItem As Integer) ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[GridDataItem]]
+`GridDataItem`[[GridDataItem.mediawiki]]

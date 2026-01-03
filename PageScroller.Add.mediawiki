@@ -1,8 +1,8 @@
 <h2>PageScroller.Add Method</h2>
 Adds the specified control to the control collection (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Add``` is method of the PageScroller control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Add(Ctrl As Control Ptr, Index As Integer = -1)

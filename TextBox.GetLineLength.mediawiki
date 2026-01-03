@@ -1,7 +1,8 @@
 <h2>TextBox.GetLineLength Method</h2>
-
+Returns character count of specified line.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```GetLineLength``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function GetLineLength(Index As Integer) As Integer
@@ -18,3 +19,4 @@ Declare Function GetLineLength(Index As Integer) As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

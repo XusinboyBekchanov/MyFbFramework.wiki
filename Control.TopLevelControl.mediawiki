@@ -1,8 +1,8 @@
 <h2>Control.TopLevelControl Method</h2>
 Returns the parent control that is not parented by another Forms control. Typically, this is the outermost Form that the control is contained in (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```TopLevelControl``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function TopLevelControl() As Control Ptr
@@ -17,3 +17,4 @@ Declare Function TopLevelControl() As Control Ptr
 [[Control]]
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

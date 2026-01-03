@@ -1,7 +1,8 @@
 <h2>StatusBar.Panel Property</h2>
-
+Indexed access to individual status panels
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Panel``` is property of the StatusBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Panel(Index As Integer) As StatusPanel Ptr
@@ -10,3 +11,4 @@ Panel(Index As Integer) As StatusPanel Ptr
 [[StatusPanel]]
 <h2>See also</h2>
 * [[StatusBar]]
+`StatusBar`[[StatusBar.mediawiki]]

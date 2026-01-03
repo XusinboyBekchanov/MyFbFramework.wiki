@@ -1,4 +1,5 @@
 <h2>FormStyles Enum</h2>
+`FormStyles` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

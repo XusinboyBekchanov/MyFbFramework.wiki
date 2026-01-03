@@ -1,0 +1,19 @@
+<h2>SoundPlayer.Play Method</h2>
+
+```Play``` is method of the SoundPlayer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Play(ByVal nLoops As Integer = 1) As Boolean
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>nLoops</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[SoundPlayer]]

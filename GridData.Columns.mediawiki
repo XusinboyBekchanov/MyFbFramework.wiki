@@ -1,7 +1,8 @@
 <h2>GridData.Columns Property</h2>
-
+Collection of column definitions.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Columns``` is property of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Columns As GridDataColumns
@@ -10,3 +11,4 @@ Columns As GridDataColumns
 [[GridDataColumns]]
 <h2>See also</h2>
 * [[GridData]]
+`GridData`[[GridData.mediawiki]]

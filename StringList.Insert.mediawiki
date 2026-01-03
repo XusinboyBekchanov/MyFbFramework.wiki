@@ -1,5 +1,6 @@
 <h2>StringList.Insert Method</h2>
 
+```Insert``` is method of the StringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Insert(Index As Integer, FItem As String, FObj As Any Ptr = 0) As Integer

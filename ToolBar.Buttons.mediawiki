@@ -1,7 +1,8 @@
 <h2>ToolBar.Buttons Property</h2>
-
+Collection of ToolButton objects in the toolbar
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Buttons``` is property of the ToolBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Buttons As ToolButtons
@@ -10,3 +11,4 @@ Buttons As ToolButtons
 [[ToolButtons]]
 <h2>See also</h2>
 * [[ToolBar]]
+`ToolBar`[[ToolBar.mediawiki]]

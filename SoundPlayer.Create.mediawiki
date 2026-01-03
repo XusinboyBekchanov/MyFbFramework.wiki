@@ -1,0 +1,19 @@
+<h2>SoundPlayer.Create Method</h2>
+
+```Create``` is method of the SoundPlayer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Create(ByRef buffer As SampleBuffer) As Boolean
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>buffer</code>||[[SampleBuffer]]||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[SoundPlayer]]

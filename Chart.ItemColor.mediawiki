@@ -1,7 +1,8 @@
 <h2>Chart.ItemColor Property</h2>
-
+Default color for data elements.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ItemColor``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ItemColor(Index As Long, Value As ULong)
@@ -10,3 +11,4 @@ ItemColor(Index As Long, Value As ULong)
 [[]]
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

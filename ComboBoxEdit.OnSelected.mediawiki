@@ -1,7 +1,8 @@
 <h2>ComboBoxEdit.OnSelected Event</h2>
-
+Triggered after item selection.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnSelected``` is event of the ComboBoxEdit control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnSelected As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ComboBoxEdit, ItemIndex As Integer)

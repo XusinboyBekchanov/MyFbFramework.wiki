@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ThumbLength``` is property of the TrackBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ThumbLength  As Integer
@@ -10,3 +11,4 @@ ThumbLength  As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[TrackBar]]
+`TrackBar`[[TrackBar.mediawiki]]

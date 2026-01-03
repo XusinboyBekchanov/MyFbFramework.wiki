@@ -1,7 +1,8 @@
 <h2>GridDataItem.Items Property</h2>
-
+Collection of child items (for hierarchical data)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Items``` is property of the GridDataItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Items As GridDataItems
@@ -10,3 +11,4 @@ Items As GridDataItems
 [[GridDataItems]]
 <h2>See also</h2>
 * [[GridDataItem]]
+`GridDataItem`[[GridDataItem.mediawiki]]

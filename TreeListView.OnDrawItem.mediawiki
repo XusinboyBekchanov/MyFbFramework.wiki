@@ -1,7 +1,8 @@
 <h2>TreeListView.OnDrawItem Event</h2>
-
+Custom node rendering event.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnDrawItem``` is event of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDrawItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeListView, ByRef Item As TreeListViewItem Ptr, ItemAction As Integer, ItemState As Integer, ByRef R As My.Sys.Drawing.Rect, ByRef Canvas As My.Sys.Drawing.Canvas)

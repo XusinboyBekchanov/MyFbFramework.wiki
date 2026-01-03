@@ -1,7 +1,8 @@
 <h2>Header.Images Property</h2>
-
+Image list resource for section graphics
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Images``` is property of the Header control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Images As ImageList Ptr
@@ -10,3 +11,4 @@ Images As ImageList Ptr
 [[ImageList]]
 <h2>See also</h2>
 * [[Header]]
+`Header`[[Header.mediawiki]]

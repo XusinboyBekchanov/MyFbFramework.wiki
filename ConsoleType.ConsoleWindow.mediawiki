@@ -1,6 +1,6 @@
 <h2>ConsoleType.ConsoleWindow Property</h2>
 Window handles related to the console
-
+```ConsoleWindow``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ConsoleWindow() As HWND
@@ -9,3 +9,4 @@ ConsoleWindow() As HWND
 [[HWND]]
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

@@ -1,5 +1,6 @@
 <h2>ListItems.Add Method</h2>
 
+```Add``` is method of the ListItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Add(ByRef FString As WString, FData As Any Ptr = 0)

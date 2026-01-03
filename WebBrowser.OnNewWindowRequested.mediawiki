@@ -1,7 +1,8 @@
 <h2>WebBrowser.OnNewWindowRequested Event</h2>
-
+Triggered when a new browser window is requested (e.g., target="_blank" links)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnNewWindowRequested``` is event of the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnNewWindowRequested As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As WebBrowser, ByRef e As NewWindowRequestedEventArgs)

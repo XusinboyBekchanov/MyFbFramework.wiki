@@ -1,8 +1,8 @@
 <h2>Component.ClassAncestor Method</h2>
 Returns ancestor class of control (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ClassAncestor``` is method of the Component within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ClassAncestor ByRef As WString
@@ -13,3 +13,4 @@ Declare Function ClassAncestor ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[Component]]
+[`Animate`](Animate.mediawiki)

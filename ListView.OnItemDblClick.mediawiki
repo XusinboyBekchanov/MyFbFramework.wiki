@@ -1,7 +1,8 @@
 <h2>ListView.OnItemDblClick Event</h2>
-
+Raised on item double-click.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnItemDblClick``` is event of the ListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnItemDblClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ListView, ByVal ItemIndex As Integer)

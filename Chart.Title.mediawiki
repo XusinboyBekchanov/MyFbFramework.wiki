@@ -1,7 +1,8 @@
 <h2>Chart.Title Property</h2>
-
+Main chart title text.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Title``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Title() ByRef As WString
@@ -10,3 +11,4 @@ Title() ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

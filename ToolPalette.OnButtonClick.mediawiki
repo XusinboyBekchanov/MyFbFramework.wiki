@@ -1,7 +1,8 @@
 <h2>ToolPalette.OnButtonClick Event</h2>
-
+Fired when tool button is pressed
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnButtonClick``` is event of the ToolPalette control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnButtonClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ToolPalette, ByRef Button As ToolButton)

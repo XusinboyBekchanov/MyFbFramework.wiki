@@ -1,5 +1,6 @@
 <h2>ThreadCreate_ Function</h2>
 
+`ThreadCreate_` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
@@ -10,7 +11,7 @@ Function ThreadCreate_(ByVal ProcPtr_ As Sub ( ByVal userdata As Any Ptr ), ByVa
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>ProcPtr_</code>||[[Sub ( ByVal userdata As Any Ptr )]]||Required. 
+|<code>ProcPtr_</code>||[[Any Ptr )]]||Required. 
 |-
 |<code>param</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||Optional. 
 |-

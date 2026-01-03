@@ -1,7 +1,8 @@
 <h2>Animate.DrawGif Method</h2>
-
+Renders GIF animation (if supported)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```DrawGif``` is method of the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub DrawGif(ByVal FFrameIndex As Integer = 0)

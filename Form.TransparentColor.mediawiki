@@ -1,8 +1,8 @@
 <h2>Form.TransparentColor Property</h2>
 Returns/sets the transparent color used to display text and graphics in a form (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```TransparentColor``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 TransparentColor As Integer
@@ -11,3 +11,4 @@ TransparentColor As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

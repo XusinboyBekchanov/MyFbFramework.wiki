@@ -1,0 +1,14 @@
+<h2>ListViewEx.LabelTip Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```LabelTip``` is property of the ListViewEx control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+LabelTip As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[ListViewEx]]
+`ListViewEx`[[ListViewEx.mediawiki]]

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```Orientation``` is property of the Printer control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Orientation(vData As PrinterOrientation)
@@ -10,3 +11,4 @@ Orientation(vData As PrinterOrientation)
 [[]]
 <h2>See also</h2>
 * [[Printer]]
+`Printer`[[Printer.mediawiki]]

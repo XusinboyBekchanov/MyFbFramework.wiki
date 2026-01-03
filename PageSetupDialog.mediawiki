@@ -1,8 +1,7 @@
 == Definition ==
-Namespace: [[]]
+```PageSetupDialog``` is a Dialog within the MyFbFramework.
 
-'''PageSetupDialog''' - Enables users to change page-related print settings, including margins and paper orientation.
-
+'''PageSetupDialog''' - Enables users to change page-related print settings, including margins and paper orientation (Windows only).
 
 == Properties ==
 <table>
@@ -15,7 +14,7 @@ Namespace: [[]]
 <tbody>
 <tr class="property">
 <td><a href="PageSetupDialog.BottomMargin">BottomMargin</a></td>
-<td></td>
+<td>|</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.Caption">Caption</a></td>
@@ -23,28 +22,23 @@ Namespace: [[]]
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.Designer">Designer</a></td>
-<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="Component.DesignMode">DesignMode</a></td>
-<td>Gets a value that indicates whether the Component is currently in design mode (Windows, Linux, Android, Web).
-</td>
+<td>Gets a value that indicates whether the Component is currently in design mode (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="Component.ExtraMargins">ExtraMargins</a></td>
-<td>Returns/sets the extra space between controls (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the extra space between controls (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="Component.Handle">Handle</a></td>
-<td>Gets the window handle that the control is bound to (Windows, Linux, Android, Web).
-</td>
+<td>Gets the window handle that the control is bound to (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="Component.Height">Height</a></td>
-<td>Returns/sets the height of an object (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the height of an object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="Component.LayoutHandle">LayoutHandle</a></td>
@@ -52,42 +46,39 @@ Namespace: [[]]
 </tr>
 <tr class="property">
 <td><a href="Component.Left">Left</a></td>
-<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the distance between the internal left edge of an object and the left edge of its container (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.LeftMargin">LeftMargin</a></td>
-<td></td>
+<td>|</td>
 </tr>
 <tr class="property">
 <td><a href="Component.Margins">Margins</a></td>
-<td>Returns/sets the space between controls (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the space between controls (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.Metric">Metric</a></td>
-<td></td>
+<td>mm (True) or inches?</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.MinBottomMargin">MinBottomMargin</a></td>
-<td></td>
+<td>|</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.MinLeftMargin">MinLeftMargin</a></td>
-<td></td>
+<td>|</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.MinRightMargin">MinRightMargin</a></td>
-<td></td>
+<td>| Converted to mm</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.MinTopMargin">MinTopMargin</a></td>
-<td></td>
+<td>| rtMinMargin AS RECT</td>
 </tr>
 <tr class="property">
 <td><a href="Component.Name">Name</a></td>
-<td>Returns the name used in code to identify an object (Windows, Linux, Android, Web).
-</td>
+<td>Returns the name used in code to identify an object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.Orientation">Orientation</a></td>
@@ -103,41 +94,35 @@ Namespace: [[]]
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.PaperWidth">PaperWidth</a></td>
-<td></td>
+<td>Converted to mm: ptPaperSize AS POINT (in 100ths of mm)</td>
 </tr>
 <tr class="property">
 <td><a href="Component.Parent">Parent</a></td>
-<td>Gets or sets the parent container of the control (Windows, Linux, Android, Web).
-</td>
+<td>ContainerControl</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.PrinterName">PrinterName</a></td>
-<td>Declare Property Left() As Integer
-Declare Property Left(value As Integer)
-</td>
+<td>Declare Property Left() As Integer <br> Declare Property Left(value As Integer)</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.RightMargin">RightMargin</a></td>
-<td></td>
+<td>| Converted to mm</td>
 </tr>
 <tr class="property">
 <td><a href="Component.Tag">Tag</a></td>
-<td>Stores any extra data needed for your program (Windows, Linux, Android, Web).
-</td>
+<td>Stores any extra data needed for your program (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="Component.Top">Top</a></td>
-<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the distance between the internal top edge of an object and the top edge of its container (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="PageSetupDialog.TopMargin">TopMargin</a></td>
-<td></td>
+<td>| rtMargin AS RECT</td>
 </tr>
 <tr class="property">
 <td><a href="Component.Width">Width</a></td>
-<td>Returns/sets the width of an object (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the width of an object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.xdpi">xdpi</a></td>
@@ -160,13 +145,11 @@ Declare Property Left(value As Integer)
 <tbody>
 <tr class="method">
 <td><a href="Component.ClassAncestor">ClassAncestor</a></td>
-<td>Returns ancestor class of control (Windows, Linux, Android, Web).
-</td>
+<td>Returns ancestor class of control (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
-<td>Used to get correct class name of the object (Windows, Linux, Android, Web).
-</td>
+<td>Used to get correct class name of the object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="PageSetupDialog.Execute">Execute</a></td>
@@ -174,28 +157,19 @@ Declare Property Left(value As Integer)
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
-<td> Function to get any typename in the inheritance up hierarchy
- of the type of an instance (address: 'po') compatible with the built-in 'Object'
-
- ('baseIndex =  0' to get the typename of the instance)
- ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
- ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
-</td>
+<td> Function to get any typename in the inheritance up hierarchy <br>  of the type of an instance (address: 'po') compatible with the built-in 'Object' <br>  <br>  ('baseIndex =  0' to get the typename of the instance) <br>  ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing) <br>  ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)</td>
 </tr>
 <tr class="method">
 <td><a href="Component.GetBounds">GetBounds</a></td>
-<td>Gets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).
-</td>
+<td>Gets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="Component.GetTopLevel">GetTopLevel</a></td>
-<td>Determines if the control is a top-level control (Windows, Linux, Android, Web).
-</td>
+<td>Determines if the control is a top-level control (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
-<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).
-</td>
+<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="Dialog.ReadProperty">ReadProperty</a></td>
@@ -211,13 +185,11 @@ Declare Property Left(value As Integer)
 </tr>
 <tr class="method">
 <td><a href="Component.SetBounds">SetBounds</a></td>
-<td>Sets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).
-</td>
+<td>Sets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="Component.ToString">ToString</a></td>
-<td>Returns a string that represents the current object (Windows, Linux, Android, Web).
-</td>
+<td>Returns a string that represents the current object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.UnScaleX">UnScaleX</a></td>

@@ -1,5 +1,6 @@
 <h2>SaveFileDialog.OnTypeChange Event</h2>
 
+```OnTypeChange``` is event of the SaveFileDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnTypeChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As My.Sys.Forms.Control, Index As Integer)

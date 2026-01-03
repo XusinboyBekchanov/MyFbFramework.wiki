@@ -1,5 +1,6 @@
 <h2>WStringList.OnAdd Event</h2>
 
+```OnAdd``` is event of the WStringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnAdd As Sub(ByRef Sender As WStringList, iValue As Const WString, FObj As Any Ptr = 0)

@@ -1,0 +1,76 @@
+== Definition ==
+Namespace: [[My.Sys.Forms]]
+
+'''PointerEventArgs''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="PointerEventArgs.buttons">buttons</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PointerEventArgs.handled">handled</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PointerEventArgs.id">id</a></td>
+<td>0 = mouse, >0 = touch</td>
+</tr>
+<tr class="property">
+<td><a href="PointerEventArgs.modifiers">modifiers</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PointerEventArgs.phase">phase</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PointerEventArgs.pointerType">pointerType</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PointerEventArgs.primary">primary</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PointerEventArgs.x">x</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="PointerEventArgs.y">y</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

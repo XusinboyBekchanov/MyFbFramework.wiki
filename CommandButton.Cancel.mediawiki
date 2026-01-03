@@ -1,8 +1,8 @@
 <h2>CommandButton.Cancel Property</h2>
 Indicates whether a command button is the Cancel button on a form (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Cancel``` is property of the CommandButton control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Cancel As Boolean
@@ -11,3 +11,4 @@ Cancel As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[CommandButton]]
+`CommandButton`[[CommandButton.mediawiki]]

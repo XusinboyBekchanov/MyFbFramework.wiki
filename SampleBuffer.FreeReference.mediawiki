@@ -1,0 +1,10 @@
+<h2>SampleBuffer.FreeReference Method</h2>
+
+```FreeReference``` is method of the SampleBuffer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub FreeReference
+```
+
+<h2>See also</h2>
+* [[SampleBuffer]]

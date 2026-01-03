@@ -1,5 +1,6 @@
 <h2>QWStringListItem Define</h2>
 
+`QWStringListItem` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

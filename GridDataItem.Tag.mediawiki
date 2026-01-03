@@ -1,7 +1,8 @@
 <h2>GridDataItem.Tag Property</h2>
-
+User-defined data associated with item
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Tag``` is property of the GridDataItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Tag As Any Ptr
@@ -10,3 +11,4 @@ Tag As Any Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[GridDataItem]]
+`GridDataItem`[[GridDataItem.mediawiki]]

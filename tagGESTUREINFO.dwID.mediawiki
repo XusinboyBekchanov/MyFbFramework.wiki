@@ -1,0 +1,12 @@
+<h2>tagGESTUREINFO.dwID Property</h2>
+
+```dwID``` is property of the tagGESTUREINFO control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+dwID As DWORD
+```
+<h2>Property Value</h2>
+[[DWORD]]
+<h2>See also</h2>
+* [[tagGESTUREINFO]]
+`tagGESTUREINFO`[[tagGESTUREINFO.mediawiki]]

@@ -1,7 +1,8 @@
 <h2>Chart.SeparatorLine Property</h2>
-
+Enables category separator lines.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SeparatorLine``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SeparatorLine() As Boolean
@@ -10,3 +11,4 @@ SeparatorLine() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

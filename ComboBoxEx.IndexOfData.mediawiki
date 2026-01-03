@@ -1,7 +1,8 @@
 <h2>ComboBoxEx.IndexOfData Method</h2>
-
+Finds index by extended item data.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```IndexOfData``` is method of the ComboBoxEx control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IndexOfData(pData As Any Ptr) As Integer

@@ -1,5 +1,6 @@
 <h2>Dictionary.Set Method</h2>
 
+```Set``` is method of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Set(ByRef iKey As WString, ByRef wText As WString = "", iObject As Any Ptr = 0)

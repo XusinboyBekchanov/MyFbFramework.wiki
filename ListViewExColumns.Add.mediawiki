@@ -1,0 +1,31 @@
+<h2>ListViewExColumns.Add Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Add``` is method of the ListViewExColumns control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Add(ByRef FCaption As WString = "", FImageIndex As Integer = -1, iWidth As Integer = -1, Format As ColumnFormat = cfLeft, Editable As Boolean = False, iBackColor As Integer = -1) As ListViewExColumn Ptr
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>FImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>iWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>Format</code>||[[ColumnFormat]]||
+|-
+|<code>Editable</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>iBackColor</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>Return Value</h2>
+[[ListViewExColumn]]
+<h2>See also</h2>
+* [[ListViewExColumns]]

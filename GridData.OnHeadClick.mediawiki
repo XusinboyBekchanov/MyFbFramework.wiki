@@ -1,7 +1,8 @@
 <h2>GridData.OnHeadClick Event</h2>
-
+Triggered by column header click.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnHeadClick``` is event of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnHeadClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As GridData, ColIndex As Integer)

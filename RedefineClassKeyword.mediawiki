@@ -1,5 +1,6 @@
 <h2>RedefineClassKeyword Macro</h2>
 
+`RedefineClassKeyword` Is a global macro within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

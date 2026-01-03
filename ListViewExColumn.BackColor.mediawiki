@@ -1,0 +1,14 @@
+<h2>ListViewExColumn.BackColor Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```BackColor``` is property of the ListViewExColumn control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+BackColor As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[ListViewExColumn]]
+`ListViewExColumn`[[ListViewExColumn.mediawiki]]

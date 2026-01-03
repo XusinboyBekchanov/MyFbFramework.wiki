@@ -1,5 +1,6 @@
 <h2>Dictionary.Sort Method</h2>
 
+```Sort``` is method of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Sort(MatchCase As Boolean = False, ileft As Integer = 0, iRight As Integer = 0)

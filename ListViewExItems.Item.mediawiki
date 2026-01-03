@@ -1,0 +1,14 @@
+<h2>ListViewExItems.Item Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Item``` is property of the ListViewExItems control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Item(Index As Integer) As ListViewExItem Ptr
+```
+<h2>Property Value</h2>
+[[ListViewExItem]]
+<h2>See also</h2>
+* [[ListViewExItems]]
+`ListViewExItems`[[ListViewExItems.mediawiki]]

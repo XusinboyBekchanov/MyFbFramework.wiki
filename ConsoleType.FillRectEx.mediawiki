@@ -1,6 +1,6 @@
 <h2>ConsoleType.FillRectEx Method</h2>
 Fill rectangular text, expand
-
+```FillRectEx``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function FillRectEx(ByVal pRow As Integer, ByVal pCol As Integer, ByVal pWidth As Integer, ByVal pHeight As Integer, ByVal pChar As Byte, ByVal pForeColor As Integer, ByVal pBackColor As Integer, ByVal pReverseColor As Integer) As Long

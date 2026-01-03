@@ -1,7 +1,8 @@
 <h2>TextBox.ClearUndo Method</h2>
-
+Resets the undo buffer.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ClearUndo``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ClearUndo
@@ -9,3 +10,4 @@ Declare Sub ClearUndo
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

@@ -1,0 +1,17 @@
+<h2>SampleBuffer.Destroy Method</h2>
+
+```Destroy``` is method of the SampleBuffer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Destroy() As Boolean
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[SampleBuffer]]

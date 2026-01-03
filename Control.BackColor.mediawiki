@@ -1,8 +1,8 @@
 <h2>Control.BackColor Property</h2>
 Returns/sets the background color used to display text and graphics in an object (Windows, Linux, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```BackColor``` is property of the Control within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BackColor As Integer
@@ -11,3 +11,5 @@ BackColor As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Control]]
+`Control`[[Control.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

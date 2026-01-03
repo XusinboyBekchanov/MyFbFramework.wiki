@@ -1,0 +1,14 @@
+<h2>ListViewEx.Images Property</h2>
+Primary image list for item icons.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Images``` is property of the ListViewEx control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Images As ImageList Ptr
+```
+<h2>Property Value</h2>
+[[ImageList]]
+<h2>See also</h2>
+* [[ListViewEx]]
+`ListViewEx`[[ListViewEx.mediawiki]]

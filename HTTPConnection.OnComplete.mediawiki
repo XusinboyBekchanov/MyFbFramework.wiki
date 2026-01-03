@@ -1,0 +1,25 @@
+<h2>HTTPConnection.OnComplete Event</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```OnComplete``` is event of the HTTPConnection control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnComplete As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As HTTPConnection, ByRef Request As HTTPRequest, ByRef Responce As HTTPResponce)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[HTTPConnection]]||The object which received the signal
+|-
+|<code>Request</code>||[[HTTPRequest]]||
+|-
+|<code>Responce</code>||[[HTTPResponce]]||
+|}
+
+<h2>See also</h2>
+* [[HTTPConnection]]

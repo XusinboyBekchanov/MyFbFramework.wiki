@@ -1,6 +1,6 @@
 <h2>ConsoleType.OutputModeProcessed Property</h2>
 Output mode: ENABLE_PROCESSED_OUTPUT
-
+```OutputModeProcessed``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OutputModeProcessed() As Boolean
@@ -9,3 +9,4 @@ OutputModeProcessed() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

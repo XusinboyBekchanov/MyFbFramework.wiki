@@ -1,7 +1,7 @@
 == Definition ==
 Namespace: [[My.Sys]]
 
-'''ClipboardType''' - 
+'''ClipboardType''' - Provides static methods that facilitate transferring data to and from the system Clipboard (Windows, Linux).
 
 == Properties ==
 <table>

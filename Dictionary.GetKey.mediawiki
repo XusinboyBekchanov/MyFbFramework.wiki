@@ -1,5 +1,6 @@
 <h2>Dictionary.GetKey Method</h2>
 
+```GetKey``` is method of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function GetKey(ByRef wText As WString, ByVal MatchCase As Boolean = False) ByRef As WString

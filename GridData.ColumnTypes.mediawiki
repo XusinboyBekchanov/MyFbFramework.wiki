@@ -1,7 +1,8 @@
 <h2>GridData.ColumnTypes Property</h2>
-
+Column data types (Text/Image/Checkbox).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ColumnTypes``` is property of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ColumnTypes As GType Ptr
@@ -10,3 +11,4 @@ ColumnTypes As GType Ptr
 [[GType]]
 <h2>See also</h2>
 * [[GridData]]
+`GridData`[[GridData.mediawiki]]

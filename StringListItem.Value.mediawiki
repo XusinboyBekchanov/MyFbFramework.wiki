@@ -1,5 +1,6 @@
 <h2>StringListItem.Value Property</h2>
 
+```Value``` is property of the StringListItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Value As String
@@ -8,3 +9,4 @@ Value As String
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
 <h2>See also</h2>
 * [[StringListItem]]
+`StringListItem`[[StringListItem.mediawiki]]

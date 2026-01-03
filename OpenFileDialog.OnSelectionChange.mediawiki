@@ -1,5 +1,6 @@
 <h2>OpenFileDialog.OnSelectionChange Event</h2>
 
+```OnSelectionChange``` is event of the OpenFileDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnSelectionChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As OpenFileDialog)

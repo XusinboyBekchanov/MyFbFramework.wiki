@@ -1,5 +1,6 @@
 <h2>ListItems.Clear Method</h2>
 
+```Clear``` is method of the ListItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Clear

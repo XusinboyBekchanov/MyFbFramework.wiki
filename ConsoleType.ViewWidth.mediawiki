@@ -1,6 +1,6 @@
 <h2>ConsoleType.ViewWidth Property</h2>
  The width of the console window
-
+```ViewWidth``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ViewWidth() As Integer
@@ -9,3 +9,4 @@ ViewWidth() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

@@ -1,7 +1,8 @@
 <h2>GridData.GroupHeaderImages Property</h2>
-
+Image list for group headers.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```GroupHeaderImages``` is property of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 GroupHeaderImages As ImageList Ptr
@@ -10,3 +11,4 @@ GroupHeaderImages As ImageList Ptr
 [[ImageList]]
 <h2>See also</h2>
 * [[GridData]]
+`GridData`[[GridData.mediawiki]]

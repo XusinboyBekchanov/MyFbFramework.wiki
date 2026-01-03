@@ -1,10 +1,10 @@
 <h2>WLetEx Method</h2>
-Using WLetEx if the length of target is longer than the length of source.
-
+Allow subject to point to the same content as txt (default: True).
+`WLetEx` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
-Sub WLetEx(ByRef subject As WString Ptr, ByRef txt As WString, ExistsSubjectInTxt As Boolean = True)
+Sub WLetEx(ByRef subject As WString Ptr, ByRef txt As WString, AllowSelfReference As Boolean = True)
 ```
 
 <h2>Parameters</h2>
@@ -15,5 +15,5 @@ Sub WLetEx(ByRef subject As WString Ptr, ByRef txt As WString, ExistsSubjectInTx
 |-
 |<code>txt</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>ExistsSubjectInTxt</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
+|<code>AllowSelfReference</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}

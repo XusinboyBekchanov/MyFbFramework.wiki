@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Height``` is property of the RectF control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Height As Single
@@ -10,3 +11,4 @@ Height As Single
 <a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>
 <h2>See also</h2>
 * [[RectF]]
+`RectF`[[RectF.mediawiki]]

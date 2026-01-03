@@ -1,6 +1,6 @@
 <h2>ConsoleType.FillText Method</h2>
  Filled text. returns the actual number of fills
-
+```FillText``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function FillText(ByVal pRow As Integer, ByVal pCol As Integer, ByVal pCount As Integer, ByVal pChar As Byte) As Long

@@ -1,7 +1,8 @@
 <h2>Animate.OnStop Event</h2>
-
+Raised when playback stops
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnStop``` is event of the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnStop As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Animate)

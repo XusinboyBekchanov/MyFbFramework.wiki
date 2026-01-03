@@ -1,7 +1,8 @@
 <h2>Chart.ChartOrientation Property</h2>
-
+Display orientation (Vertical/Horizontal).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ChartOrientation``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ChartOrientation() As ChartOrientations
@@ -10,3 +11,4 @@ ChartOrientation() As ChartOrientations
 [[ChartOrientations]]
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

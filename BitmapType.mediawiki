@@ -1,7 +1,7 @@
 == Definition ==
 Namespace: [[My.Sys.Drawing]]
 
-'''BitmapType''' - 
+'''BitmapType''' - Is an object used to work with images defined by pixel data (Windows, Linux, Web).
 
 == Properties ==
 <table>
@@ -18,8 +18,7 @@ Namespace: [[My.Sys.Drawing]]
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.Designer">Designer</a></td>
-<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="BitmapType.Graphic">Graphic</a></td>
@@ -35,6 +34,10 @@ Namespace: [[My.Sys.Drawing]]
 </tr>
 <tr class="property">
 <td><a href="BitmapType.Pen">Pen</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="BitmapType.pImage">pImage</a></td>
 <td></td>
 </tr>
 <tr class="property">
@@ -70,8 +73,7 @@ Namespace: [[My.Sys.Drawing]]
 <tbody>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
-<td>Used to get correct class name of the object (Windows, Linux, Android, Web).
-</td>
+<td>Used to get correct class name of the object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="BitmapType.Clear">Clear</a></td>
@@ -83,18 +85,11 @@ Namespace: [[My.Sys.Drawing]]
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
-<td> Function to get any typename in the inheritance up hierarchy
- of the type of an instance (address: 'po') compatible with the built-in 'Object'
-
- ('baseIndex =  0' to get the typename of the instance)
- ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
- ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
-</td>
+<td> Function to get any typename in the inheritance up hierarchy <br>  of the type of an instance (address: 'po') compatible with the built-in 'Object' <br>  <br>  ('baseIndex =  0' to get the typename of the instance) <br>  ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing) <br>  ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
-<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).
-</td>
+<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="BitmapType.LoadFromFile">LoadFromFile</a></td>

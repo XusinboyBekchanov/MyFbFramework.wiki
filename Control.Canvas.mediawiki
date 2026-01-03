@@ -1,8 +1,8 @@
 <h2>Control.Canvas Property</h2>
 Canvas is all about drawing in a container (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Canvas``` is property of the Control within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Canvas As Canvas
@@ -11,3 +11,5 @@ Canvas As Canvas
 [[Canvas]]
 <h2>See also</h2>
 * [[Control]]
+`Control`[[Control.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

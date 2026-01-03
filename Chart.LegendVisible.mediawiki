@@ -1,7 +1,8 @@
 <h2>Chart.LegendVisible Property</h2>
-
+Toggles legend display.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LegendVisible``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 LegendVisible() As Boolean
@@ -10,3 +11,4 @@ LegendVisible() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

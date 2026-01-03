@@ -1,7 +1,8 @@
 <h2>Chart.BackColorOpacity Property</h2>
-
+Transparency level (0-255) for background.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```BackColorOpacity``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BackColorOpacity() As Long
@@ -10,3 +11,4 @@ BackColorOpacity() As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

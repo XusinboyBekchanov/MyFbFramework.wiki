@@ -1,5 +1,6 @@
 <h2>PrintDialog.HelpFile Property</h2>
 
+```HelpFile``` is property of the PrintDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 HelpFile As String
@@ -8,3 +9,4 @@ HelpFile As String
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
 <h2>See also</h2>
 * [[PrintDialog]]
+`PrintDialog`[[PrintDialog.mediawiki]]

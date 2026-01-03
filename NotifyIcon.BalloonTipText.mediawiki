@@ -1,0 +1,14 @@
+<h2>NotifyIcon.BalloonTipText Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```BalloonTipText``` is property of the NotifyIcon control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+BalloonTipText ByRef As WString
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[NotifyIcon]]
+`NotifyIcon`[[NotifyIcon.mediawiki]]

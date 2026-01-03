@@ -1,5 +1,6 @@
 <h2>_Delete Macro</h2>
 
+`_Delete` Is a global macro within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

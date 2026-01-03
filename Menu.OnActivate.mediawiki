@@ -1,7 +1,8 @@
 <h2>Menu.OnActivate Event</h2>
-
+Triggered when menu gains focus
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnActivate``` is event of the Menu within the MainMenu control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Menu)
@@ -18,3 +19,4 @@ OnActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Menu)
 
 <h2>See also</h2>
 * [[Menu]]
+[`MainMenu`](MainMenu.md)

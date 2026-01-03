@@ -1,13 +1,14 @@
 <h2>Form.StartPosition Property</h2>
 Returns/sets the starting position of the form at run time (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```StartPosition``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-StartPosition As Integer
+StartPosition As FormStartPosition
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[FormStartPosition]]
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

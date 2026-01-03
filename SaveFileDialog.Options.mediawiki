@@ -1,5 +1,6 @@
 <h2>SaveFileDialog.Options Property</h2>
 
+```Options``` is property of the SaveFileDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Options As OpenFileOptions
@@ -8,3 +9,4 @@ Options As OpenFileOptions
 [[OpenFileOptions]]
 <h2>See also</h2>
 * [[SaveFileDialog]]
+`SaveFileDialog`[[SaveFileDialog.mediawiki]]

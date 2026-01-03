@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```IndexOf``` is method of the PaperSizeCollection control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IndexOf(PaperSizeItem As PaperSize Ptr) As Integer

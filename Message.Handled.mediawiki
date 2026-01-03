@@ -1,0 +1,12 @@
+<h2>Message.Handled Property</h2>
+
+```Handled``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Handled As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[Message]]
+`Message`[[Message.mediawiki]]

@@ -1,0 +1,12 @@
+<h2>tagGESTUREINFO.ptsLocation Property</h2>
+
+```ptsLocation``` is property of the tagGESTUREINFO control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+ptsLocation As POINTS
+```
+<h2>Property Value</h2>
+[[POINTS]]
+<h2>See also</h2>
+* [[tagGESTUREINFO]]
+`tagGESTUREINFO`[[tagGESTUREINFO.mediawiki]]

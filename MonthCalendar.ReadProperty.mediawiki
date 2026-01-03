@@ -1,7 +1,8 @@
 <h2>MonthCalendar.ReadProperty Method</h2>
-
+Loads calendar config from persistence stream
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ReadProperty``` is method of the MonthCalendar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ReadProperty(ByRef PropertyName As String) As Any Ptr

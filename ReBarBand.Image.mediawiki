@@ -1,7 +1,8 @@
 <h2>ReBarBand.Image Property</h2>
-
+Associated image resource
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Image``` is property of the ReBarBand control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Image As BitmapType
@@ -10,3 +11,4 @@ Image As BitmapType
 [[BitmapType]]
 <h2>See also</h2>
 * [[ReBarBand]]
+`ReBarBand`[[ReBarBand.mediawiki]]

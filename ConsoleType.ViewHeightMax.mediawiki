@@ -1,6 +1,6 @@
 <h2>ConsoleType.ViewHeightMax Property</h2>
  Maximum console window height
-
+```ViewHeightMax``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ViewHeightMax() As Integer
@@ -9,3 +9,4 @@ ViewHeightMax() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

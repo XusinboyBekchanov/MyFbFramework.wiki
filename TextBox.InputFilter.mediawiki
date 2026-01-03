@@ -1,10 +1,11 @@
 <h2>TextBox.InputFilter Method</h2>
-
+David Change
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```InputFilter``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Declare Sub InputFilter( ByRef Value As WString)
+Declare Sub InputFilter(ByRef Value As WString)
 ```
 
 <h2>Parameters</h2>
@@ -15,3 +16,4 @@ Declare Sub InputFilter( ByRef Value As WString)
 |}
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

@@ -1,7 +1,8 @@
 <h2>TextBox.OnCopy Event</h2>
-
+Raised after text is copied to clipboard.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnCopy``` is event of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnCopy As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
@@ -18,3 +19,4 @@ OnCopy As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TextBox)
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.md)

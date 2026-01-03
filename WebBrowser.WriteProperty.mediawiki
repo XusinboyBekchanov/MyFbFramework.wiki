@@ -1,7 +1,8 @@
 <h2>WebBrowser.WriteProperty Method</h2>
-
+Writes a property value to a stream
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```WriteProperty``` is method of the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteProperty(ByRef PropertyName As String, Value As Any Ptr) As Boolean

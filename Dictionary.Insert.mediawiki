@@ -1,5 +1,6 @@
 <h2>Dictionary.Insert Method</h2>
 
+```Insert``` is method of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Insert(Index As Integer, ByRef iKey As WString = "", ByRef wText As WString = "", iObject As Any Ptr = 0)

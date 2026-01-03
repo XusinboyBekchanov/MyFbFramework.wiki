@@ -1,7 +1,8 @@
 <h2>TreeListViewItem.Handle Property</h2>
-
+Native OS handle (WinAPI/GTK+)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Handle``` is property of the TreeListViewItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Handle As LPARAM
@@ -10,3 +11,4 @@ Handle As LPARAM
 [[LPARAM]]
 <h2>See also</h2>
 * [[TreeListViewItem]]
+`TreeListViewItem`[[TreeListViewItem.mediawiki]]

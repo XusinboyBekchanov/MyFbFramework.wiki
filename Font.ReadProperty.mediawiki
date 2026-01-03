@@ -1,7 +1,8 @@
 <h2>Font.ReadProperty Method</h2>
-
+Loads font settings from persistence stream
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```ReadProperty``` is method of the Font control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ReadProperty(PropertyName As String) As Any Ptr

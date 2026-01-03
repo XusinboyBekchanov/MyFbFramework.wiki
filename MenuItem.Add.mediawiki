@@ -1,7 +1,8 @@
 <h2>MenuItem.Add Method</h2>
-
+Appends new submenu item
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Add``` is method of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Add(ByRef sCaption As WString) As MenuItem Ptr

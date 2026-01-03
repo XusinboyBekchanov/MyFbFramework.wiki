@@ -1,5 +1,6 @@
 <h2>IniFile.SectionCount Property</h2>
 
+```SectionCount``` is property of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SectionCount As Integer
@@ -8,3 +9,4 @@ SectionCount As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[IniFile]]
+`IniFile`[[IniFile.mediawiki]]

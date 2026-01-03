@@ -1,7 +1,8 @@
 <h2>ListControl.UnSelectAll Method</h2>
-
+Clears all selections
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```UnSelectAll``` is method of the ListControl within the CheckedListBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub UnSelectAll
@@ -9,3 +10,4 @@ Declare Sub UnSelectAll
 
 <h2>See also</h2>
 * [[ListControl]]
+[`CheckedListBox`](CheckedListBox.mediawiki)

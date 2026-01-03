@@ -1,5 +1,6 @@
 <h2>Message.Event Property</h2>
 
+```Event``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Event As GdkEvent Ptr
@@ -8,3 +9,4 @@ Event As GdkEvent Ptr
 [[GdkEvent]]
 <h2>See also</h2>
 * [[Message]]
+`Message`[[Message.mediawiki]]

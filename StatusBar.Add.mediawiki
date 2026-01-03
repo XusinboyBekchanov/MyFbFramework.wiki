@@ -1,10 +1,11 @@
 <h2>StatusBar.Add Method</h2>
-
+Appends a new status panel to the bar
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Add``` is method of the StatusBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Declare Function Add(ByRef wText As WString) As StatusPanel Ptr
+Declare Function Add(ByRef wText As WString, ByVal iWidth As Integer = 50, ByVal iAlignment As Integer = 0) As StatusPanel Ptr
 ```
 
 <h2>Parameters</h2>
@@ -12,6 +13,10 @@ Declare Function Add(ByRef wText As WString) As StatusPanel Ptr
 |'''Part'''||'''Type'''||'''Description'''
 |-
 |<code>wText</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>iWidth</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>iAlignment</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |}
 
 <h2>Return Value</h2>

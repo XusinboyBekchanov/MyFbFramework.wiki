@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```Left``` is property of the MarginsType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Left As Integer
@@ -10,3 +11,4 @@ Left As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[MarginsType]]
+`MarginsType`[[MarginsType.mediawiki]]

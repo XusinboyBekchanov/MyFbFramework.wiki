@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My]]
+```ActiveMDIChild``` is property of the Application control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ActiveMDIChild As My.Sys.Forms.Form Ptr
@@ -10,3 +11,4 @@ ActiveMDIChild As My.Sys.Forms.Form Ptr
 [[Form]]
 <h2>See also</h2>
 * [[Application]]
+`Application`[[Application.mediawiki]]

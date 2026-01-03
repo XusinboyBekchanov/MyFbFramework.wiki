@@ -1,5 +1,6 @@
 <h2>Message.Result Property</h2>
 
+```Result``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Result As Boolean
@@ -8,3 +9,4 @@ Result As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Message]]
+`Message`[[Message.mediawiki]]

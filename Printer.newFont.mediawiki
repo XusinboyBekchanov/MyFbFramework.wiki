@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```NewFont``` is method of the Printer control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function NewFont(fName As String = "times new Roman", fSize As Long = 12, ibold As Long = False, iunderline As Long = False, iitalic As Long = False ) As HFONT

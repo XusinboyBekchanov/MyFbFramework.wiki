@@ -1,7 +1,8 @@
 <h2>VScrollBar.OnScroll Event</h2>
-
+Triggered when scroll position changes
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnScroll``` is event of the VScrollBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnScroll As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As VScrollBar, ByRef NewPos As UInteger)

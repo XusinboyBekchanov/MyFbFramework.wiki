@@ -1,8 +1,8 @@
 <h2>Form.OnDeActivateApp Event</h2>
 Occurs after a Application instance becomes deactive (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnDeActivateApp``` is event of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDeActivateApp As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Form)

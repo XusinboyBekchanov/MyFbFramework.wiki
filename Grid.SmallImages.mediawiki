@@ -1,7 +1,8 @@
 <h2>Grid.SmallImages Property</h2>
-
+Image list for small-sized icons.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SmallImages``` is property of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SmallImages As ImageList Ptr
@@ -10,3 +11,4 @@ SmallImages As ImageList Ptr
 [[ImageList]]
 <h2>See also</h2>
 * [[Grid]]
+`Grid`[[Grid.mediawiki]]

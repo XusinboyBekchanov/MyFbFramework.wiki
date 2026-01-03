@@ -1,5 +1,6 @@
 <h2>_DeleteSquareBrackets Macro</h2>
 
+`_DeleteSquareBrackets` Is a global macro within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

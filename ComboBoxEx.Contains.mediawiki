@@ -1,7 +1,8 @@
 <h2>ComboBoxEx.Contains Method</h2>
-
+Checks if text/image item exists.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Contains``` is method of the ComboBoxEx control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Contains(ByRef Item As WString) As Boolean

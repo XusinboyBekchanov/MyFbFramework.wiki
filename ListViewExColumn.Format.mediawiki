@@ -1,0 +1,14 @@
+<h2>ListViewExColumn.Format Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Format``` is property of the ListViewExColumn control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Format As ColumnFormat
+```
+<h2>Property Value</h2>
+[[ColumnFormat]]
+<h2>See also</h2>
+* [[ListViewExColumn]]
+`ListViewExColumn`[[ListViewExColumn.mediawiki]]

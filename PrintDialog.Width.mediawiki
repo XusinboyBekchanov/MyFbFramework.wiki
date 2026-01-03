@@ -1,5 +1,6 @@
 <h2>PrintDialog.Width Property</h2>
-
+Not used
+```Width``` is property of the PrintDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Width As Integer
@@ -8,3 +9,4 @@ Width As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[PrintDialog]]
+`PrintDialog`[[PrintDialog.mediawiki]]

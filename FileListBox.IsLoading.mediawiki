@@ -1,0 +1,12 @@
+<h2>FileListBox.IsLoading Property</h2>
+ Gets whether the list is currently loading
+```IsLoading``` is property of the FileListBox control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+IsLoading As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[FileListBox]]
+`FileListBox`[[FileListBox.mediawiki]]

@@ -1,5 +1,6 @@
 <h2>TInputBox.hWnd Property</h2>
 
+```hWnd``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 hWnd As HWND
@@ -8,3 +9,4 @@ hWnd As HWND
 [[HWND]]
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

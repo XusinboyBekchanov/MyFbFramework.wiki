@@ -1,7 +1,8 @@
 <h2>WebBrowser.Navigate Method</h2>
-
+Navigates to the specified URL
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Navigate``` is method of the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Navigate(ByVal URL As WString Ptr)

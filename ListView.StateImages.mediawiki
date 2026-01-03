@@ -1,7 +1,8 @@
 <h2>ListView.StateImages Property</h2>
-
+Image list for item state icons.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```StateImages``` is property of the ListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 StateImages As ImageList Ptr
@@ -10,3 +11,4 @@ StateImages As ImageList Ptr
 [[ImageList]]
 <h2>See also</h2>
 * [[ListView]]
+`ListView`[[ListView.mediawiki]]

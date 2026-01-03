@@ -1,8 +1,8 @@
 <h2>Control.SetFocus Method</h2>
 Moves the focus to the specified form or the specified control on the active form (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SetFocus``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetFocus
@@ -10,3 +10,4 @@ Declare Sub SetFocus
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

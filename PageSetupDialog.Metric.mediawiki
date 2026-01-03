@@ -1,5 +1,6 @@
 <h2>PageSetupDialog.Metric Property</h2>
-
+mm (True) or inches?
+```Metric``` is property of the PageSetupDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Metric As Integer
@@ -8,3 +9,4 @@ Metric As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[PageSetupDialog]]
+`PageSetupDialog`[[PageSetupDialog.mediawiki]]

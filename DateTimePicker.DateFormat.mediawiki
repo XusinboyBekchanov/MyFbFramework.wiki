@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```DateFormat``` is property of the DateTimePicker control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 DateFormat As DateTimePickerFormat
@@ -10,3 +11,4 @@ DateFormat As DateTimePickerFormat
 [[DateTimePickerFormat]]
 <h2>See also</h2>
 * [[DateTimePicker]]
+`DateTimePicker`[[DateTimePicker.mediawiki]]

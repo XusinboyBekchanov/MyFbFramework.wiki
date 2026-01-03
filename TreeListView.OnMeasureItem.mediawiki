@@ -1,7 +1,8 @@
 <h2>TreeListView.OnMeasureItem Event</h2>
-
+Custom node sizing event.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnMeasureItem``` is event of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnMeasureItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeListView, ByRef Item As TreeListViewItem Ptr, ByRef ItemWidth As ULong, ByRef ItemHeight As ULong)

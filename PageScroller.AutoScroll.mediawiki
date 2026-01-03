@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```AutoScroll``` is property of the PageScroller control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 AutoScroll As Boolean
@@ -10,3 +11,4 @@ AutoScroll As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[PageScroller]]
+`PageScroller`[[PageScroller.mediawiki]]

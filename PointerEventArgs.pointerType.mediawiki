@@ -1,0 +1,14 @@
+<h2>PointerEventArgs.pointerType Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```pointerType``` is property of the PointerEventArgs control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+pointerType As PointerType
+```
+<h2>Property Value</h2>
+[[PointerType]]
+<h2>See also</h2>
+* [[PointerEventArgs]]
+`PointerEventArgs`[[PointerEventArgs.mediawiki]]

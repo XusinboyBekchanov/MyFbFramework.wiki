@@ -1,6 +1,6 @@
 <h2>ConsoleType.Clear Method</h2>
  Clear screen (whether to restore attributes)
-
+```Clear``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Clear(ByVal pToDefault As Boolean = False)

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ImageType``` is property of the ImageList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ImageType As ImageTypes
@@ -10,3 +11,4 @@ ImageType As ImageTypes
 [[ImageTypes]]
 <h2>See also</h2>
 * [[ImageList]]
+`ImageList`[[ImageList.mediawiki]]

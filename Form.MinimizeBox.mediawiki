@@ -1,8 +1,8 @@
 <h2>Form.MinimizeBox Property</h2>
 Determines whether a form has a Minimize button (Windows only)
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```MinimizeBox``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 MinimizeBox As Boolean
@@ -11,3 +11,4 @@ MinimizeBox As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

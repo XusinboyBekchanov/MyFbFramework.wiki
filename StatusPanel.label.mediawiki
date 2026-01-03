@@ -1,7 +1,8 @@
 <h2>StatusPanel.label Property</h2>
-
+Internal identifier for localization support
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```label``` is property of the StatusPanel control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 label As GtkWidget Ptr
@@ -10,3 +11,4 @@ label As GtkWidget Ptr
 [[GtkWidget]]
 <h2>See also</h2>
 * [[StatusPanel]]
+`StatusPanel`[[StatusPanel.mediawiki]]

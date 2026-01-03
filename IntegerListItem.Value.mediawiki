@@ -1,5 +1,6 @@
 <h2>IntegerListItem.Value Property</h2>
 
+```Value``` is property of the IntegerListItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Value As Integer
@@ -8,3 +9,4 @@ Value As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[IntegerListItem]]
+`IntegerListItem`[[IntegerListItem.mediawiki]]

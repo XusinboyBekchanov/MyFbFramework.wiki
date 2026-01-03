@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Rate``` is property of the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Rate As Double
@@ -10,3 +11,4 @@ Rate As Double
 <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
 <h2>See also</h2>
 * [[Animate]]
+`Animate`[[Animate.mediawiki]]

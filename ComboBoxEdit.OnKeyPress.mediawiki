@@ -1,7 +1,8 @@
 <h2>ComboBoxEdit.OnKeyPress Event</h2>
-
+Triggered by character input.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnKeyPress``` is event of the ComboBoxEdit control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnKeyPress As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ComboBoxEdit, Key As Integer, Shift As Integer)

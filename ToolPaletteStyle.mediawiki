@@ -1,4 +1,5 @@
 <h2>ToolPaletteStyle Enum</h2>
+`ToolPaletteStyle` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

@@ -1,5 +1,6 @@
 <h2>fbmld_t.pt Property</h2>
 
+```pt``` is property of the fbmld_t control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 pt As Any Ptr
@@ -8,3 +9,4 @@ pt As Any Ptr
 <a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>
 <h2>See also</h2>
 * [[fbmld_t]]
+`fbmld_t`[[fbmld_t.mediawiki]]

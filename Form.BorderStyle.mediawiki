@@ -1,13 +1,14 @@
 <h2>Form.BorderStyle Property</h2>
 Returns/sets the border style of the form (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```BorderStyle``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-BorderStyle As Integer
+BorderStyle As FormBorderStyle
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[FormBorderStyle]]
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

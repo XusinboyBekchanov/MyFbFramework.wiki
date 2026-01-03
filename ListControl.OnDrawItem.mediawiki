@@ -1,7 +1,8 @@
 <h2>ListControl.OnDrawItem Event</h2>
-
+Custom item painting event
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnDrawItem``` is event of the ListControl within the CheckedListBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDrawItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ListControl, ItemIndex As Integer, State As Integer, ByRef R As My.Sys.Drawing.Rect, DC As HDC = 0)
@@ -26,3 +27,4 @@ OnDrawItem As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ListControl, 
 
 <h2>See also</h2>
 * [[ListControl]]
+[`CheckedListBox`](CheckedListBox.md)

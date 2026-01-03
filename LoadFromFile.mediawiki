@@ -1,9 +1,10 @@
 <h2>LoadFromFile Function</h2>
 
+`LoadFromFile` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
-Function LoadFromFile(ByRef FileName As WString, ByRef FileEncoding As FileEncodings = FileEncodings.Utf8BOM, ByRef NewLineType As NewLineTypes = NewLineTypes.WindowsCRLF) As WString Ptr
+Function LoadFromFile(ByRef FileName As WString, ByRef FileEncoding As FileEncodings = FileEncodings.Utf8BOM, ByRef NewLineType As NewLineTypes = NewLineTypes.WindowsCRLF, ByVal nCodePage As Integer = -1) As WString Ptr
 ```
 
 <h2>Parameters</h2>
@@ -15,6 +16,8 @@ Function LoadFromFile(ByRef FileName As WString, ByRef FileEncoding As FileEncod
 |<code>FileEncoding</code>||[[FileEncodings]]||Optional. 
 |-
 |<code>NewLineType</code>||[[NewLineTypes]]||Optional. 
+|-
+|<code>nCodePage</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
 <h2>Return Value</h2>

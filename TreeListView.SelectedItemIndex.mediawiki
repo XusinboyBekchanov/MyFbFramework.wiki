@@ -1,7 +1,8 @@
 <h2>TreeListView.SelectedItemIndex Property</h2>
-
+Index of selected node (-1 if none).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectedItemIndex``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelectedItemIndex As Integer
@@ -10,3 +11,4 @@ SelectedItemIndex As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

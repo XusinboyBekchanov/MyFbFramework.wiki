@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```FlatButtons``` is property of the TabControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 FlatButtons As Boolean
@@ -10,3 +11,4 @@ FlatButtons As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TabControl]]
+`TabControl`[[TabControl.mediawiki]]

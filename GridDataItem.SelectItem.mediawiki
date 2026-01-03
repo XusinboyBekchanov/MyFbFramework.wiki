@@ -1,7 +1,8 @@
 <h2>GridDataItem.SelectItem Method</h2>
-
+Highlights item as selected
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectItem``` is method of the GridDataItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SelectItem

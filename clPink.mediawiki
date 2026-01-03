@@ -1,5 +1,6 @@
 <h2>clPink Define</h2>
-
+&HCBC0FF   '   RGB(255, 192, 203)   '??
+`clPink` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

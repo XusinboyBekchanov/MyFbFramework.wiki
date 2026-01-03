@@ -1,8 +1,8 @@
 <h2>Control.HelpContext Property</h2>
 Specifies the default Help file context ID for an object (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```HelpContext``` is property of the Control within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 HelpContext As Integer
@@ -11,3 +11,5 @@ HelpContext As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Control]]
+`Control`[[Control.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

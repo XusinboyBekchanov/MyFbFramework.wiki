@@ -1,5 +1,6 @@
 <h2>ColorDialog.Center Property</h2>
 
+```Center``` is property of the ColorDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Center As Integer
@@ -8,3 +9,4 @@ Center As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ColorDialog]]
+`ColorDialog`[[ColorDialog.mediawiki]]

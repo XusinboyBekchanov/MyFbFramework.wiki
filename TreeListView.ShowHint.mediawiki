@@ -1,7 +1,8 @@
 <h2>TreeListView.ShowHint Property</h2>
-
+Controls tooltip visibility.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ShowHint``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ShowHint As Boolean
@@ -10,3 +11,4 @@ ShowHint As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

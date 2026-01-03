@@ -1,7 +1,8 @@
 <h2>TreeListView.SelectedItem Property</h2>
-
+Currently highlighted tree node.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectedItem``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelectedItem As TreeListViewItem Ptr
@@ -10,3 +11,4 @@ SelectedItem As TreeListViewItem Ptr
 [[TreeListViewItem]]
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

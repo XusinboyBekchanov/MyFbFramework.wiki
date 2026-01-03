@@ -1,5 +1,6 @@
 <h2>WStringList.CountOf Method</h2>
 
+```CountOf``` is method of the WStringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function CountOf(ByRef FItem As WString) As Integer

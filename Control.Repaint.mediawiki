@@ -1,8 +1,8 @@
 <h2>Control.Repaint Method</h2>
 Forces the control to invalidate its client area and immediately redraw itself and any child controls (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Repaint``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Repaint
@@ -10,3 +10,4 @@ Declare Sub Repaint
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

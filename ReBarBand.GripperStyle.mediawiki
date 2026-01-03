@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```GripperStyle``` is property of the ReBarBand control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 GripperStyle As GripperStyles
@@ -10,3 +11,4 @@ GripperStyle As GripperStyles
 [[GripperStyles]]
 <h2>See also</h2>
 * [[ReBarBand]]
+`ReBarBand`[[ReBarBand.mediawiki]]

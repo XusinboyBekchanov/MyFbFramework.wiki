@@ -1,0 +1,14 @@
+<h2>NOTIFYICONDATANEW.hWnd Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```hWnd``` is property of the NOTIFYICONDATANEW control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+hWnd As HWND
+```
+<h2>Property Value</h2>
+[[HWND]]
+<h2>See also</h2>
+* [[NOTIFYICONDATANEW]]
+`NOTIFYICONDATANEW`[[NOTIFYICONDATANEW.mediawiki]]

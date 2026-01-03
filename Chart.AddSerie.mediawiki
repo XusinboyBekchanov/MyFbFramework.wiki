@@ -1,7 +1,8 @@
 <h2>Chart.AddSerie Method</h2>
-
+Adds a new data series to chart.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```AddSerie``` is method of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub AddSerie(ByVal SerieName As String, ByVal SerieColor As Long, Values As DoubleList Ptr, cCustomColors As IntegerList Ptr = 0)

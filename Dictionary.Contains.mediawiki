@@ -1,5 +1,6 @@
 <h2>Dictionary.Contains Method</h2>
 
+```Contains``` is method of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Contains(ByRef wText As WString, ByVal MatchCase As Boolean = False) As Boolean

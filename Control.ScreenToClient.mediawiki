@@ -1,8 +1,8 @@
 <h2>Control.ScreenToClient Method</h2>
 Converts the screen coordinates of a specified point on the screen to client coordinates (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ScreenToClient``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ScreenToClient(ByRef P As My.Sys.Drawing.Point)
@@ -16,3 +16,4 @@ Declare Sub ScreenToClient(ByRef P As My.Sys.Drawing.Point)
 |}
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

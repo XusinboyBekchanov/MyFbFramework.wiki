@@ -1,0 +1,12 @@
+<h2>field = 1.uTimeout Property</h2>
+Balloon timeout in milliseconds
+```uTimeout``` is property of the field = 1 control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+uTimeout As UINT
+```
+<h2>Property Value</h2>
+[[UINT]]
+<h2>See also</h2>
+* [[field = 1]]
+`field = 1`[[field = 1.mediawiki]]

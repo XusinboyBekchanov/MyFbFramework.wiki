@@ -1,8 +1,8 @@
 <h2>Component.GetBounds Method</h2>
 Gets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```GetBounds``` is method of the Component within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub GetBounds(ByRef ALeft As Integer, ByRef ATop As Integer, ByRef AWidth As Integer, ByRef AHeight As Integer)
@@ -22,3 +22,4 @@ Declare Sub GetBounds(ByRef ALeft As Integer, ByRef ATop As Integer, ByRef AWidt
 |}
 <h2>See also</h2>
 * [[Component]]
+[`Animate`](Animate.mediawiki)

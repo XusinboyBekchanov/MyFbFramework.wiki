@@ -1,5 +1,6 @@
 <h2>StringList.IndexOf Method</h2>
 
+```IndexOf``` is method of the StringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IndexOf(FItem As String, ByVal MatchCase As Boolean = False, ByVal MatchFullWords As Boolean = True, ByVal iStart As Integer = 0, ByRef ListItem As StringListItem Ptr = 0) As Integer

@@ -1,5 +1,6 @@
 <h2>IniFile.KeyRemove Method</h2>
 
+```KeyRemove``` is method of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function KeyRemove(ByRef Section As WString, ByRef Key As WString) As Boolean

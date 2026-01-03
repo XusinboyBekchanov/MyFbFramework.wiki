@@ -1,5 +1,6 @@
 <h2>IntegerList.Set Method</h2>
 
+```Set``` is method of the IntegerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Set(iItem As Integer, Obj As Any Ptr)

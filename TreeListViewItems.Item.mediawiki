@@ -1,7 +1,8 @@
 <h2>TreeListViewItems.Item Property</h2>
-
+Indexer accessing items by position/key
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Item``` is property of the TreeListViewItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Item(Index As Integer) As PTreeListViewItem
@@ -10,3 +11,4 @@ Item(Index As Integer) As PTreeListViewItem
 [[PTreeListViewItem]]
 <h2>See also</h2>
 * [[TreeListViewItems]]
+`TreeListViewItems`[[TreeListViewItems.mediawiki]]

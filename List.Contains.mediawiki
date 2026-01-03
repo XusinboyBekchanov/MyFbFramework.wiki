@@ -1,5 +1,6 @@
 <h2>List.Contains Method</h2>
 
+```Contains``` is method of the List control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Contains(FItem As Any Ptr, ByRef Idx As Integer = -1) As Boolean

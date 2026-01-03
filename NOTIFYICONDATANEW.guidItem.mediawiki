@@ -1,0 +1,14 @@
+<h2>NOTIFYICONDATANEW.guidItem Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```guidItem``` is property of the NOTIFYICONDATANEW control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+guidItem As GUID
+```
+<h2>Property Value</h2>
+[[GUID]]
+<h2>See also</h2>
+* [[NOTIFYICONDATANEW]]
+`NOTIFYICONDATANEW`[[NOTIFYICONDATANEW.mediawiki]]

@@ -1,0 +1,24 @@
+<h2>Control.OnGesture Event</h2>
+Occurs when a gesture is detected on the control (e.g., pan, zoom, rotate, two-finger tap).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+``OnGesture``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnGesture As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef e As GestureEventArgs)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[Control]]||The object which received the signal
+|-
+|<code>e</code>||[[GestureEventArgs]]||
+|}
+
+<h2>See also</h2>
+* [[Control]]
+[`Animate`](Animate.md)

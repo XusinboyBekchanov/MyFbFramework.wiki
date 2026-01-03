@@ -1,7 +1,8 @@
 <h2>TextBox.GetTextLength Method</h2>
-
+Returns total character count.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```GetTextLength``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function GetTextLength() As Integer
@@ -16,3 +17,4 @@ Declare Function GetTextLength() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

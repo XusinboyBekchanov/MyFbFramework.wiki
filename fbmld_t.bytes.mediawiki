@@ -1,5 +1,6 @@
 <h2>fbmld_t.bytes Property</h2>
 
+```bytes``` is property of the fbmld_t control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 bytes As UInteger
@@ -8,3 +9,4 @@ bytes As UInteger
 <a href="https://www.freebasic.net/wiki/KeyPgUInteger">UInteger</a>
 <h2>See also</h2>
 * [[fbmld_t]]
+`fbmld_t`[[fbmld_t.mediawiki]]

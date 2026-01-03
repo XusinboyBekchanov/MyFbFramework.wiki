@@ -1,7 +1,8 @@
 <h2>TreeView.OnNodeCollapsed Event</h2>
-
+After node collapse completes
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnNodeCollapsed``` is event of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnNodeCollapsed As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeView, ByRef Item As TreeNode)

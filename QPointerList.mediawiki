@@ -1,5 +1,6 @@
 <h2>QPointerList Define</h2>
 
+`QPointerList` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

@@ -1,5 +1,6 @@
 <h2>Dictionary.GetObject Method</h2>
 
+```GetObject``` is method of the Dictionary control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function GetObject(ByRef iKey As WString, ByVal MatchCase As Boolean = False) As Any Ptr

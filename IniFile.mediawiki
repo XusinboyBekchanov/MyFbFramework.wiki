@@ -1,7 +1,6 @@
 == Definition ==
-Namespace: [[]]
 
-'''IniFile''' - 
+'''IniFile''' - Class for working with ini files (Windows, Linux).
 
 == Properties ==
 <table>

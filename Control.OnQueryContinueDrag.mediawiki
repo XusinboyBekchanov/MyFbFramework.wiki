@@ -1,0 +1,28 @@
+<h2>Control.OnQueryContinueDrag Event</h2>
+Occurs during a drag-and-drop operation and enables the drag source to determine whether the drag-and-drop operation should be canceled (Windows only).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+``OnQueryContinueDrag``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnQueryContinueDrag As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, Action As DragAction, EscapePressed As Boolean, KeyState As ULong)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[Control]]||The object which received the signal
+|-
+|<code>Action</code>||[[DragAction]]||
+|-
+|<code>EscapePressed</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|-
+|<code>KeyState</code>||<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>||
+|}
+
+<h2>See also</h2>
+* [[Control]]
+[`Animate`](Animate.md)

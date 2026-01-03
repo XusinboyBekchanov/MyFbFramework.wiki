@@ -1,7 +1,8 @@
 <h2>ProgressBar.StopMarquee Method</h2>
-
+Terminates marquee animation
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```StopMarquee``` is method of the ProgressBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub StopMarquee

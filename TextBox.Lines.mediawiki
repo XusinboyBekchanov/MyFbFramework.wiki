@@ -1,7 +1,8 @@
 <h2>TextBox.Lines Property</h2>
-
+Gets or sets the text content as an array of strings.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Lines``` is property of the TextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Lines(Index As Integer) ByRef As WString
@@ -10,3 +11,4 @@ Lines(Index As Integer) ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[TextBox]]
+`TextBox`[[TextBox.mediawiki]]

@@ -1,0 +1,21 @@
+<h2>DataObject.GetDataPresent Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```GetDataPresent``` is method of the DataObject control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function GetDataPresent(DataType As DataFormats) As Boolean
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>DataType</code>||[[DataFormats]]||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[DataObject]]

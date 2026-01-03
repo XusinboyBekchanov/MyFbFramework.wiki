@@ -1,8 +1,8 @@
 <h2>Control.ID Property</h2>
 Gets or sets the programmatic identifier assigned to the control (Windows, Android).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ID``` is property of the Control within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ID As Integer
@@ -11,3 +11,5 @@ ID As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Control]]
+`Control`[[Control.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

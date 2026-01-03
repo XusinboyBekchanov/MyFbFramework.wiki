@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectedTab``` is property of the TabControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelectedTab As TabPage Ptr
@@ -10,3 +11,4 @@ SelectedTab As TabPage Ptr
 [[TabPage]]
 <h2>See also</h2>
 * [[TabControl]]
+`TabControl`[[TabControl.mediawiki]]

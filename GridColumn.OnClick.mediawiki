@@ -1,7 +1,8 @@
 <h2>GridColumn.OnClick Event</h2>
-
+Triggered when column header is clicked
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnClick``` is event of the GridColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnClick As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As My.Sys.Object)

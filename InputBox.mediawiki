@@ -1,5 +1,6 @@
 <h2>InputBox Function</h2>
 
+`InputBox` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

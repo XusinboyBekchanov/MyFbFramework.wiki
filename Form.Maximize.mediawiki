@@ -1,8 +1,8 @@
 <h2>Form.Maximize Method</h2>
 Maximizes the window (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Maximize``` is method of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Maximize

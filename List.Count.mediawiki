@@ -1,10 +1,12 @@
 <h2>List.Count Property</h2>
 
+```Count``` is property of the List control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Count As Integer
+Count() As Integer
 ```
 <h2>Property Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[List]]
+`List`[[List.mediawiki]]

@@ -1,7 +1,8 @@
 <h2>ListViewColumn.SelectItem Method</h2>
-
+Highlights entire column cells
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectItem``` is method of the ListViewColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SelectItem

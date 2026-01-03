@@ -1,7 +1,8 @@
 <h2>MenuItem.Find Method</h2>
-
+Searches items by name/command
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Find``` is method of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Find(value As Integer) As PMenuItem

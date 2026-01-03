@@ -1,5 +1,6 @@
 <h2>StringList.OnRemove Event</h2>
 
+```OnRemove``` is event of the StringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnRemove As Sub(ByRef Sender As StringList, FIndex As Integer)

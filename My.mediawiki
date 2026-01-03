@@ -1,3 +1,4 @@
+`My` is a global namespaces within the MyFbFramework.
 
 
 == Namespaces ==
@@ -15,7 +16,7 @@
 <tbody>
 <tr class="type">
 <td><a href="Application">Application</a></td>
-<td></td>
+<td>Provides methods and properties to manage an application, such as methods to start and stop an application, and properties to get information about an application. (Windows, Linux, Web, Android)</td>
 </tr>
 </tbody>
 </table>

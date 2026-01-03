@@ -1,18 +1,19 @@
 <h2>Match Function</h2>
 
+`Match` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
-Function Match(ByRef subject As WString Ptr, ByRef pattern As WString Ptr) As Boolean
+Function Match(ByRef Subject As WString Ptr, ByRef Pattern As WString Ptr) As Boolean
 ```
 
 <h2>Parameters</h2>
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
+|<code>Subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |-
-|<code>pattern</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
+|<code>Pattern</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}
 
 <h2>Return Value</h2>

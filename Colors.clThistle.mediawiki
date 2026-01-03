@@ -1,7 +1,8 @@
 <h2>Colors.clThistle Define</h2>
-
+RGB(216, 191, 216)   '??
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clThistle` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

@@ -1,7 +1,8 @@
 <h2>TreeView.OnNodeActivate Event</h2>
-
+Raised when node is activated via keyboard
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnNodeActivate``` is event of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnNodeActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeView, ByRef Item As TreeNode)

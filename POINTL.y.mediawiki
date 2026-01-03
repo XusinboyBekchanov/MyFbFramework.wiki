@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```y``` is property of the POINTL control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 y As Long
@@ -10,3 +11,4 @@ y As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[POINTL]]
+`POINTL`[[POINTL.mediawiki]]

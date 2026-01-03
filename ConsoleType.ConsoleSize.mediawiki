@@ -1,6 +1,6 @@
 <h2>ConsoleType.ConsoleSize Method</h2>
  Set console size (total number of columns, total number of rows)
-
+```ConsoleSize``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ConsoleSize(cols As Long, lines As Long)

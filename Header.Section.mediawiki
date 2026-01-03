@@ -1,7 +1,8 @@
 <h2>Header.Section Property</h2>
-
+Access individual section properties by index
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Section``` is property of the Header control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Section(Index As Integer) As HeaderSection Ptr
@@ -10,3 +11,4 @@ Section(Index As Integer) As HeaderSection Ptr
 [[HeaderSection]]
 <h2>See also</h2>
 * [[Header]]
+`Header`[[Header.mediawiki]]

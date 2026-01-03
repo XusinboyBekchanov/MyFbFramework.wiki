@@ -1,0 +1,14 @@
+<h2>NotifyIcon.Icon Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Icon``` is property of the NotifyIcon control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Icon As Icon
+```
+<h2>Property Value</h2>
+[[Icon]]
+<h2>See also</h2>
+* [[NotifyIcon]]
+`NotifyIcon`[[NotifyIcon.mediawiki]]

@@ -1,6 +1,6 @@
 <h2>ConsoleType.WriteTextEx Method</h2>
 Write text extension function, returns the actual number of characters written
-
+```WriteTextEx``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteTextEx(ByRef pBuf As WString, ByVal pForeColor As Integer = -1, ByVal pBackColor As Integer = -1) As Long

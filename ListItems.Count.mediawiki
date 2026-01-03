@@ -1,6 +1,6 @@
 <h2>ListItems.Count Property</h2>
 Parent   As My.Sys.Forms.Control Ptr
-
+```Count``` is property of the ListItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Count As Integer
@@ -9,3 +9,4 @@ Count As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ListItems]]
+`ListItems`[[ListItems.mediawiki]]

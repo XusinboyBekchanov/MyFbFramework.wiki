@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```FillStyles``` is property of the Canvas control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 FillStyles As BrushStyles
@@ -10,3 +11,4 @@ FillStyles As BrushStyles
 [[BrushStyles]]
 <h2>See also</h2>
 * [[Canvas]]
+`Canvas`[[Canvas.mediawiki]]

@@ -1,8 +1,8 @@
 <h2>Control.Cursor Property</h2>
 Returns/sets the type of mouse pointer displayed when over part of an object (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Cursor``` is property of the Control within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Cursor As Cursor
@@ -11,3 +11,5 @@ Cursor As Cursor
 [[Cursor]]
 <h2>See also</h2>
 * [[Control]]
+`Control`[[Control.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

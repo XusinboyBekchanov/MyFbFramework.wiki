@@ -1,5 +1,6 @@
 <h2>FontDialog.Font Property</h2>
 
+```Font``` is property of the FontDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Font As Font
@@ -8,3 +9,4 @@ Font As Font
 [[Font]]
 <h2>See also</h2>
 * [[FontDialog]]
+`FontDialog`[[FontDialog.mediawiki]]

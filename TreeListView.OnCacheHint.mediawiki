@@ -1,0 +1,25 @@
+<h2>TreeListView.OnCacheHint Event</h2>
+Virtual mode data prefetch notification.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```OnCacheHint``` is event of the TreeListView control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnCacheHint As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeListView, ByVal iFrom As Integer, ByVal iTo As Integer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[TreeListView]]||The object which received the signal
+|-
+|<code>iFrom</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>iTo</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>See also</h2>
+* [[TreeListView]]

@@ -1,7 +1,8 @@
 <h2>Grid.OnRowActivate Event</h2>
-
+Triggered on row activation.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnRowActivate``` is event of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnRowActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Grid, ByVal RowIndex As Integer)

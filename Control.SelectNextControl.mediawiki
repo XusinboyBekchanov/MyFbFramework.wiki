@@ -1,8 +1,8 @@
 <h2>Control.SelectNextControl Method</h2>
 Activates the next control (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectNextControl``` is method of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function SelectNextControl(Prev As Boolean = False) As Control Ptr
@@ -19,3 +19,4 @@ Declare Function SelectNextControl(Prev As Boolean = False) As Control Ptr
 [[Control]]
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.mediawiki)

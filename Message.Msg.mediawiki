@@ -1,5 +1,6 @@
 <h2>Message.Msg Property</h2>
 
+```Msg``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Msg As UINT
@@ -8,3 +9,4 @@ Msg As UINT
 [[UINT]]
 <h2>See also</h2>
 * [[Message]]
+`Message`[[Message.mediawiki]]

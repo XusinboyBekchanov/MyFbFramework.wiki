@@ -1,5 +1,6 @@
 <h2>TInputBox.mess Property</h2>
 
+```mess``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 mess As WString * 1024
@@ -8,3 +9,4 @@ mess As WString * 1024
 [[WString * 1024]]
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

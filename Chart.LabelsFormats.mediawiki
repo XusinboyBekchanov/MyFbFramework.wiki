@@ -1,7 +1,8 @@
 <h2>Chart.LabelsFormats Property</h2>
-
+Collection of custom label formats.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LabelsFormats``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 LabelsFormats() ByRef As WString
@@ -10,3 +11,4 @@ LabelsFormats() ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

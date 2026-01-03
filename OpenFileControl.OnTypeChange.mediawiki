@@ -1,7 +1,8 @@
 <h2>OpenFileControl.OnTypeChange Event</h2>
-
+Triggered by filter type modification
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnTypeChange``` is event of the OpenFileControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnTypeChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As OpenFileControl, Index As Integer)

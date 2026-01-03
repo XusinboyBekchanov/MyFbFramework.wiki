@@ -1,0 +1,14 @@
+<h2>GestureEventArgs.orientation Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```orientation``` is property of the GestureEventArgs control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+orientation As Orientation
+```
+<h2>Property Value</h2>
+[[Orientation]]
+<h2>See also</h2>
+* [[GestureEventArgs]]
+`GestureEventArgs`[[GestureEventArgs.mediawiki]]

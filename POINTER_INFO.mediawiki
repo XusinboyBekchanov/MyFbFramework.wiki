@@ -1,0 +1,101 @@
+== Definition ==
+
+'''POINTER_INFO''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="POINTER_INFO.ButtonChangeType">ButtonChangeType</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.dwKeyStates">dwKeyStates</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.dwTime">dwTime</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.frameId">frameId</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.historyCount">historyCount</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.hwndTarget">hwndTarget</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.InputData">InputData</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.PerformanceCount">PerformanceCount</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.pointerFlags">pointerFlags</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.pointerId">pointerId</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.pointerType">pointerType</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.ptHimetricLocation">ptHimetricLocation</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.ptHimetricLocationRaw">ptHimetricLocationRaw</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.ptPixelLocation">ptPixelLocation</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.ptPixelLocationRaw">ptPixelLocationRaw</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="POINTER_INFO.sourceDevice">sourceDevice</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>

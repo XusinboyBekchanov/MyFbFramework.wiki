@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```WrapModes``` is property of the GpLineGradientParameter control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 WrapModes As WrapMode
@@ -10,3 +11,4 @@ WrapModes As WrapMode
 [[WrapMode]]
 <h2>See also</h2>
 * [[GpLineGradientParameter]]
+`GpLineGradientParameter`[[GpLineGradientParameter.mediawiki]]

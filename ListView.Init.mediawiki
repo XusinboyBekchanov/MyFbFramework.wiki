@@ -1,7 +1,8 @@
 <h2>ListView.Init Method</h2>
-
+Initializes control components.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Init``` is method of the ListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Init()

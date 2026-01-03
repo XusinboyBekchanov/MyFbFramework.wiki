@@ -1,7 +1,8 @@
 <h2>CheckBox.WriteProperty Method</h2>
-
+Saves checkbox state to persistence stream
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```WriteProperty``` is method of the CheckBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function WriteProperty(PropertyName As String, Value As Any Ptr) As Boolean

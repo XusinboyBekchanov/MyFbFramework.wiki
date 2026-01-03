@@ -1,4 +1,5 @@
 <h2>GridDataTypeEnum Enum</h2>
+`GridDataTypeEnum` is a global enum within the MyFbFramework.
 
 <h2>Fields</h2>
 <table>

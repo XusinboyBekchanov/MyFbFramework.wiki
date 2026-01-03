@@ -1,0 +1,12 @@
+<h2>tagGESTUREINFO.cbSize Property</h2>
+
+```cbSize``` is property of the tagGESTUREINFO control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+cbSize As UINT
+```
+<h2>Property Value</h2>
+[[UINT]]
+<h2>See also</h2>
+* [[tagGESTUREINFO]]
+`tagGESTUREINFO`[[tagGESTUREINFO.mediawiki]]

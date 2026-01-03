@@ -1,5 +1,6 @@
 <h2>clRed Define</h2>
-
+&H0000FF   '   RGB(255, 0, 0)   '??
+`clRed` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

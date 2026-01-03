@@ -1,6 +1,6 @@
 <h2>WGet Function</h2>
-Dereferences a WString pointer to <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>.
-
+Dereferences a WString pointer to <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>. <br>  <br> Parameters <br>    subject <br>        WString Pointer to dereference. If the value is NULL, zero-length string ("") is returned. <br>  <br> Example <br> #include "mff/UString.bi" <br>  <br> Dim p As WString Ptr <br>  <br> Print WGet(p) <br>  <br> p = Allocate(SizeOf(WString) * 5) <br>  <br> *p = "Good" <br>  <br> Print WGet(p) <br>  <br> Delete p <br>  <br> Sleep <br>  <br> See also <br>    iGet <br>    ZGet
+`WGet` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
@@ -11,31 +11,9 @@ Function WGet(ByRef subject As WString Ptr) ByRef As WString
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. WString Pointer to dereference. If the value is NULL, zero-length string ("") is returned.
+|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. 
 |}
 
 <h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 
-<h2>Example</h2>
-```fb
-#include "mff/UString.bi"
-
-Dim p As WString Ptr
-
-Print WGet(p)
-
-p = Allocate(SizeOf(WString) * 5)
-
-*p = "Good"
-
-Print WGet(p)
-
-Delete p
-
-Sleep
-
-```
-<h2>See also</h2>
-* [[iGet]]
-* [[ZGet]]

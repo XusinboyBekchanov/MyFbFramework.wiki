@@ -1,7 +1,8 @@
 <h2>Chart.FillOpacity Property</h2>
-
+Transparency level (0-255) for chart fills.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```FillOpacity``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 FillOpacity() As Long
@@ -10,3 +11,4 @@ FillOpacity() As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

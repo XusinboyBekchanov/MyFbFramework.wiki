@@ -1,5 +1,6 @@
 <h2>OnKeyPress Method</h2>
 
+`OnKeyPress` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

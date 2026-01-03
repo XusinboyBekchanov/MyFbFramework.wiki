@@ -1,8 +1,8 @@
 <h2>ListView.HoverSelection Property</h2>
 Gets or sets a value indicating whether an item is automatically selected when the mouse pointer remains over the item for a few seconds.
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```HoverSelection``` is property of the ListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 HoverSelection As Boolean
@@ -11,3 +11,4 @@ HoverSelection As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[ListView]]
+`ListView`[[ListView.mediawiki]]

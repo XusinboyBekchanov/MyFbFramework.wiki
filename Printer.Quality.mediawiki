@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```Quality``` is property of the Printer control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Quality(vData As PrinterQuality)
@@ -10,3 +11,4 @@ Quality(vData As PrinterQuality)
 [[]]
 <h2>See also</h2>
 * [[Printer]]
+`Printer`[[Printer.mediawiki]]

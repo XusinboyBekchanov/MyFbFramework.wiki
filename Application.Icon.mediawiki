@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My]]
+```Icon``` is property of the Application control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Icon As My.Sys.Drawing.Icon
@@ -10,3 +11,4 @@ Icon As My.Sys.Drawing.Icon
 [[Icon]]
 <h2>See also</h2>
 * [[Application]]
+`Application`[[Application.mediawiki]]

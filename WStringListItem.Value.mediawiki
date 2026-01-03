@@ -1,5 +1,6 @@
 <h2>WStringListItem.Value Property</h2>
 
+```Value``` is property of the WStringListItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Value ByRef As WString
@@ -8,3 +9,4 @@ Value ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[WStringListItem]]
+`WStringListItem`[[WStringListItem.mediawiki]]

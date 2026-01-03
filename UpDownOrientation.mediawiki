@@ -1,4 +1,5 @@
 <h2>UpDownOrientation Enum</h2>
+`UpDownOrientation` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

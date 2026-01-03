@@ -1,4 +1,5 @@
 <h2>TextAlignmentH Enum</h2>
+`TextAlignmentH` is a global enum within the MyFbFramework.
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]

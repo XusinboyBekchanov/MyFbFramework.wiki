@@ -1,0 +1,15 @@
+<h2>SystemInformation.ScreenHeight Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```ScreenHeight``` is method of the SystemInformation control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function ScreenHeight As Integer
+```
+
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[SystemInformation]]

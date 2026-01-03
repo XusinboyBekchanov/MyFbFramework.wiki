@@ -1,0 +1,47 @@
+<h2>PointerPhase Enum</h2>
+`PointerPhase` is a global enum within the MyFbFramework.
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+<h2>Fields</h2>
+<table>
+<tbody>
+<tr class="property">
+<td>ppBegin</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppMove</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppHover</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="property">
+<td>ppEnd</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

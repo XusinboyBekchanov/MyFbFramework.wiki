@@ -1,3 +1,4 @@
+`My.Sys` is a global namespaces within the MyFbFramework.
 
 
 == Namespaces ==
@@ -27,11 +28,11 @@
 <tbody>
 <tr class="type">
 <td><a href="ClipboardType">ClipboardType</a></td>
-<td></td>
+<td>Provides static methods that facilitate transferring data to and from the system Clipboard (Windows, Linux).</td>
 </tr>
 <tr class="type">
 <td><a href="My.Sys.Object">My.Sys.Object</a></td>
-<td></td>
+<td>Supports all classes in the MyFbFramework class hierarchy and provides low-level services to derived classes (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="NotifyEvent">NotifyEvent</a></td>

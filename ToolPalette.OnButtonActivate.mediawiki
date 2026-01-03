@@ -1,7 +1,8 @@
 <h2>ToolPalette.OnButtonActivate Event</h2>
-
+Triggered when tool becomes active (selected)
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnButtonActivate``` is event of the ToolPalette control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnButtonActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ToolPalette, ByRef Button As ToolButton)

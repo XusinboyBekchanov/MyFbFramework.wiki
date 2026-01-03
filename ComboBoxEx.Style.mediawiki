@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Style``` is property of the ComboBoxEx control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Style As ComboBoxEditStyle
@@ -10,3 +11,4 @@ Style As ComboBoxEditStyle
 [[ComboBoxEditStyle]]
 <h2>See also</h2>
 * [[ComboBoxEx]]
+`ComboBoxEx`[[ComboBoxEx.mediawiki]]

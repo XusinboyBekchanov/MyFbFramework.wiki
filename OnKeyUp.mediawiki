@@ -1,5 +1,6 @@
 <h2>OnKeyUp Method</h2>
 
+`OnKeyUp` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

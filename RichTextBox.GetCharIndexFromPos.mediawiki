@@ -1,7 +1,8 @@
 <h2>RichTextBox.GetCharIndexFromPos Method</h2>
-
+Converts coordinates to char index.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```GetCharIndexFromPos``` is method of the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function GetCharIndexFromPos(p As My.Sys.Drawing.Point) As Integer

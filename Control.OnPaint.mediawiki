@@ -1,8 +1,8 @@
 <h2>Control.OnPaint Event</h2>
 Occurs when the control is redrawn (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnPaint``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnPaint As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef Canvas As My.Sys.Drawing.Canvas)
@@ -21,3 +21,4 @@ OnPaint As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef C
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.md)

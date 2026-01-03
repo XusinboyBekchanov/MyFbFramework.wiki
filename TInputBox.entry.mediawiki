@@ -1,5 +1,6 @@
 <h2>TInputBox.entry Property</h2>
 
+```entry``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 entry As GtkWidget Ptr
@@ -8,3 +9,4 @@ entry As GtkWidget Ptr
 [[GtkWidget]]
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

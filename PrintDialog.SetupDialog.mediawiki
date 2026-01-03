@@ -1,9 +1,6 @@
 <h2>PrintDialog.SetupDialog Property</h2>
-Declare Property Left() As Integer
-Declare Property Left(value As Integer)
-Declare Property Top() As Integer
-Declare Property Top(value As Integer)
-
+Declare Property Left() As Integer <br> Declare Property Left(value As Integer) <br> Declare Property Top() As Integer <br> Declare Property Top(value As Integer)
+```SetupDialog``` is property of the PrintDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SetupDialog() As Integer
@@ -12,3 +9,4 @@ SetupDialog() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[PrintDialog]]
+`PrintDialog`[[PrintDialog.mediawiki]]

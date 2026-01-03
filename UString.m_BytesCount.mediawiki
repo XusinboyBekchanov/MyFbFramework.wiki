@@ -1,5 +1,6 @@
 <h2>UString.m_BytesCount Property</h2>
 
+```m_BytesCount``` is property of the UString control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 m_BytesCount As Integer
@@ -8,3 +9,4 @@ m_BytesCount As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[UString]]
+`UString`[[UString.mediawiki]]

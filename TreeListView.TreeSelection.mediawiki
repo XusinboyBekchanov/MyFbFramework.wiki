@@ -1,7 +1,8 @@
 <h2>TreeListView.TreeSelection Property</h2>
-
+Selection mode (Single/Multiple).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```TreeSelection``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 TreeSelection As GtkTreeSelection Ptr
@@ -10,3 +11,4 @@ TreeSelection As GtkTreeSelection Ptr
 [[GtkTreeSelection]]
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

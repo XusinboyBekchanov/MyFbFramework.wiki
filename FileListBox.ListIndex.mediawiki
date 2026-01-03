@@ -1,0 +1,12 @@
+<h2>FileListBox.ListIndex Property</h2>
+ Gets/sets the index of the currently selected file.
+```ListIndex``` is property of the FileListBox control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+ListIndex(ByVal Value As Integer)
+```
+<h2>Property Value</h2>
+[[]]
+<h2>See also</h2>
+* [[FileListBox]]
+`FileListBox`[[FileListBox.mediawiki]]

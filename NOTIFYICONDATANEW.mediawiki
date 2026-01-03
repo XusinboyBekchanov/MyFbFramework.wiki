@@ -1,0 +1,104 @@
+== Definition ==
+Namespace: [[My.Sys.Forms]]
+
+'''NOTIFYICONDATANEW''' - `NOTIFYICONDATANEW` - Encapsulates extended system tray icon configuration and notification data for Windows Shell integration.
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.cbSize">cbSize</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.dwInfoFlags">dwInfoFlags</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.dwState">dwState</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.dwStateMask">dwStateMask</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.guidItem">guidItem</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.hBalloonIcon">hBalloonIcon</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.hIcon">hIcon</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.hWnd">hWnd</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.szInfo">szInfo</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.szInfoTitle">szInfoTitle</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.szTip">szTip</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.uCallbackMessage">uCallbackMessage</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.uFlags">uFlags</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.uID">uID</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.uTimeout">uTimeout</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="NOTIFYICONDATANEW.uVersion">uVersion</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h2>See also</h2>
+* [[My.Sys.Forms]]

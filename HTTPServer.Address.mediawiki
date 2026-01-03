@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Address``` is property of the HTTPServer control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Address As String
@@ -10,3 +11,4 @@ Address As String
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
 <h2>See also</h2>
 * [[HTTPServer]]
+`HTTPServer`[[HTTPServer.mediawiki]]

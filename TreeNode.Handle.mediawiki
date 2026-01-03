@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Handle``` is property of the TreeNode control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Handle As HTREEITEM
@@ -10,3 +11,4 @@ Handle As HTREEITEM
 [[HTREEITEM]]
 <h2>See also</h2>
 * [[TreeNode]]
+`TreeNode`[[TreeNode.mediawiki]]

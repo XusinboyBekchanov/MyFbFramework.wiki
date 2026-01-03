@@ -1,7 +1,8 @@
 <h2>MenuItem.SubMenu Property</h2>
-
+Reference to nested menu structure
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SubMenu``` is property of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SubMenu As PPopupMenu
@@ -10,3 +11,4 @@ SubMenu As PPopupMenu
 [[PPopupMenu]]
 <h2>See also</h2>
 * [[MenuItem]]
+`MenuItem`[[MenuItem.mediawiki]]

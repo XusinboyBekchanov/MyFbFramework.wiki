@@ -1,7 +1,8 @@
 <h2>MenuItem.MenuItemActivate Method</h2>
-
+GTK+ activate signal handler
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```MenuItemActivate``` is method of the MenuItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub MenuItemActivate(MenuItem As GtkMenuItem Ptr, user_data As Any Ptr)

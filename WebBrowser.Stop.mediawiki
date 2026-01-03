@@ -1,7 +1,8 @@
 <h2>WebBrowser.Stop Method</h2>
-
+Stops loading the current page
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Stop``` is method of the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Stop()

@@ -1,5 +1,6 @@
 <h2>FolderBrowserDialog.Directory Property</h2>
 
+```Directory``` is property of the FolderBrowserDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Directory ByRef As WString
@@ -8,3 +9,4 @@ Directory ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[FolderBrowserDialog]]
+`FolderBrowserDialog`[[FolderBrowserDialog.mediawiki]]

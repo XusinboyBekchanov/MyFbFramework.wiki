@@ -1,5 +1,6 @@
 <h2>StringList.OnExchange Event</h2>
 
+```OnExchange``` is event of the StringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnExchange As Sub(ByRef Sender As StringList, FIndex1 As Integer, FIndex2 As Integer)

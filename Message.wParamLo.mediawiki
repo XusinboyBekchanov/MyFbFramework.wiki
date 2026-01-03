@@ -1,5 +1,6 @@
 <h2>Message.wParamLo Property</h2>
 
+```wParamLo``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 wParamLo As Integer
@@ -8,3 +9,4 @@ wParamLo As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Message]]
+`Message`[[Message.mediawiki]]

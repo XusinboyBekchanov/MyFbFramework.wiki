@@ -2,11 +2,13 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```State``` is property of the ToolButton control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-State As Integer
+State As ToolButtonState
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[ToolButtonState]]
 <h2>See also</h2>
 * [[ToolButton]]
+`ToolButton`[[ToolButton.mediawiki]]

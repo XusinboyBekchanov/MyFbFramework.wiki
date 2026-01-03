@@ -1,5 +1,6 @@
 <h2>WStringList.OnExchange Event</h2>
 
+```OnExchange``` is event of the WStringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnExchange As Sub(ByRef Sender As WStringList, Index1 As Integer, Index2 As Integer)

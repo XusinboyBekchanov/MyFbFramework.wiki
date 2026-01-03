@@ -1,8 +1,8 @@
 <h2>Form.OnDeActivate Event</h2>
 Occurs when the form loses focus and is no longer the active form (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnDeActivate``` is event of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnDeActivate As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Form)

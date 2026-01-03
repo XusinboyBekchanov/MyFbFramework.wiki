@@ -1,6 +1,6 @@
 <h2>ConsoleType.StdErr Property</h2>
  Standard error handles
-
+```StdErr``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 StdErr() As HANDLE
@@ -9,3 +9,4 @@ StdErr() As HANDLE
 [[HANDLE]]
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

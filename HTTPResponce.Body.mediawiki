@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Body``` is property of the HTTPResponce control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Body As String
@@ -10,3 +11,4 @@ Body As String
 <a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
 <h2>See also</h2>
 * [[HTTPResponce]]
+`HTTPResponce`[[HTTPResponce.mediawiki]]

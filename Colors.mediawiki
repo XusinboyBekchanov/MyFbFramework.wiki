@@ -1,5 +1,5 @@
+`Colors` is a global namespaces within the MyFbFramework.
 Namespace My.Sys.Drawing
-
 
 == Defines ==
 <table>
@@ -206,163 +206,163 @@ Namespace My.Sys.Drawing
 </tr>
 <tr class="define">
 <td><a href="Colors.clAliceBlue">clAliceBlue</a></td>
-<td></td>
+<td>RGB(240, 248, 255)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clAntiqueWhite">clAntiqueWhite</a></td>
-<td></td>
+<td>RGB(250, 235, 215)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clAqua">clAqua</a></td>
-<td></td>
+<td>RGB(0, 255, 255)   '???(??)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clAquamarine">clAquamarine</a></td>
-<td></td>
+<td>RGB(127, 255, 212)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clAzure">clAzure</a></td>
-<td></td>
+<td>RGB(240, 255, 255)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clBeige">clBeige</a></td>
-<td></td>
+<td>RGB(245, 245, 220)   '??/???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clBisque">clBisque</a></td>
-<td></td>
+<td>RGB(255, 228, 196)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clBlack">clBlack</a></td>
-<td></td>
+<td>RGB(0, 0, 0)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clBlanchedAlmond">clBlanchedAlmond</a></td>
-<td></td>
+<td>RGB(255, 235, 205)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clBlue">clBlue</a></td>
-<td></td>
+<td>RGB(0, 0, 255)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clBlueViolet">clBlueViolet</a></td>
-<td></td>
+<td>RGB(138, 43, 226)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clBrown">clBrown</a></td>
-<td></td>
+<td>RGB(165, 42, 42)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clBurlyWood">clBurlyWood</a></td>
-<td></td>
+<td>RGB(222, 184, 135)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clCadetBlue">clCadetBlue</a></td>
-<td></td>
+<td>RGB(95, 158, 160)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clChartreuse">clChartreuse</a></td>
-<td></td>
+<td>RGB(127, 255, 0)   '???(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clChocolate">clChocolate</a></td>
-<td></td>
+<td>RGB(210, 105, 30)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clCoral">clCoral</a></td>
-<td></td>
+<td>RGB(255, 127, 80)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clCornflowerBlue">clCornflowerBlue</a></td>
-<td></td>
+<td>RGB(100, 149, 237)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clCornsilk">clCornsilk</a></td>
-<td></td>
+<td>RGB(255, 248, 220)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clCrimson">clCrimson</a></td>
-<td></td>
+<td>RGB(220, 20, 60)   '??(??)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clCyan">clCyan</a></td>
-<td></td>
+<td>RGB(0, 255, 255)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkBlue">clDarkBlue</a></td>
-<td></td>
+<td>RGB(0, 0, 139)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkCyan">clDarkCyan</a></td>
-<td></td>
+<td>RGB(0, 139, 139)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkGoldenrod">clDarkGoldenrod</a></td>
-<td></td>
+<td>RGB(184, 134, 11)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkGray">clDarkGray</a></td>
-<td></td>
+<td>RGB(169, 169, 169)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkGreen">clDarkGreen</a></td>
-<td></td>
+<td>RGB(0, 100, 0)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkKhaki">clDarkKhaki</a></td>
-<td></td>
+<td>RGB(189, 183, 107)   '????(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkMagenta">clDarkMagenta</a></td>
-<td></td>
+<td>RGB(139, 0, 139)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkOliveGreen">clDarkOliveGreen</a></td>
-<td></td>
+<td>RGB(85, 107, 47)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkOrange">clDarkOrange</a></td>
-<td></td>
+<td>RGB(255, 140, 0)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkOrchid">clDarkOrchid</a></td>
-<td></td>
+<td>RGB(153, 50, 204)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkRed">clDarkRed</a></td>
-<td></td>
+<td>RGB(139, 0, 0)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkSalmon">clDarkSalmon</a></td>
-<td></td>
+<td>RGB(233, 150, 122)   '???/???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkSeaGreen">clDarkSeaGreen</a></td>
-<td></td>
+<td>RGB(143, 188, 143)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkSlateBlue">clDarkSlateBlue</a></td>
-<td></td>
+<td>RGB(72, 61, 139)   '????(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkSlateGray">clDarkSlateGray</a></td>
-<td></td>
+<td>RGB(47, 79, 79)   '????(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkTurquoise">clDarkTurquoise</a></td>
-<td></td>
+<td>RGB(0, 206, 209)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDarkViolet">clDarkViolet</a></td>
-<td></td>
+<td>RGB(148, 0, 211)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDeepPink">clDeepPink</a></td>
-<td></td>
+<td>RGB(255, 20, 147)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDeepSkyBlue">clDeepSkyBlue</a></td>
-<td></td>
+<td>RGB(0, 191, 255)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDefault">clDefault</a></td>
@@ -370,7 +370,7 @@ Namespace My.Sys.Drawing
 </tr>
 <tr class="define">
 <td><a href="Colors.clDimGray">clDimGray</a></td>
-<td></td>
+<td>RGB(105, 105, 105)   '?????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clDkGray">clDkGray</a></td>
@@ -378,155 +378,155 @@ Namespace My.Sys.Drawing
 </tr>
 <tr class="define">
 <td><a href="Colors.clDodgerBlue">clDodgerBlue</a></td>
-<td></td>
+<td>RGB(30, 144, 255)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clFireBrick">clFireBrick</a></td>
-<td></td>
+<td>RGB(178, 34, 34)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clFloralWhite">clFloralWhite</a></td>
-<td></td>
+<td>RGB(255, 250, 240)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clForestGreen">clForestGreen</a></td>
-<td></td>
+<td>RGB(34, 139, 34)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clFuchsia">clFuchsia</a></td>
-<td></td>
+<td>RGB(255, 0, 255)   '??(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clGainsboro">clGainsboro</a></td>
-<td></td>
+<td>RGB(220, 220, 220)   '???(?????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clGhostWhite">clGhostWhite</a></td>
-<td></td>
+<td>RGB(248, 248, 255)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clGold">clGold</a></td>
-<td></td>
+<td>RGB(255, 215, 0)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clGoldenrod">clGoldenrod</a></td>
-<td></td>
+<td>RGB(218, 165, 32)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clGray">clGray</a></td>
-<td></td>
+<td>RGB(128, 128, 128)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clGreen">clGreen</a></td>
-<td></td>
+<td>RGB(0, 128, 0)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clGreenYellow">clGreenYellow</a></td>
-<td></td>
+<td>RGB(173, 255, 47)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clHoneydew">clHoneydew</a></td>
-<td></td>
+<td>RGB(240, 255, 240)   '??(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clHotPink">clHotPink</a></td>
-<td></td>
+<td>RGB(255, 105, 180)   '?????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clIndianRed">clIndianRed</a></td>
-<td></td>
+<td>RGB(205, 92, 92)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clIndigo">clIndigo</a></td>
-<td></td>
+<td>RGB(75, 0, 130)   '??/???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clIvory">clIvory</a></td>
-<td></td>
+<td>RGB(255, 255, 240)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clKhaki">clKhaki</a></td>
-<td></td>
+<td>RGB(240, 230, 140)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLavender">clLavender</a></td>
-<td></td>
+<td>RGB(230, 230, 250)   '???(?????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLavenderBlush">clLavenderBlush</a></td>
-<td></td>
+<td>RGB(255, 240, 245)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLawnGreen">clLawnGreen</a></td>
-<td></td>
+<td>RGB(124, 252, 0)   '???(???_</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLemonChiffon">clLemonChiffon</a></td>
-<td></td>
+<td>RGB(255, 250, 205)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightBlue">clLightBlue</a></td>
-<td></td>
+<td>RGB(173, 216, 230)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightCoral">clLightCoral</a></td>
-<td></td>
+<td>RGB(240, 128, 128)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightCyan">clLightCyan</a></td>
-<td></td>
+<td>RGB(224, 255, 255)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightGoldenrodYellow">clLightGoldenrodYellow</a></td>
-<td></td>
+<td>RGB(250, 250, 210)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightGreen">clLightGreen</a></td>
-<td></td>
+<td>RGB(144, 238, 144)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightGrey">clLightGrey</a></td>
-<td></td>
+<td>RGB(211, 211, 211)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightPink">clLightPink</a></td>
-<td></td>
+<td>RGB(255, 182, 193)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightSalmon">clLightSalmon</a></td>
-<td></td>
+<td>RGB(255, 160, 122)   '?????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightSeaGreen">clLightSeaGreen</a></td>
-<td></td>
+<td>RGB(32, 178, 170)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightSkyBlue">clLightSkyBlue</a></td>
-<td></td>
+<td>RGB(135, 206, 250)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightSlateGray">clLightSlateGray</a></td>
-<td></td>
+<td>RGB(119, 136, 153)   '???(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightSteelBlue">clLightSteelBlue</a></td>
-<td></td>
+<td>RGB(176, 196, 222)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLightYellow">clLightYellow</a></td>
-<td></td>
+<td>RGB(255, 255, 224)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLime">clLime</a></td>
-<td></td>
+<td>RGB(0, 255, 0)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLimeGreen">clLimeGreen</a></td>
-<td></td>
+<td>RGB(50, 205, 50)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLinen">clLinen</a></td>
-<td></td>
+<td>RGB(250, 240, 230)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clLtGray">clLtGray</a></td>
@@ -534,71 +534,71 @@ Namespace My.Sys.Drawing
 </tr>
 <tr class="define">
 <td><a href="Colors.clMagenta">clMagenta</a></td>
-<td></td>
+<td>RGB(255, 0, 255)   '??(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMaroon">clMaroon</a></td>
-<td></td>
+<td>RGB(128, 0, 0)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumAquamarine">clMediumAquamarine</a></td>
-<td></td>
+<td>RGB(102, 205, 170)   '?????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumBlue">clMediumBlue</a></td>
-<td></td>
+<td>RGB(0, 0, 205)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumOrchid">clMediumOrchid</a></td>
-<td></td>
+<td>RGB(186, 85, 211)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumPurple">clMediumPurple</a></td>
-<td></td>
+<td>RGB(147, 112, 219)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumSeaGreen">clMediumSeaGreen</a></td>
-<td></td>
+<td>RGB(60, 179, 113)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumSlateBlue">clMediumSlateBlue</a></td>
-<td></td>
+<td>RGB(123, 104, 238)   '????(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumSpringGreen">clMediumSpringGreen</a></td>
-<td></td>
+<td>RGB(0, 250, 154)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumTurquoise">clMediumTurquoise</a></td>
-<td></td>
+<td>RGB(72, 209, 204)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMediumVioletRed">clMediumVioletRed</a></td>
-<td></td>
+<td>RGB(199, 21, 133)   '?????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMidnightBlue">clMidnightBlue</a></td>
-<td></td>
+<td>RGB(25, 25, 112)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMintCream">clMintCream</a></td>
-<td></td>
+<td>RGB(245, 255, 250)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMistyRose">clMistyRose</a></td>
-<td></td>
+<td>RGB(255, 228, 225)   '????(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clMoccasin">clMoccasin</a></td>
-<td></td>
+<td>RGB(255, 228, 181)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clNavajoWhite">clNavajoWhite</a></td>
-<td></td>
+<td>RGB(255, 222, 173)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clNavy">clNavy</a></td>
-<td></td>
+<td>RGB(0, 0, 128)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clNone">clNone</a></td>
@@ -606,179 +606,179 @@ Namespace My.Sys.Drawing
 </tr>
 <tr class="define">
 <td><a href="Colors.clOldLace">clOldLace</a></td>
-<td></td>
+<td>RGB(253, 245, 230)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clOlive">clOlive</a></td>
-<td></td>
+<td>RGB(128, 128, 0)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clOliveDrab">clOliveDrab</a></td>
-<td></td>
+<td>RGB(107, 142, 35)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clOrange">clOrange</a></td>
-<td></td>
+<td>RGB(255, 165, 0)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clOrangeRed">clOrangeRed</a></td>
-<td></td>
+<td>RGB(255, 69, 0)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clOrchid">clOrchid</a></td>
-<td></td>
+<td>RGB(218, 112, 214)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPaleGoldenrod">clPaleGoldenrod</a></td>
-<td></td>
+<td>RGB(238, 232, 170)   '???(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPaleGreen">clPaleGreen</a></td>
-<td></td>
+<td>RGB(152, 251, 152)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPaleTurquoise">clPaleTurquoise</a></td>
-<td></td>
+<td>RGB(175, 238, 238)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPaleVioletRed">clPaleVioletRed</a></td>
-<td></td>
+<td>RGB(219, 112, 147)   '?????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPapayaWhip">clPapayaWhip</a></td>
-<td></td>
+<td>RGB(255, 239, 213)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPeachPuff">clPeachPuff</a></td>
-<td></td>
+<td>RGB(255, 218, 185)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPeru">clPeru</a></td>
-<td></td>
+<td>RGB(205, 133, 63)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPink">clPink</a></td>
-<td></td>
+<td>RGB(255, 192, 203)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPlum">clPlum</a></td>
-<td></td>
+<td>RGB(221, 160, 221)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPowderBlue">clPowderBlue</a></td>
-<td></td>
+<td>RGB(176, 224, 230)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clPurple">clPurple</a></td>
-<td></td>
+<td>RGB(128, 0, 128)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clRed">clRed</a></td>
-<td></td>
+<td>RGB(255, 0, 0)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clRosyBrown">clRosyBrown</a></td>
-<td></td>
+<td>RGB(188, 143, 143)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clRoyalBlue">clRoyalBlue</a></td>
-<td></td>
+<td>RGB(65, 105, 225)   '???/??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSaddleBrown">clSaddleBrown</a></td>
-<td></td>
+<td>RGB(139, 69, 19)   '???(????)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSalmon">clSalmon</a></td>
-<td></td>
+<td>RGB(250, 128, 114)   '??/???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSandyBrown">clSandyBrown</a></td>
-<td></td>
+<td>RGB(244, 164, 96)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSeaGreen">clSeaGreen</a></td>
-<td></td>
+<td>RGB(46, 139, 87)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSeashell">clSeashell</a></td>
-<td></td>
+<td>RGB(255, 245, 238)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSienna">clSienna</a></td>
-<td></td>
+<td>RGB(160, 82, 45)   '????</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSilver">clSilver</a></td>
-<td></td>
+<td>RGB(192, 192, 192)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSkyBlue">clSkyBlue</a></td>
-<td></td>
+<td>RGB(135, 206, 235)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSlateBlue">clSlateBlue</a></td>
-<td></td>
+<td>RGB(106, 90, 205)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSlateGray">clSlateGray</a></td>
-<td></td>
+<td>RGB(112, 128, 144)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSnow">clSnow</a></td>
-<td></td>
+<td>RGB(255, 250, 250)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSpringGreen">clSpringGreen</a></td>
-<td></td>
+<td>RGB(0, 255, 127)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clSteelBlue">clSteelBlue</a></td>
-<td></td>
+<td>RGB(70, 130, 180)   '??/??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clTan">clTan</a></td>
-<td></td>
+<td>RGB(210, 180, 140)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clTeal">clTeal</a></td>
-<td></td>
+<td>RGB(0, 128, 128)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clThistle">clThistle</a></td>
-<td></td>
+<td>RGB(216, 191, 216)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clTomato">clTomato</a></td>
-<td></td>
+<td>RGB(255, 99, 71)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clTurquoise">clTurquoise</a></td>
-<td></td>
+<td>RGB(64, 224, 208)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clViolet">clViolet</a></td>
-<td></td>
+<td>RGB(238, 130, 238)   '???</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clWheat">clWheat</a></td>
-<td></td>
+<td>RGB(245, 222, 179)   '???(???)</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clWhite">clWhite</a></td>
-<td></td>
+<td>RGB(255, 255, 255)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clWhiteSmoke">clWhiteSmoke</a></td>
-<td></td>
+<td>RGB(245, 245, 245)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clYellow">clYellow</a></td>
-<td></td>
+<td>RGB(255, 255, 0)   '??</td>
 </tr>
 <tr class="define">
 <td><a href="Colors.clYellowGreen">clYellowGreen</a></td>
-<td></td>
+<td>RGB(154, 205, 50)   '???</td>
 </tr>
 </tbody>
 </table>

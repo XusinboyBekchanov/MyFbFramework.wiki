@@ -1,7 +1,8 @@
 <h2>Colors.clSeashell Define</h2>
-
+RGB(255, 245, 238)   '???
 <h2>Definition</h2>
 Namespace: [[Colors]]
+`Colors.clSeashell` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

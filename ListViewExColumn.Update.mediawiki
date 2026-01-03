@@ -1,0 +1,16 @@
+<h2>ListViewExColumn.Update Method</h2>
+Forces immediate visual refresh of column
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Update``` is method of the ListViewExColumn control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub Update()
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|}
+<h2>See also</h2>
+* [[ListViewExColumn]]

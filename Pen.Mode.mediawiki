@@ -2,11 +2,13 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```Mode``` is property of the Pen control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Mode As Integer
+Mode As PenMode
 ```
 <h2>Property Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+[[PenMode]]
 <h2>See also</h2>
 * [[Pen]]
+`Pen`[[Pen.mediawiki]]

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SortOrder``` is property of the GridDataColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SortOrder As SortStyle
@@ -10,3 +11,4 @@ SortOrder As SortStyle
 [[SortStyle]]
 <h2>See also</h2>
 * [[GridDataColumn]]
+`GridDataColumn`[[GridDataColumn.mediawiki]]

@@ -1,7 +1,8 @@
 <h2>GridDataColumns.IndexOf Method</h2>
-
+Ordinal position in grid columns
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```IndexOf``` is method of the GridDataColumns control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IndexOf(ByRef FColumn As GridDataColumn Ptr) As Integer

@@ -1,0 +1,12 @@
+<h2>field = 1.hBalloonIcon Property</h2>
+Custom balloon icon handle
+```hBalloonIcon``` is property of the field = 1 control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+hBalloonIcon As HICON
+```
+<h2>Property Value</h2>
+[[HICON]]
+<h2>See also</h2>
+* [[field = 1]]
+`field = 1`[[field = 1.mediawiki]]

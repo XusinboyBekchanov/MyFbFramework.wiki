@@ -1,5 +1,6 @@
 <h2>MenuItemAdd Function</h2>
 
+`MenuItemAdd` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

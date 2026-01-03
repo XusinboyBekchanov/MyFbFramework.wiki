@@ -1,7 +1,8 @@
 <h2>Grid.Rows Property</h2>
-
+Collection of data rows.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Rows``` is property of the Grid control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Rows As GridRows
@@ -10,3 +11,4 @@ Rows As GridRows
 [[GridRows]]
 <h2>See also</h2>
 * [[Grid]]
+`Grid`[[Grid.mediawiki]]

@@ -1,7 +1,8 @@
 <h2>GridData.SetGridLines Method</h2>
-
+Enables/disables grid lines.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SetGridLines``` is method of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetGridLines(tFocusRect As Integer=-1,tDrawMode As Integer=-1,tColorLine As Integer=-1,tColorLineHeader As Integer=-1,tColorEditBack As Integer=-1,tColorSelected As Integer=-1,tColorHover As Integer=-1,tWidth As Integer=-1,PenMode As Integer=-1)

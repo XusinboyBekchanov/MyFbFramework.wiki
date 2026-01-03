@@ -1,0 +1,21 @@
+<h2>ListViewExItems.Contains Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Contains``` is method of the ListViewExItems control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Contains(ByRef FCaption As WString) As Boolean
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>FCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[ListViewExItems]]

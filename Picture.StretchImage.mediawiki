@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```StretchImage``` is property of the Picture control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 StretchImage As StretchMode
@@ -10,3 +11,4 @@ StretchImage As StretchMode
 [[StretchMode]]
 <h2>See also</h2>
 * [[Picture]]
+`Picture`[[Picture.mediawiki]]

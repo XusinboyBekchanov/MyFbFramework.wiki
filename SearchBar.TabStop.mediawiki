@@ -1,0 +1,14 @@
+<h2>SearchBar.TabStop Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```TabStop``` is property of the SearchBar control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+TabStop As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[SearchBar]]
+`SearchBar`[[SearchBar.mediawiki]]

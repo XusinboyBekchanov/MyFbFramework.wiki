@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Increment``` is property of the NumericUpDown control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Increment As Double
@@ -10,3 +11,4 @@ Increment As Double
 <a href="https://www.freebasic.net/wiki/KeyPgDouble">Double</a>
 <h2>See also</h2>
 * [[NumericUpDown]]
+`NumericUpDown`[[NumericUpDown.mediawiki]]

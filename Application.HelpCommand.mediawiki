@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My]]
+```HelpCommand``` is method of the Application control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub HelpCommand(CommandID As Integer,FData As Long)

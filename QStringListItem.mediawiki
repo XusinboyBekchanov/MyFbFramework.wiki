@@ -1,5 +1,6 @@
 <h2>QStringListItem Define</h2>
 
+`QStringListItem` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

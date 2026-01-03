@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectedColumn``` is property of the GridData control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelectedColumn As GridDataColumn Ptr
@@ -10,3 +11,4 @@ SelectedColumn As GridDataColumn Ptr
 [[GridDataColumn]]
 <h2>See also</h2>
 * [[GridData]]
+`GridData`[[GridData.mediawiki]]

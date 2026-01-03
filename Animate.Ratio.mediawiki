@@ -1,7 +1,8 @@
 <h2>Animate.Ratio Method</h2>
-
+Scaling factor for video display
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Ratio``` is method of the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Ratio As Double

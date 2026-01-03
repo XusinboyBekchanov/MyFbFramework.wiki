@@ -1,7 +1,8 @@
 <h2>ProgressBar.SetMarquee Method</h2>
-
+Starts marquee animation with specified speed
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SetMarquee``` is method of the ProgressBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetMarquee(MarqueeOn As Boolean, Interval As Integer)

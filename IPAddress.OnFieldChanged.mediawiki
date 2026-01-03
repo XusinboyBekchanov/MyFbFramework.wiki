@@ -1,7 +1,8 @@
 <h2>IPAddress.OnFieldChanged Event</h2>
-
+Raised when specific octet changes
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnFieldChanged``` is event of the IPAddress control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnFieldChanged As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As IPAddress, iField As Integer, iValue As Integer)

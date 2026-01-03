@@ -1,7 +1,8 @@
 <h2>ListControl.Items Property</h2>
-
+Collection of list items
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Items``` is property of the ListControl control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Items As WStringList
@@ -10,3 +11,4 @@ Items As WStringList
 [[WStringList]]
 <h2>See also</h2>
 * [[ListControl]]
+`ListControl`[[ListControl.mediawiki]]

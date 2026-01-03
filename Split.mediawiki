@@ -1,64 +1,27 @@
 <h2>Split Function</h2>
-Returns a zero-based, one-dimensional array containing a specified number of substrings.
 
+`Split` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
-Function Split Overload(ByRef subject As WString, ByRef Delimiter As Const WString, Result() As WString Ptr, MatchCase As Boolean = True) As Long
+Function Split(ByRef wszMainStr As ZString, ByRef Delimiter As Const ZString, Result() As ZString Ptr, MatchCase As Boolean = True, skipEmptyElement As Boolean = False) As Long
 ```
 
 <h2>Parameters</h2>
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. String expression containing substrings and delimiters. If expression is a zero-length string(""), Split returns an empty array, that is, an array with no elements and no data.
+|<code>wszMainStr</code>||<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
 |-
-|<code>Delimiter</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. String character used to identify substring limits. If delimiter is a zero-length string, a single-element array containing the entire expression string is returned.
+|<code>Delimiter</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
 |-
-|<code>Result</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. Variable where the result is returned.
+|<code>Result</code>||<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
 |-
-|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. Boolean value indicating the kind of comparison to use when evaluating substrings.
+|<code>MatchCase</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
+|-
+|<code>skipEmptyElement</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |}
 
 <h2>Return Value</h2>
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 
-<h2>Example</h2>
-```fb
-#include "mff/UString.bi"
-
-Dim strFull As String
-Dim arrSplitStrings1() As String
-Dim arrSplitStrings2() As String
-Dim strSingleString1 As String
-Dim strSingleString2 As String
-Dim i As Long
-
-strFull = "Dow - Fonseca - Graham - Kopke - Noval - Offley - Sandeman - Taylor - Warre"    ' String that will be used.
-
-Split(strFull, "-", arrSplitStrings1())     ' arrSplitStrings1 will be an array from 0 To 8.
-                                            ' arrSplitStrings1(0) = "Dow " and arrSplitStrings1(1) = " Fonesca ".
-                                            ' The delimiter did not include spaces, so the spaces in strFull will be included in the returned array values.
-
-Split(strFull, " - ", arrSplitStrings2())   ' arrSplitStrings2 will be an array from 0 To 8.
-                                            ' arrSplitStrings2(0) = "Dow" and arrSplitStrings2(1) = "Fonesca".
-                                            ' The delimiter includes the spaces, so the spaces will not be included in the returned array values.
-
-'Multiple examples of how to return the value "Kopke" (array position 3).
-
-strSingleString1 = arrSplitStrings2(3)      ' strSingleString1 = "Kopke".
-
-For i = LBound(arrSplitStrings2, 1) To UBound(arrSplitStrings2, 1)
-    If InStr(1, arrSplitStrings2(i), "Kopke") > 0 Then
-        strSingleString2 = arrSplitStrings2(i)
-        Print strSingleString2
-        Exit For
-    End If
-Next i
-
-Sleep
-
-```
-<h2>See also</h2>
-* [[Join]]
-* [[Replace]]

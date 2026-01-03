@@ -1,0 +1,14 @@
+<h2>NotifyIcon.BalloonTipIconType Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```BalloonTipIconType``` is property of the NotifyIcon control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+BalloonTipIconType As ToolTipIconType
+```
+<h2>Property Value</h2>
+[[ToolTipIconType]]
+<h2>See also</h2>
+* [[NotifyIcon]]
+`NotifyIcon`[[NotifyIcon.mediawiki]]

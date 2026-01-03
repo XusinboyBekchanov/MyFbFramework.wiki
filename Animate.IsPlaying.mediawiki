@@ -1,7 +1,8 @@
 <h2>Animate.IsPlaying Method</h2>
-
+Checks if playback is active
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```IsPlaying``` is method of the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IsPlaying As Boolean

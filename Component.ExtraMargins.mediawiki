@@ -1,8 +1,8 @@
 <h2>Component.ExtraMargins Property</h2>
 Returns/sets the extra space between controls (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ExtraMargins``` is property of the Component within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ExtraMargins As MarginsType
@@ -11,3 +11,5 @@ ExtraMargins As MarginsType
 [[MarginsType]]
 <h2>See also</h2>
 * [[Component]]
+`Component`[[Component.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

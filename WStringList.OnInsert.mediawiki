@@ -1,5 +1,6 @@
 <h2>WStringList.OnInsert Event</h2>
 
+```OnInsert``` is event of the WStringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnInsert As Sub(ByRef Sender As WStringList, Index As Integer, ByRef iValue As Const WString, FObj As Any Ptr = 0)

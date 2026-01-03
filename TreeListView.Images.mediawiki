@@ -1,7 +1,8 @@
 <h2>TreeListView.Images Property</h2>
-
+Image list for node icons.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Images``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Images As ImageList Ptr
@@ -10,3 +11,4 @@ Images As ImageList Ptr
 [[ImageList]]
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

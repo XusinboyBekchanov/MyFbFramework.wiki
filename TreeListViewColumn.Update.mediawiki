@@ -1,7 +1,8 @@
 <h2>TreeListViewColumn.Update Method</h2>
-
+Refreshes column display properties
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Update``` is method of the TreeListViewColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Update

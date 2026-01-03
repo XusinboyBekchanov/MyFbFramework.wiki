@@ -1,7 +1,8 @@
 <h2>TreeListViewItems.FindByHandle Method</h2>
-
+Locates item via native OS handle
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```FindByHandle``` is method of the TreeListViewItems control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function FindByHandle(Value As LPARAM) As PTreeListViewItem

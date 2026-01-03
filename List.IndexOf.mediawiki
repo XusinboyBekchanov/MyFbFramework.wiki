@@ -1,5 +1,6 @@
 <h2>List.IndexOf Method</h2>
 
+```IndexOf``` is method of the List control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IndexOf(FItem As Any Ptr) As Integer

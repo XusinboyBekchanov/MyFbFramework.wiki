@@ -1,5 +1,6 @@
 <h2>CM_DRAWITEM Define</h2>
 
+`CM_DRAWITEM` Is a global definition within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

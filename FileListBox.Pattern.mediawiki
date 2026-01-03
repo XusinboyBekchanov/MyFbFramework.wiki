@@ -1,0 +1,12 @@
+<h2>FileListBox.Pattern Property</h2>
+ Sets/gets the File filter Pattern.
+```Pattern``` is property of the FileListBox control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Pattern(ByRef newPattern As String)
+```
+<h2>Property Value</h2>
+[[]]
+<h2>See also</h2>
+* [[FileListBox]]
+`FileListBox`[[FileListBox.mediawiki]]

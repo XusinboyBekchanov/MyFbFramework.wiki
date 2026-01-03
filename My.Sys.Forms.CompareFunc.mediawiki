@@ -1,0 +1,27 @@
+<h2>My.Sys.Forms.CompareFunc Function</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+`My.Sys.Forms.CompareFunc` Is a global function within the MyFbFramework, part of the freeBasic framework.
+<h2>Syntax</h2>
+
+```fb
+Function CompareFunc(ByVal lParam1 As LPARAM, ByVal lParam2 As LPARAM, ByVal lParamSort As LPARAM) As Long
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>lParam1</code>||[[LPARAM]]||Required. 
+|-
+|<code>lParam2</code>||[[LPARAM]]||Required. 
+|-
+|<code>lParamSort</code>||[[LPARAM]]||Required. 
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+
+<h2>See also</h2>
+* [[My.Sys]]

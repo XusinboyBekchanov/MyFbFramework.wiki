@@ -1,7 +1,8 @@
 <h2>MainMenu.ProcessMessages Method</h2>
-
+Handles Windows message loop
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ProcessMessages``` is method of the MainMenu control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ProcessMessages(ByRef Message As Message)

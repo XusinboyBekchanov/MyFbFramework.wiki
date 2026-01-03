@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```rendertext``` is property of the TreeListViewColumn control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 rendertext As GtkCellRenderer Ptr
@@ -10,3 +11,4 @@ rendertext As GtkCellRenderer Ptr
 [[GtkCellRenderer]]
 <h2>See also</h2>
 * [[TreeListViewColumn]]
+`TreeListViewColumn`[[TreeListViewColumn.mediawiki]]

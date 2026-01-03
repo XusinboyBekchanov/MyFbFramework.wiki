@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```port``` is property of the CLIENT control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 port As Integer
@@ -10,3 +11,4 @@ port As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[CLIENT]]
+`CLIENT`[[CLIENT.mediawiki]]

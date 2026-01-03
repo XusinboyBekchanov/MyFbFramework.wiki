@@ -1,6 +1,6 @@
 <h2>ConsoleType.BufferWidth Property</h2>
  Buffer width
-
+```BufferWidth``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 BufferWidth() As Integer
@@ -9,3 +9,4 @@ BufferWidth() As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]

@@ -1,5 +1,6 @@
 <h2>IniFile.File Property</h2>
 
+```File``` is property of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 File ByRef As WString
@@ -8,3 +9,4 @@ File ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[IniFile]]
+`IniFile`[[IniFile.mediawiki]]

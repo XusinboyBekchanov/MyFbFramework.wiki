@@ -1,7 +1,8 @@
 <h2>TextBox.AddLine Method</h2>
-
+Appends a new line of text.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```AddLine``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub AddLine(ByRef wsLine As WString)
@@ -15,3 +16,4 @@ Declare Sub AddLine(ByRef wsLine As WString)
 |}
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

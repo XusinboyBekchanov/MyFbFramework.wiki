@@ -1,5 +1,6 @@
 <h2>List.Insert Method</h2>
 
+```Insert``` is method of the List control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Insert(Index As Integer, FItem As Any Ptr)

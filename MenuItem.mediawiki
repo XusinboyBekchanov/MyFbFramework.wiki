@@ -1,7 +1,7 @@
 == Definition ==
 Namespace: [[My.Sys.Forms]]
 
-'''MenuItem''' - 
+'''MenuItem''' - `MenuItem` - Represents an individual element in menu structures with hierarchical submenu support and action binding (Windows, Linux).
 
 == Properties ==
 <table>
@@ -14,11 +14,11 @@ Namespace: [[My.Sys.Forms]]
 <tbody>
 <tr class="property">
 <td><a href="MenuItem.accelerator_key">accelerator_key</a></td>
-<td></td>
+<td>Keyboard key for shortcut (e.g., 'F5')</td>
 </tr>
 <tr class="property">
 <td><a href="MenuItem.accelerator_mods">accelerator_mods</a></td>
-<td></td>
+<td>Modifier keys (Ctrl/Alt/Shift) for shortcut</td>
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Box">Box</a></td>
@@ -42,8 +42,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.Designer">Designer</a></td>
-<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).
-</td>
+<td>Returns/sets the object that enables you to access the design characteristics of a object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Enabled">Enabled</a></td>
@@ -51,9 +50,7 @@ Namespace: [[My.Sys.Forms]]
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Handle">Handle</a></td>
-<td>declare property Menu as HMENU
-declare property Menu(value as HMENU)
-</td>
+<td>declare property Menu as HMENU <br> declare property Menu(value as HMENU)</td>
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Icon">Icon</a></td>
@@ -73,7 +70,7 @@ declare property Menu(value as HMENU)
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Item">Item</a></td>
-<td></td>
+<td>Indexer for submenu items</td>
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Label">Label</a></td>
@@ -113,11 +110,11 @@ declare property Menu(value as HMENU)
 </tr>
 <tr class="property">
 <td><a href="MenuItem.SubMenu">SubMenu</a></td>
-<td></td>
+<td>Reference to nested menu structure</td>
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Tag">Tag</a></td>
-<td></td>
+<td>User-defined data container</td>
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Visible">Visible</a></td>
@@ -125,7 +122,7 @@ declare property Menu(value as HMENU)
 </tr>
 <tr class="property">
 <td><a href="MenuItem.Widget">Widget</a></td>
-<td></td>
+<td>GTK+ menu item widget reference</td>
 </tr>
 <tr class="property">
 <td><a href="My.Sys.Object.xdpi">xdpi</a></td>
@@ -148,67 +145,59 @@ declare property Menu(value as HMENU)
 <tbody>
 <tr class="method">
 <td><a href="MenuItem.Add">Add</a></td>
-<td></td>
+<td>Appends new submenu item</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.AddRange">AddRange</a></td>
-<td></td>
+<td>Adds multiple submenu items</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ClassName">ClassName</a></td>
-<td>Used to get correct class name of the object (Windows, Linux, Android, Web).
-</td>
+<td>Used to get correct class name of the object (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.Clear">Clear</a></td>
-<td></td>
+<td>Removes all submenu items</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.Click">Click</a></td>
-<td></td>
+<td>Programmatically triggers click action</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.Find">Find</a></td>
-<td></td>
+<td>Searches items by name/command</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.FullTypeName">FullTypeName</a></td>
-<td> Function to get any typename in the inheritance up hierarchy
- of the type of an instance (address: 'po') compatible with the built-in 'Object'
-
- ('baseIndex =  0' to get the typename of the instance)
- ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing)
- ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)
-</td>
+<td> Function to get any typename in the inheritance up hierarchy <br>  of the type of an instance (address: 'po') compatible with the built-in 'Object' <br>  <br>  ('baseIndex =  0' to get the typename of the instance) <br>  ('baseIndex = -1' to get the base.typename of the instance, or "" if not existing) <br>  ('baseIndex = -2' to get the base.base.typename of the instance, or "" if not existing)</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.IndexOf">IndexOf</a></td>
-<td></td>
+<td>Returns submenu item position</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.Insert">Insert</a></td>
-<td></td>
+<td>Inserts submenu at specified position</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.IsEmpty">IsEmpty</a></td>
-<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).
-</td>
+<td>Returns a Boolean value indicating whether a object has been initialized (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.MenuItemActivate">MenuItemActivate</a></td>
-<td></td>
+<td>GTK+ activate signal handler</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.MenuItemButtonPressEvent">MenuItemButtonPressEvent</a></td>
-<td></td>
+<td>GTK+ button press handler</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.ReadProperty">ReadProperty</a></td>
-<td></td>
+<td>Loads configuration from stream</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.Remove">Remove</a></td>
-<td></td>
+<td>Deletes specified submenu item</td>
 </tr>
 <tr class="method">
 <td><a href="My.Sys.Object.ScaleX">ScaleX</a></td>
@@ -220,11 +209,11 @@ declare property Menu(value as HMENU)
 </tr>
 <tr class="method">
 <td><a href="MenuItem.SetInfo">SetInfo</a></td>
-<td></td>
+<td>Updates Windows MENUITEMINFO</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.SetItemInfo">SetItemInfo</a></td>
-<td></td>
+<td>Configures GTK+ menu attributes</td>
 </tr>
 <tr class="method">
 <td><a href="MenuItem.ToString">ToString</a></td>
@@ -239,8 +228,12 @@ declare property Menu(value as HMENU)
 <td></td>
 </tr>
 <tr class="method">
-<td><a href="MenuItem.WriteProperty">WriteProperty</a></td>
+<td><a href="MenuItem.VisibleMenuIndex">VisibleMenuIndex</a></td>
 <td></td>
+</tr>
+<tr class="method">
+<td><a href="MenuItem.WriteProperty">WriteProperty</a></td>
+<td>Saves configuration to stream</td>
 </tr>
 </tbody>
 </table>
@@ -255,7 +248,7 @@ declare property Menu(value as HMENU)
 <tbody>
 <tr class="event">
 <td><a href="MenuItem.OnClick">OnClick</a></td>
-<td></td>
+<td>Triggered when selected via click/shortcut</td>
 </tr>
 </tbody>
 </table>

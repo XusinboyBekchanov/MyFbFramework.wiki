@@ -1,7 +1,8 @@
 <h2>RichTextBox.AddImage Method</h2>
-
+Inserts image from memory.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```AddImage``` is method of the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function AddImage(ByRef Bitm As My.Sys.Drawing.BitmapType) As Boolean

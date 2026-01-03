@@ -1,0 +1,12 @@
+<h2>FileListBox.ListCount Property</h2>
+ Gets the total number of files.
+```ListCount``` is property of the FileListBox control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+ListCount() As Integer
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
+<h2>See also</h2>
+* [[FileListBox]]
+`FileListBox`[[FileListBox.mediawiki]]

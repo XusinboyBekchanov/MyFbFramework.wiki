@@ -1,5 +1,6 @@
 <h2>UString.TrimAll Method</h2>
 
+```TrimAll``` is method of the UString control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function TrimAll As UString

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys]]
+```Format``` is property of the ClipboardType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Format ByRef As WString
@@ -10,3 +11,4 @@ Format ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[ClipboardType]]
+`ClipboardType`[[ClipboardType.mediawiki]]

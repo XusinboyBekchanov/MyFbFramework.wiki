@@ -1,0 +1,33 @@
+<h2>ListViewExItems.Insert Method</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Insert``` is method of the ListViewExItems control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Insert(Index As Integer, ByRef FCaption As WString = "", ByVal FImageIndex As Integer = -1, ByVal State As Integer = 0, ByVal Indent As Integer = 0, ByRef DelimiterChr As String = "", ByVal IsLastItem As Boolean = True) As ListViewExItem Ptr
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Index</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>FCaption</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|-
+|<code>FImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>State</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>Indent</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>DelimiterChr</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||
+|-
+|<code>IsLastItem</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
+|}
+
+<h2>Return Value</h2>
+[[ListViewExItem]]
+<h2>See also</h2>
+* [[ListViewExItems]]

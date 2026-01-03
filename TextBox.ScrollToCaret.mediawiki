@@ -1,7 +1,8 @@
 <h2>TextBox.ScrollToCaret Method</h2>
-
+Scrolls view to caret position.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ScrollToCaret``` is method of the TextBox within the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ScrollToCaret
@@ -9,3 +10,4 @@ Declare Sub ScrollToCaret
 
 <h2>See also</h2>
 * [[TextBox]]
+[`RichTextBox`](RichTextBox.mediawiki)

@@ -1,7 +1,8 @@
 <h2>ComboBoxEdit.OnKeyDown Event</h2>
-
+Triggered by keyboard key press.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnKeyDown``` is event of the ComboBoxEdit control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnKeyDown As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As ComboBoxEdit, Key As Integer, Shift As Integer)

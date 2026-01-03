@@ -1,5 +1,6 @@
 <h2>TInputBox.size Property</h2>
 
+```size``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 size As Integer
@@ -8,3 +9,4 @@ size As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

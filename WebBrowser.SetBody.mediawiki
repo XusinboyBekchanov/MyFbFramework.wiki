@@ -1,7 +1,8 @@
 <h2>WebBrowser.SetBody Method</h2>
-
+Updates the HTML content of the document's <body> element
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SetBody``` is method of the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetBody(ByRef tText As WString, ByVal flag As Long = 0)

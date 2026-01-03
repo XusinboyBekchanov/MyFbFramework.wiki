@@ -1,5 +1,6 @@
 <h2>UString.AppendBuffer Method</h2>
 
+```AppendBuffer``` is method of the UString control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function AppendBuffer(ByVal addrMemory As Any Ptr, ByVal NumBytes As ULong) As Boolean

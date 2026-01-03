@@ -1,8 +1,8 @@
 <h2>Form.KeyPreview Property</h2>
 Returns/sets whether keyboard events for an object are invoked before keyboard events for controls on that object (Windows only).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```KeyPreview``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 KeyPreview As Boolean
@@ -11,3 +11,4 @@ KeyPreview As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

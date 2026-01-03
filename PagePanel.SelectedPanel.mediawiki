@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SelectedPanel``` is property of the PagePanel control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SelectedPanel As Control Ptr
@@ -10,3 +11,4 @@ SelectedPanel As Control Ptr
 [[Control]]
 <h2>See also</h2>
 * [[PagePanel]]
+`PagePanel`[[PagePanel.mediawiki]]

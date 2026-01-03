@@ -1,8 +1,8 @@
 <h2>Control.DoubleBuffered Property</h2>
 Gets or sets a value indicating whether this control should redraw its surface using a secondary buffer to reduce or prevent flicker (Windows only)
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```DoubleBuffered``` is property of the Control within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 DoubleBuffered As Boolean
@@ -11,3 +11,5 @@ DoubleBuffered As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Control]]
+`Control`[[Control.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Column``` is property of the TreeListViewColumns control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Column(Index As Integer) As TreeListViewColumn Ptr
@@ -10,3 +11,4 @@ Column(Index As Integer) As TreeListViewColumn Ptr
 [[TreeListViewColumn]]
 <h2>See also</h2>
 * [[TreeListViewColumns]]
+`TreeListViewColumns`[[TreeListViewColumns.mediawiki]]

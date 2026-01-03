@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SmallImageKey``` is property of the ListViewItem control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 SmallImageKey ByRef As WString
@@ -10,3 +11,4 @@ SmallImageKey ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[ListViewItem]]
+`ListViewItem`[[ListViewItem.mediawiki]]

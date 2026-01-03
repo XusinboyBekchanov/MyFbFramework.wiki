@@ -1,5 +1,6 @@
 <h2>IniFile.ReadFloat Method</h2>
 
+```ReadFloat``` is method of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ReadFloat(ByRef Section As WString, ByRef Key As WString, Inplace As Double = 0.0) As Double

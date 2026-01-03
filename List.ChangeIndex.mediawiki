@@ -1,5 +1,6 @@
 <h2>List.ChangeIndex Method</h2>
 
+```ChangeIndex``` is method of the List control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub ChangeIndex(FItem As Any Ptr, Index As Integer)

@@ -1,7 +1,8 @@
 <h2>RichTextBox.OnProtectChange Event</h2>
-
+Triggered when protected text changes.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnProtectChange``` is event of the RichTextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnProtectChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As RichTextBox, SelStart As Integer, SelEnd As Integer, ByRef AllowChange As Boolean)

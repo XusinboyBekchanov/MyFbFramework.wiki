@@ -1,7 +1,6 @@
 == Definition ==
-Namespace: [[]]
 
-'''Dictionary''' - 
+'''Dictionary''' - Represents a collection of keys and values (Windows, Linux, Android, Web).
 
 == Properties ==
 <table>

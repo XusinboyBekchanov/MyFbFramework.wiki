@@ -1,0 +1,12 @@
+<h2>field = 1.uVersion Property</h2>
+Shell notification version (NOTIFYICON_VERSION_*)
+```uVersion``` is property of the field = 1 control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+uVersion As UINT
+```
+<h2>Property Value</h2>
+[[UINT]]
+<h2>See also</h2>
+* [[field = 1]]
+`field = 1`[[field = 1.mediawiki]]

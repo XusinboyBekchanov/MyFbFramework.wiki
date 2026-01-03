@@ -1,6 +1,6 @@
 <h2>ConsoleType.MakeAttribute Method</h2>
  Composite character properties, return the properties of the composition
-
+```MakeAttribute``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function MakeAttribute(ByVal pForeColor As Integer, ByVal pBackColor As Integer, ByVal pReverseColor As Integer) As Integer

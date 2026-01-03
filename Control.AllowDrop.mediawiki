@@ -1,8 +1,8 @@
 <h2>Control.AllowDrop Property</h2>
 Gets or sets a value indicating whether the control can accept data that the user drags onto it (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```AllowDrop``` is property of the Control within the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 AllowDrop As Boolean
@@ -11,3 +11,5 @@ AllowDrop As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[Control]]
+`Control`[[Control.mediawiki]]
+[`WebBrowser`](WebBrowser.mediawiki)

@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.ComponentModel]]
+```Pages``` is property of the PrintDocument control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Pages As PrintDocumentPages
@@ -10,3 +11,4 @@ Pages As PrintDocumentPages
 [[PrintDocumentPages]]
 <h2>See also</h2>
 * [[PrintDocument]]
+`PrintDocument`[[PrintDocument.mediawiki]]

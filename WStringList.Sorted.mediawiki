@@ -1,5 +1,6 @@
 <h2>WStringList.Sorted Property</h2>
 
+```Sorted``` is property of the WStringList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Sorted As Boolean
@@ -8,3 +9,4 @@ Sorted As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[WStringList]]
+`WStringList`[[WStringList.mediawiki]]

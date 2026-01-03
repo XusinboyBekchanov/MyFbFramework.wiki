@@ -1,0 +1,12 @@
+<h2>SoundPlayer.MasterVolume Property</h2>
+
+```MasterVolume``` is property of the SoundPlayer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+MasterVolume As Single
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>
+<h2>See also</h2>
+* [[SoundPlayer]]
+`SoundPlayer`[[SoundPlayer.mediawiki]]

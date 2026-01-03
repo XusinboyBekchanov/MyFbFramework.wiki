@@ -1,7 +1,8 @@
 <h2>GridRows.Parent Property</h2>
-
+Reference to containing grid control
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Parent``` is property of the GridRows control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Parent As Control Ptr
@@ -10,3 +11,4 @@ Parent As Control Ptr
 [[Control]]
 <h2>See also</h2>
 * [[GridRows]]
+`GridRows`[[GridRows.mediawiki]]

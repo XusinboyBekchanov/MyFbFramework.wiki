@@ -1,0 +1,34 @@
+<h2>Control.OnDragEnter Event</h2>
+Occurs when an object is dragged into the control's bounds (Windows only).
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+``OnDragEnter``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+OnDragEnter As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef DataObject As DataObject, AllowedEffect As DragDropEffects, Effect As DragDropEffects, KeyState As ULong, X As Integer, Y As Integer)
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>Designer</code>||[[My.Sys.Object]]||The designer of the object that received the signal. When an object is created without a designer, the designer will be empty. This can be checked with the command: <code>Designer.IsEmpty()</code>
+|-
+|<code>Sender</code>||[[Control]]||The object which received the signal
+|-
+|<code>DataObject</code>||[[DataObject]]||
+|-
+|<code>AllowedEffect</code>||[[DragDropEffects]]||
+|-
+|<code>Effect</code>||[[DragDropEffects]]||
+|-
+|<code>KeyState</code>||<a href="https://www.freebasic.net/wiki/KeyPgULong">ULong</a>||
+|-
+|<code>X</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>Y</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|}
+
+<h2>See also</h2>
+* [[Control]]
+[`Animate`](Animate.md)

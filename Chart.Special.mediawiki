@@ -1,7 +1,8 @@
 <h2>Chart.Special Property</h2>
-
+Special effects (Glow/Shadow/etc) flag.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Special``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Special(Index As Long, Value As Boolean)
@@ -10,3 +11,4 @@ Special(Index As Long, Value As Boolean)
 [[]]
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

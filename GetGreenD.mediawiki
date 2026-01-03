@@ -1,5 +1,6 @@
 <h2>GetGreenD Function</h2>
 
+`GetGreenD` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

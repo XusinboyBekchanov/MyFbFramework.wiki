@@ -1,8 +1,8 @@
 <h2>Control.OnKeyUp Event</h2>
 Occurs when a key is released while the control has focus (Windows, Linux, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnKeyUp``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnKeyUp As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, Key As Integer, Shift As Integer)
@@ -23,3 +23,4 @@ OnKeyUp As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, Key As 
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.md)

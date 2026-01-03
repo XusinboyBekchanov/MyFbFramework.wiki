@@ -1,0 +1,14 @@
+<h2>BitmapType.pImage Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Drawing]]
+```pImage``` is property of the BitmapType control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+pImage As GpImage Ptr
+```
+<h2>Property Value</h2>
+[[GpImage]]
+<h2>See also</h2>
+* [[BitmapType]]
+`BitmapType`[[BitmapType.mediawiki]]

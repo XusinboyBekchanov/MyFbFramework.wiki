@@ -1,5 +1,6 @@
 <h2>IniFile.ReadString Method</h2>
 
+```ReadString``` is method of the IniFile control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ReadString(ByRef Section As WString, ByRef Key As WString, ByRef Inplace As WString = "") As UString

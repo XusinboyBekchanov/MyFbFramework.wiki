@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Drawing]]
+```Cursor``` is property of the GraphicType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Cursor As Cursor
@@ -10,3 +11,4 @@ Cursor As Cursor
 [[Cursor]]
 <h2>See also</h2>
 * [[GraphicType]]
+`GraphicType`[[GraphicType.mediawiki]]

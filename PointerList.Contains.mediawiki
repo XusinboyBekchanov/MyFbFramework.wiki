@@ -1,5 +1,6 @@
 <h2>PointerList.Contains Method</h2>
 
+```Contains``` is method of the PointerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Contains(Item As Any Ptr, ByRef Idx As Integer = -1) As Boolean

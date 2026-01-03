@@ -1,7 +1,8 @@
 <h2>Header.OnChange Event</h2>
-
+Triggered after section modification completes
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnChange``` is event of the Header control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Header, ByRef Section As HeaderSection)

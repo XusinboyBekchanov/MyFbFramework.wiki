@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ParentMenuItem``` is property of the PopupMenu control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ParentMenuItem As MenuItem Ptr
@@ -10,3 +11,4 @@ ParentMenuItem As MenuItem Ptr
 [[MenuItem]]
 <h2>See also</h2>
 * [[PopupMenu]]
+`PopupMenu`[[PopupMenu.mediawiki]]

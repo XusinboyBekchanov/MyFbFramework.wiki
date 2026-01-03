@@ -1,7 +1,8 @@
 <h2>ComboBoxEx.Item Property</h2>
-
+Access items by index (default property).
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Item``` is property of the ComboBoxEx control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Item(FIndex As Integer) ByRef As WString
@@ -10,3 +11,4 @@ Item(FIndex As Integer) ByRef As WString
 <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
 <h2>See also</h2>
 * [[ComboBoxEx]]
+`ComboBoxEx`[[ComboBoxEx.mediawiki]]

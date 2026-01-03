@@ -1,0 +1,14 @@
+<h2>HTTPConnection.Abort Property</h2>
+Get or set request cancellation.
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Abort``` is property of the HTTPConnection control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Abort As Boolean
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[HTTPConnection]]
+`HTTPConnection`[[HTTPConnection.mediawiki]]

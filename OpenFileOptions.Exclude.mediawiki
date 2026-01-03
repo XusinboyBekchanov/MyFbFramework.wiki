@@ -1,5 +1,6 @@
 <h2>OpenFileOptions.Exclude Method</h2>
 
+```Exclude``` is method of the OpenFileOptions control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Exclude(Value As Integer)

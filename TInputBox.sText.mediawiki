@@ -1,5 +1,6 @@
 <h2>TInputBox.sText Property</h2>
 
+```sText``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 sText As ZString*1024
@@ -8,3 +9,4 @@ sText As ZString*1024
 [[ZString*1024]]
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

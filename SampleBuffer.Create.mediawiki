@@ -1,0 +1,21 @@
+<h2>SampleBuffer.Create Method</h2>
+
+```Create``` is method of the SampleBuffer control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Function Create(ByVal nSamples As Integer, ByRef pSamples As Any Ptr) As Boolean
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>nSamples</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|-
+|<code>pSamples</code>||<a href="https://www.freebasic.net/wiki/KeyPgAny">Any</a>||
+|}
+
+<h2>Return Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
+<h2>See also</h2>
+* [[SampleBuffer]]

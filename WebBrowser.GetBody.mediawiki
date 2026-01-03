@@ -1,7 +1,8 @@
 <h2>WebBrowser.GetBody Method</h2>
-
+Retrieves the HTML content of the document's <body> element
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```GetBody``` is method of the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function GetBody(ByVal flag As Long = 0) As UString

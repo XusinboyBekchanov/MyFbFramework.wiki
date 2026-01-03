@@ -1,7 +1,8 @@
 <h2>TreeView.OnNodeCollapsing Event</h2>
-
+Before node collapse occurs
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnNodeCollapsing``` is event of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnNodeCollapsing As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeView, ByRef Item As TreeNode, ByRef Cancel As Boolean)

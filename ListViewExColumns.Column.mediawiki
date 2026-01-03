@@ -1,0 +1,14 @@
+<h2>ListViewExColumns.Column Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Column``` is property of the ListViewExColumns control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Column(Index As Integer) As ListViewExColumn Ptr
+```
+<h2>Property Value</h2>
+[[ListViewExColumn]]
+<h2>See also</h2>
+* [[ListViewExColumns]]
+`ListViewExColumns`[[ListViewExColumns.mediawiki]]

@@ -1,5 +1,4 @@
 == Definition ==
-Namespace: [[]]
 
 '''ListItems''' - 
 
@@ -14,8 +13,7 @@ Namespace: [[]]
 <tbody>
 <tr class="property">
 <td><a href="ListItems.Count">Count</a></td>
-<td>Parent   As My.Sys.Forms.Control Ptr
-</td>
+<td>Parent   As My.Sys.Forms.Control Ptr</td>
 </tr>
 <tr class="property">
 <td><a href="ListItems.Item">Item</a></td>

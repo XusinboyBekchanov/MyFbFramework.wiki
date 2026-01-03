@@ -1,0 +1,12 @@
+<h2>field = 1.szInfoTitle Property</h2>
+Balloon notification title
+```szInfoTitle``` is property of the field = 1 control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+szInfoTitle As WString * 64
+```
+<h2>Property Value</h2>
+[[WString * 64]]
+<h2>See also</h2>
+* [[field = 1]]
+`field = 1`[[field = 1.mediawiki]]

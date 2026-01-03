@@ -1,0 +1,12 @@
+<h2>HGESTUREINFO__.unused Property</h2>
+
+```unused``` is property of the HGESTUREINFO__ control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+unused As Long
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
+<h2>See also</h2>
+* [[HGESTUREINFO__]]
+`HGESTUREINFO__`[[HGESTUREINFO__.mediawiki]]

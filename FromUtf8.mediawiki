@@ -1,9 +1,10 @@
 <h2>FromUtf8 Function</h2>
 
+`FromUtf8` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
-Function FromUtf8(pZString As ZString Ptr) ByRef As WString
+Function FromUtf8(pZString As ZString Ptr) As WString Ptr
 ```
 
 <h2>Parameters</h2>

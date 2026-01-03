@@ -1,0 +1,16 @@
+<h2>FileListBox.Refresh Method</h2>
+ Refreshes the File List.
+```Refresh``` is method of the FileListBox control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Declare Sub Refresh(ByRef iPath As WString = "")
+```
+
+<h2>Parameters</h2>
+{|
+|'''Part'''||'''Type'''||'''Description'''
+|-
+|<code>iPath</code>||<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||
+|}
+<h2>See also</h2>
+* [[FileListBox]]

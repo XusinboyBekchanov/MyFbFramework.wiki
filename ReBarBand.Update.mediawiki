@@ -1,7 +1,8 @@
 <h2>ReBarBand.Update Method</h2>
-
+Refreshes band's visual state
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Update``` is method of the ReBarBand control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Update(Create As Boolean = False)

@@ -1,8 +1,8 @@
 <h2>Control.OnMessage Event</h2>
 Occurs when the window receives a message (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnMessage``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnMessage As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef Msg As Message)
@@ -21,3 +21,4 @@ OnMessage As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control, ByRef
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.md)

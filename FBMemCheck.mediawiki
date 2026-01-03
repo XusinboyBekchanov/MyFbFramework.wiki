@@ -1,5 +1,4 @@
 == Definition ==
-Namespace: [[]]
 
 '''FBMemCheck''' - 
 
@@ -26,13 +25,6 @@ Namespace: [[]]
 </tbody>
 </table>
 == Events ==
-<table>
-<thead>
-<tr class="header">
-<th>Name</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
+(No events defined for this component)
 </tbody>
 </table>

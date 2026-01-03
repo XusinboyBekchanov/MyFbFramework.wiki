@@ -1,7 +1,6 @@
 == Definition ==
-Namespace: [[]]
 
-'''DoubleList''' - 
+'''DoubleList''' - Represents a list of doubles that can be accessed by index. Provides methods to search, sort, and manipulate lists (Windows, Linux, Android, Web).
 
 == Properties ==
 <table>

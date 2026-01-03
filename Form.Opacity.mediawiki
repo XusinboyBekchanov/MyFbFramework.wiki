@@ -1,8 +1,8 @@
 <h2>Form.Opacity Property</h2>
 Returns/sets the opacity level of the form (Windows, Linux).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Opacity``` is property of the Form control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Opacity As Integer
@@ -11,3 +11,4 @@ Opacity As Integer
 <a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>
 <h2>See also</h2>
 * [[Form]]
+`Form`[[Form.mediawiki]]

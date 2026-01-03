@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Items``` is property of the ImageList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Items As Dictionary
@@ -10,3 +11,4 @@ Items As Dictionary
 [[Dictionary]]
 <h2>See also</h2>
 * [[ImageList]]
+`ImageList`[[ImageList.mediawiki]]

@@ -1,7 +1,8 @@
 <h2>ListControl.Clear Method</h2>
-
+Removes all items
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Clear``` is method of the ListControl within the CheckedListBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Clear
@@ -9,3 +10,4 @@ Declare Sub Clear
 
 <h2>See also</h2>
 * [[ListControl]]
+[`CheckedListBox`](CheckedListBox.mediawiki)

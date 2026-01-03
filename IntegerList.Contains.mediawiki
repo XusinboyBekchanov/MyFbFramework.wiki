@@ -1,5 +1,6 @@
 <h2>IntegerList.Contains Method</h2>
 
+```Contains``` is method of the IntegerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function Contains(FItem As Integer) As Boolean

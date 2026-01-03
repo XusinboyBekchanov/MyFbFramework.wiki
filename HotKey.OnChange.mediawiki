@@ -1,7 +1,8 @@
 <h2>HotKey.OnChange Event</h2>
-
+Triggered when key combination is modified
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnChange``` is event of the HotKey control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnChange As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As HotKey)

@@ -1,5 +1,6 @@
 <h2>Message.lParam Property</h2>
 
+```lParam``` is property of the Message control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 lParam As LPARAM
@@ -8,3 +9,4 @@ lParam As LPARAM
 [[LPARAM]]
 <h2>See also</h2>
 * [[Message]]
+`Message`[[Message.mediawiki]]

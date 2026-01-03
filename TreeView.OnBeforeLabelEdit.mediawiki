@@ -1,7 +1,8 @@
 <h2>TreeView.OnBeforeLabelEdit Event</h2>
-
+Triggered before node text editing begins
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```OnBeforeLabelEdit``` is event of the TreeView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnBeforeLabelEdit As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As TreeView, ByRef Item As TreeNode, ByRef NodeLabel As WString, ByRef Cancel As Boolean)

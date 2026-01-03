@@ -1,7 +1,8 @@
 <h2>StatusPanel.message_id Property</h2>
-
+Custom message ID for event handling
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```message_id``` is property of the StatusPanel control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 message_id As guint
@@ -10,3 +11,4 @@ message_id As guint
 [[guint]]
 <h2>See also</h2>
 * [[StatusPanel]]
+`StatusPanel`[[StatusPanel.mediawiki]]

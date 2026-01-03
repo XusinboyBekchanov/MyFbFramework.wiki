@@ -1,27 +1,27 @@
 <h2>Join Function</h2>
-Returns a string created by joining a number of substrings contained in an array.
 
+`Join` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb
-Function Join(Subject() As String, ByRef Delimiter As Const WString, iStart As Integer = 0, iStep As Integer = 1) As String
+Function Join(SubjectPtr() As ZString Ptr, ByRef Delimiter As Const ZString, ByVal skipEmptyElement As Boolean = False, iStart As Integer = 0, iStep As Integer = 1) As ZString Ptr
 ```
 
 <h2>Parameters</h2>
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>Subject</code>||<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>||Required. One-dimensional array containing substrings to be joined.
+|<code>SubjectPtr</code>||<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
 |-
-|<code>Delimiter</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>||Required. String character used to separate the substrings in the returned string.If delimiter is a zero-length string (""), all items in the list are concatenated with no delimiters.
+|<code>Delimiter</code>||<a href="https://www.freebasic.net/wiki/KeyPgConst">Const</a> <a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>||Required. 
 |-
-|<code>iStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. Set from what position to install the separator
+|<code>skipEmptyElement</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||Optional. 
 |-
-|<code>iStep</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. Determines with what step to combine
+|<code>iStart</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
+|-
+|<code>iStep</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||Optional. 
 |}
 
 <h2>Return Value</h2>
-<a href="https://www.freebasic.net/wiki/KeyPgString">String</a>
+<a href="https://www.freebasic.net/wiki/KeyPgZString">ZString</a>
 
-<h2>See also</h2>
-* [[Split]]

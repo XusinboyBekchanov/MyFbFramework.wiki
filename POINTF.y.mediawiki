@@ -1,7 +1,8 @@
 <h2>POINTF.y Property</h2>
 
 <h2>Definition</h2>
-Namespace: [[My.Sys.Forms]]
+Namespace: [[My.Sys.Drawing]]
+```y``` is property of the POINTF control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 y As Single
@@ -10,3 +11,4 @@ y As Single
 <a href="https://www.freebasic.net/wiki/KeyPgSingle">Single</a>
 <h2>See also</h2>
 * [[POINTF]]
+`POINTF`[[POINTF.mediawiki]]

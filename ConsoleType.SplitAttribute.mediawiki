@@ -1,6 +1,6 @@
 <h2>ConsoleType.SplitAttribute Method</h2>
 Explode character properties
-
+```SplitAttribute``` is method of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SplitAttribute(ByVal pAttribute As Integer, ByRef pForeColor As Integer, ByRef pBackColor As Integer, ByRef pReverseColor As Boolean)

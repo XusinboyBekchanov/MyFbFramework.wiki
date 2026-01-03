@@ -1,8 +1,8 @@
 <h2>Control.OnMouseEnter Event</h2>
 Occurs when the mouse pointer enters the control (Windows, Linux, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+``OnMouseEnter``` is event of the Control within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 OnMouseEnter As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control)
@@ -19,3 +19,4 @@ OnMouseEnter As Sub(ByRef Designer As My.Sys.Object, ByRef Sender As Control)
 
 <h2>See also</h2>
 * [[Control]]
+[`Animate`](Animate.md)

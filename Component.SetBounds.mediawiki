@@ -1,8 +1,8 @@
 <h2>Component.SetBounds Method</h2>
 Sets the bounds of the control to the specified location and size (Windows, Linux, Android, Web).
-
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```SetBounds``` is method of the Component within the Animate control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub SetBounds(ALeft As Integer, ATop As Integer, AWidth As Integer, AHeight As Integer)
@@ -22,3 +22,4 @@ Declare Sub SetBounds(ALeft As Integer, ATop As Integer, AWidth As Integer, AHei
 |}
 <h2>See also</h2>
 * [[Component]]
+[`Animate`](Animate.mediawiki)

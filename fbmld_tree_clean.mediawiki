@@ -1,5 +1,6 @@
 <h2>fbmld_tree_clean Method</h2>
 
+`fbmld_tree_clean` Is a global sub within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

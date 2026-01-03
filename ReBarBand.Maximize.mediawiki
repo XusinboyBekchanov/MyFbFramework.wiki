@@ -1,7 +1,8 @@
 <h2>ReBarBand.Maximize Method</h2>
-
+Expands band to maximum allowed size
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Maximize``` is method of the ReBarBand control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub Maximize

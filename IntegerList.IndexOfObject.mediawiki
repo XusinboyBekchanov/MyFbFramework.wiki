@@ -1,5 +1,6 @@
 <h2>IntegerList.IndexOfObject Method</h2>
 
+```IndexOfObject``` is method of the IntegerList control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function IndexOfObject(FObj As Any Ptr) As Integer

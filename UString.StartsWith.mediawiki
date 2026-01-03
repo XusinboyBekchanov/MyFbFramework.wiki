@@ -1,5 +1,6 @@
 <h2>UString.StartsWith Method</h2>
 
+```StartsWith``` is method of the UString control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function StartsWith(ByRef Value As WString) As Boolean

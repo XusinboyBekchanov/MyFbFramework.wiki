@@ -1,0 +1,93 @@
+== Definition ==
+
+'''SoundPlayer''' - 
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="SoundPlayer.Loops">Loops</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundPlayer.MasterVolume">MasterVolume</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundPlayer.Mute">Mute</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundPlayer.Pan">Pan</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundPlayer.Pause">Pause</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundPlayer.SoundLocation">SoundLocation</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundPlayer.Speed">Speed</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundPlayer.Volume">Volume</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="method">
+<td><a href="SoundPlayer."></a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="SoundPlayer.Create">Create</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="SoundPlayer.Length">Length</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="SoundPlayer.Load">Load</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="SoundPlayer.Play">Play</a></td>
+<td></td>
+</tr>
+<tr class="method">
+<td><a href="SoundPlayer.Playposition">Playposition</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>

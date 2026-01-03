@@ -1,7 +1,8 @@
 <h2>TextBox.WantReturn Property</h2>
-
+Controls Enter key behavior in multiline mode.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```WantReturn``` is property of the TextBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 WantReturn() As Boolean
@@ -10,3 +11,4 @@ WantReturn() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TextBox]]
+`TextBox`[[TextBox.mediawiki]]

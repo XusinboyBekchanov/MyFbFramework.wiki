@@ -1,0 +1,14 @@
+<h2>ListViewExItem.Text Property</h2>
+Primary display text
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Text``` is property of the ListViewExItem control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Text(iSubItem As Integer) ByRef As WString
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[ListViewExItem]]
+`ListViewExItem`[[ListViewExItem.mediawiki]]

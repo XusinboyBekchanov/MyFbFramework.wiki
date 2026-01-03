@@ -1,7 +1,8 @@
 <h2>WebBrowser.ExecuteScript Method</h2>
-
+Execute JavaScript code in the current document
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ExecuteScript``` is method of the WebBrowser control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function ExecuteScript(ByRef JavaScript As WString, bWait As Boolean = False) ByRef As WString

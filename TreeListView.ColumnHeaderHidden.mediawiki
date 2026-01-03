@@ -1,7 +1,8 @@
 <h2>TreeListView.ColumnHeaderHidden Property</h2>
-
+Hides column headers when enabled.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```ColumnHeaderHidden``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 ColumnHeaderHidden As Boolean
@@ -10,3 +11,4 @@ ColumnHeaderHidden As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

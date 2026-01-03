@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Type``` is property of the ControlProperty control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Type As String * 50
@@ -10,3 +11,4 @@ Type As String * 50
 [[String * 50]]
 <h2>See also</h2>
 * [[ControlProperty]]
+`ControlProperty`[[ControlProperty.mediawiki]]

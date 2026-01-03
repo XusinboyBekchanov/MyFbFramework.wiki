@@ -2,16 +2,17 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Add``` is method of the ToolGroupButtons control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Declare Function Add(FStyle As Integer = tbsAutosize, FImageIndex As Integer = -1, Index As Integer = -1, FClick As NotifyEvent = NULL, ByRef FKey As WString = "", ByRef FCaption As WString = "", ByRef FHint As WString = "", FShowHint As Boolean = False, FState As Integer = tstEnabled) As ToolButton Ptr
+Declare Function Add(FStyle As ToolButtonStyle = tbsAutosize, FImageIndex As Integer = -1, Index As Integer = -1, FClick As NotifyEvent = NULL, ByRef FKey As WString = "", ByRef FCaption As WString = "", ByRef FHint As WString = "", FShowHint As Boolean = False, FState As ToolButtonState = tstEnabled) As ToolButton Ptr
 ```
 
 <h2>Parameters</h2>
 {|
 |'''Part'''||'''Type'''||'''Description'''
 |-
-|<code>FStyle</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>FStyle</code>||[[ToolButtonStyle]]||
 |-
 |<code>FImageIndex</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
 |-
@@ -27,7 +28,7 @@ Declare Function Add(FStyle As Integer = tbsAutosize, FImageIndex As Integer = -
 |-
 |<code>FShowHint</code>||<a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>||
 |-
-|<code>FState</code>||<a href="https://www.freebasic.net/wiki/KeyPgInteger">Integer</a>||
+|<code>FState</code>||[[ToolButtonState]]||
 |}
 
 <h2>Return Value</h2>

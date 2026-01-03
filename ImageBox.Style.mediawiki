@@ -2,6 +2,7 @@
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Style``` is property of the ImageBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Style As ImageBoxStyle
@@ -10,3 +11,4 @@ Style As ImageBoxStyle
 [[ImageBoxStyle]]
 <h2>See also</h2>
 * [[ImageBox]]
+`ImageBox`[[ImageBox.mediawiki]]

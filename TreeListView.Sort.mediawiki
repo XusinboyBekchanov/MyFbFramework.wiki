@@ -1,12 +1,12 @@
-<h2>TreeListView.Sort Property</h2>
+<h2>TreeListView.Sort Method</h2>
 
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```Sort``` is method of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
-Sort As SortStyle
+Declare Sub Sort
 ```
-<h2>Property Value</h2>
-[[SortStyle]]
+
 <h2>See also</h2>
 * [[TreeListView]]

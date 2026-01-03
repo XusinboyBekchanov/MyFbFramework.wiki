@@ -1,7 +1,8 @@
 <h2>Chart.LinesWidth Property</h2>
-
+Thickness of chart lines in pixels.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LinesWidth``` is property of the Chart control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 LinesWidth() As Long
@@ -10,3 +11,4 @@ LinesWidth() As Long
 <a href="https://www.freebasic.net/wiki/KeyPgLong">Long</a>
 <h2>See also</h2>
 * [[Chart]]
+`Chart`[[Chart.mediawiki]]

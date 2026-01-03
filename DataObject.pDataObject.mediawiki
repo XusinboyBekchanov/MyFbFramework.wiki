@@ -1,0 +1,14 @@
+<h2>DataObject.pDataObject Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```pDataObject``` is property of the DataObject control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+pDataObject As IDataObject Ptr
+```
+<h2>Property Value</h2>
+[[IDataObject]]
+<h2>See also</h2>
+* [[DataObject]]
+`DataObject`[[DataObject.mediawiki]]

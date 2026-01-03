@@ -1,0 +1,69 @@
+== Definition ==
+
+'''SoundDevice''' - Namespace My.Sys.Media
+
+== Properties ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="property">
+<td><a href="SoundDevice._">_</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundDevice.nBuffers">nBuffers</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundDevice.nChannels">nChannels</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundDevice.nDeviceIndex">nDeviceIndex</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundDevice.nFrames">nFrames</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundDevice.nPlugIndex">nPlugIndex</a></td>
+<td></td>
+</tr>
+<tr class="property">
+<td><a href="SoundDevice.Volume">Volume</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Methods ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="method">
+<td><a href="SoundDevice.Init">Init</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+== Events ==
+<table>
+<thead>
+<tr class="header">
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>

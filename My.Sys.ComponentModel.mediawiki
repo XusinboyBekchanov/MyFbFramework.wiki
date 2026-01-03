@@ -1,3 +1,4 @@
+`My.Sys.ComponentModel` is a global namespaces within the MyFbFramework.
 
 
 == Types ==
@@ -9,7 +10,7 @@
 </tr>
 <tr class="type">
 <td><a href="Component">Component</a></td>
-<td></td>
+<td>Provides the base class for the components (Windows, Linux, Android, Web).</td>
 </tr>
 <tr class="type">
 <td><a href="PrintDocumentPage">PrintDocumentPage</a></td>
@@ -21,7 +22,7 @@
 </tr>
 <tr class="type">
 <td><a href="PrintDocument">PrintDocument</a></td>
-<td></td>
+<td>Defines a reusable object that sends output to a printer (Windows only).</td>
 </tr>
 <tr class="type">
 <td><a href="PaperSize">PaperSize</a></td>
@@ -33,8 +34,7 @@
 </tr>
 <tr class="type">
 <td><a href="Printer">Printer</a></td>
-<td>Enables you to communicate with a system printer (initially the default printer).
-</td>
+<td>Enables you to communicate with a system printer (initially the default printer) (Windows only).</td>
 </tr>
 </tbody>
 </table>
@@ -67,6 +67,16 @@
 <tr class="define">
 <td><a href="My.Sys.ComponentModel.QComponent">QComponent</a></td>
 <td></td>
+</tr>
+</tbody>
+</table>
+
+== Variables ==
+<table>
+<tbody>
+<tr class="variable">
+<td><a href="PrinterSizesList">PrinterSizesList</a></td>
+<td>Declare Operator Cast() As TCONTROL Ptr <br> Declare Constructor</td>
 </tr>
 </tbody>
 </table>

@@ -1,7 +1,8 @@
 <h2>TextBox.LoadFromFile Method</h2>
-
+Loads text content from file.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```LoadFromFile``` is method of the TextBox within the SearchBar control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Sub LoadFromFile(ByRef File As WString)
@@ -15,3 +16,4 @@ Declare Sub LoadFromFile(ByRef File As WString)
 |}
 <h2>See also</h2>
 * [[TextBox]]
+[`SearchBar`](SearchBar.mediawiki)

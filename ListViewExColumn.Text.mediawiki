@@ -1,0 +1,14 @@
+<h2>ListViewExColumn.Text Property</h2>
+
+<h2>Definition</h2>
+Namespace: [[My.Sys.Forms]]
+```Text``` is property of the ListViewExColumn control, part of the MyFbFramework FreeBasic framework.
+<h2>Syntax</h2>
+```fb
+Text ByRef As WString
+```
+<h2>Property Value</h2>
+<a href="https://www.freebasic.net/wiki/KeyPgWString">WString</a>
+<h2>See also</h2>
+* [[ListViewExColumn]]
+`ListViewExColumn`[[ListViewExColumn.mediawiki]]

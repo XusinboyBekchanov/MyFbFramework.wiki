@@ -1,5 +1,6 @@
 <h2>PageSetupDialog.Orientation Property</h2>
 
+```Orientation``` is property of the PageSetupDialog control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Orientation As PrinterOrientation
@@ -8,3 +9,4 @@ Orientation As PrinterOrientation
 [[PrinterOrientation]]
 <h2>See also</h2>
 * [[PageSetupDialog]]
+`PageSetupDialog`[[PageSetupDialog.mediawiki]]

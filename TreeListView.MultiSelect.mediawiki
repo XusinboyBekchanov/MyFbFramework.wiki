@@ -1,7 +1,8 @@
 <h2>TreeListView.MultiSelect Property</h2>
-
+Allows multiple node selection.
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```MultiSelect``` is property of the TreeListView control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 MultiSelect As Boolean
@@ -10,3 +11,4 @@ MultiSelect As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[TreeListView]]
+`TreeListView`[[TreeListView.mediawiki]]

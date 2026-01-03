@@ -1,7 +1,8 @@
 <h2>Header.AddSection Method</h2>
-
+Appends new header section
 <h2>Definition</h2>
 Namespace: [[My.Sys.Forms]]
+```AddSection``` is method of the Header control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 Declare Function AddSection(ByRef FCaption As WString = "", FImageIndex As Integer = -1, FWidth As Integer = -1, FAlignment As Integer = 0, bResizable As Boolean = True) As HeaderSection Ptr

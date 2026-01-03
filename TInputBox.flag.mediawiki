@@ -1,5 +1,6 @@
 <h2>TInputBox.flag Property</h2>
 
+```flag``` is property of the TInputBox control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 flag As BOOL
@@ -8,3 +9,4 @@ flag As BOOL
 [[BOOL]]
 <h2>See also</h2>
 * [[TInputBox]]
+`TInputBox`[[TInputBox.mediawiki]]

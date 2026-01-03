@@ -1,13 +1,6 @@
 <h2>StringParseCount Function</h2>
-========================================================================================
-* Returns the count of delimited fields from a string expression.
-If wszMainStr is empty (a null string) or contains no delimiter character(s), the string
-is considered to contain exactly one sub-field. In this case, AfxStrParseCount returns the value 0.
-Delimiter contains a string (one or more characters) that must be fully matched.
-Delimiters are case-sensitive.
-Example: StringParseCount("one,two,three", ",")   -> 3
-========================================================================================
-
+======================================================================================== <br>  * Returns the count of delimited fields from a string expression. <br>  If wszMainStr is empty (a null string) or contains no delimiter character(s), the string <br>  is considered to contain exactly one sub-field. In this case, AfxStrParseCount returns the value 0. <br>  Delimiter contains a string (one or more characters) that must be fully matched. <br>  Delimiters are case-sensitive. <br>  Example: StringParseCount("one,two,three", ",")   -> 3 <br>  ========================================================================================
+`StringParseCount` Is a global function within the MyFbFramework, part of the freeBasic framework.
 <h2>Syntax</h2>
 
 ```fb

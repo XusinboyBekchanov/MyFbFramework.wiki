@@ -1,6 +1,6 @@
 <h2>ConsoleType.InputModeProcessed Property</h2>
  Input mode:ENABLE_PROCESSED_INPUT
-
+```InputModeProcessed``` is property of the ConsoleType control, part of the MyFbFramework FreeBasic framework.
 <h2>Syntax</h2>
 ```fb
 InputModeProcessed() As Boolean
@@ -9,3 +9,4 @@ InputModeProcessed() As Boolean
 <a href="https://www.freebasic.net/wiki/KeyPgBoolean">Boolean</a>
 <h2>See also</h2>
 * [[ConsoleType]]
+`ConsoleType`[[ConsoleType.mediawiki]]
